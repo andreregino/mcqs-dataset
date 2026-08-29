@@ -1,0 +1,77 @@
+{
+  "planning": {
+    "central_concepts": [
+      "Matriz de rotação e suas propriedades (ortogonalidade e determinante)",
+      "Rotações em torno dos eixos principais (X, Y, Z) e suas matrizes específicas",
+      "Definição e interpretação dos ângulos de Euler e a construção da matriz de rotação geral",
+      "Grandezas escalares, vetoriais e tensoriais e suas transformações sob rotação",
+      "Vetor velocidade angular e seu cálculo a partir da variação temporal do ângulo de rotação"
+    ],
+    "concept_relations": [
+      "As propriedades da matriz de rotação (R transposta = R inversa e det R = 1) garantem que distâncias e ângulos sejam preservados durante a rotação.",
+      "As rotações em torno dos eixos X, Y e Z são representadas por matrizes específicas, que podem ser combinadas para formar a matriz de rotação geral usando os ângulos de Euler.",
+      "Os ângulos de Euler definem a sequência de rotações necessárias para alinhar um referencial a outro, produzindo a matriz de rotação geral para corpos rígidos.",
+      "Grandezas escalares permanecem invariantes sob rotação, enquanto grandezas vetoriais e tensoriais transformam-se conforme a matriz de rotação.",
+      "O vetor velocidade angular obtém-se pela derivada temporal dos ângulos de rotação e relaciona-se diretamente à transformação do vetor posição através da matriz de rotação."
+    ],
+    "common_misconceptions": [
+      "Pensar que qualquer matriz quadrada pode ser uma matriz de rotação, ignorando as condições de ortogonalidade e determinante igual a 1.",
+      "Confundir a rotação do ponto com a rotação do referencial, sem perceber que são tratamentos análogos mas resultam em transformações com sinais opostos.",
+      "Achar que as rotações em torno dos eixos são comutativas e que a ordem das rotações nos ângulos de Euler não importa.",
+      "Ignorar que grandezas vetoriais e tensoriais mudam sob rotação, enquanto escalares permanecem inalteradas.",
+      "Confundir o vetor deslocamento angular infinitesimal delta ômega com o vetor velocidade angular ômega, ou não relacioná-los com a derivada temporal do ângulo."
+    ]
+  },
+  "questions": [
+    {
+      "stem": "Qual das alternativas abaixo expressa corretamente as propriedades matemáticas que definem uma matriz de rotação 3x3, de acordo com o conteúdo apresentado?",
+      "alternatives": [
+        "A matriz de rotação satisfaz R transposta multiplicada por R é igual a matriz identidade, e o determinante de R é igual a 1.",
+        "A matriz de rotação possui inversa nula e determinante diferente de zero.",
+        "A matriz de rotação é qualquer matriz quadrada que transforma vetores por multiplicação, independentemente do determinante.",
+        "A matriz de rotação deve ter entradas positivas e determinante igual a zero para preservar ângulos."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Considerando as rotações em torno dos eixos principais do espaço tridimensional, qual das matrizes abaixo representa corretamente a rotação de um vetor em torno do eixo Y por um ângulo \\(\\alpha\\), conforme apresentado no texto?",
+      "alternatives": [
+        "\\[ \\begin{bmatrix} \\cos \\alpha & 0 & \\sin \\alpha \\\\ 0 & 1 & 0 \\\\ -\\sin \\alpha & 0 & \\cos \\alpha \\end{bmatrix} \\]",
+        "\\[ \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\cos \\alpha & -\\sin \\alpha \\\\ 0 & \\sin \\alpha & \\cos \\alpha \\end{bmatrix} \\]",
+        "\\[ \\begin{bmatrix} \\cos \\alpha & -\\sin \\alpha & 0 \\\\ \\sin \\alpha & \\cos \\alpha & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} \\]",
+        "\\[ \\begin{bmatrix} \\cos \\alpha & \\sin \\alpha & 0 \\\\ -\\sin \\alpha & \\cos \\alpha & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} \\]"
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Sobre os ângulos de Euler apresentados no texto, assinale a alternativa correta referente ao processo de obtenção da matriz de rotação mais geral para um corpo rígido.",
+      "alternatives": [
+        "A matriz geral de rotação é obtida pela composição sequencial de três rotações: primeiro em torno do eixo Z, depois em torno do eixo X 'duas linhas' (linha nodal), e por fim em torno do eixo Z 'linha', cada uma definida pelos ângulos \\(\\phi\\), \\(\\theta\\) e \\(\\psi\\), respectivamente.",
+        "A matriz geral de rotação é caracterizada por uma única rotação em torno do eixo Y que engloba todos os outros movimentos.",
+        "Os ângulos de Euler determinam rotações independentes que podem ser aplicadas em qualquer ordem sem alterar o resultado final.",
+        "O ângulo \\(\\theta\\) representa a rotação em torno do eixo Z, enquanto \\(\\phi\\) e \\(\\psi\\) são ângulos arbitrários sem relação com as rotações."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "No contexto do texto, qual é a característica que diferencia grandezas escalares de grandezas vetoriais em relação à transformação por uma matriz de rotação?",
+      "alternatives": [
+        "Grandezas escalares permanecem invariantes após a rotação, enquanto grandezas vetoriais se transformam conforme a multiplicação pela matriz de rotação.",
+        "Grandezas escalares giram de acordo com o ângulo da rotação, enquanto grandezas vetoriais permanecem fixas.",
+        "Grandezas escalares são transformadas pelo produto de múltiplas matrizes, ao passo que grandezas vetoriais permanecem constantes.",
+        "Grandezas escalares se transformam pelo mesmo método dos vetores posição, enquanto os vetores não sofrem alterações."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Considerando o vetor velocidade angular \\( \\vec{\\omega} \\) e sua relação com a variação temporal do ângulo de rotação \\( \\theta \\) em torno do eixo Z, qual das expressões abaixo representa corretamente essa relação, conforme descrito no texto?",
+      "alternatives": [
+        "\\( \\vec{\\omega} = \\frac{d\\theta}{dt} \\vec{K} \\), onde \\( \\vec{K} \\) é o versor ao longo do eixo Z.",
+        "\\( \\vec{\\omega} = \\theta \\vec{K} \\), sendo \\( \\vec{K} \\) o vetor posição do ponto rotacionado.",
+        "\\( \\vec{\\omega} = \\frac{d\\theta}{dt} \\vec{I} + \\frac{d\\theta}{dt} \\vec{J} \\), somando componentes ao longo dos eixos X e Y.",
+        "\\( \\vec{\\omega} = \\sin(\\theta) \\vec{K} \\), dependendo diretamente da função seno do ângulo."
+      ],
+      "correct_answer_index": 0
+    }
+  ]
+}

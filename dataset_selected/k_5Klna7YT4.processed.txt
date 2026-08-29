@@ -1,0 +1,44 @@
+[Música] 
+
+Olá, aluno da Univesp! Vamos retornar ao curso de Gestão Contábil. Hoje, iremos tratar do risco empresarial e desmistificá-lo de forma prática, objetiva e simples, para que até leigos possam entender.
+
+O conteúdo dessas três videoaulas será dividido da seguinte forma: nesta primeira aula, abordaremos o conceito de análise de retorno de investimento, que eu prometi que vocês iriam se surpreender. Na segunda, falaremos sobre gestão baseada em valor. Por último, revisaremos o que foi apresentado.
+
+Então, vamos ao primeiro ponto. Vocês já devem ter praticamente esgotado aquela primeira atividade da lista dos 100 conceitos que vimos nesta disciplina. O que fizemos foi verificar a média de conhecimentos de turmas anteriores. A média de conhecimento prévio em relação a esses 100 conceitos era de 20%. Isso significa que, em média, 20% dos conceitos eram conhecidos previamente. Olhando para a sua turma, percebo que talvez estejam próximos desse número.
+
+Agora, reflitam sobre o seguinte: se vocês fossem empresas do mercado, quais seriam as ações que vocês comprariam? As ações da sua turma ou as ações das outras turmas? Boa pergunta! Acredito que a maioria de vocês teria respondido que compraria ações das outras turmas, já que elas teriam um retorno maior, digamos, de 23%. 
+
+Essa reflexão nos leva a pensar: quais variáveis devem ser analisadas além do lucro para a decisão de investimentos? Pode ser que, ao pensar nisso, vocês reconheçam que aprenderam sobre demonstrações contábeis e diversos indicadores. E o que precisamos analisar aqui? O risco. 
+
+Compreender o risco é fundamental. O ideal é pegar informações de mercado e avaliar como cada empresa se comporta, suas preocupações, pontos fortes e fracos. Para isso, simples e eficaz: a relação entre risco e retorno. Geralmente, uma empresa com alto retorno tem um alto risco e vice-versa. Essa será a essência da nossa aula de hoje.
+
+Como podemos medir isso? O cálculo do risco se baseia no desvio padrão, uma operação matemática básica. Essa variável é subjetiva, mas a maioria dos modelos disponíveis no mercado para medir risco utiliza o desvio padrão. 
+
+Por exemplo, na sua turma, se a média de retorno dos alunos for 20% e o desvio padrão 7%, você verá que:
+- Um desvio padrão a menos vai para 13%
+- Um desvio padrão a mais vai para 27%
+
+Isso indica uma dispersão em torno da média. E assim, podemos entender a volatilidade do seu empreendimento ou de um ativo. Durante esta aula, vocês devem sair pensando sobre a volatilidade em diversas áreas de suas vidas, como suas notas escolares, por exemplo.
+
+Voltando à questão inicial: comprariam ações de qual empresa? Aqueles que têm aversão ao risco tendem a preferir ações da sua turma, que, apesar de apresentarem um retorno um pouco menor, têm menor risco. Para quem vive perigosamente, a busca por retorno pode ser maior, mesmo com riscos elevados. Na vida empresarial, as decisões devem ser ponderadas conforme o objetivo da empresa.
+
+Vamos a um exemplo prático. Imaginem que temos dois alunos. O aluno A tem média 6 com desvio padrão 1, enquanto o aluno B tem média 6 também, mas com desvio padrão 2. Ao calcularmos um índice, o chamado coeficiente Beta, percebemos que:
+- Para o aluno A (baixo desvio padrão), o Beta é 1.
+- Para o aluno B (alto desvio padrão), o Beta é 1,52.
+
+Isso nos leva a concluir que o Beta representa a volatilidade de risco. Quando o Beta é igual a 1, significa que o risco da empresa é igual ao risco médio do mercado. Quando o Beta é maior que 1, significa que o risco da empresa é maior que o médio, e vice-versa.
+
+Para refinar esse cálculo do Beta, consideramos também a correlação com outros fatores, como a inflação e a rentabilidade. Ao montar uma carteira de investimentos, as ações devem ser selecionadas considerando a correlação entre elas. Assim, é importante escolher produtos com correlações negativas ou próximas de zero, para diminuir o risco.
+
+O modelo de precificação de ativos de capital (CAPM) é um dos mais utilizados no mercado. Ele nos ajuda a entender o retorno mínimo exigido de um investimento, calculando o custo de capital de uma empresa. A fórmula do CAPM é:
+Custo do capital = Taxa livre de risco + Beta × (Taxa de retorno média do mercado - Taxa livre de risco)
+
+Por exemplo, se a taxa média de retorno do mercado for de 12% e a taxa livre de risco de 6%, e considerando que o Beta da sua empresa é 1,2, qual seria o custo de capital?
+
+Calculando, temos que o custo de capital deve ser superior a 12%, pois o risco é maior. Logo, pode ser necessário almejar um retorno de aproximadamente 13% ou mais.
+
+Por fim, lembrem-se: o risco é uma variável cruciale ao comparar investimentos. Essa reflexão é vital para entender se ações com diferentes retornos são, na verdade, equivalentes quando considerado o risco.
+
+Esperamos que você tenha compreendido o conceito de risco e sua importância na gestão contábil. Até a próxima aula! 
+
+[Música]

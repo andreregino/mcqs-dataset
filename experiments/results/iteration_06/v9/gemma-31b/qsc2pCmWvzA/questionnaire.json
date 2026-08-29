@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação está iniciando seu Projeto Integrador e decide pesquisar aplicativos de gestão hospitalar em nuvem. Ele encontra três artigos fundamentais: um de 2012, um de 2017 e um de 2023. Com base nas orientações do texto sobre a busca do 'estado da arte', qual deve ser a conduta do aluno para a identificação de gaps?",
+    "alternatives": [
+      "Priorizar o artigo de 2012, pois ele estabelece a base teórica necessária para entender a evolução do sistema.",
+      "Desconsiderar o artigo de 2023, pois a inovação tecnológica exige um tempo de maturação maior que três anos para ser validada.",
+      "Focar a análise nos artigos de 2017 e 2023, já que a área de aplicativos em nuvem evolui rapidamente e a janela ideal de pesquisa é de 3 a 5 anos.",
+      "Utilizar a média cronológica dos três artigos para criar uma linha do tempo histórica do aplicativo."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considere que um desenvolvedor deseja validar se existe um interesse crescente do mercado por 'Sistemas de IA para Agronegócio' em regiões específicas do Brasil, antes de iniciar a fundamentação teórica de seu projeto. Para esse objetivo específico, qual a diferença fundamental entre a utilização do Google Trends e do Google Scholar?",
+    "alternatives": [
+      "O Google Scholar fornece dados de cliques por região, enquanto o Google Trends fornece a base bibliográfica acadêmica.",
+      "O Google Trends permite analisar o interesse estratégico e regional de mercado, enquanto o Google Scholar serve para a base teórica e científica.",
+      "Ambos possuem a mesma função, diferindo apenas na quantidade de filtros de data disponíveis para a pesquisa.",
+      "O Google Scholar é a ferramenta ideal para identificar tendências de negócio, enquanto o Trends é usado para encontrar lacunas em teses."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um aluno afirma: 'Já que defini o objetivo do meu projeto de criar um app de logística, minha hipótese agora é a resposta final que entregarei na conclusão do meu relatório'. Analise a afirmação do aluno e identifique o erro conceitual.",
+    "alternatives": [
+      "O erro está em definir o objetivo antes da hipótese, pois a hipótese deve gerar o objetivo.",
+      "O erro é acreditar que a hipótese é a resposta final; a hipótese é uma suposição de impacto que será testada, enquanto a conclusão é a resposta ao objetivo.",
+      "O erro é a confusão entre 'objetivo' e 'gap', pois a hipótese só pode ser formulada após a conclusão do projeto.",
+      "O erro é a confusão entre hipótese e conclusão; a hipótese é a resposta final, e a conclusão é a suposição inicial."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um profissional de computação deseja encontrar lacunas de pesquisa em tempo real, observando quais dúvidas a comunidade técnica está postando e discutindo atualmente, sem necessariamente esperar por publicações formais em revistas. Qual ferramenta citada no texto é a mais adequada para essa estratégia e por quê?",
+    "alternatives": [
+      "ResearchGate, por ser uma rede social de pesquisa que permite ver discussões e dúvidas atuais de outros pesquisadores.",
+      "SciELO, por ser a plataforma tradicional onde as publicações em Word são armazenadas.",
+      "Google Trends, pois permite medir a evolução do assunto ao longo do tempo em diferentes países.",
+      "Mendeley, pois é a única ferramenta experimental que permite a publicação instantânea de artigos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte estratégia de pesquisa para a elaboração de um Projeto Integrador: 'O aluno selecionou os 10 artigos mais citados dos últimos 10 anos sobre bancos de dados em nuvem, leu a introdução de cada um para entender a história da tecnologia e, a partir disso, definiu que seu projeto será criar um novo sistema de armazenamento'.",
+    "alternatives": [
+      "A estratégia é viável, pois focar nos artigos mais citados garante que o projeto tenha a maior base teórica possível.",
+      "A estratégia é falha, pois foca excessivamente na história e na introdução, negligenciando a busca por gaps nas conclusões e ignorando a janela temporal de 3 a 5 anos.",
+      "A estratégia é eficiente, pois a análise de 10 anos de dados permite identificar tendências de longo prazo que superam a necessidade de gaps.",
+      "A estratégia é incompleta apenas por não utilizar o Google Trends, mas a análise dos artigos citados já supre a necessidade de inovação."
+    ],
+    "correct_answer_index": 1
+  }
+]

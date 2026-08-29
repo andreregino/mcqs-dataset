@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um desenvolvedor está criando um aplicativo no App Inventor que precisa capturar a localização GPS do usuário automaticamente assim que a tela de cadastro for aberta, sem que haja um botão específico para isso. Para implementar essa funcionalidade, ele deve utilizar um componente que, embora essencial para a lógica, não aparece na interface visual do aplicativo durante a execução. Considerando essa característica, qual componente atende a essa necessidade e o evento apropriado para sua ativação?",
+    "alternatives": [
+      "O componente Mapa, que deve ser configurado como invisível na propriedade de visibilidade",
+      "O componente Sensor de Localização, ativado quando a tela é inicializada ou quando há alteração na posição geográfica",
+      "O componente Câmera, utilizado para escanear coordenadas através de QR codes implícitos",
+      "O componente Marcador, posicionado estrategicamente fora dos limites visíveis da tela"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao desenvolver interfaces no App Inventor, um estudante nota que não é possível definir posições absolutas (coordenadas X e Y fixas) para os componentes na tela, pois cada dispositivo possui resoluções diferentes. Para posicionar dois elementos lado a lado horizontalmente, como por exemplo os campos de seleção de data e hora no aplicativo Descarte Solidário, qual estratégia de organização da interface deve ser empregada?",
+    "alternatives": [
+      "Utilizar espaços em branco na forma de legendas sem texto entre os componentes para empurrá-los lateralmente",
+      "Configurar as propriedades de largura e altura como 'preencher' sem utilizar containers específicos",
+      "Inserir ambos os componentes diretamente na tela principal sem agrupamento, confiando no alinhamento automático",
+      "Adicionar uma organização horizontal e inserir os componentes data e hora dentro desse container"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "No aplicativo 'Descarte Solidário', os dados dos itens a serem descartados precisam ser armazenados no dispositivo do usuário, sem necessidade de conexão com a internet, permitindo consultas posteriores mesmo offline. Considerando essa limitação técnica e o objetivo de persistência dos dados localmente, qual componente deve ser utilizado para garantir que as informações não sejam perdidas ao fechar o aplicativo?",
+    "alternatives": [
+      "O componente TinyDB, que realiza o armazenamento no banco de dados local do dispositivo",
+      "O componente de Armazenamento em Nuvem Firebase, configurado para modo offline",
+      "Uma variável global inicializada com valor zero, que mantém dados permanentemente na memória RAM",
+      "O componente Arquivo, que grava automaticamente em cartão SD externo sem necessidade de tags"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um programador está desenvolvendo uma funcionalidade para listar todos os descartes cadastrados no aplicativo. Ele precisa armazenar temporariamente, durante a execução, múltiplos registros de descartes (cada um contendo tipo, descrição, data e localização) para exibi-los em uma lista rolável na tela. Considerando a natureza desses dados (múltiplos itens do mesmo tipo composto), qual estrutura de dados é mais adequada para armazenar essas informações em memória antes de exibi-las?",
+    "alternatives": [
+      "Uma variável numérica inteira, incrementada a cada novo descarte para contar o total",
+      "Uma variável de texto simples, concatenando todos os descartes separados por vírgulas",
+      "Uma lista, que permite armazenar conjuntos de dados estruturados do mesmo tipo",
+      "Uma constante booleana, alterada entre verdadeiro e falso conforme novos itens são adicionados"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao testar o aplicativo 'Descarte Solidário', um desenvolvedor percebe que, mesmo após adicionar o componente Sensor de Localização ao projeto, o endereço não é exibido automaticamente quando a tela de cadastro é aberta. Analisando a lógica de programação necessária para o funcionamento correto dos sensores no App Inventor, qual é a causa mais provável desse mau funcionamento?",
+    "alternatives": [
+      "A ausência de um Marcador no componente Mapa para indicar visualmente a posição no layout",
+      "A propriedade de ativação do sensor não foi ajustada para 'verdadeiro' no momento da inicialização da tela",
+      "O dispositivo testado não possui câmera fotográfica integrada, impedindo o funcionamento do GPS",
+      "O componente Sensor de Localização está visível na interface, bloqueando a captura dos sinais de satélite"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O aplicativo permite ao usuário anexar fotos ao cadastro de descarte através de dois caminhos distintos: selecionar uma imagem existente da galeria ou capturar uma nova foto com a câmera. Comparando o fluxo de programação desses dois componentes após a interação do usuário, qual é a diferença fundamental na forma como o aplicativo recebe e processa a imagem selecionada?",
+    "alternatives": [
+      "A galeria retorna apenas o caminho do arquivo, enquanto a câmera retorna a imagem em formato binário puro",
+      "Ambos utilizam exatamente o mesmo evento 'Quando clique', não havendo diferença no tratamento",
+      "A câmera salva automaticamente no TinyDB, enquanto a galeria apenas exibe na tela temporariamente",
+      "A galeria utiliza o evento 'Após seleção' para retornar a imagem escolhida, enquanto a câmera requer ativação prévia e processamento posterior da foto capturada"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um estudante de programação, ao analisar o código do aplicativo 'Descarte Solidário', afirma: 'O procedimento chamado 'localização' é executado automaticamente sempre que o aplicativo é iniciado, pois ele contém a lógica de obtenção das coordenadas GPS. Não é necessário chamá-lo explicitamente em nenhum evento'. Qual é o equívoco no raciocínio desse estudante sobre o funcionamento dos procedimentos no App Inventor?",
+    "alternatives": [
+      "Procedimentos só são executados quando explicitamente invocados por eventos ou outros procedimentos, não ocorrendo automaticamente na inicialização",
+      "O procedimento 'localização' é na verdade uma variável global que armazena coordenadas, não um bloco de código",
+      "O sensor de GPS funciona independentemente de procedimentos, tornando qualquer chamada redundante e desnecessária",
+      "Procedimentos no App Inventor possuem execução única e não podem ser reutilizados durante a execução do app"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Na implementação do 'Descarte Solidário', o desenvolvedor utilizou duas instâncias do componente TinyDB: uma para armazenar os dados dos descartes e outra renomeada como 'contador' para gerar identificadores únicos (simulando chaves primárias). Avaliando essa arquitetura de dados em termos de eficiência e organização para um aplicativo em prototipação, qual crítica construtiva pode ser feita a essa escolha técnica?",
+    "alternatives": [
+      "O TinyDB não suporta instâncias múltiplas renomeadas, tornando o código instável e propenso a erros",
+      "É mandatório o uso imediato de banco de dados em nuvem para gerar identificadores únicos válidos",
+      "Poderia ser utilizada uma única instância do TinyDB com estrutura de lista de registros, onde o índice da lista já serviria como identificador único, ou ainda uma variável global para o contador",
+      "O TinyDB suporta apenas uma tag por vez, impedindo o armazenamento de múltiplos cadastros simultâneos"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O aplicativo 'Descarte Solidário' foi concebido a partir dos Objetivos de Desenvolvimento Sustentável (ODS), buscando impacto social positivo. Considerando que um estudante deseja expandir esse aplicativo para incluir a funcionalidade de 'match' (conexão automática entre quem descarta e quem precisa do item), integrando também o cálculo de rotas otimizadas para retirada, analise a viabilidade técnica dessa proposta no contexto atual do App Inventor descrito no texto:",
+    "alternatives": [
+      "É inviável tecnicamente porque o App Inventor não possui componentes matemáticos para cálculos de rota",
+      "É viável desde que se mantenha o armazenamento local e se utilizem componentes como Mapa para exibição de rotas e estruturas de lista para a lógica de 'match', embora exija programação adicional para comparação de dados",
+      "Só é possível se houver migração obrigatória imediata para armazenamento em nuvem, inviabilizando a versão offline atual",
+      "Não é viável porque o App Inventor não disponibiliza componentes de geolocalização ou sensores de posicionamento"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "No desenvolvimento da interface, o instrutor destaca a necessidade de usar o evento 'perder foco' em caixas de texto para ocultar o teclado virtual. Analisando criticamente essa questão de usabilidade em dispositivos móveis, por que essa tratativa é necessária especificamente em aplicativos mobile (diferentemente de aplicações desktop tradicionais), e qual seria o impacto na experiência do usuário caso fosse omitida?",
+    "alternatives": [
+      "Em dispositivos móveis, o teclado virtual ocupa espaço significativo da tela e pode permanecer ativo bloqueando a visualização de outros componentes essenciais após o término da digitação",
+      "Smartphones não possuem teclado físico integrado, fazendo com que o virtual permaneça ativo indefinidamente sem esse comando específico",
+      "Computadores desktop não utilizam teclados, tornando essa preocupação exclusiva de dispositivos móveis",
+      "O evento 'perder foco' é necessário apenas para validar se o campo de texto está vazio antes de permitir o cadastro"
+    ],
+    "correct_answer_index": 3
+  }
+]

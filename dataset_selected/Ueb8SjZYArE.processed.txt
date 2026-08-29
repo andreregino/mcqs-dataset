@@ -1,0 +1,113 @@
+[MÚSICA]
+
+Olá, meus caros alunos. Eu acho que a maioria de vocês já me conhece, mas não custa me apresentar de novo. Meu nome é Gil da Costa Marques e sou o docente responsável por esta disciplina que recebe o nome de "Mecânica Geral". Um nome mais adequado seria "Mecânica Analítica", porque nós fazemos uso da análise matemática, do cálculo matricial, para entender os movimentos. Ou seja, usamos conceitos matemáticos mais avançados, especialmente do cálculo II.
+
+Utilizamos todo esse ferramental matemático para entender o movimento dos corpos rígidos, entender algumas forças, como as forças de inércia, no caso, relacionadas ao movimento de rotação. Nós lançamos mão de conceitos já da geometria diferencial para escrever as leis do movimento para qualquer conjunto de coordenadas que chamamos de "coordenadas generalizadas". Vamos estudar também novos formalismos matemáticos, especialmente o formalismo Lagrangiano e o formalismo Hamiltoniano.
+
+Hoje, vamos começar estudando um tema belíssimo, que é mais útil do que parece à primeira vista: vamos falar de rotações! Esse é um movimento bastante comum. As galáxias, por exemplo, têm os seus constituintes executando um movimento de rotação, então dizemos que uma galáxia exibe um movimento de rotação de suas partes. A Terra, como sabemos, executa um movimento de rotação, nos brindando com uma sucessão de noites e dias. Além disso, muitos exemplos nos esportes, especialmente na prática de esportes com bola, nos mostram como podemos dar à bola um movimento de rotação.
+
+Podemos utilizar esse conceito no estudo do equilíbrio dos corpos rígidos e das máquinas simples, como temos nesta ilustração aqui. Em primeiro lugar, o que é uma rotação? Uma rotação é uma transformação. O que significa isso? Eu tenho um vetor posição e, mediante uma rotação, esse vetor de posição se transforma em outro vetor de posição, que chamamos de "R linha", de forma que a transformação envolve as coordenadas do ponto que está sendo rotacionado. Também usamos essa palavra quando o ponto está fixo e fazemos uma rotação do referencial, do sistema de coordenadas. Na verdade, o tratamento desses dois casos é inteiramente análogo.
+
+Muito bem! Estou ilustrando a situação na qual o referencial experimenta uma rotação e aquele ponto, caracterizado pelo vetor de posição "R", é fixo. De qualquer maneira, vamos estudar sempre as duas situações. No entanto, no estudo da mecânica, vamos fazer uso, na maioria das vezes, do conceito de movimento do referencial. Ou seja, no conceito de rotação do referencial. 
+
+Quando fazemos uma rotação do referencial, as coordenadas "X, Y" de um objeto, como estamos vendo aqui nesta figura, são diferentes quando efetuamos a rotação do referencial. O fato é que uma rotação é uma transformação linear das coordenadas de um ponto. Essa matriz aqui é uma matriz três por três, que nós denominamos 'matriz de rotação'. Essa matriz de rotação tem componentes "R11", "R12", "R13", e assim por diante.
+
+Ora, quando trabalhamos com rotações, é importante que façamos uso de uma representação de uma grandeza vetorial, agora usando o conceito de matriz, diferente do que já havíamos feito até aqui. Então, representamos a posição ou o vetor posição por meio de uma matriz coluna, colocando nessa coluna as coordenadas "X", "Y", "Z". É claro que também usamos uma matriz linha, representada por "X", "Y", "Z", cujos componentes são "X", "Y", "Z". 
+
+Assim, essa matriz linha é a matriz transposta dessa matriz. Muito bem! A matriz transposta de "R" é aquela matriz construída a partir dela de tal maneira que a componente "IJ" da matriz transposta é igual à componente "JI" da matriz "R". Assim, no grosso modo, trocamos linhas por colunas.
+
+Ora, ao considerarmos a rotação de um ponto, podemos depois estender isso para a rotação de objetos, como temos aqui nesta figura, onde podemos executar rotações de objetos. Mas sempre começamos falando da rotação de um ponto que pertence ao objeto. Muito bem! Agora, o que é importante em relação a uma rotação? Uma rotação é uma transformação que preserva a distância dos objetos.
+
+Essa condição significa basicamente que um ponto tal que o vetor de posição ao quadrado é igual ao vetor de posição, depois de efetuada a rotação, ao quadrado, de forma que o módulo de "R ao quadrado" é igual ao "módulo de R linha ao quadrado". Ou seja, temos essa condição: 'X² + Y² = X linha² + Y linha² + Z linha²'. É claro que se eu considerar o que chamamos de produto escalar, vamos depois falar nisso, uma rotação também exige que preserve ângulos, de forma que o ângulo entre dois vetores "R1" e "R2", depois de feita a rotação, seja o mesmo.
+
+Agora podemos ver que, a partir da condição de preservação da distância entre dois pontos, se eu multiplicar a matriz linha pela matriz coluna, envolvendo "R" e a mesma coisa para "R linha", o fato de elas serem iguais implica em uma condição importante para que eu preserve o tamanho dos vetores e os ângulos entre os vetores. Essa matriz de rotação tem que obedecer a essa condição. Qual é a condição? É que "R transposta vezes R é igual a 1". Uma rotação tem essa característica: a matriz transposta é a matriz inversa da matriz. 
+
+Se eu calcular um determinante aqui, vou ter que o determinante de "R ao quadrado" é igual a mais 1. Numa rotação, eu escolho determinante de "R igual a mais 1". Portanto, uma rotação é caracterizada por essa equação: a matriz transposta é igual à matriz inversa, e o determinante de "R" é igual a 1. Isso define, então, o que é uma rotação.
+
+Agora estamos em condições de definir grandezas escalares de uma maneira muito melhor do que fizemos até agora. Dizemos que uma grandeza escalar é invariante por uma rotação. O tempo é um invariante por rotação, não importa como você escolheu o referencial. A massa é a mesma coisa, de forma que grandezas que, quando efetuamos uma rotação, permanecem as mesmas - invariantes - são grandezas escalares. Uma grandeza dita vetorial se transforma da mesma forma que o vetor posição.
+
+Vejam, também utilizando o conceito de matriz de rotação, podemos agora definir grandezas vetoriais. Uma grandeza vetorial de posto 2 é uma grandeza que se transforma de acordo com o produto de duas matrizes de rotação, claro que cada uma delas para o índice da grandeza tensorial. Por exemplo, se eu pegar o produto de componentes de uma grandeza vetorial, eu vou obter a partir dessa grandeza um tensor, um tensor de posto 2. Um tensor de posto "m" se transforma de acordo com o produto de "m" matrizes de rotação.
+
+Agora, podemos construir tensores a partir de componentes de vetores. Por exemplo, o produto de componentes de duas grandezas vetoriais é um tensor de posto 2. Um escalar é uma grandeza tal que eu considero esse produto, e agora, somamos sobre "i" e "j", mantendo "i" e "j" iguais, de forma que, a partir de grandezas vetoriais, posso construir grandezas tensoriais de posto arbitrário, desde o posto zero, que chamamos de grandeza escalar; posto 1 é uma grandeza vetorial e assim por diante.
+
+Muito bem! Vamos agora construir essas matrizes, porque falamos de matriz, mas não explicamos do que elas dependem, como é que construímos essas matrizes, né? Então, vamos construir um caso bem simples: rotação em torno de um eixo, de acordo com o que vemos nesta figura. É uma rotação em torno do eixo "Z", de forma que "Z" é igual a "Z linha". O eixo "Z" é o mesmo para os dois referenciais, sobre os dois objetos.
+
+Eu tenho aqui um exemplo bastante simples de rotação de um objeto em torno de um eixo. Uma porta quando se abre, ela executa um movimento de rotação em torno do batente da porta, não é? Esse é um exemplo simples de rotação em torno do eixo "Z". O eixo "Z", nesse caso, é o eixo que é o eixo de rotação do objeto ou do sistema de referência.
+
+Muito bem! É relativamente fácil verificar que essa matriz de rotação, é claro que depende se a rotação é contra o ponteiro do relógio ou a favor dos ponteiros dos relógios, e isso é uma questão de decidir entre este theta ser igual a theta ou menos theta. Vamos ver que existe uma diferença entre os dois casos. Mas, veja só, essa matriz de rotação:
+
+\[ 
+\begin{bmatrix}
+\cos \theta & -\sin \theta & 0 \\
+\sin \theta & \cos \theta & 0 \\
+0 & 0 & 1 
+\end{bmatrix} 
+\]
+
+é a matriz de rotação quando eu efetuo a rotação no plano, ou seja, em torno do eixo "Z", por um ângulo denominado ângulo theta. A matriz transposta é simplesmente a matriz onde consideramos theta indo para -theta. Eu substituo e é fácil verificar que essa matriz aqui é a matriz inversa, ou seja, a matriz transposta quando faz uma rotação em torno de um eixo "Z" é igual à "RZ de menos theta", que é a matriz inversa de uma rotação por um ângulo theta. Isso é muito claro.
+
+Se eu fizer a rotação por theta ou ela fizer uma rotação de menos theta, eu volto para o ponto onde eu estava antes. Isso é muito claro também. Muito bem! A transformação de coordenadas está aqui porque eu conheço a matriz de rotação, o que significa que a coordenada "X linha" é igual a "cos(theta) vezes X - sin(theta) vezes Y" e "Y linha" é igual a "sin(theta) vezes X + cos(theta) vezes Y", e "Z linha" é igual a "Z". Tenho aqui as propriedades de transformação.
+
+Por outro lado, há uma coisa simples e bastante interessante: e se eu fizer a rotação em torno do eixo "X" e não em torno do eixo "Y"? E não em torno do eixo "Z"? Só rotação em torno do eixo "X". Se eu fizer isso, a matriz de rotação é esta aqui:
+
+\[
+\begin{bmatrix}
+1 & 0 & 0 \\
+0 & \cos \beta & -\sin \beta \\
+0 & \sin \beta & \cos \beta
+\end{bmatrix}
+\]
+
+E se eu fizer a rotação em torno do eixo "Y", e não uma rotação em torno de "X"? A questão de combinar rotações é uma coisa um pouco mais complicada, então estamos pensando sempre em rotações em torno de um único eixo. A matriz de rotação para a rotação em torno do eixo "Y" por um ângulo alfa é esta que está aqui:
+
+\[
+\begin{bmatrix}
+\cos \alpha & 0 & \sin \alpha \\
+0 & 1 & 0 \\
+-\sin \alpha & 0 & \cos \alpha
+\end{bmatrix}
+\]
+
+É isto! Agora já tenho conhecimento de matrizes de rotação quando faço a rotação por um ângulo em torno de um eixo "X", "Y" e "Z".
+
+Muito bem! De forma que, veja, eu tenho um objeto e posso fazer uma rotação em torno desse eixo "X"; observe como esse objeto se transforma. Ou poderia não fazer essa rotação; poderia fazer uma em torno do eixo "Y"; veja como o objeto se transforma; e, finalmente, posso ter uma rotação em torno do eixo "Z". E veja como o objeto se transforma.
+
+O fato é que, em princípio, posso sempre introduzir uma matriz de rotação quando falamos da rotação em torno de um eixo e essa matriz é relativamente simples. Agora, vamos falar do vetor deslocamento angular. Aqui eu tenho uma coisa curiosa. Considero um deslocamento por um ângulo pequeno, tão pequeno que "cos(delta fi)", por exemplo, é aproximadamente igual a 1 e "sin(delta fi)" é aproximadamente igual a "delta fi".
+
+Agora, "X linha", "Y linha" se transformam de acordo com essa regra. Portanto, agora vou introduzir o vetor deslocamento, e esse vetor deslocamento infinitesimal pode ser escrito formalmente, a gente vai ver isso, como "delta ômega vetor R". Vetor "R"! Quem é delta ômega? Delta ômega é um vetor que está sempre orientado ao longo do eixo "Z", portanto delta ômega é igual àquele ângulo pequeno de rotação vezes o versor "K".
+
+Ora, vamos um pouquinho mais além agora. Se eu conheço aqui as propriedades de transformação das coordenadas, agora vou tentar determinar a velocidade. Agora estamos imaginando que theta é função do tempo e, eventualmente, "X", "Y", "Z" também são funções de tempo. 
+
+Ora, se nós temos o produto da matriz três por três pela matriz coluna, então quando eu derivar essa matriz coluna, eu derivo essa matriz e, finalmente, derivo essa. É o que temos aqui. 
+
+Agora veja, temos a situação mais simples, na qual "DR/DT" é igual a zero. Neste caso, a regra é bastante simples. A velocidade de um ponto qualquer é dada por "ômega vetor R". Quem é ômega? Ômega é igual a "dtheta/dt vezes o versor K". Veja que a velocidade depende da posição do ponto, por exemplo, do ponto sobre um objeto, e essa velocidade é dada por "ômega", que é o vetor velocidade angular. 
+
+Esse vetor velocidade angular é igual à taxa de variação instantânea do ângulo, considerando apenas o caso do eixo "Z" do ângulo theta vezes o versor "K". E isso pode ser mostrado utilizando esse método matricial. 
+
+Vamos agora discutir rapidamente um caso mais geral de rotações, porque isso aqui vai ser muito importante no caso dos corpos rígidos. Vou agora explicar como se pode construir a matriz de rotação mais geral possível em um corpo rígido.
+
+Eu tenho aqui um corpo rígido e estou pensando em um sistema de referência, num referencial preso ao corpo rígido que está aqui em vermelho: "Z linha", "X linha" e "Y linha". Agora, considere um referencial que não está em rotação, fixo em azul aqui. Olha, resolvemos o seguinte problema: qual é o conjunto de rotações que eu devo fazer para que eu consiga, depois de três rotações, fazer esse eixo "X", "Y" e "Z" em azul coincidir com os eixos "X linha", "Y linha" e "Z linha"? 
+
+São três rotações por três ângulos distintos. Chamamos esses ângulos de "fi", "theta" e "psi". Esses ângulos são conhecidos como ângulos de Euler. O que fazemos primeiramente? Fazemos uma rotação em torno do eixo "Z", esse que está aqui em azul, por um ângulo "fi". Esse ângulo "fi" é um ângulo determinado por uma linha conhecida como 'linha nodal'. Essa linha é o lugar geométrico de intersecção dos planos "X linha", "Y linha" com o plano "X; Y". Essa linha é importante e esse ângulo é importante.
+
+Agora, fazemos uma segunda rotação, mas agora em torno do eixo "X linha", que é este que está - ou melhor - "X duas linhas" em torno da linha nodal, como está indicado aqui. Fazemos uma rotação por um ângulo "theta". Esse ângulo "theta" é o ângulo que estabelece, digamos, ou é determinado a partir das direções dos eixos "Z linha" e "Z". 
+
+Finalmente, fazemos uma rotação em torno do eixo "Z linha" até que "X linha" e "Y linha" coincidam com aqueles eixos que queremos. Então, veja, fazemos três rotações: uma rotação em torno do eixo "Z", uma rotação em torno de um outro eixo "Z linha", mas utilizamos a mesma expressão e, finalmente, devemos levar em conta, se bem que a ordem é essa, primeiro uma rotação de um ângulo "fi", depois uma rotação de um ângulo "theta" em torno da linha nodal e, finalmente, uma rotação em torno do eixo "Z linha".
+
+Muito bem! Agora, como podemos escrever a rotação mais geral possível? Esta é a matriz de rotação mais geral possível. Como eu a tenho? Eu considero a matriz de rotação em torno do eixo "Z", a primeira rotação, uma segunda rotação em torno do eixo "X", mas aquele eixo "X duas linhas" ali, e finalmente, uma rotação por um ângulo "psi" em torno do eixo "Z linha". Portanto, esta é a matriz mais geral possível: a matriz de rotação.
+
+É claro que podemos verificar aqui uma série de propriedades, né? A inversa dessa matriz, por exemplo, basta eu considerar a matriz na ordem inversa, então "'RZ de menos fi', 'RX de menos theta' e 'RZ de menos psi'". Esta é a matriz transposta daquela matriz. O fato é que precisamos ter um pouco de cuidado. A gente vai ver isso depois porque uma rotação mais geral faz com que a velocidade angular de rotação, e essa aqui é a velocidade angular de rotação mais geral possível, seja dada por: 
+
+\[
+\omega = \frac{d\phi}{dt} K + \frac{d\beta}{dt} I linhas + \frac{d\psi}{dt} K linhas
+\]
+
+Portanto, aqui temos a taxa de variação instantânea do ângulo "fi" vezes o versor "K". É claro que precisamos escrever uma expressão para esse versor "I linhas" em função, claro, dos ângulos de Euler. E, finalmente, "mais 'dpsi/dt' é a taxa de variação instantânea do ângulo 'psi' vezes K linha", onde "K linha" é esse versor ao longo do eixo "Z linha".
+
+Temos aqui o versor "I linhas", que é um versor ao longo da linha nodal e, finalmente, o versor "K". O fato é que, com isso, temos condições de construir a matriz de rotação mais geral possível em termos dos ângulos de Euler e também podemos determinar o vetor velocidade angular em termos dos ângulos de Euler. 
+
+Colocamos aqui uma expressão que ressaltar o papel das derivadas instantâneas dos ângulos de Euler. No entanto, a expressão é um pouco mais complexa por uma razão bem simples: aqueles versores "I linhas", "K linha", precisam ser escritos em função, por exemplo, dos vetores "I", "J", "K" ou dos versores "I linha", "J linha" e "K linha" - são duas possibilidades que temos. E agora, ao expressarmos esses vetores ou esses versores em termos de "I", "J", "K" ou "I linha", "J linha" e "K linha", devemos fazer uso dos ângulos de Euler. 
+
+Portanto, a velocidade angular, em termos dos ângulos de Euler, adquire uma expressão um pouco mais complexa. Vamos analisar isso depois.
+
+[MÚSICA]

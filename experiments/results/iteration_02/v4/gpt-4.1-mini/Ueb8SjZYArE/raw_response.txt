@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Considere uma matriz de rotação tridimensional \"R\" aplicando uma transformação a um vetor posição. Quais condições devem obrigatoriamente ser satisfeitas para que \"R\" represente uma rotação no espaço tridimensional, conforme descrito no texto?",
+        "alternatives": [
+            "\"R^T R = I\" (matriz transposta vezes matriz igual à identidade) e determinante de \"R\" igual a +1.",
+            "\"R R^T = I\" e determinante de \"R\" igual a -1.",
+            "Determinante de \"R\" igual a zero e \"R\" ser simétrica.",
+            "\"R\" ser diagonal e o determinante ser qualquer valor diferente de zero."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um objeto rígido está inicialmente orientado segundo o referencial fixo azul (eixos X, Y, Z). Para coincidir com o referencial vermelho (eixos X', Y', Z'), deve-se aplicar a sequência de rotações conforme os ângulos de Euler descritos: primeiro em torno do eixo Z, depois em torno do eixo X' e, por fim, em torno do eixo Z'. Por que a ordem dessas rotações é fundamental na determinação da orientação final?",
+        "alternatives": [
+            "Porque rotações tridimensionais não comutam, ou seja, a ordem das rotações altera o resultado final.",
+            "Porque a inversa da matriz de rotação depende de executar as rotações na mesma ordem que foram aplicadas.",
+            "Porque só a última rotação influencia a orientação final do objeto, as anteriores são irrelevantes.",
+            "Porque as rotações em torno dos eixos X' e Z' podem ser feitas simultaneamente, tornando a ordem secundária."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Imagine que uma bola de futebol é lançada com rotação em torno do eixo que passa pelo seu centro. Com base no conteúdo sobre rotação do texto, qual afirmativa melhor explica o efeito que essa rotação terá sobre o movimento da bola no ar?",
+        "alternatives": [
+            "A rotação produz forças de inércia e efeitos dinâmicos que alteram a trajetória da bola, como o efeito Magnus.",
+            "A rotação não influencia a trajetória da bola, pois a força de gravidade é a única que age sobre ela.",
+            "A rotação diminui a distância percorrida pela bola por aumentar seu peso aparente.",
+            "A rotação apenas altera o vetor posição da bola, mas não gera mudanças na sua velocidade ou aceleração."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao calcular a velocidade de um ponto fixo em um corpo rígido que está rotacionando apenas em torno do eixo Z, o texto afirma que a velocidade é dada por \\( \\vec{v} = \\vec{\\omega} \\times \\vec{R} \\), onde \\( \\vec{\\omega} \\) é a velocidade angular. Qual a implicação dessa relação para a velocidade de pontos localizados sobre o próprio eixo de rotação?",
+        "alternatives": [
+            "A velocidade desses pontos é nula, pois o vetor posição \\( \\vec{R} \\) está alinhado com \\( \\vec{\\omega} \\) e o produto vetorial resulta em zero.",
+            "A velocidade desses pontos é máxima, já que estão no centro da rotação.",
+            "A velocidade desses pontos depende do ângulo \\( \\theta \\) da rotação e é sempre positiva.",
+            "A velocidade desses pontos é constante e igual à magnitude de \\( \\vec{\\omega} \\)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere a matriz de rotação em torno do eixo Y por um ângulo \\( \\alpha \\) fornecida no texto. Suponha que aplicamos duas rotações consecutivas: primeiro uma rotação de \\( \\alpha \\) e depois uma rotação de \\( -\\alpha \\), ambos em torno do eixo Y. Qual alternativa melhor exprime a consequência dessa operação do ponto de vista da matriz de rotação e do movimento resultante do objeto?",
+        "alternatives": [
+            "As duas rotações se anulam, resultando na matriz identidade e retornando o objeto à sua orientação inicial.",
+            "A segunda rotação produz um deslocamento cumulativo, dobrando o ângulo total rotacionado.",
+            "A ordem das rotações gera um efeito não comutativo que pode produzir uma nova orientação não prevista pelo simples somatório dos ângulos.",
+            "A rotação de \\( -\\alpha \\) não é inversa da rotação de \\( \\alpha \\) e causa deformação no objeto."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

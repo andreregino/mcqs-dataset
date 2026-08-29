@@ -1,0 +1,27 @@
+[Música] 
+
+Olá, bem-vindos à aula número 17 sobre Sistemas Operacionais. Hoje, vamos concluir o assunto sobre deadlocks e introduzir o gerenciamento de memória.
+
+Na aula anterior, discutimos como tratar deadlocks, abordando a detecção e a recuperação. Existem várias formas de detectar deadlocks e também diferentes mecanismos de recuperação. Um dos métodos de recuperação é eliminar o processo problemático; outro é a apreensão dos recursos. O mecanismo de rollback também pode ser empregado para restaurar o sistema a um estado seguro, onde os processos possam concluir sua execução de forma segura.
+
+A ideia é evitar, na medida do possível, a ocorrência de deadlocks durante a execução dos processos, o que depende do gerenciamento dinâmico de recursos. O escalonamento cuidadoso, embora eficaz, tem um custo elevado, conhecido como {overhead}. Por esse motivo, muitos sistemas operacionais adotam a abordagem de "em branco", ignorando o problema de deadlocks em favor de outras questões mais prioritárias.
+
+Um fator complicador é a necessidade de conhecimento prévio dos recursos. Uma dificuldade é estimar quanta memória e quantos recursos cada processo utilizará, já que erros de programação ou a ausência de arquivos podem dificultar a execução e a conclusão de processos. 
+
+Para evitar deadlocks dinamicamente, discutiremos dois algoritmos: o algoritmo do banqueiro para um único tipo de recurso e o algoritmo do banqueiro para múltiplos recursos. Na aula passada, abordamos a detecção de deadlocks em ambientes com um único tipo de recurso e hoje vamos avançar para o tratamento em ambientes com vários tipos.
+
+Utilizaremos a noção de estados seguros e inseguros para classificar a execução dos processos. Um estado seguro é aquele em que todos os processos podem ser executados sem provocar deadlocks. Já um estado inseguro é aquele que, embora não garanta a ocorrência de deadlocks, pode levar à sua ocorrência.
+
+Os dois estados são cruciais para o gerenciamento de memória. Um estado seguro permite que todos os processos terminem sua execução corretamente, enquanto o estado inseguro não oferece essa garantia, resultando em uma possibilidade de deadlocks.
+
+Ao resolver a questão de alocação de recursos, utilizamos estruturas como matrizes e vetores para representar os recursos disponíveis, alocados e necessários. Isso ajuda a inferir se a execução de um conjunto de processos é segura ou não. 
+
+Como exemplo, vamos considerar um cenário em que temos três processos: A, B e C, e diversos recursos disponíveis. Cada processo tem uma quantidade máxima de recursos que pode requisitar. Se conseguirmos determinar uma ordem de execução onde todos os processos possam terminar, podemos afirmar que estamos em um estado seguro.
+
+Por outro lado, se a alocação de recursos não permitir que um ou mais processos terminem, esse estado é considerado inseguro. Assim, devemos tomar decisões que garantam que a execução aconteça de forma controlada e segura.
+
+Finalmente, vamos falar sobre prevenção de deadlocks. Podemos prevenir deadlocks controlando a alocação de recursos, evitando a espera circular e limitando o número de recursos que um processo pode solicitar. Essas abordagens são frequentemente mais eficazes do que a detecção e recuperação após a ocorrência de deadlocks, embora exijam um maior planejamento e controle por parte do sistema.
+
+Com isso, concluímos o assunto relacionado a deadlocks. Na próxima aula, começaremos a discutir o gerenciamento de memória, um tópico igualmente crucial para sistemas operacionais. Agradeço a atenção de todos e espero vocês na próxima aula. Muito obrigado! 
+
+[Música]

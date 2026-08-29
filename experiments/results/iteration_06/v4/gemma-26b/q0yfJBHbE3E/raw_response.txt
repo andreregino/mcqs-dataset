@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Ao analisar o projeto 'Guias de Potenciais Educativos dos Territórios' mencionado na aula, como o conceito de educação integral se diferencia de uma simples ampliação da jornada escolar?",
+        "alternatives": [
+            "A educação integral pressupõe a articulação da escola com os equipamentos de saúde, cultura e esporte do território, transformando o entorno em um espaço de aprendizado.",
+            "A educação integral limita-se a garantir que o aluno permaneça na escola por mais horas, focando exclusivamente no aumento do conteúdo do currículo pedagógico.",
+            "A educação integral foca no domínio de competências técnicas e tecnológicas, independentemente do contexto social ou cultural em que o aluno está inserido.",
+            "A educação integral depende unicamente do reforço da infraestrutura física da escola, sem a necessidade de parcerias com o terceiro setor ou associações de pesquisa."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere uma política pública que busca integrar a preservação ambiental com o desenvolvimento socioeconômico de comunidades ribeirinhas. Com base no modelo do programa Bolsa Verde, qual das seguintes ações melhor exemplifica a gestão de uma rede colaborativa e intersetorial?",
+        "alternatives": [
+            "Realizar apenas o pagamento de uma transferência de renda trimestral, sem exigir contrapartidas relacionadas ao uso da terra.",
+            "Implementar um sistema de fiscalização baseado estritamente em multas e sanções para quem descumprir as regras de preservação.",
+            "Promover a migração dessas populações para centros urbanos para facilitar o acesso aos serviços públicos de saúde e educação.",
+            "Oferecer assistência técnica e inclusão socioprodutiva, integrando a proteção ambiental à melhoria da renda e ao exercício da cidadania."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "A gestão do voluntariado exige sensibilidade para compreender as diferentes motivações dos atores envolvidos. Ao comparar o voluntariado corporativo com a participação em conselhos participativos municipais, qual conclusão é mais adequada para um gestor de redes?",
+        "alternatives": [
+            "As motivações são idênticas, uma vez que todos os atores da rede buscam o bem comum de forma puramente desinteressada.",
+            "O papel do governo no voluntariado corporativo é o mesmo papel que exerce na gestão dos orçamentos democráticos.",
+            "As motivações são distintas; enquanto o corporativo pode focar no desenvolvimento do colaborador, o conselho foca no exercício da cidadania e controle social.",
+            "O voluntariado é um processo estritamente institucional, onde a motivação individual do voluntário é irrelevante para o sucesso da gestão da rede."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Os Objetivos de Desenvolvimento Sustentável (ODS) da ONU buscam uma visão integrada de desenvolvimento. Ao analisar a relação entre a erradicação da pobreza e as ações contra a mudança climática, o que se pode inferir sobre a estratégia proposta para o desenvolvimento global?",
+        "alternatives": [
+            "O combate à pobreza deve ser indissociável da preservação ambiental, visto que as populações mais vulneráveis são as mais afetadas pelas crises climáticas.",
+            "A erradicação da pobreza deve priorizar o crescimento industrial acelerado, mesmo que isso comprometa as metas de mitigação climática.",
+            "As questões sociais e as questões ambientais são áreas independentes que não devem ser tratadas de forma interconectada em um mesmo plano de ação.",
+            "A sustentabilidade depende exclusivamente da gestão de resíduos e reciclagem, sendo a fome um problema puramente econômico e não climático."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Imagine que você é um gestor público responsável por implementar um novo projeto de educação integral em um território periférico. Utilizando a lógica do mapeamento de 'potenciais educativos', qual seria o passo fundamental para uma implementação equitativa?",
+        "alternatives": [
+            "Construir novas salas de aula e quadras poliesportivas, focando exclusivamente na ampliação da infraestrutura escolar interna.",
+            "Realizar um mapeamento dos equipamentos de cultura, esporte e saúde já existentes no território para identificar oportunidades de articulação.",
+            "Importar um modelo de currículo e infraestrutura de uma cidade de grande porte, sem considerar as particularidades do território local.",
+            "Atender apenas às demandas que já foram formalmente registradas pela prefeitura, ignorando as necessidades latentes do território."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

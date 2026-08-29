@@ -1,0 +1,33 @@
+[Música] 
+
+Olá! Vamos iniciar hoje a nossa segunda semana de aula. É a nossa terceira aula, mas nossa segunda semana. Pretendo falar para vocês hoje sobre os modos de entrada e saída, tanto digitais quanto analógicos, de um PLC. Como comentei, começamos a semana dois e vamos falar especificamente hoje sobre as unidades de entrada e saída dos modos especiais, e na próxima aula, sobre as unidades periféricas e os dispositivos de programação.
+
+O que são as unidades de entrada e saída? Temos um grande problema técnico na indústria relacionado a esses sinais provenientes das máquinas. Esses sinais podem gerar ruídos e podem ser perigosos para as máquinas. Já mencionei na primeira aula que o PLC, na verdade, é um computador, só que muito mais robusto. No entanto, ele é um pouco frágil em relação a certas grandezas. Por exemplo, em uma fábrica de carros, ao soldar chapas de aço, a corrente pode ser altíssima. Toda vez que uma máquina de solda é ligada, a tensão da fábrica tende a diminuir, um fenômeno que chamamos de afundamento de tensão. Quando a máquina de solda é desligada, a tensão sobe, e essa variação de tensão pode gerar problemas na entrada do PLC, podendo até queimá-lo.
+
+Portanto, temos módulos de entrada e saída no PLC que servem para adequar esses sinais e proteger nosso equipamento industrial, que tem um custo relativamente alto se comparado a um computador pessoal. Precisamos definir os modos de entrada, principalmente os digitais e os analógicos. Para isso, precisamos entender o que são sistemas em eventos discretos e o que são sistemas a processos contínuos. Essas são duas siglas muito utilizadas na automação industrial. 
+
+Os sistemas em eventos discretos, ou SEDs, são baseados em grandezas que podem ser 0 ou 1, na nossa lógica booleana. Isso significa que esses sistemas têm estados de ligado ou desligado, presente ou não presente. Essa distinção é essencial na automação e controle ao usar PLCs, que são voltados para sistemas a eventos discretos. Já os processos contínuos, ou SPCs, estão relacionados a variáveis analógicas que preenchem todos os intervalos ao longo do tempo, de 0 a 100% em uma escala.
+
+Por exemplo, pensem no conceito de um relógio. Quando pergunto qual é o relógio digital, muitos respondem que é aquele que tem sete segmentos que formam o número 8. Quando pergunto sobre o relógio analógico, a resposta geralmente é "relógio de ponteiro". No entanto, o aspecto importante é que um relógio analógico não tem descontinuidade no tempo; ele se move suavemente.
+
+Na automação, ao falarmos de sistemas em eventos discretos, típicos são as tensões de 12 ou 24 volts. Em sistemas a eventos discretos, os sinais podem ser de 0 ou 24 volts em corrente contínua, e esses sinais são usados na indústria para descrever sinais digitais. 0 pode ser um nível desligado e 24 volts, nível ligado. No entanto, existem lógicas invertidas, onde o 0 pode representar a máquina ligada e o 24 volts desligada.
+
+Quando falamos de sistemas a processos contínuos, os sinais mais comuns são de 4 a 20 miliamperes em corrente, ou sinais analógicos de 0 a 10 volts em corrente contínua. É importante entender quando usar cada tipo de sinal. Por exemplo, em uma caldeira, o sensor de temperatura pode ser cortado. Se a caldeira está a 0 graus, o sinal que o PLC recebe é 0 volts. Se a temperatura chega a 100 graus, o sinal é 10 volts. Se o fio é cortado, o PLC interpreta que a temperatura é 0 graus e pode aumentar a chama, levando a um possível acidente.
+
+Por isso, em situações de risco, utilizamos sinais de 4 a 20 miliamperes. Se o sinal ficar abaixo de 4 miliamperes, o PLC entende que há um problema e pode desligar a chama, evitando um acidente.
+
+Agora vamos falar sobre a nossa primeira placa de entrada digital. Temos o PLC e precisamos levar um sinal digital até ele. Imagine que aqui está a CPU do nosso PLC e uma grandeza qualquer. Se, por exemplo, um relâmpago atingir a fábrica, a alta tensão pode danificar a CPU do PLC. Por isso, fazemos uma isolação galvânica através de um optoacoplador. Pegamos o nosso sinal de evento discreto e o alimentamos com 24 volts, acionando um LED. Esse LED emite um espectro de luz infravermelha, que saturará um transistor, fechando o sinal de 24 volts e enviando-o para o PLC.
+
+Se, por um acaso, o relâmpago atingir o sistema e danificar o LED, o transistor não será acionado, pois não haverá mais luz. Assim, a CPU do PLC fica protegida.
+
+Em relação às saídas, o PLC manda um sinal para o sistema externo. Se houver um curto-circuito, a mesma lógica de isolação se aplica. Faremos o acionamento de um relé, que cria um campo magnético e fecha um contato. Isso mantém o sistema isolado do curto-circuito e protege o PLC.
+
+Para as saídas que não são de 24 volts em corrente contínua, como por exemplo um motor de baixa corrente alimentado a 220 volts em corrente alternada, utilizamos circuitos específicos. Temos as entradas analógicas para pressão, temperatura e vazão, que demandam um transdutor de grandezas que transforma a variável analógica em digital.
+
+Por fim, abordaremos os módulos especiais e de comunicação remota, que são importantes para a engenharia de computação e as redes industriais de comunicação. Hoje, muitas utilizações já não empregam cabos telefônicos, mas sim o padrão Ethernet para comunicação industrial.
+
+Como recomendações, participem ativamente dos fóruns e utilizem os materiais de apoio. Na próxima aula, vamos falar sobre as unidades periféricas e os dispositivos de programação de um PLC. 
+
+Espero que vocês tenham entendido a finalidade da nossa aula, que foi discutir os modos de entrada e saída e a importância do optoacoplador para isolar as entradas e saídas do núcleo do PLC, protegendo nosso hardware. Na próxima aula, daremos continuidade ao conteúdo. Espero que tenham gostado! Obrigado! 
+
+[Música] [Música] [Música]

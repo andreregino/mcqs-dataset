@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considere que um grupo de estudantes pesquisou aplicativos de smartphone para acesso a banco de dados em nuvem e identificou que o Google Maps já existe e atende muitas demandas. Segundo o texto, qual é a melhor postura diante disso para o projeto integrador?",
+        "alternatives": [
+            "Criar um aplicativo exatamente igual ao Google Maps para competir diretamente.",
+            "Desenvolver um aplicativo completamente diferente sem se basear em demandas atuais.",
+            "Identificar uma lacuna (gap) nas funcionalidades do Google Maps que ainda pode ser melhorada e focar nela.",
+            "Ignorar o Google Maps e focar em aplicativos com menos citações, pois são mais relevantes."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um estudante afirma que, para buscar literaturas recentes e relevantes, basta considerar todo o conteúdo disponível no Google Scholar, independentemente da data da publicação. Qual é o principal equívoco nessa afirmação, de acordo com o texto?",
+        "alternatives": [
+            "Google Scholar não é uma ferramenta válida para pesquisas acadêmicas.",
+            "A busca deve se concentrar em materiais publicados nos últimos três a cinco anos para garantir atualidade.",
+            "Citar trabalhos sem considerar o número de citações é suficiente para garantir a relevância.",
+            "Busca em Google Scholar é só para publicações antigas e não modernas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Compare o uso do Google Trends e do Google Scholar para a identificação de gaps em projetos integradores, conforme apresentado no texto.",
+        "alternatives": [
+            "Google Trends fornece dados científicos sobre publicações, enquanto Google Scholar mostra tendências de negócios.",
+            "Google Trends oferece uma análise estratégica de interesse do público ao longo do tempo, enquanto Google Scholar é usado para localizar publicações acadêmicas recentes.",
+            "Ambos são ferramentas tradicionais de pesquisa, apresentando resultados semelhantes para identificar gaps.",
+            "Google Scholar é uma rede social para pesquisadores, enquanto Google Trends armazena artigos acadêmicos para citações."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Se um projeto integrador usa a rede social ResearchGate para identificar gaps de pesquisa, qual é o principal benefício dessa escolha segundo o texto?",
+        "alternatives": [
+            "Permite compartilhar questões e obter respostas de pesquisadores globalmente, facilitando a identificação de necessidades atuais.",
+            "Substitui completamente o uso de plataformas tradicionais como Scopus e SciELO, tornando-as obsoletas.",
+            "Garante a publicação rápida de artigos científicos sem necessidade de revisão por pares.",
+            "Oferece apenas informações históricas e desatualizadas sobre aplicativos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a seguinte proposição: \"Para identificar gaps relevantes em pesquisas sobre aplicativos em nuvem, é adequado focar em trabalhos acadêmicos publicados há mais de sete anos.\" Segundo o texto, essa afirmação é:",
+        "alternatives": [
+            "Correta, pois trabalhos antigos apresentam erros que facilitam a identificação de gaps.",
+            "Incorreta, porque lacunas de pesquisa tendem a ser supridas em menos de sete anos, especialmente em áreas de rápida evolução.",
+            "Correta, pois só trabalhos muito antigos possuem bases sólidas para novas pesquisas.",
+            "Incorreta, pois gaps não existem em estudos publicados há mais de três anos."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Uma equipe deseja usar o Google Trends para identificar oportunidades de negócio em seu projeto integrador. Como o uso desse recurso pode influenciar as decisões do projeto, de acordo com o texto?",
+        "alternatives": [
+            "Permite analisar o crescimento do interesse por palavras-chave específicas ao longo do tempo e por regiões, indicando possíveis demandas ainda não atendidas.",
+            "Fornece certificados acadêmicos que validam a qualidade do projeto integrador.",
+            "Substitui a necessidade de entrevistas com clientes por dados exclusivamente estatísticos.",
+            "Apresenta apenas dados acadêmicos sobre publicações científicas recentes."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante decide criar seu projeto integrador focando apenas na análise histórica do primeiro aplicativo lançado para acesso a dados em nuvem, ignorando as inovações recentes. Segundo o texto, qual é a consequência provável dessa escolha?",
+        "alternatives": [
+            "O projeto poderá identificar o estado da arte e atender às demandas atuais do mercado.",
+            "Haverá desatualização e dificuldade de identificar gaps relevantes para aplicações atuais, limitando o impacto do projeto.",
+            "Essa abordagem é a mais recomendada para garantir inovação e aplicabilidade do projeto.",
+            "O foco histórico elimina a necessidade de buscar literatura recente, agilizando o processo."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considerando a definição de 'questão norteadora' do projeto integrador apresentada no texto, qual das alternativas melhor descreve sua função?",
+        "alternatives": [
+            "É uma pergunta inicial que orienta a pesquisa, sendo respondida ao final com base nos resultados e hipóteses do projeto.",
+            "É a lista de aplicativos que o estudante já pesquisou anteriormente para uso no projeto.",
+            "É uma hipótese testada e comprovada antes do desenvolvimento do projeto para garantir sucesso.",
+            "É um resumo dos artigos científicos encontrados na revisão bibliográfica."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se em um projeto integrador a hipótese a ser testada afirma que o uso de um aplicativo resolverá uma lacuna identificada, qual procedimento descrito no texto é essencial para validar essa hipótese?",
+        "alternatives": [
+            "Apenas registrar a hipótese no relatório, sem necessidade de análise posterior.",
+            "Identificar gaps a partir da análise dos últimos trabalhos citados e buscar feedback do cliente para validar a pertinência do desenvolvimento.",
+            "Ignorar a hipótese para focar somente nas publicações com mais citações científicas.",
+            "Desconsiderar as necessidades do cliente para manter a originalidade do aplicativo."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O texto apresenta ferramentas tradicionais, modernas e experimentais para pesquisa. Qual é a vantagem de incluir ferramentas experimentais no processo de busca de gaps para o projeto integrador?",
+        "alternatives": [
+            "Elas garantem resultados imutáveis e aceitos universalmente, eliminando a necessidade de revisão crítica.",
+            "Oferecem oportunidades para explorar soluções inovadoras e integrar métodos ainda em desenvolvimento que podem impactar futuros projetos.",
+            "São as únicas ferramentas que fornecem informações científicas confiáveis e publicadas com muitos anos de atraso.",
+            "Substituem completamente a pesquisa em bases tradicionais como Scopus e SciELO."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

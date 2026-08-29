@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "No contexto do vídeo, o que significa o termo \"gap\"?",
+    "alternatives": [
+      "Uma lacuna no estado da arte que precisa ser trabalhada para atender uma necessidade.",
+      "Um erro de programação ou bug em um aplicativo.",
+      "Um aplicativo já consolidado no mercado que deve ser copiado.",
+      "Uma referência bibliográfica que não foi citada no trabalho."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual recorte temporal o professor recomenda para buscar a literatura mais relevante sobre aplicativos e acesso a banco de dados em nuvem?",
+    "alternatives": [
+      "Focar nos últimos 3 anos, podendo estender até 5 anos quando necessário.",
+      "Pesquisar preferencialmente apenas nos últimos 10 anos.",
+      "Considerar artigos desde o ano 2000 em diante, sem foco em atualidade.",
+      "Usar somente publicações do ano corrente para garantir novidade."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o vídeo, qual a principal diferença entre Google Acadêmico (Google Scholar) e Google Trends?",
+    "alternatives": [
+      "O Google Scholar é voltado à literatura acadêmica; o Google Trends mede o interesse de busca ao longo do tempo e é uma ferramenta mais estratégica/comercial.",
+      "O Google Trends fornece contagem de citações e artigos científicos, enquanto o Google Scholar mostra tendências de busca.",
+      "Ambos são equivalentes e devem ser usados da mesma forma em pesquisas científicas.",
+      "O Google Scholar é pago e o Google Trends é gratuito."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Como o professor descreve a relação entre objetivo, questão norteadora e conclusão no relatório do projeto integrador?",
+    "alternatives": [
+      "O objetivo conduz à questão norteadora, cuja resposta deve aparecer na conclusão do relatório.",
+      "A conclusão define o objetivo, e a questão norteadora é apenas uma formalidade sem necessidade de resposta.",
+      "A questão norteadora substitui o objetivo e não precisa ser respondida na conclusão.",
+      "Objetivo, questão norteadora e conclusão são elementos independentes que não se relacionam."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual procedimento prático o professor sugere para identificar gaps na área pesquisada?",
+    "alternatives": [
+      "Elaborar uma planilha com os últimos dez trabalhos citados na área e identificar as lacunas deixadas por cada um.",
+      "Ignorar a literatura e partir direto para implementar um protótipo para economizar tempo.",
+      "Usar apenas redes sociais para encontrar ideias, descartando artigos acadêmicos.",
+      "Copiar integralmente um aplicativo consagrado (por exemplo, Google Maps) para garantir aceitação."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Durante a dissolução do cloreto de sódio (NaCl) em água, como ocorre a organização das moléculas de água ao redor dos íons, e qual é o efeito dessa interação no salt?",
+    "alternatives": [
+      "As moléculas de água cercam os íons com as partes de cargas opostas atraídas por seus respectivos íons, provocando a separação dos íons no processo conhecido como solvatação.",
+      "As moléculas de água se agrupam para repelir os íons, formando uma barreira que impede a dissolução do sal.",
+      "Os íons se combinam com as moléculas de água, formando uma nova substância covalente que causa a evaporação do sal.",
+      "As moléculas de água neutralizam completamente as cargas dos íons, fazendo com que o sal dure mais tempo sem se dissolver."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analisando o efeito do tamanho do átomo em hidretos das famílias 4A, 5A, 6A e 7A, por que os compostos com átomos maiores apresentam pontos de ebulição mais elevados, considerando as forças intermoleculares envolvidas?",
+    "alternatives": [
+      "Porque átomos maiores aumentam a superfície de contato, intensificando as interações entre dipolos permanentes e elevando a energia necessária para a vaporização.",
+      "Porque átomos maiores possuem menor eletronegatividade, eliminando as forças intermoleculares e facilitando a mudança de fase.",
+      "Porque o aumento do tamanho gera moléculas apolares, que não interagem, diminuindo o ponto de ebulição.",
+      "Porque a presença dos átomos grandes impede a formação das ligações de hidrogênio, reduzindo o ponto de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao comparar os pontos de ebulição da água, amônia e fluoreto de hidrogênio com outros hidretos da mesma família de elementos, qual fator melhor explica a elevação desses pontos em termos das forças intermoleculares?",
+    "alternatives": [
+      "A presença de ligações de hidrogênio entre moléculas, que são atrações muito fortes devido à alta eletronegatividade do F, O e N, aumentando a energia necessária para vaporização.",
+      "A elevada massa molecular desses compostos, que aumenta o peso e dificulta a vaporização, independentemente das interações moleculares.",
+      "A configuração apolar dessas moléculas, que reduz as repulsões e facilita a manutenção do estado líquido a temperaturas elevadas.",
+      "A baixa diferença de eletronegatividade entre seus átomos, tornando suas ligações covalentes totalmente não polares e aumentando seu ponto de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma amostra de hidrocarboneto C5H12 apresenta um ponto de ebulição consideravelmente diferente do esperado para a fórmula molecular. Considerando os conceitos de interações intermoleculares descritos no texto, qual análise justifica essa diferença?",
+    "alternatives": [
+      "É possível que sua estrutura seja ramificada, reduzindo a superfície molecular e as forças de dipolos induzidos, o que diminui o ponto de ebulição em relação a uma estrutura linear.",
+      "A amostra necessariamente apresenta ligações iônicas internas, aumentando a força entre moléculas e elevando o ponto de ebulição.",
+      "O composto deve conter ligações de hidrogênio entre seus átomos de carbono e hidrogênio, aumentando drasticamente o ponto de ebulição.",
+      "A fórmula molecular indica que o composto é polar, portanto, as forças dipolo-dipolo aumentam o ponto de ebulição, independentemente da estrutura."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Dadas as interações intermoleculares entre moléculas apolares explicadas no texto, como a distorção temporária na nuvem eletrônica afeta as propriedades macroscópicas desses líquidos, como o ponto de ebulição?",
+    "alternatives": [
+      "A ocorrência de dipolos induzidos causa forças dispersivas fracas, mas estas aumentam com o tamanho da superfície da molécula, elevando o ponto de ebulição conforme a cadeia carbônica cresce.",
+      "A distorção permanente da nuvem eletrônica transforma as moléculas apolares em moléculas polares, tornando as forças intermoleculares tão fortes quanto as ligações de hidrogênio.",
+      "A distorção da nuvem eletrônica promove a formação de íons livres, o que diminui o ponto de ebulição por aumentar a volatilidade.",
+      "Como esses dipolos temporários são muito fracos, eles não influenciam as propriedades macroscópicas, fazendo com que o ponto de ebulição seja sempre baixo e constante para essas substâncias."
+    ],
+    "correct_answer_index": 0
+  }
+]

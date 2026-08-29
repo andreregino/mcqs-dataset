@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação decide criar um novo aplicativo de gestão de estoque em nuvem. Ele passa a primeira semana listando as funcionalidades dos cinco aplicativos mais bem avaliados da App Store para entender como eles funcionam. Ao final, ele afirma que já identificou o 'gap' do seu projeto. Por que essa afirmação está conceitualmente incorreta?",
+    "alternatives": [
+      "Porque ele focou apenas na história dos aplicativos, e não na base teórica do estado da arte.",
+      "Porque ele mapeou o 'estado da arte' (o que já existe), mas ainda não identificou a lacuna ou a oportunidade de melhoria (o gap).",
+      "Porque a busca de gaps deve ser feita exclusivamente através de redes sociais como o ResearchGate, e não em lojas de aplicativos.",
+      "Porque ele deveria ter buscado apenas artigos científicos de cinco anos atrás para definir a concorrência."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Imagine que você está desenvolvendo um projeto integrador e encontra um artigo científico extremamente bem fundamentado e com centenas de citações, porém publicado em 2014. Considerando a natureza do desenvolvimento de aplicativos e bancos de dados em nuvem, qual a melhor conduta em relação a esse material?",
+    "alternatives": [
+      "Utilizá-lo como a base principal para a identificação do gap, já que o alto número de citações garante que a lacuna ainda não foi preenchida.",
+      "Ignorá-lo completamente, pois qualquer material com mais de três anos não possui valor acadêmico em Engenharia de Computação.",
+      "Substituí-lo por uma pesquisa no Google Trends, que oferece a mesma profundidade teórica que um artigo científico.",
+      "Usá-lo para contexto histórico, mas buscar referências dos últimos 3 a 5 anos para definir o gap, pois a tecnologia da área evolui rapidamente."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Uma empresa de software deseja expandir sua operação para a América do Norte e precisa decidir se investe mais em ferramentas de Engenharia de Produção ou de Computação, baseando-se no interesse atual da população local. Qual a combinação de ferramentas mais adequada para essa análise estratégica?",
+    "alternatives": [
+      "Google Trends, para analisar o volume de interesse e tendências regionais de cliques, pois é uma ferramenta de pesquisa de negócios.",
+      "Google Scholar, para verificar quais artigos científicos foram publicados nos EUA, pois isso reflete a demanda imediata do mercado.",
+      "SciELO e Scopus, para analisar a quantidade de publicações acadêmicas, pois isso indica a preferência de consumo dos usuários.",
+      "ResearchGate, para perguntar a profissionais da área quais são as tendências, já que é a única forma de obter dados regionais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante a elaboração de um relatório de projeto, um aluno define seu objetivo como: 'Desenvolver um sistema de agendamento em nuvem para clínicas médicas'. O professor orienta que ele precisa agora de uma 'questão norteadora' e de uma 'hipótese'. Qual das alternativas abaixo apresenta a sequência correta dessa transição?",
+    "alternatives": [
+      "Questão: Como fazer o sistema? / Hipótese: O sistema será feito usando Java e MongoDB.",
+      "Questão: Qual o custo do software? / Hipótese: O software será barato para as clínicas médicas.",
+      "Questão: Qual lacuna de atendimento as clínicas possuem que os sistemas atuais não resolvem? / Hipótese: A implementação de X funcionalidade suprirá a falha Y identificada no gap.",
+      "Questão: Quem é o cliente? / Hipótese: O cliente será o dono da clínica médica."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um desenvolvedor navega pelo ResearchGate e encontra uma discussão acalorada entre pesquisadores sobre a dificuldade de integrar a ferramenta MATLAB com certos bancos de dados em nuvem modernos. De que forma esse cenário contribui para a metodologia de 'Busca de Gaps' apresentada na aula?",
+    "alternatives": [
+      "Ele serve apenas para networking, não possuindo valor técnico para a definição de um projeto integrador.",
+      "Ele comprova que o estado da arte foi atingido, pois se há discussão, o problema já foi resolvido pelos autores.",
+      "Ele substitui a necessidade de usar filtros de data no Google Scholar, pois a discussão é em tempo real.",
+      "Ele sinaliza uma oportunidade real de pesquisa/projeto, pois a dúvida de outros profissionais indica uma lacuna (gap) a ser preenchida."
+    ],
+    "correct_answer_index": 3
+  }
+]

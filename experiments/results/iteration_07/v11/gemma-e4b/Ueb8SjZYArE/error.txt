@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Um estudante está analisando uma transformação linear que afirma ser uma rotação pura. Ele testou a condição de que a matriz de transformação $R$ satisfaz $R^T R = I$. Ao verificar o determinante, ele encontrou $\text{det}(R) = -1$. Com base nas propriedades matemáticas de uma rotação, qual conclusão correta ele deve tirar sobre essa transformação?",
+        "alternatives": [
+            "A transformação é uma rotação, mas deve ser ajustada para garantir que o determinante seja +1, pois rotações preservam a orientação do espaço.",
+            "A transformação não é uma rotação; um determinante igual a -1 indica uma reflexão ou inversão de orientação espacial, não apenas um giro.",
+            "O erro está na verificação da transposta, pois para qualquer transformação linear, $\text{det}(R) = \text{det}(R^T)$ é sempre verdadeiro.",
+            "Um determinante negativo significa que a transformação preserva a distância, mas inverte o sentido horário dos eixos coordenados."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Imagine um ponto fixo no espaço. Se observarmos este ponto enquanto o sistema de coordenadas ao seu redor executa uma rotação, qual é a relação correta entre as coordenadas originais (X, Y) e as coordenadas transformadas (X', Y')? Em outras palavras, o que garante que a transformação de coordenadas reflita fielmente a rotação, sem alterar a distância do ponto à origem?",
+        "alternatives": [
+            "A transformação deve ser sempre uma projeção ortogonal, garantindo que a distância ao plano XY seja mantida constante, independentemente da rotação.",
+            "A transformação deve ser uma rotação que preserva o módulo do vetor posição ao quadrado, ou seja, $X^2 + Y^2 = X'^2 + Y'^2$.",
+            "O vetor posição deve ser multiplicado pela matriz de rotação, e a distância só é preservada se o ângulo de rotação for um múltiplo de $\pi$.",
+            "Para que a distância seja preservada, é necessário que a matriz de rotação seja sempre diagonal, o que só ocorre se a rotação for em torno de um eixo principal."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um engenheiro está modelando um mecanismo que gira em torno do eixo Z. Ele precisa decidir entre a matriz de rotação para um ângulo $\theta$ e a matriz para $-\theta$. Se ele usar a matriz de rotação correspondente a $-\theta$, como essa matriz se relaciona com a matriz de rotação original para $\theta$?",
+        "alternatives": [
+            "A matriz para $-\theta$ é simplesmente a transposta da matriz para $\theta$, o que significa que a rotação inversa pode ser obtida trocando linhas por colunas.",
+            "A matriz para $-\theta$ é idêntica à matriz para $\theta$, pois a rotação em sentido horário e anti-horário são indistinguíveis no plano.",
+            "A matriz para $-\theta$ é a inversa da matriz para $\theta$, o que se confirma pelo fato de que $\text{det}(R_{-\theta}) = 1$.",
+            "A matriz para $-\theta$ exige a inversão dos termos $\sin\theta$ e $\cos\theta$, pois o sinal negativo altera fundamentalmente a estrutura da matriz de rotação."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Em um sistema de coordenadas complexo, um corpo rígido está sendo descrito por ângulos de Euler ($\phi, \theta, \psi$). Um estudante concluiu que, para calcular a velocidade angular total ($\omega$), basta somar as taxas de variação dos ângulos ($\frac{d\phi}{dt}, \frac{d\theta}{dt}, \frac{d\psi}{dt}$) multiplicadas pelos versores dos eixos de rotação ($\mathbf{K}, \mathbf{I}', \mathbf{K}'$). Qual o erro conceitual fundamental na abordagem desse estudante?",
+        "alternatives": [
+            "O erro é assumir que a velocidade angular deve ser calculada apenas pela taxa de variação, ignorando que o vetor velocidade angular deve ser uma combinação linear dos versores de rotação. (Incorreto, pois a fórmula geral já é uma combinação).",
+            "O estudante falha ao não reconhecer que os versores de rotação ($\mathbf{I}', \mathbf{K}'$) não são fixos no espaço inercial, mas sim dependem dos ângulos de Euler, tornando o cálculo não trivial.",
+            "A soma das taxas de variação deve ser ponderada pela inércia de cada eixo, e não apenas pelos versores, pois o corpo rígido possui massas distribuídas.",
+            "A velocidade angular deve ser calculada derivando as coordenadas do ponto em relação ao tempo, e não diretamente pelos ângulos de Euler."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um corpo rígido está realizando um movimento de rotação pura em torno do eixo Z, com velocidade angular $\omega$. Se um ponto específico desse corpo está localizado a uma distância $R$ do eixo de rotação, qual é a relação correta entre o vetor velocidade linear ($\mathbf{v}$) desse ponto e o vetor velocidade angular ($\omega$)?",
+        "alternatives": [
+            "O vetor velocidade linear $\mathbf{v}$ deve ser sempre paralelo ao vetor posição $\mathbf{R}$, pois ambos definem a trajetória circular.",
+            "A velocidade linear $\mathbf{v}$ é determinada pelo produto vetorial entre a velocidade angular ($\omega$) e o vetor posição ($\mathbf{R}$), $\mathbf{v} = \omega \times \mathbf{R}$.",
+            "Como $\omega$ já engloba a taxa de mudança angular, a velocidade linear $\mathbf{v}$ deve ser simplesmente a magnitude de $\omega$ multiplicada por $R$.",
+            "A velocidade linear $\mathbf{v}$ é sempre perpendicular ao eixo de rotação, mas o seu módulo depende da distância $\mathbf{R}$ e não da velocidade angular $\omega$."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Ao analisar o estudo de caso da implementação do 'Guias de Potenciais Educativos dos Territórios' em São Paulo, percebe-se que o projeto transcende a mera oferta de conteúdo curricular. A abordagem é fundamentada na necessidade de um olhar que reconheça a complexidade da vida do aluno. Se um gestor público decidisse focar exclusivamente na meta de aumentar o percentual de matrículas em tempo integral, sem considerar o mapeamento dos 'potenciais educativos' (como clubes, bibliotecas ou equipamentos culturais), qual seria a falha mais crítica no raciocínio da política pública?",
+        "alternatives": [
+            "A) A falha estaria em desconsiderar a participação do terceiro setor, pois o financiamento da Itaú Social é um fator determinante para a expansão do projeto.",
+            "B) A falha residiria em tratar a expansão do tempo integral como um fim em si mesmo, negligenciando a articulação com saúde, cultura e esporte, que são essenciais para a formação integral do cidadão.",
+            "C) O erro seria focar apenas nas pesquisas de opinião, pois a meta estatística (como os 22% de matrícula) já representa um avanço concreto e mensurável da política.",
+            "D) A política estaria errada por não ter se concentrado apenas em áreas de alta densidade populacional, ignorando as necessidades das demais regiões do estado."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O programa Bolsa Verde evoluiu significativamente entre sua primeira fase (2011-2016) e a segunda fase (a partir de 2023). Essa transição reflete uma mudança de foco na gestão pública brasileira. Em termos de desenvolvimento socioambiental, qual é o principal elemento que diferencia a segunda fase da primeira, conforme detalhado no texto?",
+        "alternatives": [
+            "A) A segunda fase abandonou o complemento de renda, focando unicamente em ações de monitoramento ambiental, o que simplificou a gestão do programa.",
+            "B) A primeira fase era puramente assistencialista, enquanto a segunda incorpora um caráter socioeconômico e ambiental integrado, visando o desenvolvimento local sustentável das comunidades.",
+            "C) O foco mudou de territórios definidos para famílias em extrema pobreza, tornando o critério de seleção mais restrito e menos abrangente.",
+            "D) A segunda fase se limitou a apoiar assentamentos ambientalmente diferenciados, excluindo comunidades ribeirinhas da assistência direta do programa."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Em um cenário de gestão de parcerias, um funcionário de uma grande corporação decide participar de um projeto social por meio de voluntariado corporativo, enquanto um cidadão participa de um Orçamento Participativo municipal. Ambas as ações são formas de engajamento cívico, mas o texto aponta que as motivações são distintas. Qual afirmação melhor explica o cerne dessa diferença motivacional?",
+        "alternatives": [
+            "A) O cidadão, ao participar do orçamento, possui um poder de decisão maior sobre alocações públicas que o voluntário corporativo, cuja função é estritamente consultiva.",
+            "B) O voluntário corporativo é motivado primariamente por razões de responsabilidade social da empresa, enquanto o cidadão atua por um senso intrínseco de pertencimento e direito social.",
+            "C) A participação do cidadão no Orçamento Participativo é um ato de descentralização, enquanto o voluntariado corporativo é sempre um mecanismo de centralização de recursos privados.",
+            "D) Ambas as ações são idênticas em sua essência, diferenciando-se apenas o aparato legal que as regulamenta, sendo a motivação sempre o altruísmo puro."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "A articulação de diferentes setores (governos, empresas, ONGs, universidades) para solucionar problemas sociais complexos é o cerne das redes colaborativas na gestão pública. Considerando o conceito de 'cidadão integral' apresentado no texto, qual é a função principal que a articulação intersetorial (saúde, cultura, esporte, educação) exerce neste contexto?",
+        "alternatives": [
+            "A) Garantir que a política pública se concentre apenas na esfera educacional, pois é o único setor que possui infraestrutura dedicada ao atendimento de demandas sociais complexas.",
+            "B) Assegurar que a intervenção estatal seja eficiente, permitindo que os recursos sejam aplicados de forma isolada, sem interferência de outras esferas sociais.",
+            "C) Romper com a visão fragmentada do desenvolvimento humano, garantindo que os direitos do indivíduo sejam assistidos por uma gama diversificada de ações e promoções legais e sociais.",
+            "D) Cumprir a exigência legal de que todos os programas sociais devem ser vinculados a um único plano nacional, simplificando a fiscalização governamental."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Os Objetivos de Desenvolvimento Sustentável (ODS) representam um marco na agenda global, sendo mais amplos que os Objetivos do Milênio. Um desafio real em uma comunidade ribeirinha, como o descrito no texto, envolve tanto a ameaça de aumento do nível da água (risco climático), quanto a falta de infraestrutura sanitária adequada (saúde/saneamento) e a vulnerabilidade econômica (pobreza). Para que uma política pública consiga responder a essa situação de forma verdadeiramente 'integral', qual conceito deve ser priorizado, integrando as dimensões ambiental, social e econômica?",
+        "alternatives": [
+            "A) A priorização exclusiva do objetivo de 'água limpa e saneamento para todos', pois a infraestrutura sanitária é o fator limitante imediato para a sobrevivência da comunidade.",
+            "B) O foco no 'empreendedorismo vinculado ao crescimento econômico', visando apenas a geração de renda para mitigar a pobreza imediata, sem tocar nas causas climáticas.",
+            "C) A adoção de uma visão de sustentabilidade que reconheça a interconexão entre a preservação ambiental, o bem-estar social e a garantia dos direitos humanos, conforme preconizam os ODS.",
+            "D) A intervenção isolada no combate à desertificação, já que este é o único objetivo que aborda diretamente os riscos ambientais de áreas ribeirinhas."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Segundo o texto, quais propriedades caracterizam matematicamente uma matriz que representa uma rotação em 3D?",
+    "alternatives": [
+      "R^T R = I (ortogonalidade) e det(R) = +1",
+      "R^T R = I e det(R) = −1",
+      "R R^T = I e det(R) = 0",
+      "R^T = −R (matriz antissimétrica) e det(R) = +1"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual das matrizes a seguir corresponde à rotação em torno do eixo Z por um ângulo θ (conforme apresentada no texto)?",
+    "alternatives": [
+      "[[cosθ, −sinθ, 0], [sinθ, cosθ, 0], [0, 0, 1]]",
+      "[[cosθ, sinθ, 0], [−sinθ, cosθ, 0], [0, 0, 1]]",
+      "[[−cosθ, −sinθ, 0], [sinθ, −cosθ, 0], [0, 0, 1]]",
+      "[[cosθ, −sinθ, 0], [sinθ, cosθ, 0], [0, 0, −1]]"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Para um pequeno ângulo de rotação δφ em torno de Z, o texto indica uma aproximação útil. Qual afirmação está de acordo com essa aproximação e com a direção do deslocamento angular infinitesimal δω?",
+    "alternatives": [
+      "cos(δφ) ≈ 1, sin(δφ) ≈ δφ, e δω é orientado ao longo do versor K (eixo Z)",
+      "cos(δφ) ≈ 1, sin(δφ) ≈ δφ, e δω é orientado ao longo do versor I (eixo X)",
+      "cos(δφ) ≈ δφ, sin(δφ) ≈ 1, e δω é orientado ao longo do versor K",
+      "cos(δφ) ≈ 1, sin(δφ) ≈ δφ, e δω é orientado na direção do vetor posição R"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No caso mais simples apresentado, quando o vetor posição R de um ponto é fixo no referencial do corpo (dR/dt = 0) e a rotação é em torno de Z com velocidade angular ω, qual é a expressão vetorial correta para a velocidade linear v do ponto?",
+    "alternatives": [
+      "v = ω × R",
+      "v = ω · R",
+      "v = ω R (multiplicação escalar simples)",
+      "v = R × ω"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a sequência de rotações (sobre quais eixos) descrita no texto para construir a rotação geral usando os ângulos de Euler φ, θ e ψ?",
+    "alternatives": [
+      "Primeiro rotação em Z por φ, depois em X' (linha nodal) por θ, e finalmente em Z' por ψ (convenção Z–X'–Z')",
+      "Primeiro rotação em Z por φ, depois em Y por θ, e finalmente em Z por ψ (convenção Z–Y–Z)",
+      "Primeiro rotação em X por φ, depois em Y por θ, e finalmente em Z por ψ (convenção X–Y–Z)",
+      "Primeiro rotação em Y por φ, depois em Z por θ, e finalmente em X por ψ (convenção Y–Z–X)"
+    ],
+    "correct_answer_index": 0
+  }
+]

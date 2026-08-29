@@ -1,0 +1,19 @@
+Vamos definir agora alguns conceitos importantes sobre inteligência artificial. A inteligência artificial é a capacidade das máquinas de tomarem decisões que podem ser identificadas como inteligentes. Uma definição que gosto muito é a capacidade de tomar a melhor decisão possível com base nas informações disponíveis.
+
+Preste atenção nessa definição: dada uma informação, você deve tomar a melhor decisão possível. Com isso, reconhecemos que o problema de dados surge a partir dessa definição. A história do machine learning é interessante; falamos sobre a área que hoje domina a inteligência artificial, mas nem sempre foi assim. Antigamente, a inteligência artificial clássica fazia com que as máquinas tomassem decisões baseadas em regras definidas por humanos. Por exemplo, para identificar um e-mail como spam, é necessário inserir regras sobre o que constitui spam, como a presença de certas palavras ou a ausência do seu nome na primeira linha.
+
+Um exemplo clássico é o Google Tradutor, que até 2016 utilizava um conjunto de regras de gramática e dicionários. Muitos de nós lembramos de como as traduções eram truncadas, palavra por palavra, e frequentemente não faziam sentido. Depois de 2016, o Google Tradutor começou a entender o contexto das frases, algo que não ocorria antes.
+
+Outro exemplo é o reconhecimento de faces humanas. Anteriormente, para ensinar um algoritmo a identificar rostos, eram necessárias regras específicas, como a presença de certos traços. Porém, as máquinas modernas, ao invés de seguir regras rígidas, aprendem a identificar características sozinhas. Com isso, os algoritmos não apenas identificam padrões, mas também aprendem a reconhecer rostos com base em exemplos.
+
+O interessante é que esse aprendizado ocorre de maneira semelhante ao aprendizado infantil. As crianças não recebem um conjunto de regras, mas sim aprendem observando e interagindo com o mundo ao seu redor. Isso nos leva a refletir sobre a complexidade das decisões: decisões inteligentes são complexas e, muitas vezes, não conseguem explicações simples.
+
+A inteligência artificial, especialmente no contexto de machine learning, destaca-se quando se trata de problemas práticos de predição. Existem outras áreas de machine learning, como o não supervisionado e o de reforço, mas o foco deste curso será em modelos preditivos. Essa área tem despertado grande interesse na indústria e nas empresas.
+
+A interpretação dos modelos de machine learning não é tão relevante quanto a sua capacidade preditiva. Por exemplo, ao prever que um paciente como o Sr. João terá câncer em cinco anos, o que realmente importa é a precisão dessa previsão. Nos deparamos com um cenário onde, apesar da complexidade dos fatores que contribuem para as doenças, nossas previsões se concentram na performance dos algoritmos.
+
+Costumo explicar a diferença entre o foco em interpretações estatísticas e a eficiência preditiva em machine learning. Um exemplo clássico é a análise da relação entre o IMC e a glicemia. No entanto, em machine learning, o que realmente importa é a capacidade de prever, e não a habilidade de entender todas as nuances da relação entre variáveis.
+
+Em resumo, a prática se torna vital quando tratamos de machine learning. Na próxima aula, vamos abordar uma introdução ao R e ao Python, que são as duas linguagens que usamos com mais frequência para manipulação de dados, especialmente em machine learning. Também discutiremos os quatro tipos de modelos de machine learning e a importância do pré-processamento de dados, além de diferenciar problemas de regressão e classificação. Por fim, abordaremos algumas considerações éticas e as possibilidades futuras do uso de machine learning na área da saúde. 
+
+[Aplausos]

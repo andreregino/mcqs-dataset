@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Por que é importante que se eduque crianças sobre seus direitos humanos desde pequenas, segundo o texto?",
+    "alternatives": [
+      "Porque muitos adultos não possuem conhecimento sobre seus direitos e assim a educação ajuda a evitar isso.",
+      "Porque assim as crianças terão maior disciplina e respeito à autoridade escolar.",
+      "Porque os direitos humanos são facilmente assimilados na idade adulta, mas não na infância.",
+      "Porque o conhecimento dos direitos humanos irá impedir que as crianças vivenciem problemas sociais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando o exemplo da aluna que não entregou o trabalho devido à falta de água, qual a relação entre essa situação e a educação em direitos humanos proposta nas escolas?",
+    "alternatives": [
+      "Essa situação revela como problemas sociais concretos podem ser utilizados para discutir a relação entre direitos humanos e políticas públicas.",
+      "Esse caso evidencia que os direitos humanos devem focar apenas em direitos individuais, não sociais.",
+      "O exemplo mostra que disciplinas como Língua Portuguesa devem se restringir a conteúdos técnicos, sem abordar temas sociais.",
+      "Essa situação demonstra que problemas familiares não devem ser discutidos no ambiente escolar para preservar a neutralidade."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma que \"ensinar direitos humanos para crianças é dispensável, pois elas aprenderão isso naturalmente quando forem votar.\" Qual é o equívoco desse raciocínio, considerando o texto?",
+    "alternatives": [
+      "Ignora que o conhecimento prévio dos direitos humanos é essencial para formar cidadãos conscientes e críticos antes do voto.",
+      "Confunde direitos humanos com assuntos exclusivamente políticos, não entendendo sua dimensão concreta.",
+      "Supõe que o voto é o único momento em que os direitos humanos podem ser aplicados.",
+      "Desconsidera que somente escolas privadas devem ensinar direitos humanos, pois têm mais recursos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "A professora utiliza obras de arte, como a de Pablo Picasso, para discutir direitos humanos com os alunos. Qual é a principal vantagem dessa abordagem em relação ao ensino tradicional?",
+    "alternatives": [
+      "Permite a sensibilização emocional e a interpretação crítica do sofrimento humano, conectando o conteúdo a experiências estéticas.",
+      "Garante que os alunos aprendam datas e fatos históricos importantes associados aos direitos humanos.",
+      "Restringe o ensino ao campo artístico, evitando debates políticos que possam gerar conflito.",
+      "Utiliza apenas imagens, dispensando o desenvolvimento de habilidades de leitura e escrita."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Num projeto escolar, os alunos foram incentivados a fotografar elementos que evidenciam violações de direitos humanos. Qual foi o impacto principal dessa atividade, segundo o texto?",
+    "alternatives": [
+      "Mudou a perspectiva dos alunos, fazendo-os perceber a realidade social mesmo quando não são diretamente afetados.",
+      "Mostrou que os alunos preferem atividades práticas quando não entendem os conteúdos teóricos.",
+      "Demonstrou que habilidades técnicas em fotografia são mais importantes que a compreensão dos direitos.",
+      "Provocou o afastamento dos alunos das questões sociais, por focar em imagens negativas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No texto, a inclusão de uma aluna com deficiência visual foi destacada. Qual é o principal princípio pedagógico relacionado à inclusão que se destaca nessa experiência?",
+    "alternatives": [
+      "Garantir igualdade no acesso ao conhecimento, adaptando materiais para atender às necessidades sem tratar a criança como diferente em essência.",
+      "Separar alunos com deficiência para que recebam atenção específica e não prejudiquem o desempenho dos demais.",
+      "Aplicar o currículo padrão sem adaptações, para que a criança se adapte às exigências gerais.",
+      "Usar recursos tecnológicos apenas para crianças com deficiências severas, não em casos de deficiências parciais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare a abordagem tradicional de ensino com a pedagogia cidadã incorporada na escola Valdelice, segundo o texto. Qual análise crítica é mais adequada?",
+    "alternatives": [
+      "A pedagogia cidadã trata diretamente questões sociais e direitos humanos, promovendo a autonomia e a sensibilidade dos alunos, enquanto o ensino tradicional tende a ser mais conteudista e menos contextualizado.",
+      "A pedagogia cidadã elimina conteúdos acadêmicos, focando apenas em atividades sociais, enquanto o ensino tradicional prioriza o conhecimento teórico.",
+      "O ensino tradicional é mais eficiente para temas de direitos humanos, pois evita conflitos emocionais entre os alunos, ao contrário da pedagogia cidadã.",
+      "A pedagogia cidadã exige disciplinas específicas e separadas para direitos humanos, enquanto o ensino tradicional integra o tema em todas as matérias."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Imagine que uma escola implemente uma educação em direitos humanos sem considerar as especificidades culturais e socioeconômicas dos alunos. Qual seria a consequência mais provável dessa decisão?",
+    "alternatives": [
+      "A educação pode tornar-se superficial e desconectada da realidade dos alunos, reduzindo sua eficácia em promover cidadania crítica.",
+      "Os alunos imediatamente se tornarão ativistas de direitos humanos, mesmo sem entender o contexto social.",
+      "Haverá um aumento garantido no rendimento escolar em todas as disciplinas, independente das condições externas.",
+      "A escola evitará problemas de indisciplina ao impor valores universais sem questionamento."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "A atividade com a bexiga, em que os alunos a representam como a pessoa mais importante de suas vidas e devem tratá-la com cuidado, tem qual objetivo pedagógico relacionado aos direitos humanos?",
+    "alternatives": [
+      "Promover a empatia e o senso de responsabilidade coletiva, enfatizando que proteger uns aos outros é essencial para a dignidade humana.",
+      "Ensinar habilidades manuais e coordenação motora para melhorar a concentração nas aulas.",
+      "Demonstrar a fragilidade dos objetos durante as brincadeiras para evitar acidentes na escola.",
+      "Simbolizar a competitividade entre os alunos para que aprendam a se destacar na sociedade."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se a pedagogia cidadã promovida na escola não incluir discussões práticas sobre violência e abusos, qual seria o impacto mais provável no desenvolvimento dos alunos?",
+    "alternatives": [
+      "A manutenção ou aumento dos índices de violência, pois a omissão nas discussões impede a conscientização e prevenção.",
+      "Um ambiente escolar mais pacífico, pois evitaria temas conflitantes que geram inquietação.",
+      "Melhora no desempenho acadêmico, pois os alunos focariam exclusivamente em conteúdos formais.",
+      "Redução da empatia dos alunos somente em relação a temas sociais complexos, mas não em outras áreas."
+    ],
+    "correct_answer_index": 0
+  }
+]

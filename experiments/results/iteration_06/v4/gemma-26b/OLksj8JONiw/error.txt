@@ -1,0 +1,4 @@
+1 validation error for MultipleChoiceQuestion
+alternatives
+  Field required [type=missing, input_value={'stem': 'Ao observar o g...orrect_answer_index': 0}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing

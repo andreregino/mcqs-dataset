@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "No contexto de uma pesquisa para o Projeto Integrador, o que define a identificação de um 'gap'?",
+        "alternatives": [
+            "O resumo histórico do desenvolvimento de um aplicativo e suas inovações.",
+            "A identificação de uma lacuna, necessidade ou oportunidade de avanço que pode ser atendida por uma inovação.",
+            "O processo de publicação de artigos científicos em bases de dados como o Scopus ou SciELO.",
+            "A análise estatística de quais países possuem os melhores laboratórios de pesquisa."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao realizar uma pesquisa para identificar o 'estado da arte' em áreas de tecnologia, qual o intervalo de tempo recomendado pelo professor para garantir que as informações sejam atualizadas e relevantes?",
+        "alternatives": [
+            "No mínimo 10 anos, para garantir a base teórica consolidada.",
+            "Apenas os últimos 12 meses, para capturar as tendências de última hora.",
+            "Entre 3 a 5 anos, para evitar temas que já foram respondidos por outros pesquisadores.",
+            "Qualquer período, desde que a pesquisa seja feita em plataformas modernas como o Google Scholar."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto diferencia o uso de ferramentas de pesquisa em diferentes níveis (tradicional, moderno e experimental). Sobre o uso do Google Trends, é correto afirmar que:",
+        "alternatives": [
+            "É uma ferramenta puramente acadêmica, utilizada para encontrar artigos científicos revisados por pares.",
+            "É uma ferramenta de pesquisa de negócios e estratégica, usada para observar a evolução do interesse por temas ao longo do tempo.",
+            "É uma ferramenta experimental que ainda está em fase de testes e não pode ser usada para identificar oportunidades de mercado.",
+            "É uma ferramenta voltada exclusivamente para a contagem de citações de autores clássicos da engenharia."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Sobre a estrutura lógica de um relatório de projeto, como o professor relaciona a 'questão norteadora' com a 'conclusão'?",
+        "alternatives": [
+            "A questão norteadora é o que se imagina que terá impacto (hipótese), e a conclusão deve ser a resposta ao objetivo e à necessidade identificada.",
+            "A questão norteadora é o histórico do aplicativo, enquanto a conclusão é a análise dos novos algoritmos.",
+            "A questão norteadora deve ser introduzida apenas na conclusão para validar o que foi pesquisado no início do relatório.",
+            "A questão norteadora e a conclusão são elementos independentes que não possuem relação direta com o objetivo do projeto."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao realizar o exercício de analisar trabalhos anteriores para encontrar oportunidades de pesquisa (gaps), em qual parte de um artigo científico o professor sugere que o aluno foque sua busca?",
+        "alternatives": [
+            "No título, para verificar a popularidade do tema na internet.",
+            "Na metodologia, para entender quais ferramentas de busca foram utilizadas pelos autores.",
+            "Nas referências bibliográficas, para verificar o número total de citações do material.",
+            "Na conclusão, pois é onde os autores geralmente apontam as limitações ou oportunidades de pesquisas futuras."
+        ],
+        "correct_answer_index": 3
+    }
+]
+```

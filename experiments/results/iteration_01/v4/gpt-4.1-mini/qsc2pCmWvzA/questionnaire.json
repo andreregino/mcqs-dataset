@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Ao identificar gaps em pesquisas recentes sobre aplicativos para smartphone com acesso a banco de dados em nuvem, qual abordagem demonstra melhor compreensão da importância desse processo para o desenvolvimento do projeto integrador?",
+    "alternatives": [
+      "Analisar os dez trabalhos mais recentes, verificando as conclusões para identificar lacunas que ainda não foram exploradas (CORRETA - enfoque na identificação objetiva de oportunidades a partir do estado da arte).",
+      "Desconsiderar pesquisas com poucas citações, pois quanto menor o número de citações, menos relevante é o estudo para o projeto (ERRO - ignora que trabalhos pouco citados podem indicar gaps futuros).",
+      "Focar em artigos antigos, de mais de sete anos, para garantir que o projeto traga uma contribuição tradicional e comprovada (ERRO - desconsidera a rápida evolução do tema e a importância de pesquisas atuais).",
+      "Buscar apenas tendências de negócios pelo Google Trends, pois o interesse dos usuários é o único indicativo para o sucesso do aplicativo (ERRO - reduz análise acadêmica ao interesse comercial somente)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando o uso combinado do Google Scholar e Google Trends para identificar oportunidades para um aplicativo inovador, qual das estratégias abaixo melhor aplica esses recursos de forma integrada e eficaz?",
+    "alternatives": [
+      "Usar o Google Scholar para obter pesquisas acadêmicas recentes sobre o tema e o Google Trends para analisar o interesse do público ao longo do tempo em relação às palavras-chave do projeto (CORRETA - integração entre pesquisa científica e análise de mercado).",
+      "Dar prioridade ao Google Trends para validar o público-alvo e ignorar o Google Scholar, pois artigos científicos não refletem o que o mercado precisa atualmente (ERRO - descarta base teórica e acadêmica importante).",
+      "Apenas buscar artigos com alto número de citações no Google Scholar e desconsiderar o Google Trends, pois o mercado pode ser volátil (ERRO - ignora sinais importantes de demanda e tendências).",
+      "Utilizar somente o Google Trends para definir o tema, baseado nas palavras-chave mais pesquisadas, e desenvolver o projeto sem buscar referências científicas (ERRO - risco de falta de embasamento teórico)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante pretende desenvolver um aplicativo que supostamente resolve um problema já muito discutido em artigos científicos recentes, porém não encontrou nenhum gap claro na literatura. Qual decisão melhor demonstra avaliação crítica do cenário, segundo as orientações do conteúdo?",
+    "alternatives": [
+      "Repensar o projeto para identificar outras demandas não atendidas ou adaptar o aplicativo a um nicho específico, pois a ausência de gaps sugere saturação da solução (CORRETA - demonstra análise e adaptação baseada na identificação do gap).",
+      "Prosseguir com o projeto original, assumindo que a replicação de soluções consolidadas garantirá sucesso, mesmo sem identificar gaps (ERRO - ignora a importância do diferencial e inovação).",
+      "Ignorar os gaps, pois a maioria dos usuários não acessa artigos científicos e pode gostar da solução, independentemente do estado da arte (ERRO - despreza relevância da pesquisa para validação da inovação).",
+      "Focar na história e evolução dos aplicativos já existentes para justificar o projeto, mesmo sem apontar melhorias ou inovações (ERRO - prioriza aspectos irrelevantes para a originalidade e vantagem competitiva)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Na construção da questão norteadora para o projeto integrador, qual das alternativas revela maior coerência e alinhamento com as etapas discutidas para uso dos gaps na pesquisa?",
+    "alternatives": [
+      "Formulação de uma questão que responda diretamente a uma demanda real do cliente, apoiada em descobertas de gaps recentes no estado da arte (CORRETA - centraliza o projeto em uma necessidade real e justificável).",
+      "Elaboração de uma questão ampla, genérica, sem foco específico, para poder atender múltiplos desafios e aumentar as chances de aceitação do projeto (ERRO - falta de foco compromete profundidade e relevância).",
+      "Desenvolvimento da questão com base apenas em preferências pessoais do estudante, sem considerar o cliente ou a relevância do tema (ERRO - desconsidera serviço e aplicabilidade).",
+      "Montagem da questão norteadora com ênfase na replicação de soluções públicas já consolidadas, assumindo que isso evitará riscos na implementação (ERRO - restringe inovação e aprendizado)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um grupo de estudantes usou o ResearchGate para identificar um gap relacionado ao ensino de programação em MATLAB. Como essa descoberta pode ser julgada em relação à aplicação prática e à relevância para o projeto integrador?",
+    "alternatives": [
+      "É uma forma válida de identificar uma oportunidade real de pesquisa, pois o ResearchGate permite interagir com uma comunidade que expõe dificuldades e demandas atuais (CORRETA - uso de rede social acadêmica para identificação de necessidades concretas).",
+      "Não é eficaz, pois o ResearchGate é apenas uma rede social e não apresenta fontes confiáveis para sustentar um projeto científico (ERRO - subestima o potencial e contexto da ferramenta).",
+      "Aplicar essa descoberta sem validação adicional é seguro, porque qualquer lacuna na rede social pode ser automaticamente suprida pelo projeto (ERRO - não reconhece necessidade de confirmação e análise crítica).",
+      "Ignorar o gap, pois questões sobre MATLAB já são amplamente discutidas e solucionadas, sendo improvável que haja demanda relevante (ERRO - generaliza e ignora potencial especificidade da lacuna)."
+    ],
+    "correct_answer_index": 0
+  }
+]

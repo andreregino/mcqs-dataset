@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Ao ler um artigo de 2022 sobre segurança em aplicativos bancários, um estudante encontra na seção de conclusão a seguinte sugestão dos autores: 'futuras pesquisas devem investigar o impacto da latência de rede em transações com criptografia avançada'. Essa observação representa, no contexto metodológico apresentado:",
+    "alternatives": [
+      "A repetição do objetivo já alcançado pelo estudo atual",
+      "A identificação explícita de um gap de pesquisa a ser explorado",
+      "A formulação da hipótese central do artigo lido",
+      "A definição do estado da arte consolidado sobre o tema"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um grupo de alunos deseja validar se há demanda real de mercado para um aplicativo de monitoramento de irrigação antes de desenvolvê-lo acadêmicamente. Para verificar se o interesse por esse tema está crescendo ou decrescendo no público geral, a ferramenta mais adequada, conforme as distinções metodológicas do texto, seria:",
+    "alternatives": [
+      "O Scopus, por indexar apenas periódicos de alta qualidade sobre agronomia",
+      "A ResearchGate, por permitir contato direto com engenheiros agrônomos",
+      "O Google Trends, por rastrear a evolução do interesse popular no tema ao longo do tempo",
+      "O Google Scholar, por concentrar teses de doutorado sobre irrigation apps"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um estudante propõe como projeto integrador criar 'um aplicativo de mapas idêntico ao Google Maps, mas com a cor azul em vez de verde na interface'. Considerando o conceito de 'busca de gaps' apresentado, qual é o equívoco fundamental dessa proposta?",
+    "alternatives": [
+      "Confundir replicação com inovação, pois um gap exige identificar demandas não atendidas ou melhorias funcionais, não apenas alterações estéticas",
+      "Desconhecer que o estado da arte proíbe modificação de aplicativos consolidados",
+      "Ignorar que a questão norteadora deve ser respondida antes da criação do app",
+      "Superestimar a importância das ferramentas experimentais na fase inicial"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em uma rede social acadêmica, um pesquisador publica a seguinte dúvida: 'Não consigo encontrar método eficiente para sincronizar dados offline de campo com bancos em nuvem em regiões de baixa conectividade. As soluções atuais são lentas'. Um aluno de Engenharia de Computação que busca um gap para seu projeto integrador deve interpretar essa postagem como:",
+    "alternatives": [
+      "Uma falha técnica pessoal do pesquisador, sem relevância acadêmica",
+      "A demonstração de que o estado da arte já resolveu todos os problemas de sincronização",
+      "Uma oportunidade de emprego, mas não de pesquisa",
+      "A indicação de uma possível lacuna (gap) tecnológica que poderia fundamentar seu projeto"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Ao planejar seu projeto integrador, um aluno escreve: 'Objetivo: criar um aplicativo inovador. Questão norteadora: como criar um aplicativo inovador? Cliente: todo mundo'. Avaliando criticamente essa formulação conforme os critérios da aula, o problema central está:",
+    "alternatives": [
+      "Na ausência de citações bibliográficas no planejamento inicial",
+      "Na escolha de ferramentas tradicionais em vez das modernas sugeridas",
+      "Na falta de especificidade do cliente, da necessidade real e na formulação tautológica da pergunta norteadora",
+      "No fato de o projeto ainda não ter sido publicado no PeerJ"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "A orientação da aula sugere priorizar trabalhos dos últimos 3 a 5 anos ao mapear o estado da arte em aplicativos com banco de dados em nuvem. A justificativa lógica para essa restrição temporal está no fato de que, nessa área:",
+    "alternatives": [
+      "A tecnologia evolui rapidamente, tornando provável que gaps identificados há mais de 6 anos já tenham sido respondidos",
+      "Artigos antigos possuem erros metodológicos inaceitáveis pelos padrões atuais",
+      "Apenas pesquisadores iniciantes leem materiais com mais de 5 anos de publicação",
+      "Ferramentas como o Google Scholar não indexam conteúdos anteriores a 2019"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante encontra dois artigos sobre o mesmo tema: o primeiro, de 2023, possui 300 citações; o segundo, de 2022, possui apenas 3 citações. Analisando criticamente essa diferença para fins de identificação de gaps, o raciocínio mais sofisticado seria:",
+    "alternatives": [
+      "Descartar ambos, pois a diferença indica contradição metodológica entre os autores",
+      "Escolher apenas o mais citado, pois o número de citações é o único indicador de qualidade",
+      "Ignorar o menos citado por falta de relevância científica",
+      "Considerar que o artigo muito citado pode indicar um gap já consolidado/suprido, enquanto o pouco citado pode revelar uma oportunidade ainda não explorada pela academia"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Diferentemente das plataformas tradicionais como Scopus e SciELO, ferramentas como PeerJ e ResearchGate representam uma evolução na dinâmica da pesquisa porque permitem:",
+    "alternatives": [
+      "Identificar necessidades emergentes e gaps em discussão antes mesmo da consolidação formal em publicações tradicionais de alto impacto",
+      "Eliminar a necessidade de revisão bibliográfica sistemática nas pesquisas acadêmicas",
+      "Garantir que todos os projetos integradores sejam publicados em menos de 30 dias",
+      "Substituir completamente as bases de dados tradicionais na validação científica"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No desenvolvimento de seu projeto, um aluno afirma: 'Acredito que, ao implementarmos sincronização automática por蓝牙 em vez de Wi-Fi, resolveremos o problema de conectividade em áreas rurais'. Essa afirmação corresponde metodologicamente a:",
+    "alternatives": [
+      "A formulação de uma hipótese testável sobre a solução proposta para um gap identificado",
+      "A definição do estado da arte sobre conectividade rural",
+      "A questão norteadora que deverá ser respondida na conclusão",
+      "A descrição técnica do banco de dados em nuvem utilizado"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um levantamento no Google Trends revela que o interesse por 'aplicativos de delivery de comida' caiu 60% em determinada região, enquanto 'aplicativos de preparo de refeições em casa com entrega de ingredientes' cresceu 200% no mesmo período. Para um projeto integrador, esses dados indicam estrategicamente:",
+    "alternatives": [
+      "Que o tema de delivery está saturado e deve ser abandonado completamente",
+      "Que há um erro no algoritmo do Google Trends, pois os comportamentos são contraditórios",
+      "Que a demanda por soluções pontuais de entrega migrou para modelos integrados de experiência culinária, sugerindo um possível gap de inovação",
+      "Que os dados de busca na internet não servem para identificar tendências de engenharia de software"
+    ],
+    "correct_answer_index": 3
+  }
+]

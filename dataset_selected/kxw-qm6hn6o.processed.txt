@@ -1,0 +1,43 @@
+[Música] 
+
+Olá a todos! Bem-vindos a mais uma aula na disciplina de Ecologia. Hoje, nós vamos tratar a respeito de ciclos biogeoquímicos. A bioquímica se preocupa em analisar a interação entre componentes vivos e não vivos sob o ponto de vista do transporte de matéria. 
+
+Esmiuçando a palavra biogeoquímica, temos "bio", que se refere à integração dos organismos na síntese de matéria orgânica e na decomposição de elementos. "Geo" diz respeito aos elementos presentes no meio terrestre, sobretudo na crosta terrestre, e "química" envolve as reações químicas nessa interação entre os componentes bióticos e abióticos dos ecossistemas. Podemos entender a bioquímica como a troca ou a circulação da matéria entre os componentes bióticos e abióticos, ou seja, o fluxo de elementos entre os compartimentos: hidrosfera, litosfera e atmosfera. 
+
+Nos três compartimentos da biosfera, ocorre uma interação em que a matéria se movimenta e se transforma, resultando em nutrientes ou elementos químicos que formam blocos construtores de biomassa, essenciais para a manutenção da vida no planeta. Esses blocos são constituídos, principalmente, por carbono, hidrogênio, oxigênio, nitrogênio, fósforo e enxofre. Os quatro primeiros são fundamentais para a estruturação de blocos orgânicos, representando, juntos, 99% da massa celular. 
+
+Esses elementos, quando interagem nos três compartimentos da biosfera, se reformam em outras estruturas, como o dióxido de carbono na atmosfera e a molécula N₂O de nitrogênio. Na troca entre a atmosfera e a hidrosfera, esses elementos podem formar compostos inorgânicos importantes, como o nitrato de amônio, que tem um papel crucial no ciclo do nitrogênio, especialmente para nutrição do solo e das plantas.
+
+Quando esses elementos estão circulando entre a hidrosfera e a litosfera, precisamos entender que a água é parte fundamental das reações químicas, formando outros componentes como carbonato de cálcio, nitrato, fosfato e ácido carbônico, que são muito relevantes para a fertilidade do solo. 
+
+É importante destacar que temos um modelo geral para os ciclos biogeoquímicos. Nos ecossistemas, dizemos que existe um "pulador", que se traduz como o reservatório disponível, aquilo que está acessível aos seres vivos e à matriz física. O reservatório do sistema está confinado em uma grande escala de tempo, o que vamos discutir adiante. Esses elementos acabam se disponibilizando em suas formas inorgânica e orgânica, sendo influenciados por processos biológicos e geológicos.
+
+No grupo "pulador" ou disponível, a parte biótica inclui a interação entre componentes vivos do sistema, como animais, vegetais, bactérias autotróficas e microrganismos que produzem resíduos na forma de detritos. A interação entre a parte viva e a parte abiótica do sistema pode ser observada, por exemplo, na respiração e na decomposição de matéria. Essa matéria é mineralizada, tornando-se disponível no solo, na água e na atmosfera, promovendo a ciclagem de matéria na forma inorgânica, que pode ser assimilada novamente pela parte viva.
+
+Da mesma forma, compostos orgânicos acumulados se tornam indiretamente disponíveis, como a turfa ou os combustíveis fósseis, que se armazenam ao longo de milhões de anos devido a processos geológicos, ficando indisponíveis para os componentes bióticos e abióticos. Contudo, esses materiais podem ser disponibilizados por processos erosivos naturais, que expõem camadas de carvão mineral, por exemplo.
+
+Os ciclos biogeoquímicos são essenciais para a manutenção da vida na Terra e se baseiam na ciclagem de matéria e no fluxo de energia. O fluxo de energia, com origem na luz solar, incide no sistema, onde parte é perdida na forma de calor e outra parte é utilizada para promover processos que transformam a matéria.
+
+Podemos categorizar os ciclos biogeoquímicos em dois tipos: 
+1. Ciclos predominantes no solo ou nas rochas;
+2. Ciclos gasosos, que ocorrem predominantemente na atmosfera, mas também interagem com o solo, como é o caso do ciclo hidrológico, que é fundamental devido ao seu caráter integrativo.
+
+A água atua como veiculadora de nutrientes e elementos químicos em diversas escalas, desde a célula até organismos complexos. Exemplos de ciclos sedimentares incluem o fósforo, o enxofre, o carbono, o nitrogênio e o oxigênio. 
+
+No ciclo do fósforo, as fontes de entrada incluem material orgânico de origem animal e vegetal, além da deposição atmosférica, que não é tão expressiva. Também temos a fertilização mineral, promovida pela ação humana. Esse ciclo depende da mobilização, mineralização e intemperismo, contribuindo para a disponibilidade de fosfatos na solução do solo, que pode ser facilmente absorvida pelas plantas.
+
+No caso do ciclo do enxofre, as fontes de entrada incluem a deposição atmosférica, a entrada de matéria orgânica e a fertilização humana. Esses componentes disponibilizam o enxofre no solo na forma de sulfatos, que são facilmente assimilados pelas plantas.
+
+O ciclo do carbono é vital, pois está presente em todos os componentes do ecossistema, desde o nível celular até os ecossistemas. Ele possui um reservatório atmosférico ativo, representado pela fotossíntese e pela respiração, que são processos dinâmicos de rápida renovabilidade.
+
+No ciclo do nitrogênio, esse elemento é essencial para o desenvolvimento das plantas e para a fertilidade do solo, sendo uma fonte limitante para o crescimento vegetal. O nitrogênio atmosférico entra no ciclo por meio de bactérias que o transformam em amônia e nitrato.
+
+Por fim, o ciclo da água é fundamental e demonstra como a molécula de água completa seu percurso, passando por evaporação, condensação e precipitação. A interação contínua entre os ciclos biogeoquímicos e as atividades humanas, particularmente o aumento do consumo de combustíveis fósseis e o desmatamento, têm contribuído para o aquecimento global e suas consequências ambientais, como a erosão e a redução das calotas polares.
+
+Recomendo a todos que busquem material complementar e explorem aplicativos interativos que ajudem a entender de forma lúdica os impactos humanos nos ciclos do nitrogênio, carbono e oxigênio. É fundamental compreender como nossas ações afetam esses ciclos e, consequentemente, a saúde do planeta.
+
+Vimos, então, que os elementos dentro dos ciclos biogeoquímicos podem assumir diversas formas em cada etapa e que a dinâmica desses ciclos é crucial para a vida na Terra. Os microorganismos desempenham um papel fundamental na ciclagem de nutrientes, tanto em ecossistemas terrestres quanto aquáticos. 
+
+Estudem, pratiquem e nos vemos na próxima aula! Muito obrigado! 
+
+[Música]

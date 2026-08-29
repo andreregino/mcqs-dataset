@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um gestor escolar, ao planejar a implementação de uma política de 'educação integral' em sua unidade, argumenta que a medida será plenamente atingida assim que a carga horária dos alunos for expandida de 5 para 9 horas diárias dentro da sala de aula. Com base na discussão sobre os 'Guias de Potenciais Educativos dos Territórios', essa visão do gestor é equivocada porque:",
+        "alternatives": [
+            "A educação integral depende exclusivamente de financiamento privado, como o do Itaú Social, para ser viável.",
+            "A educação integral pressupõe a superação da limitação do território da sala de aula, integrando o aluno ao seu contexto social e cultural.",
+            "A expansão da carga horária é proibida pelas diretrizes do Censo Escolar de 2023 para evitar a fadiga do aluno.",
+            "O foco da educação integral deve ser apenas a atualização do currículo técnico, independentemente do tempo de permanência na escola."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considere a transição do programa Bolsa Verde da sua primeira fase (2011-2016) para a segunda fase (iniciada em 2023). Se analisarmos a mudança de foco do programa, podemos concluir que a principal diferença reside no fato de que:",
+        "alternatives": [
+            "A primeira fase era focada em reservas extrativistas, enquanto a segunda foca apenas em centros urbanos.",
+            "A segunda fase substituiu o complemento de renda por assistência técnica, eliminando o apoio financeiro.",
+            "O programa evoluiu de uma ação de conservação pontual para uma abordagem socioeconômica e ambiental mais estruturante.",
+            "A primeira fase era alinhada aos Objetivos de Desenvolvimento Sustentável (ODS), enquanto a segunda ignora essas metas."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um município deseja replicar a metodologia de 'mapeamento de potenciais educativos' para tornar suas políticas públicas educacionais mais equitativas. Para que essa estratégia seja bem-sucedida, seguindo a lógica apresentada no texto, a prefeitura deve:",
+        "alternatives": [
+            "Identificar recursos e equipamentos no entorno das escolas (como bibliotecas e clubes) para articular ações que complementem o ensino formal.",
+            "Padronizar a oferta de serviços em todas as escolas, garantindo que cada bairro receba exatamente a mesma estrutura, independentemente do território.",
+            "Focar a pesquisa exclusivamente na opinião dos gestores centrais da Secretaria de Educação, evitando a dispersão de dados.",
+            "Priorizar a construção de novas salas de aula dentro das escolas para evitar que os alunos precisem circular pelo território."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar a parceria entre a Secretaria Municipal de Educação de São Paulo, a Fundação Itaú Social e a organização 'Todos pela Educação', é possível inferir que a natureza dessa rede colaborativa visa:",
+        "alternatives": [
+            "Substituir a responsabilidade do Estado pela gestão privada da educação básica.",
+            "Criar um sistema de auditoria financeira para garantir que a prefeitura não gaste recursos em áreas não lucrativas.",
+            "Limitar o acesso à educação integral apenas aos alunos que residem em territórios com alta densidade de equipamentos culturais.",
+            "Unir a legitimidade do setor público, a capacidade de pesquisa do terceiro setor e o fomento privado para atender demandas reprimidas da população."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Uma empresa de tecnologia decide implementar um programa de voluntariado corporativo. De acordo com a análise sobre as motivações dos voluntários apresentada no texto, o gestor de RH deve estar atento ao fato de que:",
+        "alternatives": [
+            "As motivações de um funcionário no voluntariado corporativo são idênticas às de um cidadão que participa do orçamento participativo.",
+            "O voluntariado corporativo é ineficaz, pois as empresas não possuem a mesma natureza jurídica que as ONGs.",
+            "A gestão do voluntariado deve ser sensível às diferentes motivações, que podem variar inclusive conforme a faixa etária e o contexto da atividade.",
+            "O papel do governo deve ser restringir o voluntariado corporativo para evitar a interferência privada em espaços públicos."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

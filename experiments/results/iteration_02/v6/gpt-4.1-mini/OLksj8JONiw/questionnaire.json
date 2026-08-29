@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considerando a interação entre íons de um sal e moléculas de água, qual é o arranjo mais adequado das moléculas de água ao redor do cátion Na⁺ durante a dissolução do cloreto de sódio?",
+    "alternatives": [
+      "As moléculas de água se orientam com o oxigênio, região parcialmente negativa, voltado para o cátion Na⁺.",
+      "As moléculas de água se orientam com o hidrogênio, região parcialmente positiva, voltado para o cátion Na⁺.",
+      "As moléculas de água não se organizam preferencialmente, pois são apolares e não interagem com íons.",
+      "As moléculas de água se ligam covalentemente aos íons Na⁺, formando ligações fortes e permanentes."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Dado que a molécula de água apresenta geometria angular e momentos de dipolo não anulados, como essa característica influencia seu ponto de ebulição em comparação a moléculas apolares de tamanho semelhante?",
+    "alternatives": [
+      "A geometria angular causa um momento de dipolo resultante, favorecendo fortes ligações de hidrogênio que elevam seu ponto de ebulição significativamente.",
+      "A geometria angular elimina os dipolos, tornando a água apolar e com ponto de ebulição baixo, semelhante a moléculas apolares.",
+      "A geometria angular impede qualquer interação intermolecular, reduzindo seu ponto de ebulição comparado a moléculas apolares.",
+      "A geometria angular da água aumenta sua volatilidade, diminuindo o ponto de ebulição em relação às moléculas apolares."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma mistura contém moléculas polares e apolares. Qual afirmação melhor explica o motivo pelo qual as moléculas polares geralmente apresentam pontos de ebulição maiores que as apolares de massa molar semelhante?",
+    "alternatives": [
+      "Moléculas polares possuem dipolos permanentes que geram forças intermoleculares mais intensas, enquanto as apolares dependem de dipolos induzidos, mais fracos.",
+      "Moléculas polares têm massa molar maior que as apolares e, portanto, ponto de ebulição mais elevado.",
+      "Moléculas apolares apresentam interações iônicas fortes, mas essas interações não influenciam o ponto de ebulição.",
+      "Moléculas apolares têm enlazamentos covalentes mais fortes internamente, o que eleva seu ponto de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao analisar o ponto de ebulição do HF, H₂O e NH₃, observa-se que são maiores do que o esperado apenas pela massa crescente. Qual é a principal causa dessa anomalia?",
+    "alternatives": [
+      "A presença das ligações de hidrogênio que ocorrem porque o hidrogênio está ligado a átomos muito eletronegativos como F, O e N, intensificando as forças intermoleculares.",
+      "A alta massa molecular dessas substâncias exclusivamente eleva os pontos de ebulição.",
+      "A geometria molecular dessas substâncias inibe a formação de ligações de hidrogênio, elevando o ponto de ebulição por outros mecanismos.",
+      "A baixa eletronegatividade desses elementos aumenta a polaridade das ligações, diminuindo o ponto de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando hidrocarbonetos lineares como o butano, hexano e decano, com aumento do número de carbonos, qual a explicação mais plausível para a elevação do ponto de ebulição desses compostos, e qual erro seria cometidos se interpretássemos a causa de outra forma?",
+    "alternatives": [
+      "O aumento do tamanho da superfície molecular fortalece as forças de dipolo induzido; interpretar que a massa molar ou ligações covalentes internas causam a elevação desconsidera o papel das forças intermoleculares.",
+      "O aumento da massa molar é a única causa da elevação do ponto de ebulição; considerar as forças intermoleculares seria um erro.",
+      "O crescimento no número de átomos de hidrogênio cria ligações de hidrogênio fortes responsáveis pelo aumento do ponto de ebulição; negligenciar a polaridade seria erro.",
+      "O formato curvo das moléculas impede a interação intermolecular, e atribuir a elevação do ponto de ebulição à forma seria um erro."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,59 @@
+[Música]
+
+Hoje, vamos falar sobre a definição de uma função contínua em um ponto. Quando dizemos que uma função \( f \) é contínua em um ponto \( x_0 \), estamos nos referindo ao fato de que o limite de \( f(x) \) quando \( x \) tende ao ponto \( x_0 \) é igual ao valor da função naquele ponto, ou seja, \( \lim_{x \to x_0} f(x) = f(x_0) \).
+
+Neste vídeo, aplicaremos essa definição para funções de duas variáveis. Suponha que temos uma função \( f \) definida em um domínio \( D \subset \mathbb{R}^2 \) e um ponto \( (x_0, y_0) \) em \( D \). Precisamos também que esse ponto seja um ponto de acumulação do domínio, o que significa que pode haver infinitos pontos próximos a ele.
+
+Diremos que \( f \) é contínua em \( (x_0, y_0) \) se:
+
+\[
+\lim_{(x, y) \to (x_0, y_0)} f(x, y) = f(x_0, y_0).
+\]
+
+Vamos considerar o exemplo em que a função é dada por:
+
+\[
+f(x, y) = \frac{xy}{x^2 + y^2}, \quad (x, y) \neq (0, 0),
+\]
+e \( f(0, 0) = 0 \). A pergunta é: essa função é contínua em \( (0, 0) \)?
+
+Vamos calcular o limite de \( f(x, y) \) quando \( (x, y) \) se aproxima de \( (0, 0) \). O valor que se obtém ao fazer isso mostra que, ao aproximar de (0, 0) ao longo de diferentes caminhos, o resultado pode variar, indicando que o limite não existe.
+
+Assim, concluímos que a função não é contínua na origem, pois não conseguimos estabelecer a igualdade de limite com o valor da função em \( (0, 0) \).
+
+Para nos ajudar com a continuidade, temos um teorema que afirma que, se \( f \) é contínua num ponto \( (x_0, y_0) \) e \( g \) é contínua em \( z_0 = f(x_0, y_0) \), então a função composta \( h(x, y) = g(f(x, y)) \) é contínua em \( (x_0, y_0) \).
+
+Agora, prosseguiremos para estudar as derivadas parciais. Começaremos a calcular como varia \( f(x, y) \) à medida que variamos \( x \) ou \( y \), fixando a outra variável.
+
+Para calcular a derivada parcial de \( f \) em relação a \( x \), fixamos \( y = y_0 \) e definimos:
+
+\[
+\frac{\partial f}{\partial x}(x_0, y_0) = \lim_{x \to x_0} \frac{f(x, y_0) - f(x_0, y_0)}{x - x_0}.
+\]
+
+A derivada parcial em relação a \( y \) é definida de forma análoga:
+
+\[
+\frac{\partial f}{\partial y}(x_0, y_0) = \lim_{y \to y_0} \frac{f(x_0, y) - f(x_0, y_0)}{y - y_0}.
+\]
+
+Vejamos um exemplo simples para ilustrar isso. Considere a função \( f(x, y) = 3x^2y \). Vamos calcular a derivada parcial em relação a \( x \):
+
+1. Mantemos \( y \) fixo e calculamos a diferença:
+\[
+\frac{\partial f}{\partial x}(x_0, y_0) = \lim_{x \to x_0} \frac{3x^2y - 3x_0^2y}{x - x_0}.
+\]
+
+Isso se simplifica usando regras de limite e derivadas.
+
+2. Agora, para calcular a derivada parcial em relação a \( y \):
+
+\[
+\frac{\partial f}{\partial y}(x_0, y_0) = \lim_{y \to y_0} \frac{3x_0^2y - 3x_0^2y_0}{y - y_0} = 3x_0^2.
+\]
+
+Esses são exemplos práticos de como calcular derivadas parciais. No próximo passo, vamos continuar trabalhando com mais exemplos e conceitos relacionados, como a taxa de variação de \( f(x, y) \). 
+
+Essa será uma etapa importante para resolver problemas diversos que envolvem funções de várias variáveis. 
+
+[Música]

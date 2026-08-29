@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "De acordo com a perspectiva da Sociologia da Educação apresentada no texto, qual é o pressuposto fundamental sobre o processo de desenvolvimento humano que justifica a importância da educação?",
+        "alternatives": [
+            "Que o ser humano nasce totalmente pronto para exercer plenamente os papéis sociais, necessitando apenas de treinamento técnico.",
+            "Que o ser humano é um ser completo ao nascer, e a escola apenas formaliza as estruturas sociais preexistentes.",
+            "Que o processo educativo é um percurso histórico e cultural que humaniza o ser humano, que nasce inacabado.",
+            "Que a plena humanidade é alcançada exclusivamente por meio do sucesso no mérito individual, sem intervenção social ou cultural."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto descreve que a escola, como instituição moderna, emergiu em um contexto de profundas transformações. Qual dos seguintes fatores NÃO foi citado como catalisador para a necessidade de uma instituição educacional especializada?",
+        "alternatives": [
+            "A alteração nos modos de produção, marcada pelo surgimento do capitalismo.",
+            "O fortalecimento dos estados nacionais, que exigiu um local de integração cultural.",
+            "A transição do poder das monarquias para as mãos da burguesia.",
+            "A estabilidade da produção feudal, que consolidou as formas tradicionais de ensino informal."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "A autora Marília Tozoni Reis classifica as funções da educação escolar em redentora, reprodutora e transformadora. Qual é a principal crítica feita pelo texto à 'função redentora'?",
+        "alternatives": [
+            "Que ela ignora o papel da família no processo educativo, focando apenas na escola.",
+            "Que ela tende a legitimar as desigualdades sociais ao aceitá-las como naturais.",
+            "Que ela comete o erro de considerar como 'distorção' aquilo que é, na verdade, um componente estrutural da sociedade moderna.",
+            "Que ela só se manifesta em contextos de crise social, não tendo papel preventivo."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao afirmar que a escola não é uma instituição neutra, a sociologia da educação aponta que ela possui um papel ativo na sociedade. Essa perspectiva implica que a escola:",
+        "alternatives": [
+            "Deve ser um espaço livre de qualquer ideologia, focando apenas na transmissão de fatos biológicos.",
+            "É um agente passivo que apenas reflete as estruturas sociais existentes, sem poder de alteração.",
+            "Promove certas ideias e valores, atuando na disseminação de concepções de mundo dos grupos que disputam o poder.",
+            "Tem como única função garantir o desenvolvimento econômico, ignorando as questões de justiça social."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Analisando o histórico da educação pública no Brasil, o texto aponta que a agenda neoliberal, consolidada a partir da LDB de 1996, trouxe consequências marcantes. Qual foi o principal efeito dessa política educacional, segundo a autora?",
+        "alternatives": [
+            "O fortalecimento do projeto de desenvolvimento econômico nacional e popular, garantindo alta qualidade para todos.",
+            "A manutenção da prioridade da família e da igreja na educação, combatendo as influências políticas.",
+            "A ampliação radical do acesso à escola pública, coexistindo com o aprofundamento da crise de qualidade.",
+            "A completa superação da polarização entre escola pública e privada, alcançando a equidade no ensino."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

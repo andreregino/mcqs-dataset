@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "De acordo com a perspectiva da sociologia da educação apresentada no texto, o que define a transição de um ser biologicamente humano para um ser 'realmente humano'?",
+    "alternatives": [
+      "A aquisição de competências técnicas e profissionais exigidas pelo mercado de trabalho moderno.",
+      "O processo de aprendizagem de normas básicas de etiqueta e comportamento social.",
+      "A consciência da realidade social em que vive e a capacidade de atuar na sua construção e transformação.",
+      "O cumprimento de todas as etapas de escolarização formal, da educação básica ao ensino superior."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O texto discute três funções da educação escolar: redentora, reprodutora e transformadora. Qual a principal crítica feita pela autora à 'função redentora'?",
+    "alternatives": [
+      "Ela ignora completamente as desigualdades sociais, fingindo que a escola é um ambiente neutro.",
+      "Ela atribui o fracasso escolar exclusivamente ao aluno, baseando-se em conceitos de mérito pessoal.",
+      "Ela busca a transformação social através de uma base teórica marxista e crítica.",
+      "Ela trata problemas estruturais da sociedade, como a desigualdade, como se fossem meras distorções corrigíveis apenas pela escola."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Sobre a escola como uma 'instituição moderna', é correto afirmar que seu surgimento está vinculado a:",
+    "alternatives": [
+      "Um desejo deliberado da monarquia feudal de democratizar o acesso ao conhecimento.",
+      "Mudanças estruturais como a industrialização, o capitalismo e o fortalecimento dos estados nacionais.",
+      "Uma iniciativa da Igreja Católica para integrar culturalmente a população rural no início da Idade Média.",
+      "A necessidade de substituir as funções educativas anteriormente desempenhadas exclusivamente pelo clã e pela tribo."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Durante o regime militar brasileiro, a educação sofreu alterações significativas. Com base no texto, como a expansão da escola pública foi utilizada estrategicamente nesse período?",
+    "alternatives": [
+      "Houve um investimento maciço na qualidade do ensino para garantir que a população tivesse acesso rápido ao ensino superior.",
+      "A escola foi expandida quantitativamente, mas com baixo investimento em qualidade, limitando indiretamente o acesso ao ensino universitário.",
+      "Implementou-se a pedagogia de Paulo Freire para fomentar a conscientização política dos estudantes.",
+      "O foco foi deslocado da eficiência técnica para a crítica social profunda, visando a redemocratização do país."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O conceito de 'inclusão excludente', mencionado no contexto das políticas educacionais neoliberais a partir dos anos 90, refere-se a qual fenômeno?",
+    "alternatives": [
+      "A exclusão total de grupos minoritários do sistema de ensino público em favor da escola privada.",
+      "A substituição completa da escola pública por modelos de certificação digital e ensino a distância.",
+      "A ampliação do acesso físico à escola (quantidade), acompanhada por uma crise de qualidade que compromete a formação real do cidadão.",
+      "A recusa do Estado em investir em educação básica, forçando a população a buscar a educação em instituições religiosas."
+    ],
+    "correct_answer_index": 2
+  }
+]

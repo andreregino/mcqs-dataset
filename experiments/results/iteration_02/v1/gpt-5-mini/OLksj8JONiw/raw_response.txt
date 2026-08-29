@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Ao dissolver cloreto de sódio (NaCl) em água, como se orientam as moléculas de água ao redor dos íons Na+ e Cl-?",
+        "alternatives": [
+            "As moléculas de água orientam o oxigênio (parte negativa) voltado para Na+ e os hidrogênios (partes positivas) voltados para Cl-.",
+            "As moléculas de água orientam os hidrogênios (partes positivas) voltados para Na+ e o oxigênio (parte negativa) voltado para Cl-.",
+            "As moléculas de água se orientam aleatoriamente, sem preferência por orientação em torno dos íons.",
+            "As moléculas de água formam ligações covalentes com os íons, incorporando-os à sua estrutura."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que a molécula de dióxido de carbono (CO2) é apolar, mesmo apresentando ligações C=O polares?",
+        "alternatives": [
+            "Porque sua geometria linear faz com que os momentos de dipolo das duas ligações se cancelem (soma vetorial igual a zero).",
+            "Porque carbono e oxigênio têm eletronegatividades idênticas, tornando as ligações não polares.",
+            "Porque as ligações C=O são, na verdade, iônicas e não geram dipolos moleculares.",
+            "Porque existe ressonância que distribui igualmente as cargas e neutraliza qualquer dipolo."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual das afirmativas sobre ligação de hidrogênio está de acordo com o conteúdo do texto?",
+        "alternatives": [
+            "A ligação de hidrogênio ocorre quando H está ligado a F, O ou N, e essas interações aumentam significativamente o ponto de ebulição dessas substâncias.",
+            "A ligação de hidrogênio pode ocorrer sempre que há hidrogênio na molécula, independentemente do átomo ligado a ele.",
+            "A ligação de hidrogênio é um tipo de ligação iônica entre átomos de hidrogênio e metais alcalinos.",
+            "A ligação de hidrogênio existe apenas entre moléculas de água e não ocorre em HF ou NH3."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Dentre os isômeros da fórmula C5H12, qual deles tende a apresentar o maior ponto de ebulição e por quê?",
+        "alternatives": [
+            "n‑pentano, porque tem a menor ramificação e maior superfície de contato entre moléculas, favorecendo forças de dispersão mais intensas.",
+            "2‑metilbutano (isopentano), porque a ramificação aumenta as interações intermoleculares.",
+            "neopentano, porque a forma compacta maximiza o empacotamento e as forças intermoleculares.",
+            "Todos têm pontos de ebulição iguais, já que possuem a mesma fórmula molecular."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando as interações intermoleculares apresentadas no texto, qual das sequências abaixo organiza corretamente, em geral, do mais forte para o mais fraco?",
+        "alternatives": [
+            "Interação íon–dipolo (solvatação) > ligação de hidrogênio > dipolo permanente–dipolo permanente > dipolos induzidos (forças de dispersão).",
+            "Dipolos induzidos (dispersão) > dipolo–dipolo permanente > ligação de hidrogênio > interação íon–dipolo.",
+            "Ligação de hidrogênio > interação íon–dipolo > dipolo–dipolo permanente > dipolos induzidos.",
+            "Dipolo–dipolo permanente > ligação de hidrogênio > interação íon–dipolo > dipolos induzidos."
+        ],
+        "correct_answer_index": 0
+    }
+]

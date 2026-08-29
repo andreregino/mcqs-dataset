@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "De acordo com o texto, por que a disciplina 'Mecânica Geral' poderia ser mais adequadamente nomeada como 'Mecânica Analítica'?",
+    "alternatives": [
+      "Porque utiliza análise matemática e cálculo matricial avançados para estudar movimentos.",
+      "Porque foca apenas na geometria clássica dos corpos rígidos.",
+      "Porque aborda exclusivamente as forças de inércia sem uso de formalismos matemáticos.",
+      "Porque estuda apenas movimentos retilíneos uniformes sem considerações angulares."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual das seguintes propriedades caracteriza a matriz de rotação, conforme explicado no texto?",
+    "alternatives": [
+      "A matriz transposta é igual à sua inversa e seu determinante é igual a 1.",
+      "A matriz é simétrica e seu determinante é zero.",
+      "A matriz tem determinante negativo e seu quadrado é a matriz identidade.",
+      "A matriz transposta é igual a ela mesma e seu determinante é negativo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a principal diferença ao aplicar uma rotação no vetor posição ou ao rotacionar o referencial, segundo o texto?",
+    "alternatives": [
+      "O tratamento matemático para ambos os casos é análogo e envolve transformação linear das coordenadas.",
+      "A rotação do vetor posição não altera as coordenadas, enquanto a rotação do referencial altera.",
+      "A rotação do vetor posição não pode ser representada por matriz, só a do referencial.",
+      "A rotação do referencial não preserva a distância entre pontos, ao contrário da rotação do vetor."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, qual é o efeito de uma rotação no produto escalar e na distância entre vetores?",
+    "alternatives": [
+      "A rotação preserva tanto o produto escalar quanto a distância entre vetores.",
+      "A rotação altera o produto escalar, mas preserva a distância entre vetores.",
+      "A rotação altera a distância entre vetores, mas preserva o produto escalar.",
+      "A rotação não preserva nem o produto escalar nem a distância entre vetores."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "De acordo com o texto, o que são ângulos de Euler e como são usados na construção de uma matriz de rotação geral para corpos rígidos?",
+    "alternatives": [
+      "São três ângulos que definem três rotações sucessivas para alinhar sistemas de referência fixo e móvel, gerando a matriz de rotação geral.",
+      "São ângulos que representam variações angulares constantes que não influenciam a matriz de rotação.",
+      "São ângulos que definem apenas rotações em torno do eixo Z e não abordam eixos X nem Y.",
+      "São ângulos fixos usados apenas para calcular o vetor deslocamento angular infinitesimal."
+    ],
+    "correct_answer_index": 0
+  }
+]

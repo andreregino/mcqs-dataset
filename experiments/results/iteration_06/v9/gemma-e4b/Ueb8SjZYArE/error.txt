@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Um estudante está estudando o formalismo de Mecânica Analítica e se depara com a definição de rotação. Ele afirma que, para que uma transformação seja classificada como rotação, é obrigatório que o determinante da matriz de transformação seja igual a -1, pois isso garante que a inversibilidade da matriz seja mantida em todos os sistemas de coordenadas. Avalie essa afirmação com base nos princípios apresentados no texto.",
+        "alternatives": [
+            "Incorreta. O determinante deve ser igual a +1, pois uma rotação preserva a orientação e a natureza geométrica do espaço, mantendo a característica de transformação especial (SO(3)).",
+            "Correta. O determinante de -1 indica que a transformação é uma reflexão, o que é um tipo de transformação que preserva a distância, mas que não é classificada puramente como rotação no contexto da Mecânica Geral.",
+            "Incorreta. O determinante deve ser igual a zero, pois isso implica que a matriz não pode ser invertida, o que anularia o conceito de transformação de coordenadas.",
+            "Correta. O valor de -1 é aceitável em rotações, desde que a matriz transposta seja igual à matriz inversa, pois isso garante a preservação dos ângulos entre vetores."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere uma matriz de rotação $R$ que descreve a transformação entre um referencial fixo e um referencial rotacionado. Um colega de classe propõe a seguinte equivalência: se $R^T R = I$ (onde $I$ é a matriz identidade), então é suficiente afirmar que $R$ é a matriz inversa de sua transposta, ou seja, $R = (R^T)^{-1}$. Analise a afirmação do colega, considerando as propriedades matemáticas da transformação rotacional.",
+        "alternatives": [
+            "A afirmação é incorreta. A condição $R^T R = I$ estabelece que a matriz é ortogonal, o que implica que $R$ é, de fato, sua própria inversa transposta, ou seja, $R = (R^T)^{-1}$, mas a conclusão é tautológica e não representa um erro conceitual.",
+            "A afirmação é correta. Se $R^T R = I$, então $R$ é uma matriz ortogonal, e por definição, a matriz inversa $R^{-1}$ é igual à transposta $R^T$. Portanto, $R = (R^T)^{-1}$ é uma consequência válida.",
+            "A afirmação é incorreta. Para que a matriz $R$ seja invertível, é necessário que seu determinante seja diferente de zero, mas a condição $R^T R = I$ já garante que o determinante seja $\pm 1$, o que não basta para provar $R = (R^T)^{-1}$.",
+            "A afirmação é incorreta. O fato de $R^T R = I$ significa que a matriz é simétrica, o que implica que $R$ é invertível, mas não garante a relação $R = (R^T)^{-1}$ sem verificar a propriedade de ser ortogonal."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Em um cenário de dinâmica de corpos rígidos, um ponto em movimento em um referencial fixo sofre uma rotação angular $\theta$ ao longo do eixo Z. O texto introduz a velocidade linear de um ponto como sendo dada por $\vec{v} = \vec{\omega} \times \vec{R}$, onde $\vec{\omega}$ é a velocidade angular. Se o sistema for generalizado, e a taxa de variação angular for descrita por ângulos de Euler ($\phi, \theta, \psi$), qual a principal implicação física e matemática da expressão geral da velocidade angular apresentada no texto ($\vec{\omega} = \frac{d\phi}{dt} \hat{K} + \frac{d\beta}{dt} \hat{I}' + \frac{d\psi}{dt} \hat{K}'$)?",
+        "alternatives": [
+            "A expressão geral demonstra que, em sistemas mais complexos, a velocidade angular não depende apenas da taxa de variação angular instantânea ($\frac{d\theta}{dt}$), mas sim da combinação vetorial das taxas de variação dos ângulos de Euler e dos vetores de direção específicos ($\hat{I}', \hat{K}'$) do referencial rotacionado.",
+            "A expressão geral apenas confirma que o conceito de velocidade angular permanece constante, independentemente da complexidade dos ângulos de Euler, desde que o corpo seja rígido.",
+            "A expressão geral implica que, ao usar ângulos de Euler, a velocidade angular deve ser calculada apenas derivando o vetor posição em relação ao tempo, ignorando os ângulos de Euler.",
+            "A expressão geral sugere que, para corpos rígidos, a velocidade angular deve ser sempre proporcional ao ângulo de Euler mais simples ($\theta$), pois os outros termos são sempre nulos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O texto diferencia claramente grandezas escalares (invariantes por rotação) de grandezas vetoriais. Além disso, ele introduz o conceito de tensor de posto $m$, cuja transformação é dada pelo produto de $m$ matrizes de rotação. Considere uma grandeza tensorial de posto 2. Qual das seguintes afirmações reflete corretamente a relação entre a construção deste tensor e a invariância/transformação de suas grandezas constituintes?",
+        "alternatives": [
+            "O tensor de posto 2 é simplesmente o resultado da multiplicação de dois vetores, e sua transformação é governada apenas pela multiplicação de duas matrizes de rotação, sem que haja necessidade de somação sobre os índices.",
+            "Para que um tensor de posto $m$ seja construído a partir de grandezas vetoriais, a transformação de seus componentes exige o produto de $m$ matrizes de rotação, e a obtenção de uma grandeza escalar (posto zero) exige a somatória sobre todos os índices do tensor.",
+            "Uma grandeza escalar, por ser invariante, não precisa ser descrita por matrizes de transformação, pois sua magnitude permanece a mesma em qualquer sistema de coordenadas, o que a torna conceitualmente superior ao tensor.",
+            "A multiplicação de dois vetores resulta em um tensor de posto 2, mas a transformação desse tensor é definida unicamente pela matriz de rotação do eixo Z, sendo irrelevantes as rotações em outros eixos."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um engenheiro aeronáutico precisa modelar a orientação de uma asa de avião que está passando por uma manobra complexa, envolvendo rotações sequenciais em três eixos diferentes. Ele decide utilizar o sistema de ângulos de Euler $(\phi, \theta, \psi)$. O texto descreve um procedimento específico para encontrar a matriz de rotação mais geral. Qual o principal aspecto que diferencia o uso de ângulos de Euler de uma rotação simples em um único eixo (como o eixo Z), em termos de aplicação prática?",
+        "alternatives": [
+            "A rotação simples em um único eixo é inerentemente mais estável numericamente, enquanto o uso de ângulos de Euler é útil apenas em análises teóricas, pois introduz complexidades desnecessárias ao modelo de movimento.",
+            "O uso de ângulos de Euler permite descrever qualquer orientação tridimensional através de uma sequência de três rotações independentes, sendo que a ordem dessas rotações (Z, X', Z'') é crucial e define a matriz de rotação final.",
+            "Em um sistema de Euler, todas as três rotações são consideradas simultâneas e não sequenciais, o que simplifica o cálculo do vetor velocidade angular, tornando-o independente dos vetores de referência ($\hat{I}', \hat{K}'$).",
+            "A matriz de rotação geral, ao usar ângulos de Euler, sempre resulta em um determinante igual a zero, pois a composição de múltiplas transformações complexas anula a preservação do volume."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

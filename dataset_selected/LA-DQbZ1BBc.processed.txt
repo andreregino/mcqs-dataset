@@ -1,0 +1,17 @@
+O ponto chave deste trabalho é a proteína que estudamos, que é um fator de transcrição. Além disso, a molécula sinalizadora, o {CDGMP}, é fundamental. Trata-se de um sinalizador intercelular, um segundo mensageiro que controla, basicamente, o comportamento bacteriano. Não apenas a formação de biofilme é afetada; ele também controla a progressão celular e a adaptação no processo de formação de biofilme, além de influenciar a virulência bacteriana. 
+
+Quando os níveis de {CDGMP} são altos, a bactéria tende a formar o biofilme, enquanto que, com níveis baixos, ela torna-se mais móvel. Essa dinâmica está relacionada aos mecanismos que fazem com que a bactéria mude seu comportamento.
+
+{CDGMP} atua em vários alvos moleculares, especialmente em proteínas ou RNAs. Essas proteínas pertencem a diversas famílias e podem alterar a transcrição genética - como no caso da {FliW} - ou a atividade enzimática de outras proteínas, atuando de formas variadas.
+
+Analisando a molécula de {CDGMP}, podemos notar que ela é baseada em grupos fosfato e possui características hidrofílicas, o que facilita sua difusão em água. Parece que a bactéria, apesar de ser um organismo simples e não possuir organelas como as células eucarióticas, possui mecanismos complexos de produção de {CDGMP}. Embora a ideia inicial pudesse ser de que o {CDGMP} se difundisse de forma global, os experimentos demonstram que ocorre uma distribuição em focos locais dentro da bactéria, sugerindo que esses pulsos locais controlam um fenótipo geral, como, por exemplo, a transição de comportamentos.
+
+{FliW} é um fator de transcrição, e fatores de transcrição são proteínas que se ligam a regiões específicas do DNA. Essa ligação promove a transcrição de um gene, resultando na produção do produto correspondente, ou pode, ao contrário, impedir a transcrição desse gene, o que resulta em regulação positiva ou negativa.
+
+Quando analisamos a {progênie} e a sequência do gene da proteína, percebemos que ela apresenta todas as características típicas da família de fatores de transcrição, como o {CBT} e a proteína {Hansen Band}, que é bem conhecida em bactérias. Este é o principal fator de transcrição envolvido no controle da expressão e produção dos produtos protéicos.
+
+Após a descoberta do {CDGMP} e das enzimas que controlam seus níveis, ainda havia uma lacuna em relação aos receptores do {CDGMP}. Várias metodologias foram aplicadas para descobrir os alvos moleculares. Uma delas envolveu uma abordagem de "adivinhação direcionada". Foi percebido que a {FliW} está relacionada com a expressão do flagelo e que, além de se ligar a regiões do DNA que controlam o flagelo, também se ligava a regiões que controlam produtos relacionados ao biofilme.
+
+Dessa forma, a primeira hipótese levantada foi se o {CDGMP} controlava essa proteína, questionando se ela era um alvo do {CDGMP}. Foi a {Kerrie Howard}, colaboradora desta pesquisa, a primeira a demonstrar que o fator de transcrição é regulado por {CDGMP}. 
+
+[Aplausos]

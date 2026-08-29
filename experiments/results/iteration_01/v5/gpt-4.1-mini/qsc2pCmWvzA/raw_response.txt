@@ -1,0 +1,79 @@
+```json
+{
+    "planning": {
+        "central_concepts": [
+            "Busca de gaps em pesquisa",
+            "Estado da arte e análise crítica das publicações",
+            "Ferramentas tradicionais e modernas de pesquisa",
+            "Importância da questão norteadora e hipótese",
+            "Análise estratégica do interesse em pesquisas via Google Trends"
+        ],
+        "concept_relations": [
+            "A busca de gaps está diretamente associada à análise do estado da arte, pois para identificar lacunas é necessário entender o que já foi pesquisado e desenvolvido.",
+            "Ferramentas tradicionais (ex: Scopus, SciELO) e modernas (ex: Google Scholar, ResearchGate) são meios para acessar o estado da arte e assim identificar gaps de pesquisa.",
+            "A definição de questão norteadora e hipótese orienta o projeto na exploração dos gaps encontrados, garantindo foco e relevância.",
+            "O uso do Google Trends complementa a análise ao indicar tendências e interesses regionais relacionados aos temas pesquisados, possibilitando descobertas estratégicas de gaps em potencial.",
+            "A análise crítica das citações e da relevância das publicações ajuda a validar se um gap ainda persiste ou já foi preenchido."
+        ],
+        "common_misconceptions": [
+            "Acreditar que a história do aplicativo é o principal foco para identificar gaps atuais.",
+            "Pensar que qualquer lacuna identificada em pesquisas antigas (mais de 5 anos) ainda é relevante para projetos modernos.",
+            "Crer que ferramentas como Google Trends são métodos científicos, e não estratégicos de análise de mercado.",
+            "Supor que muitos artigos citados indicam ausência de lacuna e poucos indicam insignificância do trabalho.",
+            "Entender que o projeto integrador não precisa ter uma questão norteadora clara."
+        ]
+    },
+    "questions": [
+        {
+            "stem": "No contexto da aula, a \"busca de gaps\" em projetos de engenharia de computação visa principalmente:",
+            "alternatives": [
+                "Identificar lacunas ou oportunidades de pesquisa a partir do estado da arte e das necessidades atuais.",
+                "Estudar detalhadamente a trajetória histórica dos aplicativos já existentes.",
+                "Repetir trabalhos já realizados para consolidar o conhecimento clássico da área.",
+                "Evitar a utilização de ferramentas modernas e focar apenas em bases tradicionais."
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Segundo o texto, qual é a importância da questão norteadora em um projeto integrador?",
+            "alternatives": [
+                "Ela orienta o trabalho e sua conclusão, direcionando a pesquisa para responder uma necessidade específica.",
+                "Serve apenas para preencher formalidades no relatório, sem impacto real na pesquisa.",
+                "É uma hipótese que deve ser validada apenas após a conclusão do projeto.",
+                "Define a ferramenta tecnológica que será usada no desenvolvimento do aplicativo."
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Sobre as ferramentas de pesquisa, quais das opções abaixo refletem corretamente as recomendações do texto?",
+            "alternatives": [
+                "Combinar ferramentas tradicionais como Scopus e SciELO com modernas como Google Scholar e ResearchGate para melhor atualização e abrangência.",
+                "Usar apenas ferramentas tradicionais, pois as modernas não garantem qualidade científica.",
+                "Focar exclusivamente no Google Trends, pois ele fornece dados científicos validados para pesquisa.",
+                "Ignorar ferramentas de redes sociais acadêmicas, pois são pouco relevantes para a busca de gaps."
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Qual é a interpretação adequada acerca do uso do Google Trends na análise de projetos, conforme o texto?",
+            "alternatives": [
+                "Ele é uma ferramenta estratégica que indica o interesse e evolução dos temas pesquisados, mas não é uma pesquisa científica.",
+                "Substitui totalmente as bases acadêmicas tradicionais por trazer dados científicos precisos.",
+                "Deve ser usado para validar hipóteses científicas e garantir a qualidade da pesquisa.",
+                "É útil apenas para analisar pesquisas históricas e pouco relevantes no presente."
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Um equívoco comum em relação às citações nos trabalhos acadêmicos, segundo o texto, seria:",
+            "alternatives": [
+                "Considerar que muitos artigos citados indicam necessariamente que a lacuna de pesquisa foi preenchida e não há mais gaps.",
+                "Analisar autores recentes para identificar o estado da arte da área.",
+                "Utilizar os gaps apresentados nas conclusões dos trabalhos acadêmicos para definir novas oportunidades de pesquisa.",
+                "Filtrar informações acadêmicas para os últimos três a cinco anos para garantir atualidade."
+            ],
+            "correct_answer_index": 0
+        }
+    ]
+}
+```

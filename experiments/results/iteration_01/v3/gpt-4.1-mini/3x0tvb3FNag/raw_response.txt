@@ -1,0 +1,62 @@
+[
+    {
+        "stem": "Considerando a contribuição da sociologia da educação, como a escola contribui para o processo de humanização do ser humano no contexto moderno?",
+        "alternatives": [
+            "A escola atua como instituição neutra que transmite conhecimentos técnicos e científicos sem influenciar valores sociais.",
+            "A escola reproduz exclusivamente as desigualdades sociais existentes, sem influenciar mudanças na sociedade.",
+            "A escola é a instituição responsável por socializar o indivíduo, tornando-o consciente da realidade social e capaz de atuar nela.",
+            "A educação escolar decorre somente da aprendizagem individual independente do contexto histórico e social."
+        ],
+        "correct_answer_index": 2,
+        "bloom_level": "COMPREENDER",
+        "bloom_category": "O aluno compreende o papel da escola na humanização do indivíduo a partir da concepção da sociologia da educação."
+    },
+    {
+        "stem": "Dado o cenário histórico da escola pública brasileira entre as décadas de 60 e 70, como a atuação do regime militar afetou a qualidade e o alcance da educação no país?",
+        "alternatives": [
+            "O regime militar ampliou o acesso à educação pública e investiu intensamente na qualidade do ensino para incluir todos os grupos sociais.",
+            "Sob o regime militar, a educação foi orientada pela eficiência e racionalidade, e houve pouca preocupação com a qualidade, restringindo o acesso à universidade como forma de controle social.",
+            "O golpe militar promoveu a implementação de uma educação crítica, alinhada com as ideias de Paulo Freire para libertação social.",
+            "A escola pública deixou de existir durante o regime militar, e a educação foi assumida exclusivamente pela iniciativa privada."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "ANALISAR",
+        "bloom_category": "O aluno deve analisar como o regime militar influenciou as políticas educacionais e o controle do acesso ao ensino superior."
+    },
+    {
+        "stem": "Compare as funções redentora, reprodutora e transformadora da educação escolar segundo a professora Marília Tozoni Reis. Qual delas considera a desigualdade social como um componente estrutural e irreversível somente pela escola?",
+        "alternatives": [
+            "A função redentora, pois enxerga a desigualdade social como uma distorção que pode ser corrigida pela escola.",
+            "A função reprodutora, pois legitima as desigualdades sociais como naturais e irreversíveis.",
+            "A função transformadora, pois reconhece a desigualdade social como um elemento estrutural a ser questionado criticamente.",
+            "Nenhuma das funções reconhece a desigualdade social como um componente estrutural do sistema."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "COMPREENDER",
+        "bloom_category": "O aluno compreende as diferentes funções da educação ao identificar a visão sobre desigualdade social."
+    },
+    {
+        "stem": "Avalie a afirmação: 'Na perspectiva da educação reprodutora, o fracasso escolar da criança é atribuído exclusivamente a ela, desconsiderando fatores sociais.' Quais são as consequências dessa visão para o papel da escola e do aluno?",
+        "alternatives": [
+            "Responsabiliza a escola pela qualidade do ensino e promove programas sociais para reduzir desigualdades.",
+            "Isenta a escola de responsabilidade pelo fracasso, colocando toda a culpa no mérito individual do aluno e legitimando desigualdades sociais.",
+            "Promove a crítica social e a transformação das estruturas injustas por meio da escola.",
+            "Estimula a revisão das políticas públicas para garantir igualdade de condições a todos os alunos."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "AVALIAR",
+        "bloom_category": "O aluno avalia as implicações da visão reprodutora sobre o fracasso escolar e os seus efeitos sociais."
+    },
+    {
+        "stem": "Imagine que um professor deseje implementar uma prática pedagógica que favoreça a função transformadora da educação em sua escola. Qual estratégia seria mais coerente com essa abordagem?",
+        "alternatives": [
+            "Reforçar conteúdos e técnicas que garantam a certificação e o preparo para o mercado de trabalho sem questionamentos sobre a sociedade.",
+            "Manter a padronização do ensino para assegurar que todos adquiram os mesmos conhecimentos, independentemente do contexto social.",
+            "Promover a aprendizagem crítica e reflexiva dos saberes culturais, estimulando os alunos a questionarem valores sociais e a buscarem uma sociedade mais justa.",
+            "Ignorar as desigualdades sociais e focar apenas em avaliações padronizadas para medir o desempenho individual."
+        ],
+        "correct_answer_index": 2,
+        "bloom_level": "APLICAR",
+        "bloom_category": "O aluno aplica o conceito da educação transformadora para definir práticas pedagógicas em um cenário escolar."
+    }
+]

@@ -1,0 +1,27 @@
+[Música]
+
+Bom dia a todos! Vamos então iniciar a nossa aula de hoje. Nós vamos retomar aquele material que vimos na aula passada. Todo o material da aula passada já está atualizado no site, com os exercícios e a versão preliminar dos vídeos. Nesta aula, nós vamos focar um pouco mais nos métodos de cálculo e nas ferramentas. Vamos ver como operacionalizar as fórmulas, fazendo uma revisão do que discutimos anteriormente.
+
+Antes de iniciarmos, gostaria de comentar uma notícia relevante para o nosso curso: o Copom (Comitê de Política Monetária do Banco Central) reduziu a taxa Selic em 1 ponto, e agora está em 11%. É importante saber que o Copom é responsável por avaliar e decidir sobre alterações na taxa de juros, que acaba impactando o mercado de títulos públicos, entre outros. Para ter uma ideia clara: em outubro de 2016, a Selic estava em 14,25% e, no mês passado, caiu para 12,5%. Essa queda é significativa e reflete um processo em que as autoridades monetárias estão buscando reduzir a taxa de juros. Quando falarmos sobre inflação, discutiremos um pouco sobre esse processo, que está ligado à necessidade do governo de emprestar dinheiro através de títulos.
+
+Entenda que a taxa de juros é uma das variáveis-chave da macroeconomia, e que existem impactos importantes da política monetária sobre a base monetária. Nosso objetivo maior aqui é entender essas taxas, pois elas servem como referência para operações financeiras. O Brasil, por sua vez, possui particularidades em relação a essas taxas e à tendência de redução, ainda que este patamar de 11,25% seja elevado se compararmos com outros países, como aqueles da Europa ou os Estados Unidos, onde algumas taxas são negativas ou em torno de 1%.
+
+Na aula anterior, nós desenvolvemos processos de capitalização por juros simples e compostos. Primeiramente, analisamos os juros em dois períodos e, em seguida, em n períodos. As expressões que definem esses processos são fundamentais. Em juros simples, temos a taxa de juros total sendo definida por {MVJ}, enquanto na capitalização de juros compostos utilizamos a fórmula fundamental: {VF} = {VP} (1 + j)^n. É importante notar que a taxa de juros do processo de capitalização composta geralmente será maior que a do processo de capitalização por juros simples.
+
+Nessa aula, exploraremos ainda mais as variáveis: valor futuro (VF), valor presente (VP), taxa de juros (j) e o número de períodos (n). Teremos situações em que não sabemos uma dessas variáveis e precisamos usar propriedades exponenciais ou logarítmicas para resolver os problemas. Vamos praticar a aplicação dessas propriedades usando a HP 12C e o Excel, para solucionar problemas numericamente.
+
+Falaremos também sobre conceitos matemáticos essenciais, como somatório e fatorial, os quais são importantes na matemática financeira. Lembre-se de que os logaritmos têm várias propriedades, e entre as mais usuais estão as logaritmos de base 10 e o logaritmo natural.
+
+Hoje, vamos revisar algumas propriedades logarítmicas, e resolver dois exercícios práticos. Anotem no caderno: primeiro, calculem a expressão {x}^n * {y}^m. Depois, busquem a solução para a expressão {e}^x = 2, onde x deve estar em evidência.
+
+Para resolvermos esses exercícios, aplicaremos as propriedades logarítmicas que discutimos, como o logaritmo de um produto ser a soma dos logaritmos. A primeira expressão resultará em logaritmo[{x}^n] + logaritmo[{y}^m]. A segunda, ao aplicar logaritmo nos dois lados, resultará em x * logaritmo[{e}] = logaritmo[2].
+
+Por fim, vamos analisar algumas afirmações sobre logaritmos para determinar se são verdadeiras ou falsas. Um exemplo seria: o logaritmo de {x}^n = n * logaritmo[x], que é verdadeiro. Por outro lado, logaritmo[x * y] = logaritmo[x] + logaritmo[y] também é um exemplo válido.
+
+Aproveitemos para discutir um pouco sobre as notações numéricas, pois elas podem variar de um país para outro. A maioria dos países usa algarismos arábicos, e no Brasil e na Europa continental, vírgula é usada como separador decimal e o ponto como separador de milhar, ao passo que, em países como os Estados Unidos, acontece o oposto.
+
+Lembrem-se de que, ao trabalhar com excel, é preciso tomar cuidado com a configuração do seu sistema operacional para garantir que os separadores sejam os corretos ao inserir fórmulas.
+
+Vamos seguir em frente e explorar cada um desses conceitos, permitindo que vocês se familiarize melhor com as expressões e as operações financeiras que serão essenciais na aplicação prática da matemática financeira. 
+
+Vamos prosseguir!

@@ -1,0 +1,31 @@
+[Música] 
+
+Olá, pessoal! Estamos de volta, trabalhando agora com dois conceitos que são fundamentais na matemática e que vocês usarão ao longo de toda a sua trajetória. Com certeza, você vai utilizar isso em diferentes momentos, independentemente do curso que escolher. Espero que esses conceitos não sejam novos para vocês. Na verdade, é bem possível que vocês já os utilizem, apenas não sabiam que tinham nome. Fiquem atentos, pois podem descobrir detalhes que podem agregar ao seu repertório de conhecimento sobre razão e proporção.
+
+Vamos começar relembrando o que é razão. Esses dois conceitos muitas vezes se misturam. Como eu mencionei, usamos razão e proporção sem saber os nomes, então não há problema nisso. Aqui, vamos diferenciar e destacar algumas características de cada um deles.
+
+Razão é a comparação entre duas grandezas. Por exemplo, se temos dois números A e B, onde B é diferente de zero, a razão entre A e B pode ser representada como a fração {A/B} ou {A dividido por B}. Razão é, portanto, uma comparação da primeira grandeza com a segunda.
+
+Razões estão presentes no nosso cotidiano, e muitas vezes você nem percebe que está utilizando. Por exemplo, uma escala em um mapa: embora hoje em dia usamos menos mapas físicos com aplicativos, muitas vezes queremos ter uma ideia de quanto vamos andar e qual a distância que vamos percorrer. 
+
+A escala nada mais é do que o comprimento do desenho em relação ao comprimento real. Se, por exemplo, em um mapa 1 cm representa 200 km, você pode usar essa proporção para estabelecer a relação entre o que está no mapa e a distância real.
+
+Outro exemplo comum é a velocidade média. Ao dirigir, fala-se frequentemente sobre a velocidade, que é a distância percorrida em um determinado tempo. Essa também é uma razão que encontramos no dia a dia.
+
+Vamos ver alguns exemplos práticos. Consideremos um terreno com 50 m de comprimento, cuja representação em um desenho é de 20 cm. Precisamos encontrar a escala desse desenho. Para isso, devemos ter a mesma unidade de medida. Se temos 50 m, devemos converter isso em centímetros. Como 1 m equivale a 100 cm, então 50 m é igual a 5000 cm. 
+
+A escala ficará de 20 cm para 5000 cm, que podemos simplificar. Após dividir por 10 e depois por 2, chegamos a uma proporção de 1 para 250. Isso significa que para cada 1 cm na representação do desenho, correspondem 250 cm, ou 2,5 m na situação real.
+
+Agora, vamos falar sobre proporção. Proporção é a igualdade entre duas razões. Se temos {A/B = C/D}, isso significa que {A está para B assim como C está para D}. Nesse caso, a multiplicação dos extremos (A e D) é igual à multiplicação dos meios (B e C).
+
+Por exemplo, considerando a proporção 6 está para 11 assim como 12 está para 22, podemos validar a propriedade multiplicando os extremos e os meios: {6 x 22 = 11 x 12} que resulta em {132 = 132}.
+
+Ao resolver problemas, a busca de um valor desconhecido, representado como x, pode ser feita multiplicando os extremos da proporção pelos meios. Por exemplo, se temos 6 na razão e queremos encontrar x em {6/x = 24/5}, multiplicamos: {6x = 120}, e encontramos que x = 20.
+
+Outra situação envolve a densidade populacional. Suponha uma cidade de 220 km² com 20.100 habitantes. A densidade populacional é calculada como a razão entre habitantes e a área, resultando em aproximadamente 91 habitantes por km².
+
+Para finalizar, exploramos algumas propriedades fundamentais e exemplos práticos, como a mistura de tintas, que funcionou na razão de 5 para 3. Se Fábio utilizar 24 litros da mistura, podemos estabelecer a proporção de 5 partes de tinta branca para 3 partes de tinta azul.
+
+Mais uma vez, abordamos aqui razão e proporção, conceitos importantes que podem ser utilizados no cotidiano. Fiquem atentos aos detalhes que discutimos ao longo da aula. Até a próxima!
+
+[Música]

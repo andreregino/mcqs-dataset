@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Segundo o texto, uma matriz de rotação $R$ é caracterizada por duas condições essenciais: ser ortogonal ($R^T = R^{-1}$) e ter determinante igual a +1 ($\det(R) = +1$). Avalie qual é o raciocínio correto para entender a importância do determinante ser estritamente +1 em uma transformação física, e não apenas +1 ou -1.",
+        "alternatives": [
+            "O determinante ser +1 garante que a transformação preserve a orientação espacial, impedindo que o sistema de coordenadas vire um reflexo (como em uma inversão de mão).",
+            "O determinante ser +1 assegura que o volume do espaço transformado seja sempre preservado, o que é inerente a qualquer transformação linear ortogonal.",
+            "Se o determinante fosse -1, a matriz ainda seria ortogonal, mas o movimento seria classificado como um 'giro' em vez de uma rotação pura.",
+            "O determinante deve ser +1 para que a matriz seja considerada uma matriz de rotação, pois o valor -1 indica que a transformação é impossível em um sistema tridimensional."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "No contexto da Mecânica Analítica, uma grandeza escalar é definida como aquela que permanece inalterada sob uma transformação de rotação. Se um sistema de coordenadas sofre uma rotação, qual é a implicação física correta sobre uma grandeza escalar, como a massa ou o tempo, em comparação com uma grandeza vetorial, como o vetor posição $\mathbf{R}$?",
+        "alternatives": [
+            "A grandeza escalar permanece com seu valor numérico absoluto, enquanto o vetor posição deve ser recalculado usando a matriz de rotação para obter $\mathbf{R}'$.",
+            "Tanto a grandeza escalar quanto o vetor posição mudam de valor sob rotação, mas o vetor posição sofre uma transformação linear que preserva seu módulo.",
+            "A grandeza escalar não possui transformação associada, sendo invariante, ao passo que o vetor posição se transforma linearmente de acordo com a matriz de rotação.",
+            "O vetor posição, sendo uma grandeza de posto 1, é sempre invariante sob rotações, enquanto as grandezas escalares são sempre transformadas por um fator de escala."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao descrever uma rotação mais geral em um corpo rígido, o texto introduz os ângulos de Euler ($\phi, \theta, \psi$) através de uma sequência específica de três rotações. Qual é a sequência correta de operações que define a matriz de rotação mais geral, conforme descrito na teoria dos ângulos de Euler?",
+        "alternatives": [
+            "Primeiro rotação em torno do eixo Z (ângulo $\phi$), depois em torno do eixo X' (ângulo $\theta$), e finalmente em torno do eixo Z'' (ângulo $\psi$).",
+            "Primeiro rotação em torno do eixo X (ângulo $\phi$), depois em torno do eixo Z' (ângulo $\theta$), e finalmente em torno do eixo X'' (ângulo $\psi$).",
+            "Primeiro rotação em torno do eixo Z (ângulo $\psi$), depois em torno do eixo Y' (ângulo $\phi$), e finalmente em torno do eixo Z'' (ângulo $\theta$).",
+            "As três rotações devem ser executadas simultaneamente, pois a ordem não altera o resultado final da matriz de rotação geral."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A velocidade angular generalizada $\omega$ de um corpo rígido, expressa em termos dos ângulos de Euler ($\phi, \theta, \psi$), é dada por uma combinação de taxas de variação instantânea ($\frac{d\phi}{dt}, \frac{d\theta}{dt}, \frac{d\psi}{dt}$) e versores direcionais ($\mathbf{K}, \mathbf{I}', \mathbf{K}'$). Se um estudante, por simplificação excessiva, assumir que o vetor velocidade angular $\omega$ é simplesmente $\omega = \frac{d\phi}{dt} \mathbf{K} + \frac{d\theta}{dt} \mathbf{I}' + \frac{d\psi}{dt} \mathbf{K}'$, qual erro de raciocínio ele comete?",
+        "alternatives": [
+            "Ele está correto, pois o vetor velocidade angular depende apenas da taxa de variação instantânea dos ângulos de Euler, sendo os versores desnecessários.",
+            "Ele negligencia o fato de que, ao expressar $\mathbf{I}'$ e $\mathbf{K}'$ em termos dos versores fixos ($\mathbf{I}, \mathbf{J}, \mathbf{K}$), a complexidade da expressão reside justamente na dependência angular desses versores.",
+            "O erro está em não ter incluído o produto vetorial entre as taxas de variação angular e os versores, o que é necessário para definir a taxa de rotação.",
+            "Ele confunde o vetor velocidade angular com o vetor deslocamento angular infinitesimal, pois ambos são vetores ortogonais."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "No estudo da transformação de coordenadas, o texto diferencia duas situações análogas: a rotação de um ponto (transformação do vetor de posição $\mathbf{R}$ em $\mathbf{R}'$) e a rotação do referencial (transformação das coordenadas $X, Y$ em $X', Y'$). Qual afirmação representa uma compreensão correta da relação entre esses dois conceitos na mecânica clássica?",
+        "alternatives": [
+            "Se o ponto $\mathbf{R}$ é fixo e o referencial gira, as coordenadas $(X, Y)$ do ponto mudam, mas o vetor posição $\mathbf{R}$ permanece constante em relação ao espaço absoluto.",
+            "Se o ponto $\mathbf{R}$ é rotacionado, o vetor $\mathbf{R}'$ é calculado, e as coordenadas $X', Y'$ são sempre as mesmas, independentemente do ponto de observação.",
+            "A transformação de rotação do referencial é análoga à rotação do ponto porque o sistema de coordenadas é o que se transforma, e não o objeto em si, sendo o conceito de movimento do referencial o foco principal na mecânica.",
+            "A rotação do ponto implica que o módulo de $\mathbf{R}$ deve ser igual ao módulo de $\mathbf{R}'$, mas a rotação do referencial não preserva a distância, sendo, portanto, um caso degenerado."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

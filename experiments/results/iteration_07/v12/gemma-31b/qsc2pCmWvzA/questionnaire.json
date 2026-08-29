@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação, ao iniciar a busca pelo 'estado da arte' de um aplicativo de nuvem, encontra um artigo extremamente citado e influente, porém publicado em 2013. Considerando as orientações do professor sobre a busca de gaps, qual a análise correta sobre a utilização desse material?",
+    "alternatives": [
+      "O artigo deve ser a base principal do projeto, pois a alta quantidade de citações garante que o gap apresentado nele ainda seja relevante.",
+      "O material é útil para entender a evolução histórica, mas é improvável que o gap de pesquisa indicado nele ainda seja uma oportunidade atual, pois a área evolui rapidamente.",
+      "A data de publicação é irrelevante, desde que a ferramenta de busca utilizada tenha sido o Google Scholar, que filtra automaticamente a qualidade.",
+      "O aluno deve ignorar completamente o artigo, pois apenas publicações dos últimos três anos são aceitas em projetos integradores."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Durante a fase de planejamento de um Projeto Integrador, um aluno define o seguinte objetivo: 'Desenvolver um sistema de gestão de estoque em nuvem para pequenas farmácias'. Para transformar esse objetivo em um elemento que direcione a conclusão do relatório, conforme a metodologia proposta, o aluno deve:",
+    "alternatives": [
+      "Focar a pesquisa exclusivamente na história dos aplicativos de estoque para justificar a escolha do tema.",
+      "Utilizar o Google Trends para validar se o termo 'farmácia' é a palavra-chave mais buscada no Brasil.",
+      "Elaborar uma questão norteadora cuja resposta final constitua a conclusão do projeto, validando se a demanda do cliente foi atendida.",
+      "Substituir o objetivo por uma hipótese, pois a hipótese é o elemento que define a entrega final do relatório."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um desenvolvedor deseja validar se existe um interesse crescente do mercado brasileiro em uma nova funcionalidade de 'pagamento via nuvem' antes de iniciar a pesquisa acadêmica sobre o tema. De acordo com as ferramentas apresentadas, qual a abordagem mais adequada?",
+    "alternatives": [
+      "Utilizar o Google Scholar, pois ele mede a evolução do interesse do público geral ao longo do tempo.",
+      "Acessar o ResearchGate, pois é a ferramenta ideal para realizar pesquisas estratégicas de negócios e tendências de cliques.",
+      "Utilizar o Google Trends, pois ele permite analisar a evolução do interesse estratégico e regional, diferentemente de uma pesquisa científica.",
+      "Consultar a Scopus ou SciELO, pois essas plataformas tradicionais são as mais rápidas para identificar tendências de mercado em tempo real."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considere a seguinte situação: Um aluno analisa dez artigos recentes e percebe que todos resolvem a 'Problema A', mas nenhum menciona a 'Problema B'. Simultaneamente, ao navegar no ResearchGate, ele nota que diversos profissionais estão postando dúvidas e dificuldades justamente sobre a 'Problema B'. Como essa situação deve ser interpretada sob a ótica de 'Busca de Gaps'?",
+    "alternatives": [
+      "O 'Problema B' não é um gap válido, pois a ausência de artigos científicos indica que a questão já foi resolvida ou não possui relevância técnica.",
+      "A divergência entre a ausência de soluções acadêmicas e a presença de dúvidas em redes sociais de pesquisa sinaliza uma oportunidade real de inovação e um gap a ser explorado.",
+      "O aluno deve priorizar a melhoria do 'Problema A', já que a literatura acadêmica confirma que este é o caminho onde os autores mais concentram seus esforços.",
+      "A análise deve ser descartada, pois o Google Trends é a única ferramenta capaz de confirmar se uma dúvida no ResearchGate se torna um gap de projeto."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "No contexto de um projeto para suprir a lacuna de acessibilidade em aplicativos de nuvem, um estudante escreve: 'Acredito que a implementação de comandos de voz integrados ao banco de dados reduzirá o tempo de resposta do usuário final em 20%'. Essa afirmação classifica-se como:",
+    "alternatives": [
+      "Um objetivo do projeto, pois descreve a ação de implementar comandos de voz.",
+      "Uma questão norteadora, pois apresenta a pergunta que o projeto pretende responder.",
+      "Uma hipótese, pois propõe um impacto esperado e uma solução para a lacuna identificada.",
+      "Uma análise de estado da arte, pois utiliza dados quantitativos para descrever a tecnologia atual."
+    ],
+    "correct_answer_index": 2
+  }
+]

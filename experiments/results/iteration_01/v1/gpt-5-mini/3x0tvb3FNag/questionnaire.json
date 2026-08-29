@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Segundo a sociologia da educação apresentada no texto, como é definido o processo educativo?",
+    "alternatives": [
+      "Um processo de humanização que torna o indivíduo consciente da realidade social e apto a atuar e transformá‑la.",
+      "Apenas a transmissão de conhecimentos formais e habilidades técnicas necessárias ao mercado de trabalho.",
+      "O período de maturação biológica pelo qual a pessoa adquire automaticamente as características de um ser humano em sociedade.",
+      "Uma socialização restrita à família e às tradições locais, sem relação com a história e a cultura mais amplas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a crítica central da autora à função redentora da educação escolar?",
+    "alternatives": [
+      "Considerar problemas estruturais, como a desigualdade no capitalismo, meras distorções que a escola sozinha pode corrigir.",
+      "Atribuir à escola a responsabilidade exclusiva pela reprodução das desigualdades sociais.",
+      "Instrumentalizar a educação para formar cidadãos críticos capazes de transformar a sociedade.",
+      "Atribuir o fracasso escolar exclusivamente a diferenças naturais entre as crianças, isentando a escola."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Por que, segundo o texto, a escola passou a assumir a função educativa central a partir do fim da Idade Média?",
+    "alternatives": [
+      "Porque clãs e tribos deixaram de existir, tornando a escola a única instituição possível para educar.",
+      "Devido às transformações da modernidade: surgimento de novas práticas sociais, novas classes, industrialização e fortalecimento dos Estados nacionais.",
+      "Porque a Igreja proibiu a educação doméstica e centralizou todo o ensino nas escolas.",
+      "Porque desde então a preocupação exclusiva foi formar tecnicamente trabalhadores para as fábricas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "De acordo com o texto, que avanços institucionais a Lei de Diretrizes e Bases de 1962 trouxe para a educação brasileira?",
+    "alternatives": [
+      "Estabeleceu um plano nacional que valorizou a escola pública, definindo investimentos e metas como combate ao analfabetismo e à evasão, além da valorização dos professores.",
+      "Privatizou grande parte do ensino e transferiu a responsabilidade educacional para o setor privado.",
+      "Eliminou o papel do Estado na educação, entregando a formação escolar exclusivamente à família e à igreja.",
+      "Implementou uma pedagogia crítica e libertadora de alcance nacional inspirada em Paulo Freire."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Como o texto caracteriza os efeitos da política educacional neoliberal (décadas finais do século XX) sobre os sistemas público e privado no Brasil?",
+    "alternatives": [
+      "Ampliou o acesso à escola pública, mas aprofundou a crise de qualidade, incentivou a privatização e consolidou a divisão entre uma educação pública de baixa qualidade para a maioria e uma privada de boa qualidade para elites.",
+      "Melhorou de forma uniforme a qualidade do ensino público e privado, reduzindo as desigualdades educacionais.",
+      "Substituiu totalmente o sistema público por um sistema estatal centralizado e eficiente, com igualdade de acesso e qualidade.",
+      "Teve efeito irrelevante sobre a educação, que permaneceu praticamente inalterada desde o regime militar."
+    ],
+    "correct_answer_index": 0
+  }
+]

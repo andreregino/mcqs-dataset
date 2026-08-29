@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Considerando o estudo de caso do programa \"Guias de Potenciais Educativos dos Territórios\" em São Paulo, qual seria a principal vantagem de articular os equipamentos de saúde, cultura, esporte e o terceiro setor na promoção da educação integral?",
+        "alternatives": [
+            "Promover uma abordagem integrada que atende ao aluno de forma completa, ultrapassando o currículo formal e expandindo o aprendizado para o território e contextos sociais.",
+            "Garantir que o currículo escolar seja rigorosamente cumprido, concentrando o ensino somente em conteúdos técnicos e formais.",
+            "Evitar dispersão dos recursos públicos, focando exclusivamente no horário e espaço da sala de aula para maior controle.",
+            "Priorizar apenas a infraestrutura escolar, deixando as iniciativas culturais e esportivas a cargo de organizações externas sem integração."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "No programa Bolsa Verde, qual é a razão pela qual as comunidades ribeirinhas e quilombolas recebem apoio estatal, considerando as especificidades do território e da posse da terra?",
+        "alternatives": [
+            "Porque, apesar da importância ambiental e cultural dessas comunidades, muitas não possuem a posse formal da terra e enfrentam riscos ambientais, demandando suporte para sustentabilidade e desenvolvimento local.",
+            "Porque essas comunidades já possuem terras regularizadas e não apresentam desafios específicos relacionados à infraestrutura ou posse fundiária.",
+            "Porque o programa Bolsa Verde prioriza somente famílias urbanas pobres que vivem em favelas e periferias.",
+            "Porque essas comunidades desejam migrar para áreas urbanas e necessitam de incentivos para abandonar seus territórios tradicionais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "De acordo com os dados apresentados no texto sobre o ensino em tempo integral na rede pública de São Paulo, e considerando os resultados da pesquisa com responsáveis, qual avaliação crítica pode ser feita em relação à expansão dessa modalidade educacional?",
+        "alternatives": [
+            "A expansão do ensino em tempo integral em São Paulo é uma resposta significativa e articulada às demandas dos responsáveis, superando a média nacional, o que demonstra avanços na política pública educacional.",
+            "O percentual de alunos em tempo integral está abaixo da média nacional, o que indica falha na priorização da educação integral pela secretaria.",
+            "A pesquisa com responsáveis foi insuficiente, pois 30% é um número baixo que não justifica a adoção do ensino integral como prioridade.",
+            "O ensino integral limita o aluno ao conteúdo formal da sala de aula e não considera aspectos sociais ou culturais do território."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "No contexto das parcerias estratégicas e do trabalho em rede na gestão pública, qual análise explica corretamente o papel da promoção do voluntariado corporativo em contrapartida ao voluntariado tradicional em espaços como hospitais e conselhos participativos?",
+        "alternatives": [
+            "O voluntariado corporativo tem motivações relacionadas à cultura organizacional das empresas e mobiliza colaboradores, diferindo do voluntariado tradicional, que está ligado mais diretamente à participação cidadã e à coletividade.",
+            "O voluntariado corporativo é idêntico ao voluntariado tradicional, pois as motivações e impactos são uniformes em todos os contextos.",
+            "O voluntariado tradicional é menos importante porque não envolve ações estruturadas dentro do ambiente de trabalho e não garante crescimento dos voluntários.",
+            "Todas as ações voluntárias, seja corporativa ou tradicional, são independentes da gestão, pois o voluntário age espontaneamente sem necessidade de coordenação."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a importância da articulação entre os Objetivos de Desenvolvimento Sustentável (ODS) e os programas públicos como o Bolsa Verde em relação ao enfrentamento dos desafios ambientais e sociais no Brasil.",
+        "alternatives": [
+            "Essa articulação é crucial pois vincula ações locais de conservação ambiental e socioeconômicas a uma agenda global integrada, promovendo erradicação da pobreza, redução das desigualdades e proteção ambiental simultaneamente.",
+            "Os ODS são meramente simbólicos e não influenciam efetivamente a formulação ou execução dos programas públicos no Brasil.",
+            "Programas como Bolsa Verde devem focar exclusivamente no aspecto ambiental, sem preocupação com questões sociais ou econômicas das comunidades beneficiadas.",
+            "A priorização dos ODS impede adaptações regionais e desconsidera as especificidades culturais e econômicas locais, tornando as políticas públicas rígidas e ineficazes."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

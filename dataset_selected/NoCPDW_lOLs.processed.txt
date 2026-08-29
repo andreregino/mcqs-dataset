@@ -1,0 +1,27 @@
+[Música] 
+
+Hoje, vamos discutir a geometria de algumas moléculas, especificamente a bipirâmide trigonal. Neste formato, temos uma pirâmide em cima e uma embaixo, mas é importante notar que a base não é quadrada, mas sim trigonal. Agora, será que todas as substâncias que observamos nesse contexto possuem essa mesma geometria? 
+
+Vamos analisar a estrutura do PCl5, por exemplo. Não há pares isolados no fósforo, então, a sua configuração deve ser a de uma bipirâmide trigonal. Esse arranjo dos pares eletrônicos se divide em posições: temos a posição equatorial, onde estão as bolas roxas, e a posição axial, com as bolinhas amarelas. As bolas amarelas estão separadas por 180º, as roxas na posição equatorial por 120º e entre as roxas e amarelas, temos 90º. 
+
+Para começarmos com o tema da ligação covalente, lembrem-se do que discutimos anteriormente: a ligação covalente implica o compartilhamento de elétrons entre dois átomos. Isso resulta em uma interação predominantemente eletrostática, onde os elétrons são compartilhados. É fundamental frisar que existem ligações covalentes que são completamente homonucleares, ou seja, formadas entre átomos iguais, não apresentando caráter iônico. Para que haja caráter iônico, deve ocorrer uma diferença de eletronegatividade, onde um átomo atrai mais os elétrons que o outro. 
+
+Considerando moléculas diatômicas, em uma ligação entre dois átomos iguais, não há como um átomo atrair mais elétrons do que o outro, resultando em uma ligação que não possui caráter iônico. Todas as outras ligações envolverão algum grau de caráter iônico, dependendo, claro, da natureza dos átomos envolvidos. No caso do HCl, por exemplo, o caráter iônico é acentuado, enquanto em outras moléculas esse caráter pode ser menos evidente.
+
+De modo análogo, se existem ligações covalentes com caráter iônico, também há ligações iônicas que podem apresentar caráter covalente. Para uma ligação iônica ter caráter covalente, deve haver algum compartilhamento de elétrons. Essa é a essência da ligação covalente. Quando falamos sobre íons, é necessário ter cuidado com as representações, como no caso de cátion e ânion.
+
+Vamos explorar o cloreto e o iodeto. O cloro é menor que o iodo, e quando formamos o cloreto, sua estrutura é menor que a do iodeto. Isso se deve ao fato de que, ao retirar um elétron, diminuímos o tamanho do átomo, enquanto ao formar um ânion, aumentamos o tamanho. Assim, o cloreto permanecerá menor que o iodeto.
+
+Agora, sobre a polarizabilidade: um elétron ligado a um núcleo maior está mais fracamente conectado. Logo, esse elétron será mais facilmente perturbado por campos elétricos externos. Quando consideramos interações entre íons, a carga positiva de um cátion afetará a nuvem eletrônica do ânion. Se aproximarmos um cátion de um ânion maior, a eletrosfera do ânion se distorcerá, o que pode conferir um caráter covalente à ligação iônica.
+
+Lembrando que a força de interação entre as cargas segue a lei de Coulomb, na qual a força é inversamente proporcional ao quadrado da distância entre as cargas. Portanto, em íons maiores, a força de atração é mais diluída.
+
+Vamos retomar a questão da solubilidade: a solubilidade de compostos iônicos depende da energia necessária para romper as ligações, bem como da energia liberada na etapa de hidratação. Em comparação entre AgCl e AgI, a ligação no cloreto de prata é mais forte, mas o iodeto de prata apresenta um caráter covalente maior, influenciando sua solubilidade.
+
+É importante ressaltar que quando falamos de ligações, precisamos considerar modelos que se aproximam da realidade complexa. A natureza não se enquadra em categorias rígidas, e as interações são, na verdade, mais flexíveis do que imaginamos. 
+
+Por fim, destacamos que tanto ligações covalentes podem ter caráter iônico quanto ligações iônicas podem apresentar caráter covalente. Ao considerarmos essa flexibilidade, conseguimos entender melhor a natureza das interações químicas. 
+
+Concluindo, na próxima visita, discutiremos sobre os conceitos de ligação sigma e pi, para aprofundar ainda mais nosso entendimento sobre a ligação covalente. 
+
+[Música]

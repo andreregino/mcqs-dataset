@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Uma escola decide implementar a 'Educação Integral' apenas aumentando a carga horária dos alunos em sala de aula, de 5 para 9 horas diárias, mantendo o mesmo currículo e espaço físico. Com base nos conceitos de 'potenciais educativos dos territórios' apresentados no texto, qual a falha nessa abordagem?",
+        "alternatives": [
+            "A escola está focando na expansão do tempo, mas negligenciando a dimensão territorial e a integração com equipamentos externos como clubes e bibliotecas.",
+            "O erro está em não ter solicitado patrocínio de fundações privadas para custear a permanência dos alunos.",
+            "A falha é a falta de concordância de 30% dos responsáveis, que é o quórum mínimo para a validade de políticas públicas.",
+            "A abordagem está incorreta porque a educação integral deve obrigatoriamente substituir o currículo tradicional por atividades recreativas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar a transição da primeira fase para a segunda fase do programa Bolsa Verde, um estudante afirma que a principal mudança foi o aumento do valor do auxílio financeiro para atrair mais famílias. Por que essa análise é conceitualmente equivocada?",
+        "alternatives": [
+            "Porque o programa deixou de focar em famílias em extrema pobreza para focar apenas em quem já possui terras produtivas.",
+            "Porque a mudança fundamental não foi financeira, mas sim a transição de ações esporádicas para um modelo de desenvolvimento local e uso sustentável do território.",
+            "Porque a segunda fase restringiu a participação apenas a comunidades quilombolas, excluindo os ribeirinhos.",
+            "Porque a primeira fase já previa a inclusão socioprodutiva, tornando a segunda fase apenas uma repetição burocrática."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um gestor público deseja implementar uma meta de 'consumo responsável' em sua cidade e, para isso, cria diversas campanhas de incentivo à reciclagem de plástico e papel. Considerando a perspectiva dos Objetivos de Desenvolvimento Sustentável (ODS) citados, qual a limitação dessa estratégia?",
+        "alternatives": [
+            "A reciclagem é incompatível com os ODS, que focam exclusivamente na erradicação da fome.",
+            "A estratégia é limitada porque a reciclagem é uma ação individual e os ODS exigem apenas ações governamentais centralizadas.",
+            "A estratégia é incompleta, pois o consumo responsável exige a reformulação dos hábitos de consumo, indo além da gestão de resíduos (reciclagem).",
+            "O erro está em focar no consumo, quando a prioridade dos ODS para cidades sustentáveis é a construção de novas indústrias."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Uma empresa de tecnologia organiza um dia de voluntariado corporativo para seus funcionários. O RH da empresa assume que a motivação desses colaboradores será a mesma de um cidadão que participa ativamente de um orçamento participativo no município. De acordo com o texto, por que essa premissa está incorreta?",
+        "alternatives": [
+            "Porque o voluntariado corporativo é obrigatoriamente remunerado, enquanto o orçamento participativo é gratuito.",
+            "Porque o orçamento participativo é gerido por empresas, e o voluntariado corporativo é gerido pelo governo.",
+            "Porque a internet impede que a motivação do voluntariado corporativo seja genuína, ao contrário da participação cidadã.",
+            "Porque as motivações variam conforme a natureza da atividade e o papel do agente; a motivação de um funcionário em ação corporativa difere da de um cidadão em controle social."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Imagine que um município decida investir todo o seu orçamento de educação na construção de novas bibliotecas físicas em cada bairro, ignorando a existência de centros culturais e clubes esportivos já instalados. Comparando isso com a metodologia do 'Guia de Potenciais Educativos', qual a principal crítica a ser feita?",
+        "alternatives": [
+            "A prefeitura deveria ter focado apenas na educação básica, pois bibliotecas não fazem parte da educação integral.",
+            "A gestão ignorou a análise do território, que visa utilizar recursos já existentes para promover a equidade e a formação integral do aluno.",
+            "O erro foi não ter envolvido a ONU e o G20 no planejamento da construção das bibliotecas.",
+            "A crítica seria a falta de foco no ensino médio, já que o texto prioriza a transição para o ensino superior."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

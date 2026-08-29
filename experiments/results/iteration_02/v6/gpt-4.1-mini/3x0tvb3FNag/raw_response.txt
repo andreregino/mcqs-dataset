@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Considerando a função transformadora da educação escolar discutida pela professora Marília Tozoni Reis, qual postura pedagógica demonstra melhor essa função em uma escola pública?",
+        "alternatives": [
+            "Promover debates críticos sobre desigualdades sociais e incentivar a ação coletiva para a transformação social.",
+            "Focar apenas no conteúdo técnico e nos índices de aprovação sem discutir a realidade social dos alunos.",
+            "Reforçar a ideia de que o sucesso escolar depende exclusivamente do esforço individual, sem considerar as condições sociais dos estudantes.",
+            "Manter a transmissão de valores tradicionais que justificam a desigualdade como parte natural da sociedade."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Durante o regime militar no Brasil (1964-1985), segundo o texto, a escola pública foi organizada com foco na racionalidade, eficiência e produtividade, e investiu pouco na qualidade do ensino. Qual foi um efeito indireto dessa política educacional?",
+        "alternatives": [
+            "Controlar o acesso da população ao ensino universitário a fim de diminuir a resistência política ao regime.",
+            "Ampliar a participação política estudantil nas universidades para fortalecer o regime militar.",
+            "Estimular o desenvolvimento de uma pedagogia crítica e reflexiva em todo o país.",
+            "Aumentar drasticamente os salários e a formação dos professores públicos da época."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise a afirmação: ‘‘A desigualdade social pode ser facilmente corrigida pela escola, pois ela é uma distorção do sistema capitalista.’’ Com base no texto e na sociologia da educação, esse raciocínio é problemático porque",
+        "alternatives": [
+            "Desconsidera que a desigualdade social é estrutural e inerente ao capitalismo, não apenas uma distorção corrigível pela escola.",
+            "Ignora que a escola deve apenas reproduzir as normas sociais sem tentar mudar a sociedade.",
+            "Pressupõe corretamente que a educação redentora tem sucesso no combate à desigualdade social.",
+            "Confunde a função reprodutora da escola com a função transformadora, que é a única responsável pela reprodução social."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A partir da história da educação pública brasileira apresentada no texto, avalie a seguinte estratégia para melhorar a qualidade da escola pública atualmente: ‘‘Garantir valorização dos professores, combate à evasão escolar e financiamento adequado, mas sem considerar as desigualdades sociais estruturais que afetam os alunos.’’ Essa estratégia provavelmente",
+        "alternatives": [
+            "Será insuficiente, pois não abordará os aspectos sociais fundamentais que influenciam o desempenho educacional.",
+            "Resolverá todos os problemas da escola pública de forma eficaz, pois os recursos e professores são o núcleo do ensino.",
+            "Priorizará a educação transformadora e a formação para a cidadania, conforme o modelo crítico marxista.",
+            "É adequada para eliminar a função reprodutora da escola, pois foca apenas no desempenho individual."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Segundo o texto, qual foi um dos principais motivos para que a escola se tornasse a instituição central do processo educativo a partir da modernidade?",
+        "alternatives": [
+            "A necessidade de formar pessoas para os novos papéis sociais resultantes das transformações econômicas e políticas da modernidade.",
+            "A formalização do ensino pela Igreja Católica, que assumiu o controle total da educação escolar.",
+            "A permanência do sistema feudal que sustentava a organização social, mantendo o ensino restrito às famílias nobres.",
+            "A convicção de que o processo educativo ocorre exclusivamente na família e no clã, sendo a escola apenas um complemento."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

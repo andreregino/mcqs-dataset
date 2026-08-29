@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um diretor afirma que “nossa escola é neutra; apenas transmite conhecimentos técnicos”. À luz da sociologia da educação discutida por Tozoni Reis, qual é a crítica mais apropriada a essa afirmação?",
+    "alternatives": [
+      "A escola não é neutra: ela dissemina concepções de mundo e valores vinculados aos grupos sociais que detêm poder (corretta).",
+      "A escola é puramente técnica e, portanto, não exerce influência sobre valores ou relações de poder (erro: subestima o papel ideológico da escola).",
+      "A neutralidade é sempre desejável e plenamente alcançável pelo currículo e práticas escolares (erro: idealização ingênua que ignora interesses sociais).",
+      "Só a família e a igreja socializam valores; a escola tem função estritamente informativa (erro: desloca toda a responsabilidade social para outras instituições)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um programa público concentra-se exclusivamente em melhorar metodologias de ensino nas escolas para reduzir a desigualdade social, sem tocar em políticas de renda ou trabalho. Segundo a distinção entre função redentora e a crítica estrutural apresentada por Tozoni Reis, esse programa provavelmente:",
+    "alternatives": [
+      "Terá eficácia limitada, pois trata a desigualdade como uma distorção corrigível apenas por medidas escolares, quando ela é estrutural (correta).",
+      "Resolverá a desigualdade social ao corrigir as práticas pedagógicas inadequadas, independentemente de mudanças econômicas (erro: confunde causas estruturais com soluções escolares).",
+      "Seria uma política reprodutora que automaticamente legitima as desigualdades ao culpar os professores (erro: confunde função reprodutora com merecimento exclusivo).",
+      "Eliminaria rapidamente as desigualdades porque a educação é a única alavanca social necessária (erro: otimismo mágico que ignora outras esferas)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Por que, historicamente, a escola moderna tornou‑se uma instituição central a partir do final da Idade Média, segundo a análise sociológica apresentada no texto?",
+    "alternatives": [
+      "Porque a industrialização, urbanização, formação de novas classes sociais e o fortalecimento dos Estados nacionais exigiram uma instituição especializada para educar e integrar culturalmente a população (correta).",
+      "Porque a família deixou de existir como espaço de socialização e, assim, a escola passou a substituí‑la integralmente (erro: hipérbole sobre o papel da família).",
+      "Porque a Igreja nunca teve papel educativo e foi substituída abruptamente pela escola (erro: negação indevida do papel histórico da Igreja).",
+      "Porque mudanças biológicas na população humana impuseram a necessidade de educação formal (erro: explicação anacrônica e biologizante)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando a política neoliberal descrita no texto — ampliação do acesso acompanhada de aprofundamento da crise de qualidade e privatizações — qual é o resultado social mais plausível?",
+    "alternatives": [
+      "Aumento da matrícula acompanhado de maior segregação social e mercantilização da educação (correta).",
+      "A competição de mercado melhora uniformemente a qualidade do ensino para toda a população (erro: fé ingênua na eficiência do mercado).",
+      "A privatização reduz automaticamente a desigualdade educacional porque o setor privado é mais eficiente (erro: causalidade simplista).",
+      "Nenhuma mudança relevante ocorrerá porque a escola não influencia a estrutura social (erro: negação do papel social da educação)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um professor organiza atividades que incentivam os alunos a analisar criticamente normas sociais, identificar injustiças e participar de ações coletivas. Essa prática está alinhada com qual das funções da educação escolar apontadas por Tozoni Reis?",
+    "alternatives": [
+      "Função transformadora: educar para a prática social transformadora por meio de aprendizagem crítica e reflexiva (correta).",
+      "Função reprodutora: reforçar as diferenças naturais e culpar o aluno por seu desempenho (erro: contradição com a proposta crítica).",
+      "Função redentora: corrigir distorções sem questionar as estruturas sociais profundas (erro: enquadra incorretamente a ação).",
+      "Função técnica: treinar apenas habilidades úteis ao mercado sem perspectiva crítica (erro: descrição de uma prática distinta)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante o regime militar, houve expansão das matrículas ao mesmo tempo em que se investiu pouco na qualidade. Qual interpretação sociológica coerente explica essa combinação, segundo a análise de Tozoni Reis?",
+    "alternatives": [
+      "Uma política de inclusão controlada: ampliar cobertura para conter tensões sociais, mantendo baixa qualidade para limitar o acesso à formação crítica (correta).",
+      "Uma intenção genuína de democratizar a educação, acompanhada apenas por erros administrativos (erro: atribui boa-fé sem analisar estratégia política).",
+      "Um resultado meramente acidental sem relação com objetivos de controle social (erro: ignora evidências de ação política deliberada).",
+      "A prova de que sempre que se expande a oferta educacional o investimento em qualidade necessariamente diminui (erro: generalização indevida)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "A autora afirma que a boa qualidade da educação privada nem sempre corresponde ao interesse da escola pública porque a privada forma para consumo, competição e individualismo. Que conclusão crítica decorre dessa afirmação?",
+    "alternatives": [
+      "A escola privada tende a reproduzir valores e interesses das elites, enquanto a escola pública deveria priorizar formação cidadã universal (correta).",
+      "A escola privada é intrinsecamente superior no desenvolvimento de valores cívicos e, portanto, serve melhor ao interesse público (erro: confunde eficiência com finalidade democrática).",
+      "Não há diferenças significativas entre privado e público em termos de funções sociais; ambas são equivalentes (erro: falsa equivalência).",
+      "O único problema da escola pública é a falta de interesse dos alunos, não questões estruturais (erro: culpabilização individual)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se uma política escolar atribui o fracasso escolar exclusivamente à falta de 'dom' individual do aluno, qual erro de raciocínio isso exemplifica, conforme a crítica presente no texto?",
+    "alternatives": [
+      "Individualização dos problemas sociais e meritocracia — responsabilizar as vítimas ignorando determinantes estruturais (correta).",
+      "Apelo à tradição — justificar práticas porque sempre foram assim (erro: falácia diferente).",
+      "Post hoc — assumir causalidade por sequência temporal entre eventos (erro: falácia específica não relacionada).",
+      "Redução ao absurdo — negar a validade do problema através de exagero (erro: tipo de argumento inadequado ao caso)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare o projeto pedagógico de Paulo Freire com a pedagogia promovida pelo regime militar, segundo o texto. Qual diferença fundamental pode ser inferida?",
+    "alternatives": [
+      "Freire propõe uma pedagogia crítica e libertadora; o regime militar privilegiou uma pedagogia técnica, despolitizada e orientada à eficiência e produtividade (correta).",
+      "Ambos valorizam igualmente a formação crítica dos alunos, mudando apenas a retórica (erro: falseamento por equivalência).",
+      "Freire defendia métodos tecnicistas e apolíticos, enquanto os militares incentivavam a reflexão crítica (erro: inversão das posições).",
+      "Não há diferenças reais entre os dois projetos, trata-se apenas de rótulos (erro: desconsidera evidências históricas)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando a análise de Tozoni Reis sobre a construção democrática pela escola e sua crítica às políticas neoliberais, qual combinação de medidas públicas melhor se alinha a uma estratégia transformadora para a educação pública?",
+    "alternatives": [
+      "Investimentos sustentados na formação inicial e continuada de professores, financiamento público adequado, limites às privatizações e currículo que desenvolva pensamento crítico e cidadania (correta).",
+      "Foco exclusivo em provas padronizadas e certificação para medir e comparar 'qualidade' entre escolas (erro: confunde certificação com formação cidadã).",
+      "Substituição das escolas públicas por vales‑educação/vouchers para estimular a competição e melhorar resultados (erro: aposta no mercado como solução universal).",
+      "Atribuir a responsabilidade pelos baixos resultados apenas a professores e alunos, sem mudanças estruturais (erro: culpabilização individual e desconsideração das causas sistêmicas)."
+    ],
+    "correct_answer_index": 0
+  }
+]

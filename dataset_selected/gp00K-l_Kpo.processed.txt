@@ -1,0 +1,27 @@
+[Música]
+
+Olá! Hoje nós vamos falar sobre a {tropa} de artrópodes como vetores. Na verdade, nós já comentamos sobre os vetores ao longo de todas as nossas aulas de parasitologia. Cada doença discutida trouxe um pouco sobre o vetor, que no caso são os artrópodes, responsáveis pela disseminação das doenças.
+
+Nesta aula, vamos nos aprofundar nas características dos artrópodes como vetores e transmissores das doenças. Entre os artrópodes, temos os insetos, que são importantes vetores das parasitoses. Quais são as características importantes dos insetos? Eles apresentam simetria bilateral, o que significa que se dividirmos um inseto ao meio, um lado será igual ao outro, caracterizando a simetria.
+
+Os insetos são divididos em três partes principais: cabeça, tórax e abdome. Na cabeça, encontramos órgãos dos sentidos e os responsáveis pela ingestão de alimentos, além do sistema nervoso central. A cabeça é formada pela fusão de cinco ou seis segmentos primitivos.
+
+O tórax, por sua vez, é onde estão implantadas as pernas e as asas do inseto, tendo, portanto, uma função primordial locomotora. Ele é formado pela fusão de três segmentos primitivos. Já o abdome é responsável pelas funções de digestão, absorção de alimentos, excreção e reprodução, apresentando de 10 a 12 segmentos primitivos.
+
+Agora, vamos falar sobre o tegumento, que é uma camada muito importante para o inseto. Ele configura um revestimento protetor, que oferece sustentação para todos os órgãos internos do animal, promovendo a forma do corpo e fornecendo estrutura rígida para as ações motoras. O tegumento é formado por um epitélio simples, a membrana basal e a cutícula. O epitélio simples é apoiado na membrana basal, onde estão inseridas glândulas responsáveis pela atividade secretora da epiderme, que forma os estratos mais externos, chamados de cutícula. A {quitina} depositada forma o exoesqueleto do inseto; portanto, todas essas camadas são essenciais para a sobrevivência do inseto.
+
+Dentro dos insetos, estão os {Cenopterus}. Os cenópteros são caracterizados por suas peças bucais localizadas na {probóscide}. Como já mencionamos em aulas anteriores, especialmente ao falar sobre o {Trypanosoma cruzi}, essa estrutura é crucial para os insetos hematófagos, que se alimentam de sangue. Entre os cenópteros, temos os triatomíneos, como o barbeiro, que é o vetor da doença de Chagas, transmitindo o {Trypanosoma cruzi}.
+
+Os triatomíneos possuem uma {probóscide} curvada, formada por três segmentos, adaptada para sugar o sangue. Além de serem vetores, alguns insetos podem causar doenças. Entre as moscas, uma doença importante é a {berne}. A infestação por larvas destas moscas ocorre em vertebrados, onde elas se alimentam de tecidos vivos ou mortos do hospedeiro, bem como de líquidos corporais.
+
+O ciclo da berne começa quando a fêmea adulta da mosca deposita os ovos em um vetor mecânico. Este vetor apenas transporta os ovos de um animal para outro, sendo que a fase do ciclo de vida da mosca não ocorre nele. Os ovos são depositados no abdômen do vetor, onde incubam. A larva que emerge dos ovos pode penetrar no hospedeiro através da pele, tanto em regiões sem lesão como em áreas lesionadas provocadas por outros insetos hematófagos.
+
+Uma vez dentro do hospedeiro, a larva se aloja no tecido subcutâneo, criando um inchaço doloroso. O amadurecimento da larva dura entre 30 a 40 dias, após o qual ela abandona o hospedeiro e se enterra no solo para formar a pupa. O ciclo se completa quando a fêmea adulta emerge e deposita novos ovos.
+
+As larvas de {berne} costumam causar furúnculos na pele, especialmente em áreas expostas. A remoção das larvas é fundamental para o tratamento, pois a presença delas pode facilitar infecções secundárias. Para retirar as larvas, podem ser utilizados pinças ou gaze embebida em éter sulfúrico, que as asfixiaria e facilitaria a saída. Uma abordagem caseira para facilitar a remoção é colocar um pedaço de toucinho ou uma tira de esparadrapo sobre a lesão, pois isso também asfixia a larva.
+
+Após a remoção, é importante lavar a área lesionada com solução fisiológica para evitar reinfecções.
+
+Espero que tenham gostado da aula de hoje e até a próxima! 
+
+[Música] [Música] [Música]

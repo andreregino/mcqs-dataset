@@ -1,0 +1,59 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "De acordo com o texto, quais são as condições matemáticas fundamentais que caracterizam uma transformação como uma rotação, especificamente em relação à matriz de rotação 'R'?",
+        "alternatives": [
+            "O determinante de R deve ser igual a -1, e a matriz transposta deve ser a matriz inversa.",
+            "A matriz R deve ser diagonal, e todos os seus elementos devem ser iguais a 1.",
+            "A matriz transposta de R deve ser igual à matriz inversa de R, e o determinante de R deve ser igual a +1.",
+            "A rotação exige que a matriz R satisfaça R * R = I, e o determinante deve ser igual a 0.",
+            "A condição primordial é a preservação do produto escalar, o que implica que R deve ser ortogonal, mas sem a restrição do determinante."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Em relação à transformação de grandezas físicas durante uma rotação, o que o texto estabelece sobre grandezas escalares e grandezas vetoriais?",
+        "alternatives": [
+            "Grandezas vetoriais são invariantes por rotação, enquanto grandezas escalares se transformam de acordo com a matriz de rotação.",
+            "Qualquer grandeza, ao ser transformada por uma rotação, resulta em um tensor de posto zero (escalar).",
+            "Grandezas escalares são aquelas que permanecem inalteradas após a rotação (invariantes), como o tempo e a massa. Grandezas vetoriais se transformam como os vetores de posição.",
+            "A transformação de uma grandeza vetorial é sempre linear, enquanto a de uma grandeza escalar é sempre quadrática.",
+            "Tensores de posto 2 são grandezas que não se transformam sob rotação, diferentemente dos vetores de posto 1."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao se considerar a rotação de um ponto em torno do eixo Z, qual é a função da matriz de rotação apresentada, e como ela se relaciona com a sua transposta?",
+        "alternatives": [
+            "Ela representa a inversão do movimento, sendo a transposta simplesmente a matriz de rotação para um ângulo $-\theta$.",
+            "Ela transforma vetores em vetores de posição, e sua transposta é idêntica à matriz original, pois a rotação é um operador simétrico.",
+            "Ela descreve a transformação das coordenadas ao rotacionar o ponto, e sua transposta é equivalente à matriz de rotação para um ângulo de $-\theta$, atuando como sua inversa.",
+            "Ela apenas descreve o movimento do referencial fixo, e sua transposta é irrelevante para o cálculo da velocidade angular.",
+            "Ela é sempre uma matriz identidade, pois o eixo Z permanece inalterado, não havendo transformação real nas coordenadas."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Em um corpo rígido complexo, o texto introduz o conceito de ângulos de Euler ($\phi, \theta, \psi$) para descrever a rotação geral. Qual é a sequência correta de rotações descrita para construir a matriz de rotação mais geral possível?",
+        "alternatives": [
+            "Primeiro em torno de X, depois em torno de Z, e finalmente em torno de X novamente.",
+            "Primeiro em torno do eixo Z, depois em torno do eixo X' (na linha nodal), e por fim em torno do eixo Z' (linha nodal).",
+            "Primeiro em torno do eixo Z, depois em torno do eixo Z' (linha nodal), e por último em torno do eixo X'.",
+            "Todas as três rotações devem ser feitas simultaneamente em torno dos eixos X, Y e Z, respectivamente.",
+            "A ordem não importa, desde que se usem três ângulos distintos, garantindo assim a generalidade da matriz."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considerando a dinâmica de rotação mais geral em termos dos ângulos de Euler, a expressão para o vetor velocidade angular ($\vec{\omega}$) é dada por uma soma ponderada por taxas de variação de ângulos. Qual alternativa representa corretamente essa estrutura, conforme o texto?",
+        "alternatives": [
+            "$\vec{\omega} = \frac{d\phi}{dt} \hat{I} + \frac{d\theta}{dt} \hat{J} + \frac{d\psi}{dt} \hat{K}$, onde $\hat{I}, \hat{J}, \hat{K}$ são vetores fixos no referencial inercial.",
+            "$\vec{\omega} = \frac{d\phi}{dt} \hat{K} + \frac{d\theta}{dt} \hat{I'} + \frac{d\psi}{dt} \hat{K'}$, onde $\hat{I'}$ e $\hat{K'}$ são versores dependentes dos ângulos de Euler.",
+            "$\vec{\omega} = \frac{d\phi}{dt} \hat{I'} + \frac{d\theta}{dt} \hat{K'} + \frac{d\psi}{dt} \hat{I}$, devido à complexidade da dependência angular.",
+            "$\vec{\omega} = \frac{d\phi}{dt} (\text{constante}) + \frac{d\theta}{dt} (\text{constante}) + \frac{d\psi}{dt} (\text{constante})$, pois em rotações gerais as taxas são constantes.",
+            "$\vec{\omega}$ é determinado exclusivamente pela derivada do ângulo $\theta$, pois os outros ângulos são irrelevantes na descrição vetorial do movimento."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

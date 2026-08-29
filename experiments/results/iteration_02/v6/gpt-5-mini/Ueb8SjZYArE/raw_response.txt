@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Aplicando uma rotação em torno do eixo Z por um ângulo θ (usando a convenção em que X' = cosθ·X − sinθ·Y e Y' = sinθ·X + cosθ·Y), qual será a coordenada do ponto (1,0,0) no novo referencial?",
+        "alternatives": [
+            "(cosθ, sinθ, 0)",
+            "(cosθ, -sinθ, 0)",
+            "(-cosθ, sinθ, 0)",
+            "(cosθ, sinθ, 1)"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Quais propriedades matriciais caracterizam estritamente uma matriz que representa uma rotação espacial (transformação que preserva comprimentos e orientações)?",
+        "alternatives": [
+            "A matriz é ortogonal (R^T R = I) e tem determinante igual a +1.",
+            "Basta que R^T R = I, isto já define uma rotação.",
+            "Basta que det R = +1, isso garante que é uma rotação.",
+            "R deve ser simétrica (R = R^T)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere uma rotação infinitesimal δφ em torno do eixo Z (δφ pequeno). Para um ponto com posição r = (x,y,z), qual é a variação δr ≈ r' − r gerada por essa rotação (até primeira ordem em δφ)?",
+        "alternatives": [
+            "δr ≈ (−δφ·y, +δφ·x, 0)",
+            "δr ≈ (+δφ·y, −δφ·x, 0)",
+            "δr ≈ (δφ·x, δφ·y, δφ·z)",
+            "δr ≈ (0, 0, δφ·z)"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Sobre a combinação de duas rotações finitas em eixos diferentes, R_x(α) e R_y(β), qual das afirmações é mais correta?",
+        "alternatives": [
+            "R_x(α) e R_y(β) sempre comutam, pois ambas são matrizes de rotação.",
+            "R_x(α) e R_y(β) nunca comutam, em nenhuma circunstância.",
+            "Em geral elas não comutam; entretanto, para ângulos infinitesimais a ordem tem efeito desprezível, e elas aproximadamente comutam.",
+            "Elas comutam sempre que os eixos forem ortogonais (perpendiculares)."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao expressar a velocidade angular obtida a partir das taxas temporais dos ângulos de Euler (por exemplo, φ̇, θ̇, ψ̇) em relação à base fixa I,J,K, o que ocorre com os coeficientes dessa expressão?",
+        "alternatives": [
+            "Os coeficientes permanecem numericamente iguais a φ̇, θ̇, ψ̇ porque os versores envolvidos são independentes dos ângulos.",
+            "Os coeficientes tornam-se funções que envolvem senos e cossenos dos ângulos de Euler, porque os versores móveis (por exemplo I' e K') dependem desses ângulos.",
+            "A velocidade angular na base fixa reduz-se simplesmente a (φ̇ + θ̇ + ψ̇)K, somando as taxas.",
+            "Não é possível representar a velocidade angular na base fixa, pois I' e K' não podem ser relacionados a I,J,K."
+        ],
+        "correct_answer_index": 1
+    }
+]

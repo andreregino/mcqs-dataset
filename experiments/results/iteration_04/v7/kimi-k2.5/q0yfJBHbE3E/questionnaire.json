@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Segundo o texto, qual é a característica fundamental que diferencia a educação integral da educação regular tradicional?",
+    "alternatives": [
+      "Aumento da carga horária sem alteração metodológica do ensino",
+      "Rompimento das limitações de tempo, espaço e da visão fragmentada do aluno, buscando sua formação humana completa",
+      "Substituição do currículo acadêmico por atividades culturais e esportivas extracurriculares",
+      "Foco exclusivo na adaptação do estudante às demandas do mercado de trabalho local"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O caso dos 'Guias de Potenciais Educativos dos Territórios' exemplifica qual modelo de articulação na gestão pública?",
+    "alternatives": [
+      "Centralização das decisões pedagógicas na secretaria municipal",
+      "Terceirização da gestão escolar para fundações privadas",
+      "Rede colaborativa entre poder público, setor privado e organizações sociais para identificação de recursos locais",
+      "Parceria comercial onde a empresa financia a construção de escolas em troca de isenções fiscais"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Quem são os beneficiários prioritários da segunda fase do Programa Bolsa Verde, conforme descrito no texto?",
+    "alternatives": [
+      "Grandes proprietários rurais em áreas de preservação permanente",
+      "Comunidades em unidades de conservação de uso sustentável, ribeirinhas e assentamentos ambientalmente diferenciados",
+      "Empresas de agronegócio comprometidas com reflorestamento",
+      "Municipalidades que atingem metas de redução de carbono na Amazônia"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Uma secretaria de educação deseja implementar a educação integral em escolas de comunidades carentes. Seguindo a lógica dos 'Guias de Potenciais Educativos', qual deve ser seu primeiro passo estratégico antes de ampliar a jornada escolar?",
+    "alternatives": [
+      "Imediata ampliação da jornada escolar para tempo integral em todas as unidades",
+      "Mapeamento dos recursos locais (bibliotecas, clubes, espaços culturais) para articular com a escola",
+      "Contratação de ONGs internacionais para administrar o tempo extra-escolar",
+      "Construção de novos prédios escolares com estrutura esportiva completa"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante afirma: 'Os Objetivos de Desenvolvimento Sustentável (ODS) são simplesmente os antigos Objetivos do Milênio renomeados, sem mudanças substanciais na agenda global'. Qual é o equívoco central desse raciocínio?",
+    "alternatives": [
+      "Confundir o período de vigência (2000-2015 versus 2015-2030)",
+      "Ignorar que os ODS ampliaram a agenda para incluir questões socioambientais integradas e são resultado de novos acordos globais",
+      "Desconhecer que apenas países do G20 adotaram os ODS",
+      "Não perceber que os Objetivos do Milênio não possuíam metas quantificadas"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Compare as duas fases do Programa Bolsa Verde descritas no texto. Qual análise é mais precisa sobre sua evolução?",
+    "alternatives": [
+      "A primeira fase era permanente e a segunda é temporária",
+      "A primeira focava apenas em complemento de renda para famílias em extrema pobreza enquanto a segunda adiciona desenvolvimento local sustentável e inclusão socioprodutiva",
+      "A primeira atendia comunidades ribeirinhas e a segunda exclui essas populações",
+      "A primeira exigia compromisso com conservação e a segunda removeu essa obrigação"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Se uma empresa implementa um programa de voluntariado corporativo sem considerar as diferenças de motivação entre seus funcionários e os participantes de conselhos comunitários de orçamento participativo, qual consequência mais provável ocorrerá, segundo o texto?",
+    "alternatives": [
+      "Aumento automático da eficiência administrativa do programa",
+      "Desarticulação entre a oferta de trabalho voluntário e a demanda real das comunidades atendidas",
+      "Redução dos custos operacionais do programa em pelo menos 50%",
+      "Unificação dos processos de governança local em todo o território nacional"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Avalie a seguinte proposta para otimizar o Bolsa Verde: 'Transferir os R$ 600 trimestrais diretamente para prefeituras locais construírem infraestrutura sanitária em palafitas, em vez de pagar às famílias'. Qual é a principal limitação dessa proposta em relação aos objetivos estratégicos do programa?",
+    "alternatives": [
+      "O valor seria insuficiente para construção de infraestrutura em escala municipal",
+      "Perderia o vínculo com a conservação ambiental e o controle social local, centrando-se apenas na intervenção física",
+      "As prefeituras não possuem expertise técnica em saneamento básico",
+      "Conflitaria diretamente com o ODS 4 (Educação de Qualidade)"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um gestor público deseja criar uma rede colaborativa para implementar o ODS 1 (Erradicação da Pobreza) em comunidades ribeirinhas amazônicas. Considerando integrativamente os casos estudados, qual abordagem seria mais eficaz?",
+    "alternatives": [
+      "Distribuição de cestas básicas complementada por obrigação legal de preservação ambiental",
+      "Transferência condicionada de renda sem assistência técnica ou vínculo territorial",
+      "Integração entre complemento de renda, assistência técnica socioambiental, reconhecimento de modos de vida sustentáveis e mapeamento de potenciais educativos locais",
+      "Relocação das famílias para áreas urbanas com acesso a serviços já estruturados"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um estudante argumenta que o voluntariado corporativo deve substituir progressivamente os conselhos participativos governamentais, pois é mais ágil e mobiliza mais recursos humanos qualificados. Qual falha lógica fundamenta essa afirmação, segundo os conceitos apresentados?",
+    "alternatives": [
+      "Ignora que o texto contrapõe diretamente eficiência administrativa e participação democrática",
+      "Confunde a lógica do 'acolhimento da doação voluntária' com a lógica do 'direito à participação institucionalizada', eliminando a função de controle social do Estado",
+      "Desconhece que as empresas não podem atuar em territórios de conservação ambiental",
+      "Desconsidera que o trabalho voluntário é proibido legalmente no setor público brasileiro"
+    ],
+    "correct_answer_index": 1
+  }
+]

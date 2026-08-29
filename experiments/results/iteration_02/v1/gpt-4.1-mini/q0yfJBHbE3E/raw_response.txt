@@ -1,0 +1,59 @@
+```json
+[
+    {
+        "stem": "Qual é o principal objetivo do projeto \"Guias de Potenciais Educativos dos Territórios\", desenvolvido pela Secretaria Municipal de Educação de São Paulo em parceria com a Fundação Itaú Social?",
+        "alternatives": [
+            "Mapear as escolas de tempo integral em São Paulo para expansão imediata.",
+            "Promover a educação integral considerando a cultura e as características dos territórios onde as escolas estão inseridas.",
+            "Distribuir livros e material tecnológico para todas as escolas municipais de São Paulo.",
+            "Garantir o ensino integral apenas para estudantes que apresentam alto desempenho.",
+            "Aumentar o número de estudantes em tempo integral para superar a média nacional."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Segundo o texto, qual fator torna o mapeamento dos potenciais educativos fundamental para a implementação da política pública de educação integral?",
+        "alternatives": [
+            "Ele determina os recursos financeiros que cada escola receberá para obras físicas.",
+            "Permite uma avaliação equilibrada das condições locais como clubes, bibliotecas e espaços culturais para fomentar a educação integral.",
+            "Impõe a criação de novos currículos escolares focados em tecnologia e esportes.",
+            "Foca exclusivamente nos professores e seu desempenho em sala de aula.",
+            "Obliga as escolas a adotar o modelo integral em todos os períodos escolares imediatamente."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considerando o programa Bolsa Verde, qual das afirmativas abaixo representa corretamente a principal diferença entre suas duas fases de implementação?",
+        "alternatives": [
+            "Na primeira fase o programa tinha caráter socioeconômico e ambiental; na segunda, focou apenas na conservação da biodiversidade.",
+            "A primeira fase (2011 a 2016) oferecia apoio pontual para famílias em extrema pobreza ligadas à conservação ambiental, enquanto a segunda fase (a partir de 2023) integra ações socioeconômicas e ambientais com atenção a famílias em unidades de conservação de uso sustentável.",
+            "O programa Bolsa Verde sempre contou com o mesmo público e ofereceu o mesmo valor financeiro em todas as fases.",
+            "A segunda fase aboliu pagamentos em dinheiro e concentrou-se somente em educação ambiental.",
+            "Na primeira fase o programa era exclusivamente para comunidades indígenas, e na segunda ampliou-se para cidades urbanas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Como o programa Bolsa Verde contribui para o desenvolvimento local das comunidades assistidas, além do pagamento financeiro trimestral?",
+        "alternatives": [
+            "Oferece transporte gratuito para todas as famílias beneficiárias.",
+            "Proporciona ações de assistência técnica, extensão rural socioambiental, conservação ambiental e inclusão socioprodutiva, promovendo qualificação técnica e profissional.",
+            "Promove exclusivamente atividades culturais e esportivas nas regiões atendidas.",
+            "Foca apenas no monitoramento ambiental, sem intervenção direta nas condições socioeconômicas.",
+            "Garante a posse definitiva da terra para todas as comunidades envolvidas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Sobre a importância do trabalho voluntário nas parcerias estratégicas discutidas no texto, qual das frases abaixo sintetiza melhor sua função e os desafios para sua gestão?",
+        "alternatives": [
+            "O trabalho voluntário é sempre gratuito e tem as mesmas motivações em todas as faixas etárias e setores sociais.",
+            "A gestão do voluntariado deve reconhecer as diferenças de motivação entre grupos e promover espaços onde voluntários cresçam e se desenvolvam, fortalecendo uma cultura sistematizada de doação dentro das organizações.",
+            "Voluntariado corporativo e participação cidadã são práticas idênticas, com as mesmas finalidades e métodos.",
+            "O trabalho voluntário deve restringir-se apenas a ações governamentais e evitar parcerias com empresas ou universidades.",
+            "A principal função do voluntariado é substituir funções profissionais, garantindo redução de custos nas instituições."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

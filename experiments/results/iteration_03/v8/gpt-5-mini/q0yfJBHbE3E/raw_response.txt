@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Um estudante afirma: “Como 21,9% dos alunos de São Paulo estão em tempo integral e isso é maior que a média nacional, São Paulo já resolveu o problema da oferta de educação integral.” Qual é o equívoco desse raciocínio?",
+        "alternatives": [
+            "Confundir uma vantagem relativa (percentual maior que a média) com solução absoluta do problema — 21,9% ainda indica que a maioria não está em tempo integral.",
+            "Achar que uma diferença entre percentuais é estatisticamente insignificante e, portanto, irrelevante para avaliação de políticas públicas.",
+            "Assumir corretamente que qualquer taxa maior que a média nacional garante cobertura universal no estado.",
+            "Interpretar que a existência de mais escolas em tempo integral elimina automaticamente desigualdades entre territórios."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O mapeamento de potenciais educativos apontou falta de acesso à internet nas imediações de uma escola. Qual ação estaria mais alinhada com os princípios do projeto descrito no texto?",
+        "alternatives": [
+            "Articular com o município e parcerias (terceiro setor/empresas) para ampliar pontos de acesso e continuidade de estudos via conectividade.",
+            "Alterar imediatamente o currículo escolar para excluir atividades que demandem internet.",
+            "Reduzir a jornada escolar integral para compensar a dificuldade de acesso a recursos digitais.",
+            "Privatizar bibliotecas escolares para que empresas resolvam a falta de internet com fins comerciais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Compare as motivações típicas de um trabalhador que participa de voluntariado corporativo e de um cidadão que participa de um orçamento participativo municipal, segundo o texto. Qual alternativa melhor capta essa diferença?",
+        "alternatives": [
+            "O trabalhador tende a ser motivado por vínculos institucionais e desenvolvimento de competências; o cidadão tende a ser guiado por interesses locais e participação democrática.",
+            "Ambos os grupos têm motivações idênticas, pois voluntariado sempre decorre apenas de altruísmo individual.",
+            "O trabalhador sempre busca retorno financeiro imediato, enquanto o cidadão participa apenas para obter benefícios diretos.",
+            "A participação no orçamento participativo é uma forma de voluntariado corporativo quando empresas financiam projetos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se o programa Bolsa Verde passasse a concentrar seus recursos apenas no monitoramento ambiental, sem manter o apoio socioeconômico (pagamento trimestral e assistência técnica), qual consequência prática é mais provável nas comunidades atendidas?",
+        "alternatives": [
+            "Redução da adesão e do envolvimento local, pois o apoio à subsistência é parte do incentivo para conservar áreas; isso pode diminuir a efetividade da conservação.",
+            "Melhora imediata e sustentável da conservação, pois o apoio socioeconômico atrapalhava a motivação ambiental.",
+            "Transformação automática das comunidades em áreas protegidas de alto controle estatal sem resistências locais.",
+            "Aumento da renda local por conta do foco exclusivo em monitoramento, já que tecnologia de monitoramento é altamente rentável."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma proposta quer escalar nacionalmente os “Guias de Potenciais Educativos dos Territórios” sem adaptação local, mantendo o mesmo conteúdo e formato para todas as cidades. Avalie essa proposta à luz do texto.",
+        "alternatives": [
+            "Não é viável: o texto enfatiza a importância de analisar a cultura e características do território; modelos precisam ser adaptados localmente.",
+            "Viável e eficiente: padronização completa reduz custos e garante igualdade entre territórios.",
+            "Viável apenas se for aplicada por uma fundação privada que centralize todas as decisões, eliminando a necessidade de adaptação local.",
+            "Viável se se priorizar apenas a expansão da jornada escolar integral, pois tempo integral é solução universal independente do território."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um aluno afirma: “Os Objetivos de Desenvolvimento Sustentável (ODS) foram criados exclusivamente pelo G20 e pela COP30.” Qual é o erro desse argumento conforme o conteúdo do texto?",
+        "alternatives": [
+            "Confundir organismos e fóruns: os ODS foram elaborados pela ONU em acordo com países participantes, não criados apenas pelo G20 ou pela COP30.",
+            "Acreditar que os ODS são iniciativas exclusivamente nacionais sem participação internacional.",
+            "Pensar que os ODS não incluem metas socioeconômicas como erradicação da fome e redução de desigualdades.",
+            "Entender que a COP30 é um mecanismo financeiro que implementa os ODS diretamente nas políticas locais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere a intenção de integrar saúde e educação numa escola identificada no mapeamento como próxima a um equipamento de saúde municipal. Qual intervenção segue o raciocínio das articulações defendidas no material?",
+        "alternatives": [
+            "Criar uma equipe de atenção básica escolar articulada com a unidade de saúde próxima, promovendo ações de prevenção e continuidade do cuidado.",
+            "Encerrar o diálogo com a unidade de saúde e contratar serviços privados para atividades pontuais dentro da escola.",
+            "Substituir todas as atividades escolares por atendimentos de saúde para priorizar a emergência sanitária.",
+            "Instalar uma clínica independente dentro da escola sem articular com o sistema municipal de saúde."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise criticamente: “A promoção do voluntariado por meio da internet garante automaticamente engajamento qualificado e continuidade das ações voluntárias.” Qual avaliação está de acordo com os argumentos do texto?",
+        "alternatives": [
+            "Inadequada: a internet facilita divulgação e recrutamento, mas não substitui gestão, formação e medidas que promovam retenção e qualidade dos voluntários.",
+            "Correta: o acesso à internet é suficiente para garantir que todos os voluntários sejam bem preparados e permaneçam nas ações.",
+            "Correta apenas para voluntariado corporativo, pois empresas sempre garantem formação pela internet.",
+            "Inadequada porque o texto sugere que a internet deve ser evitada na promoção do voluntariado."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Compare a primeira (2011–2016) e a segunda fase (a partir de 2023) do Bolsa Verde conforme o texto. Qual afirmação reflete melhor essa comparação?",
+        "alternatives": [
+            "A primeira fase tinha ações mais pontuais e menos continuidade, enquanto a segunda ampliou o caráter socioeconômico e ambiental, incluindo unidades de conservação de uso sustentável e assistência técnica.",
+            "A primeira fase foi mais abrangente socioeconômica e ambiental, e a segunda reduziu o foco apenas ao pagamento de benefícios.",
+            "Ambas as fases foram idênticas em design, cobertura e serviços oferecidos.",
+            "A segunda fase eliminou totalmente apoio financeiro e passou a contar apenas com voluntários para conservação."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se os canais de participação cidadã (conselhos, orçamento participativo) se enfraquecessem enquanto o voluntariado corporativo crescesse no mesmo território, qual impacto sobre a governança local é mais provável segundo as discussões do texto?",
+        "alternatives": [
+            "Deslocamento das prioridades públicas para agendas mais alinhadas a interesses corporativos e redução da capacidade de controle social e accountability popular.",
+            "Fortalecimento automático da democracia local, pois mais voluntariado corporativo substitui a necessidade de participação cidadã.",
+            "Nenhuma mudança relevante na governança, pois voluntariado e conselhos trabalham em esferas completamente separadas.",
+            "Melhoria imediata da equidade territorial, uma vez que empresas sabem exatamente quais prioridades públicas devem ser atendidas."
+        ],
+        "correct_answer_index": 0
+    }
+]

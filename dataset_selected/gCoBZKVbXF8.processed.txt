@@ -1,0 +1,23 @@
+[Música]
+
+Nesta aula, vamos dar continuidade ao estudo dos compostos insaturados, focando especificamente nos alcinos, que são uma classe de compostos que apresentam ligações triplas entre carbonos. 
+
+O que podemos observar na tela é um modelo de carbono ligado a outro carbono por uma tripla ligação, que resulta em um ângulo linear de 180 graus. Isso acontece porque, ao olharmos para o modelo, uma das ligações é uma ligação sigma, que se forma entre orbitais sp. Os carbonos, fixos em uma posição, permitem que uma segunda ligação também se estabeleça entre orbitais p, formando a ligação pi.
+
+É importante destacar que a tripla ligação é formada entre os orbitais p que não participaram da hibridação sp. A distribuição de elétrons nos carbonos deve ser tal que eles tenham quatro ligações covalentes possíveis, o que requer a presença dos orbitais adequados, como sp, sp² e sp³. No caso dos alcinos, a tripla ligação é composta por duas ligações pi e uma ligação sigma.
+
+Eu gostaria de mostrar que, em um alcino, como o acetileno, que é uma molécula linear, a densidade eletrônica entre os carbonos é alta. Agora, a última classe a ser tratada na nossa sequência de estudos são os hidrocarbonetos aromáticos, que alternam ligações duplas e simples em um anel.
+
+Ao analisarmos a distribuição de carga nos alcinos e aromáticos, percebemos que cada molécula pode ser visualizada como um centro de densidade eletrônica. Por exemplo, em um alcino, um dos carbonos pode apresentar uma carga ligeiramente positiva devido ao caráter mais próximo dos elétrons em relação ao núcleo, o que contribui para a reatividade dos alcinos.
+
+Na nomenclatura dos alcinos, utilizamos o sufixo "-ino". Um exemplo prático é o acetileno, que é o nome mais comum para a cadeia carbônica mais simples contendo uma tripla ligação. Temos também a questão dos ciclos, onde é importante notar que os ciclos formados por carbonos com ligações triplas são bastante raros e, mesmo quando existem, como no caso de ciclos com nove carbonos, possuem conformações planas.
+
+Uma propriedade interessante dos alcinos é que eles são ácidos. Ao discutirmos acidez, devemos considerar a equação de perda de um próton (H⁺). Isso nos leva a comparar os valores de pKa de diferentes compostos. Por exemplo, a água tem um pKa de 15,7, enquanto o acetileno possui um pKa de 25. Isso nos mostra que o acetileno é um ácido mais fraco em comparação com a água. O conceito de pKa é importante, já que valores maiores indicam ácidos mais fracos.
+
+Continuando, o acetileno pode reagir com sódio, por conta de seu hidrogênio ácido, formando uma base mais fraca. É interessante notar que reações entre o acetileno e a água são desfavorecidas, pois o acetileno é mais estável na sua forma ácida do que em equilibrio com a base conjurada.
+
+Por fim, aos alcinos são aplicadas reações semelhantes às dos alcenos, e reações de adição e redução podem ser realizadas sobre eles, muitas vezes utilizando catalisadores como paládio. Durante essas reações, a dispersão de carga positiva pode ser estabelecida, resultando em um aumento da estabilidade da molécula devido à ressonância.
+
+Na próxima semana, iniciaremos nosso estudo dos compostos aromáticos, que apresentam características reativas bastante distintas dos alcenos e alcinos.
+
+[Música]

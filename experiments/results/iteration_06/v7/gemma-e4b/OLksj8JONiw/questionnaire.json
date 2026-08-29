@@ -1,0 +1,53 @@
+[
+  {
+    "stem": "Em uma análise microscópica de substâncias, é comum a confusão entre a origem das forças atrativas. Enquanto as forças entre moléculas apolares (como em hidrocarbonetos) são geradas por dipolos induzidos, as interações em moléculas polares (como a água) resultam de dipolos permanentes. Qual afirmação descreve corretamente a distinção funcional entre esses dois tipos de interação, conforme o texto?",
+    "alternatives": [
+      "Os dipolos permanentes são sempre mais fortes que os induzidos, pois dependem de diferenças fixas de eletronegatividade, enquanto os induzidos são fracas atrações temporárias.",
+      "Os dipolos induzidos surgem de distorções momentâneas na nuvem eletrônica de átomos, enquanto os permanentes são consequências de geometrias assimétricas que geram momentos de dipolo vetorial não nulo.",
+      "As forças induzidas são responsáveis pela solvatação de íons, pois são capazes de organizar cargas inteiras, enquanto os dipolos permanentes atuam apenas entre moléculas vizinhas.",
+      "Os dipolos permanentes são característicos de ligações altamente polares (HX), e os induzidos são inerentes a qualquer molécula que possua mais de um átomo."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao dissolver o cloreto de sódio ($\text{NaCl}$) em água, ocorre um processo de solvatação. Este fenômeno exige uma organização microscópica específica da água ao redor dos íons. Se considerarmos que o íon $\text{Na}^+$ é um cátion e o $\text{Cl}^-$ um ânion, qual é a consequência microscópica correta da interação água-sal, segundo os princípios apresentados?",
+    "alternatives": [
+      "As moléculas de água se organizam de forma que os hidrogênios parcialmente positivos são atraídos pelo $\text{Cl}^-$, enquanto os oxigênios parcialmente negativos são atraídos pelo $\text{Na}^+$.",
+      "Os íons $\text{Na}^+$ e $\text{Cl}^-$ se atraem mutuamente, superando as forças da água, resultando na formação de um sólido iônico estável em solução.",
+      "As moléculas de água atuam como um meio neutro, neutralizando as cargas parciais dos íons, o que permite que eles se dispersam sem formar qualquer aglomeração polar.",
+      "O processo de solvatação implica que a água polar se organiza em torno dos íons de forma que as cargas opostas se atraiam, promovendo o deslocamento físico dos íons do retículo cristalino."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um estudante argumenta que, em qualquer molécula que possua ligações covalentes polares, a molécula resultante será necessariamente polar. Ele utiliza o exemplo de $\text{CO}_2$ (dióxido de carbono) como refutação, afirmando que a polaridade é determinada apenas pela presença de ligações polares. Qual é a falha conceitual primária no raciocínio desse estudante?",
+    "alternatives": [
+      "Ele falha em reconhecer que a eletronegatividade dos átomos no $\text{CO}_2$ é, na verdade, muito baixa, impedindo a formação de dipolos significativos.",
+      "Ele ignora o conceito de momento de dipolo vetorial, assumindo que a polaridade molecular é uma propriedade intrínseca das ligações e não da geometria tridimensional da molécula.",
+      "Ele está equivocado ao afirmar que a água ($\text{H}_2\text{O}$) é apolar, pois as ligações $\text{O}-\text{H}$ são significativamente mais polares que as ligações $\text{C}=\text{O}$.",
+      "Ele comete o erro de aplicar a regra de soma vetorial de forma incompleta, pois a geometria do $\text{CO}_2$ é linear, o que impede a cancelação dos momentos de dipolo.",
+      "O equívoco reside em tratar o dipolo como uma grandeza escalar, quando, na verdade, ele só pode ser determinado por sua orientação espacial no sistema."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao analisar a tendência de pontos de ebulição em hidretos de diferentes famílias (e.g., $\text{CH}_4$, $\text{SiH}_4$, $\text{GeH}_4$), o texto aponta uma tendência geral de aumento da força intermolecular com o aumento do tamanho atômico. Contudo, ele ressalta que moléculas como água ($\text{H}_2\text{O}$) e amônia ($\text{NH}_3$) apresentam pontos de ebulição excepcionalmente altos em comparação com o previsto pela simples expansão da superfície molecular. Qual avaliação é mais precisa sobre essa discrepância?",
+    "alternatives": [
+      "A anomalia é causada pelo aumento da massa molar destas substâncias, que, por si só, eleva a energia cinética necessária para a transição de fase, independentemente da natureza da força.",
+      "A força de ligação de hidrogênio, característica dessas moléculas, é um mecanismo de atração intermolecular significativamente mais intenso do que as forças dispersivas que dominam os outros hidretos.",
+      "Essas moléculas possuem geometrias muito mais complexas, o que resulta em um maior número de interações dipolo-dipolo permanentes, superando a influência das forças induzidas.",
+      "A alta eletronegatividade dos átomos $\text{F}$, $\text{O}$ e $\text{N}$ gera dipolos tão intensos que, mesmo em pequena escala molecular, a força de atração é drasticamente amplificada."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O texto estabelece que, nos hidrocarbonetos (moléculas apolares), o aumento do número de átomos de carbono leva a um aumento progressivo no ponto de ebulição, uma consequência das forças de dipolo induzido. Essa relação causal é diretamente atribuída ao aumento da superfície molecular. Se fosse hipoteticamente possível isolar e medir apenas o componente de força, qual seria a relação correta entre a estrutura molecular e a intensidade da interação?",
+    "alternatives": [
+      "Um aumento na superfície molecular corresponde a um aumento no número de ligações covalentes, o que, por sua vez, intensifica a repulsão entre os núcleos atômicos vizinhos.",
+      "O aumento da superfície molecular incrementa a probabilidade e a intensidade da polarização da nuvem eletrônica vizinha, elevando a magnitude das forças de London.",
+      "A maior superfície molecular permite que a molécula se reorganize em estruturas mais compactas, diminuindo a energia de transição entre os estados líquido e gasoso.",
+      "O aumento do tamanho molecular provoca uma diminuição da diferença de eletronegatividade entre os átomos, resultando em dipolos induzidos mais fracos."
+    ],
+    "correct_answer_index": 1
+  }
+]

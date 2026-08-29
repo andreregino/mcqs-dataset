@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Em um contexto de transformação de coordenadas por rotação, uma transformação linear $R$ deve obrigatoriamente satisfazer certas condições matemáticas para ser classificada como uma rotação pura. Se um estudante, ao analisar a condição de preservação de distância, chega à relação $R^T R = I$ (onde $I$ é a matriz identidade), mas negligencia a condição de que o determinante deve ser $\det(R) = +1$, ele comete um erro conceitual grave. Qual é o erro de raciocínio específico ao ignorar $\det(R) = +1$?",
+        "alternatives": [
+            "Ele falha em reconhecer que a condição $R^T R = I$ já implica que a matriz é ortogonal, o que é suficiente para definir qualquer transformação geométrica.",
+            "Ele aceita transformações espaciais que implicam inversões ou reflexões (espelhamentos), pois essas também satisfazem a condição de matriz ortogonal.",
+            "Ele confunde o conceito de preservação de distância com a preservação de orientação, permitindo que o sistema de coordenadas gire em um sentido arbitrário.",
+            "Ele não compreende que, para que a rotação seja puramente uma torção no espaço, o determinante deve ser estritamente $+1$, enquanto $\det(R) = -1$ indica uma inversão (reflexão)."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Considere um sistema de referência que está executando um movimento de rotação no espaço. Em um cenário de mecânica analítica, é fundamental distinguir entre grandezas vetoriais e escalares. Se um corpo rígido está girando, qual das seguintes afirmações descreve corretamente a natureza das grandezas físicas que permanecem invariantes sob a transformação de rotação?",
+        "alternatives": [
+            "O vetor posição $\\mathbf{R}$ e a velocidade $\\mathbf{v}$ do ponto, pois são grandezas vetoriais e sua transformação é previsível pela matriz de rotação.",
+            "O tempo e a massa do corpo, pois são grandezas intrínsecas que não dependem da escolha do sistema de coordenadas.",
+            "O ângulo de rotação $\\theta$ e o vetor velocidade angular $\\boldsymbol{\\omega}$, pois ambos são definidos localmente no referencial giratório.",
+            "O produto escalar de dois vetores, pois ele é sempre preservado, independentemente do tipo de transformação aplicada ao sistema."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao modelar a transformação de grandezas físicas sob uma rotação, definimos o posto de um tensor pela sua transformação. Um tensor de posto $m$ se transforma através da multiplicação de $m$ matrizes de rotação. Se um engenheiro está analisando um campo de tensão, que é classicamente representado por um tensor de posto 2, ele deve compreender que a sua transformação requer a aplicação sequencial de quais elementos matemáticos?",
+        "alternatives": [
+            "Um único fator escalar, pois a tensão é uma grandeza que, apesar de vetorial, pode ser reduzida a um módulo invariante.",
+            "A multiplicação de duas matrizes de rotação, uma para cada índice do tensor, garantindo a transformação correta de suas componentes.",
+            "A simples aplicação da matriz de rotação de ângulo $\\theta$, pois a tensão é intrinsecamente bidimensional.",
+            "A transformação via um operador diferencial, uma vez que a tensão é definida por um gradiente, não apenas por uma matriz."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um sistema está girando exclusivamente em torno do eixo $Z$. A matriz de rotação correspondente, $R_Z(\\theta)$, é dada por $\\begin{pmatrix} \\cos \\theta & -\\sin \\theta & 0 \\ \\sin \\theta & \\cos \\theta & 0 \\ 0 & 0 & 1 \\end{pmatrix}$. Se um aluno tenta calcular o inverso desta matriz, ele comete um erro ao simplesmente substituir $\\theta$ por $-\\theta$ em todos os termos, sem considerar a estrutura de transposição. Qual é o raciocínio correto que justifica que a matriz transposta de $R_Z(\\theta)$ é, de fato, sua inversa?",
+        "alternatives": [
+            "Porque a rotação em torno de um eixo preserva a ortogonalidade, e para matrizes ortogonais, a transposta é sempre igual à inversa, independentemente do ângulo.",
+            "Porque a transposta apenas troca linhas por colunas, e para rotações, essa troca automaticamente anula o efeito angular, retornando ao estado inicial.",
+            "Porque a relação $R_Z(-\\theta) = R_Z(\\theta)^T$ é uma consequência direta da propriedade de que $\\cos(-\\theta) = \\cos(\\theta)$ e $\\sin(-\\theta) = -\\sin(\\theta)$ aplicados à estrutura da matriz.",
+            "Porque o determinante da matriz é sempre 1, e, por definição, qualquer matriz com determinante 1 e transposta igual a inversa é uma matriz de rotação."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Para descrever completamente o movimento de um corpo rígido em rotação arbitrária no espaço, utiliza-se o formalismo dos ângulos de Euler $(\\phi, \\theta, \\psi)$, resultando em uma matriz de rotação geral complexa. Quando se passa da velocidade angular simples (apenas em torno de um eixo fixo) para o caso geral de Euler, a expressão do vetor velocidade angular ($\\boldsymbol{\\omega}$) se torna mais intrincada. Qual é a principal implicação física e matemática da complexidade dessa expressão?",
+        "alternatives": [
+            "A complexidade advém da necessidade de transformar os vetores de eixo de rotação ($\\mathbf{I}'$, $\\mathbf{K}'$) de um referencial fixo para o referencial do corpo, exigindo que os ângulos de Euler sejam expressos em termos das coordenadas cartesianas originais.",
+            "A expressão se torna mais complexa porque os ângulos de Euler não representam rotações sequenciais, mas sim rotacionamentos simultâneos em todos os eixos ao mesmo tempo.",
+            "A complexidade reside no fato de que o vetor velocidade angular $\\boldsymbol{\\omega}$ deve ser decomposto em uma soma de taxas de variação ($\\frac{d\\phi}{dt}, \\frac{d\\theta}{dt}, \\frac{d\\psi}{dt}$) multiplicadas por vetores diretores que dependem explicitamente dos ângulos de Euler.",
+            "A velocidade angular geral deve ser calculada apenas a partir do produto vetorial entre os vetores de posição dos pontos, e os ângulos de Euler são apenas um artefato matemático para simplificar o cálculo."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

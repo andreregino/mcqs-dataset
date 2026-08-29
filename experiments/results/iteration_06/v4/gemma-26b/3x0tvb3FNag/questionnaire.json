@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "De acordo com a perspectiva da sociologia da educação apresentada no texto, por que o processo educativo é definido como um processo de 'humanização'?",
+    "alternatives": [
+      "Porque o ser humano nasce com todas as características sociais necessárias, precisando apenas de instrução técnica para atuar na sociedade.",
+      "Porque o processo educativo permite que o ser humano, que nasce biologicamente incompleto, adquira a cultura e a consciência social necessárias para atuar na história.",
+      "Porque a educação promove o desenvolvimento de habilidades biológicas que permitem ao indivíduo superar suas limitações naturais de forma isolada.",
+      "Porque a educação garante que todos os indivíduos alcancem o mesmo nível de desenvolvimento intelectual, eliminando as diferenças de classe."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um projeto governamental que implementa políticas para reduzir a evasão escolar e fornecer cursos profissionalizantes, mas que ignora as causas estruturais da pobreza e da desigualdade, está operando sob qual função da educação descrita pela autora?",
+    "alternatives": [
+      "Função transformadora, pois busca dar ferramentas práticas para que o aluno mude sua realidade socioeconômica.",
+      "Função reprodutora, pois foca apenas em treinar o aluno para aceitar sua posição na hierarquia social sem questionamentos.",
+      "Função redentora, pois tenta corrigir uma 'distorção' social sem enfrentar as raíções estruturais do sistema capitalista.",
+      "Função de integração nacional, pois busca unificar a cultura dos indivíduos através do trabalho produtivo."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao analisar a transição da Idade Média para a Modernidade, qual fator foi determinante para o surgimento da escola como uma instituição especializada e distinta de outras instâncias educativas (como a família ou o clã)?",
+    "alternatives": [
+      "O fortalecimento da democracia e a eliminação de todas as hierarquias sociais existentes.",
+      "A necessidade de uma instituição que atendesse às demandas da nova organização social, marcada pelo capitalismo e pela industrialização.",
+      "A decisão de grupos religiosos em transferir a responsabilidade da educação exclusivamente para o Estado.",
+      "O fim dos processos de aprendizagem cultural e a substituição da história pela pura racionalidade técnica."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O texto afirma que a agenda neoliberal, iniciada nos anos 90, promoveu o que se chama de 'inclusão excludente'. Avalie o significado dessa expressão com base na argumentação da autora:",
+    "alternatives": [
+      "Houve uma redução do acesso à escola para as classes baixas, focando apenas na elite que pode pagar por serviços privados.",
+      "O sistema educacional tornou-se mais eficiente e democrático, garantindo qualidade para todos através da competição de mercado.",
+      "Houve uma ampliação do acesso quantitativo à escola pública, mas acompanhada de um processo de sucateamento e precarização da qualidade.",
+      "O Estado assumiu a responsabilidade de garantir a qualidade do ensino privado para que o setor público fosse desonerado."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considerando a afirmação de que 'não há escola neutra', como a sociologia da educação interpreta a diferença de qualidade entre o ensino público e o privado no Brasil atual?",
+    "alternatives": [
+      "Como um reflexo do mérito individual, onde a escola privada apenas oferece melhores recursos para quem tem mais 'dom' para o estudo.",
+      "Como uma consequência da disputa de poder, onde a escola privada atende aos interesses da elite (consumo/individualismo) e a pública enfrenta a crise da política neoliberal.",
+      "Como uma falha puramente técnica e orçamentária, que não possui relação com as concepções de mundo ou valores sociais.",
+      "Como um processo natural de evolução da educação, onde o mercado decide quais escolas devem ter qualidade e quais não devem."
+    ],
+    "correct_answer_index": 1
+  }
+]

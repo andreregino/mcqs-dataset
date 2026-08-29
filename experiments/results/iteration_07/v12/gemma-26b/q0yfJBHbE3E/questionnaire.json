@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "A Secretaria Municipal de Educação de São Paulo busca implementar a política de educação integral baseando-se no conceito de 'potenciais educativos' apresentado na aula. Para que esse projeto cumpra o objetivo de uma educação que rompa com a limitação da sala de aula, a gestão deve:",
+    "alternatives": [
+      "Aumentar o tempo de permanência do aluno na escola, focando exclusivamente em disciplinas de reforço escolar.",
+      "Mapear e articular o uso de equipamentos culturais, esportivos e de saúde do território com o currículo escolar.",
+      "Centralizar as decisões pedagógicas na Secretaria de Educação para garantir a padronização do ensino em todas as regiões.",
+      "Isolar a escola de seu entorno para evitar que interferências externas prejudiquem o processo de aprendizagem."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O programa Bolsa Verde passou por transformações significativas entre sua primeira e segunda fases. Ao analisar a transição do modelo de 2011-2016 para o modelo iniciado em 2023, observa-se que a principal mudança na estratégia de gestão pública é:",
+    "alternatives": [
+      "A expansão do foco, que passa de um mero complemento de renda para uma abordagem de desenvolvimento socioambiental e inclusão produtiva.",
+      "A substituição do foco ambiental pelo foco exclusivo no combate à pobreza extrema em áreas urbanas.",
+      "A redução do apoio técnico para priorizar apenas o pagamento de benefícios pecuniários mensais.",
+      "O encerramento do apoio a comunidades tradicionais para focar apenas em assentamentos de reforma agrária."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Os Objetivos de Desenvolvimento Sustentável (ODS) da ONU propõem metas globais que integram dimensões sociais, econômicas e ambientais. No contexto do programa Bolsa Verde, como a política pública se conecta com o cumprimento desses objetivos?",
+    "alternatives": [
+      "Ao promover o crescimento industrial acelerado e a expansão de infraestruturas em grandes centros urbanos.",
+      "Ao incentivar a urbanização de áreas de preservação para facilitar o acesso comercial.",
+      "Ao articular a proteção da biodiversidade e o combate às mudanças climáticas com a melhoria das condições socioeconômicas de populações vulneráveis.",
+      "Ao focar exclusivamente na erradicação da fome, desvinculando-a das questões de desigualdade de gênero e climática."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "A aula aborda a estrutura das redes colaborativas, mencionando que o trabalho voluntário e as parcerias estratégicas envolvem diferentes atores. Segundo a lógica de funcionamento das redes de colaboração apresentada, uma rede colaborativa é caracterizada por:",
+    "alternatives": [
+      "Uma estrutura hierárquica onde o governo detém o controle absoluto sobre as ações da sociedade civil.",
+      "Um arranjo puramente comercial onde o foco principal é o lucro das empresas parceiras.",
+      "A atuação isolada de indivíduos que doam seu tempo sem qualquer mediação de organizações ou do Estado.",
+      "Uma dinâmica de interdependência entre atores que promovem, atores que executam (voluntários) e atores que recebem os benefícios."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Ao analisar o caso dos 'Guias de Potenciais Educativos dos Territórios', é possível inferir que a eficácia de uma parceria estratégica entre o setor público e o terceiro setor na gestão pública depende de:",
+    "alternatives": [
+      "Uma visão integrada que reconhece o território e seus equipamentos como agentes ativos no processo de política pública.",
+      "Uma transferência total de responsabilidade do Estado para as fundações privadas, eliminando a gestão pública.",
+      "Uma padronização curricular que ignore as particularidades culturais e as necessidades locais de cada região.",
+      "Uma redução de custos através da eliminação de parcerias com associações de pesquisa e universidades."
+    ],
+    "correct_answer_index": 0
+  }
+]

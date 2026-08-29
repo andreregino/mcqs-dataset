@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de química observa a dissolução de cloreto de potássio (KCl) em água. Sabendo que o potássio (K⁺) e o cloro (Cl⁻) formam um composto iônico e que a água é uma molécula polar, qual a descrição correta do comportamento microscópico durante a solvatação desse sal?",
+    "alternatives": [
+      "As moléculas de água se organizam de forma que os átomos de hidrogênio, por serem positivos, sejam atraídos pelo íon cloreto e o oxigênio seja atraído pelo íon potássio.",
+      "O oxigênio da água, devido à sua carga parcial negativa, orienta-se em direção ao íon K⁺, enquanto os hidrogênios, com cargas parciais positivas, orientam-se para o íon Cl⁻.",
+      "As moléculas de água interagem com o sal exclusivamente através de dipolos induzidos, já que a carga do sal anula a polaridade da água.",
+      "O processo de solvatação ocorre pois as ligações covalentes da água são rompidas para que os íons de potássio e cloro se integrem à estrutura molecular do líquido."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considere a comparação entre o dióxido de carbono (CO₂) e a água (H₂O). Embora ambas as moléculas possuam ligações covalentes polares entre seus átomos, elas apresentam comportamentos intermoleculares drasticamente diferentes. Esse fenômeno é explicado pelo fato de que:",
+    "alternatives": [
+      "A água é apolar devido à sua geometria angular, o que impede a formação de pontes de hidrogênio.",
+      "O CO₂ possui dipolos permanentes mais fortes que os da água, resultando em um ponto de ebulição mais baixo.",
+      "As interações no CO₂ são do tipo dipolo-dipolo, enquanto na água prevalecem as forças de dispersão de London.",
+      "A soma vetorial dos momentos de dipolo do CO₂ é nula, tornando-o apolar, enquanto a geometria da água resulta em um momento de dipolo diferente de zero."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um engenheiro químico analisa a torre de destilação fracionada de petróleo e observa que hidrocarbonetos com cadeias mais longas (como a parafina) exigem temperaturas muito mais altas para evaporar do que hidrocarbonetos de cadeia curta (como o butano). Com base nos conceitos de forças intermoleculares, essa diferença de temperatura ocorre porque:",
+    "alternatives": [
+      "O aumento da superfície molecular nos hidrocarbonetos maiores intensifica a ocorrência de dipolos induzidos, elevando a força de atração entre as moléculas.",
+      "As moléculas de cadeia longa desenvolvem polaridade permanente devido ao maior número de carbonos, criando ligações de hidrogênio.",
+      "Hidrocarbonetos curtos possuem maior eletronegatividade, o que facilita a transição para o estado gasoso.",
+      "A parafina, por ser sólida, possui ligações iônicas internas que impedem a evaporação em baixas temperaturas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao analisar os pontos de ebulição dos hidretos das famílias 4A, 5A, 6A e 7A, nota-se que a maioria segue uma tendência de crescimento conforme aumenta o tamanho do átomo. Contudo, substâncias como HF, H₂O e NH₃ fogem a esse padrão, apresentando pontos de ebulição inesperadamente altos. Qual a falha de raciocínio em afirmar que esse aumento se deve apenas ao tamanho da superfície molecular dessas três substâncias?",
+    "alternatives": [
+      "O erro é ignorar que moléculas menores têm maior facilidade de criar dipolos induzidos do que moléculas maiores.",
+      "A falha está em não considerar que o tamanho do átomo reduz a eletronegatividade, diminuindo a temperatura de ebulição.",
+      "O equívoco é desconsiderar a alta diferença de eletronegatividade entre H e F, O ou N, que gera ligações de hidrogênio, forças muito mais intensas que as de dispersão.",
+      "O erro é assumir que a geometria angular dessas moléculas anula o momento de dipolo, tornando-as apolares."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um químico compara dois isômeros da fórmula molecular C₅H₁₂, sendo um deles uma cadeia linear (pentano) e o outro uma cadeia altamente ramificada e compacta. Ele propõe que o isômero ramificado terá um ponto de ebulição menor que o linear. Avalie a viabilidade dessa proposta com base na teoria de dipolos induzidos:",
+    "alternatives": [
+      "A proposta é inviável, pois a massa molecular é a mesma, logo a força de atração entre as moléculas não deveria mudar.",
+      "A proposta é viável, pois a redução da superfície de contato no isômero ramificado diminui a intensidade das interações de dipolo induzido.",
+      "A proposta é inviável, pois ramificações aumentam a polaridade da molécula, elevando o ponto de ebulição.",
+      "A proposta é viável, pois a geometria compacta favorece a formação de ligações de hidrogênio entre as moléculas de pentano."
+    ],
+    "correct_answer_index": 1
+  }
+]

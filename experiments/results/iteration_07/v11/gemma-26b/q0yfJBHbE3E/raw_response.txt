@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um gestor escolar decide implementar um programa de 'Educação Integral' focando exclusivamente na ampliação da carga horária em sala de aula e na contratação de novos professores de disciplinas tradicionais. Com base no conceito de 'Guias de Potenciais Educativos' apresentado no texto, por que essa estratégia é considerada insuficiente para uma educação integral?",
+        "alternatives": [
+            "Porque a educação integral exige que o aprendizado extrapole os limites da sala de aula, integrando recursos e espaços do território (como clubes e bibliotecas) ao processo educativo.",
+            "Porque o sucesso do projeto depende obrigatoriamente de um patrocínio direto de fundações privadas, como o Itaú Social.",
+            "Porque o foco deve ser apenas na reforma do currículo nacional, e não na utilização dos recursos locais.",
+            "Porque a ampliação do tempo escolar deve ser acompanhada de uma digitalização obrigatória de todo o material didático."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um analista de políticas públicas afirma que o programa Bolsa Verde deve ser tratado como um programa de transferência de renda puramente financeiro, similar a um auxílio-desemprego, visando apenas mitigar a pobreza extrema. De acordo com as características da segunda fase do programa, qual é a falha nessa análise?",
+        "alternatives": [
+            "O analista ignora que o programa é destinado exclusivamente a populações de áreas urbanas e periféricas.",
+            "O analista acredita que o programa não oferece nenhum tipo de assistência técnica ou inclusão socioprodutiva.",
+            "A análise é limitada pois o programa exige que o benefício esteja vinculado ao compromisso das famílias com a conservação e o uso sustentável do meio ambiente.",
+            "O analista esquece que o valor do benefício é fixado apenas com base na inflação do setor agrícola."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Uma prefeitura lança uma campanha de conscientização ambiental focada apenas na redução de resíduos sólidos, sem conectar essa ação a projetos de educação, saúde ou geração de renda local. Sob a ótica dos Objetivos de Desenvolvimento Sustentável (ODS) discutidos, por que essa abordagem é criticável?",
+        "alternatives": [
+            "Porque os ODS determinam que todas as ações ambientais devem ser financiadas exclusivamente pelo G20.",
+            "Porque os ODS promovem a visão de que as questões ambientais estão interligadas às dimensões sociais, econômicas e de bem-estar da população.",
+            "Porque os ODS estabelecem que a erradicação da fome deve ser o único objetivo tratado antes de qualquer ação climática.",
+            "Porque o foco em resíduos sólidos impede o crescimento de indústrias e a inovação tecnológica."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Uma grande empresa decide criar um programa de voluntariado corporativo, mas estabelece que a participação de seus colaboradores é obrigatória e será contabilizada como métrica de desempenho individual para fins de promoção. Considerando a gestão do voluntariado abordada no texto, qual o principal problema conceitual dessa prática?",
+        "alternatives": [
+            "A empresa falha ao não distinguir os papéis de quem promove, quem pratica e quem recebe a ação.",
+            "A empresa ignora que o acesso à internet é o principal motor para a divulgação de causas sociais.",
+            "A empresa não está utilizando os canais de orçamento participativo do município para gerir seus funcionários.",
+            "A abordagem ignora a importância de entender as motivações individuais e a natureza intrínseca da doação e do voluntariado."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Um proponente de políticas públicas defende que, para garantir a eficácia da gestão, o Estado deve centralizar todas as decisões e recursos em suas próprias secretarias, evitando parcerias com o terceiro setor ou empresas privadas. Analisando o conceito de 'trabalho em rede' apresentado na aula, por que essa visão é questionável?",
+        "alternatives": [
+            "Porque a centralização é a única forma de garantir que os direitos dos cidadãos sejam assistidos por leis e programas.",
+            "Porque a gestão em rede pressupõe a articulação intersetorial (saúde, cultura, esporte, etc.) para responder às complexidades sociais.",
+            "Porque o modelo de parcerias impede a existência de canais de participação cidadã, como os conselhos participativos.",
+            "Porque o setor privado é o único capaz de fornecer a infraestrutura tecnológica necessária para a gestão pública."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

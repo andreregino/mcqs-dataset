@@ -1,0 +1,26 @@
+[Música] 
+
+Hoje, vamos discutir a {estrutura molecular} e a {estrutura eletrônica} utilizando o exemplo do sulfato, assim como fizemos anteriormente com o carbonato. Começaremos verificando o número total de elétrons e distribuindo-os em pares na camada de valência. O enxofre possui {seis} elétrons, enquanto cada átomo de oxigênio também tem {seis} elétrons. Considerando os dois {-} ozônio, temos um total de {32} elétrons disponíveis.
+
+Agora, como no carbonato, colocamos o {elétron negativo} na parte central e distribuímos os átomos ao redor. Distribuímos {os elétrons} em torno do átomo central: 1, 2, 3, 4. Depois, vamos distribuir o restante nos átomos periféricos. Contamos agora: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15 e 16. Todos os átomos estão com {oito elétrons}, certo? Tanto os oxigênios quanto o enxofre central têm {elétrons} suficientes.
+
+Entretanto, ao medir a {distância de ligação} entre o enxofre e o oxigênio, encontramos um valor menor do que o esperado para uma ligação simples. Isso complica a estrutura de Lewis, onde a regra do octeto está satisfeita. Quando estudamos diferentes compostos, observamos que a ligação, embora simples, tem um caráter de {ligação dupla}. A ordem de ligação do enxofre com o oxigênio, por exemplo, é 1,3, o que indica que a distância dessas ligações é menor do que a de uma simples, mas maior do que a de uma dupla.
+
+Por isso, quando encontramos que a distância SO é menor que a esperada para ligações simples, inferimos que essa ligação tem um caráter de dupla. Temos, assim, várias possibilidades para representar essas ligações. A primeira possibilidade é que a ligação dupla pode estar em posições diferentes, num total de 4 locais distintos. Portanto, essas estruturas são equivalentes em termos de energia, mesmo que eletronicamente não sejam. 
+
+No caso dos elementos a partir do terceiro período, que são não metais, eles podem acomodar mais elétrons, quebrando a regra do octeto, principalmente os metais. Posso adicionar mais duplas em certas estruturas, e isso gera diferentes arranjos eletrônicos, mas não significa que todas são estáveis.
+
+Vamos contar quantas estruturas iguais existem para essa distribuição eletrônica. Ao considerar as duplas, teremos quatro estruturas de ressonância, pois estamos apenas alterando a posição da dupla. A questão agora é: como posso decidir qual dessas arranjos eletrônicos é mais estável? Para simplificar, a geometria molecular do sulfato deve ser considerada. Ele não diferencia ligações duplas de simples.
+
+Assim, a geometria molecular do sulfato pode ser abordada considerando a disposição dos pares eletrônicos em torno do átomo central, conforme o modelo de VSEPR. Relembrando, as ligações covalentes não precisam ser tratadas da mesma forma. É essencial termos um indicador para identificar qual estrutura é mais estável. Aqui, a carga formal desempenha um papel crucial.
+
+A carga formal de um átomo é uma carga hipotética que atribuímos a um átomo considerando a ligação covalente pura, ou seja, o compartilhamento de elétrons. A fórmula para calcular a carga formal é: carga formal = elétrons de valência - elétrons isolados - 1/2 (elétrons compartilhados). Por exemplo, para o enxofre, que tem {seis} elétrons de valência e um número de elétrons isolados {variável} dependendo da estrutura, se compartilhamos {oito} elétrons, teremos:
+
+- Estrutura 1: carga formal do enxofre = 6 - 0 - 4 = +2.
+- Estrutura 2: considerando outras variações...
+
+Neste ponto, o que devemos observar são as separações de carga e como isso afeta a estabilidade da molécula. Estruturas com alta separação de carga são menos estáveis. Portanto, ao calcular as cargas formais, procuramos minimizá-las e escolher a estrutura que tenha a menor separação de carga. A estrutura mais estável é aquela que distribui os elétrons de maneira mais equilibrada, evitando concentrações de carga.
+
+Assim, quanto mais distribuídas as cargas, mais estável o sistema se torna. Essa abordagem é válida não só para o sulfato, mas para muitas outras estruturas em química, especialmente na química orgânica. 
+
+[Música]

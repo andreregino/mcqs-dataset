@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considere a matriz de rotação em torno do eixo Z dada por\n\n\\[ \n\\begin{bmatrix}\n\\cos \\theta & -\\sin \\theta & 0 \\\\\n\\sin \\theta & \\cos \\theta & 0 \\\\\n0 & 0 & 1 \n\\end{bmatrix}\n\\]\n\nExplique como as coordenadas de um ponto (X, Y, Z) são transformadas após essa rotação em um ângulo θ e como isso preserva a distância do ponto à origem.",
+    "alternatives": [
+      "As novas coordenadas são \\(X' = \\cos \\theta X - \\sin \\theta Y\\), \\(Y' = \\sin \\theta X + \\cos \\theta Y\\) e \\(Z' = Z\\), garantindo que a distância \\(X^2 + Y^2 + Z^2\\) é preservada.",
+      "As novas coordenadas são \\(X' = \\sin \\theta X + \\cos \\theta Y\\), \\(Y' = \\cos \\theta X - \\sin \\theta Y\\) e \\(Z' = Z\\), mas a distância não é preservada.",
+      "As novas coordenadas são \\(X' = X\\), \\(Y' = Y\\), e \\(Z' = Z\\) sem nenhuma mudança, o que preserva a distância.",
+      "As novas coordenadas são obtidas trocando X e Y; isso altera a distância do ponto à origem."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um engenheiro precisa analisar um corpo rígido que está sendo girado simultaneamente em torno dos eixos X, Y e Z. Sabendo que essa rotação geral pode ser decomposta em três ângulos de Euler (fi, theta e psi), qual sequência correta de rotações deve ser aplicada para obter a matriz de rotação geral do corpo?",
+    "alternatives": [
+      "Rotação em torno do eixo Z por fi, depois em torno do eixo X (linha nodal) por theta e finalmente em torno do eixo Z linha por psi.",
+      "Rotação em torno do eixo X por theta, depois em torno do eixo Y por psi e finalmente em torno do eixo Z por fi.",
+      "Rotação em torno do eixo Y por psi, depois em torno do eixo Z por fi e finalmente em torno do eixo X por theta.",
+      "Rotação em torno do eixo Z linha por psi, depois em torno do eixo X por fi e finalmente em torno do eixo Z por theta."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare as propriedades da matriz de rotação em relação a sua inversa e transposta. Qual das afirmações a seguir é correta?",
+    "alternatives": [
+      "A matriz transposta de uma matriz de rotação é igual à sua inversa, e o determinante da matriz é sempre +1.",
+      "A matriz transposta de uma matriz de rotação é igual à sua própria matriz, e o determinante pode ser tanto +1 quanto -1.",
+      "A matriz de rotação não possui matriz inversa e sua transposta é diferente da inversa.",
+      "O determinante da matriz de rotação é zero, indicando que não é invertível."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte afirmação: 'O vetor velocidade angular de um corpo rígido em rotação pode ser expresso como a soma das taxas instantâneas de variação dos ângulos de Euler multiplicadas pelos respectivos versores associados aos eixos de rotação.' Com base no texto, essa afirmação é:",
+    "alternatives": [
+      "Correta, pois a velocidade angular mais geral é dada pela soma das derivadas dos ângulos de Euler vezes os versores K, I linha e K linha.",
+      "Incorreta, pois a velocidade angular depende apenas do primeiro ângulo de Euler fi e seu versor associado K.",
+      "Incorreta, porque os ângulos de Euler não estão relacionados ao vetor velocidade angular do corpo rígido.",
+      "Correta, mas os versores associados não são os mencionados, são sempre os vetores I, J e K originais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Dado um ponto fixo no espaço com vetor de posição R, ao realizarmos uma rotação do referencial associada à matriz de rotação R, como podemos representar matematicamente a transformação do vetor posição \"R\" para \"R linha\"?",
+    "alternatives": [
+      "\"R linha\" pode ser obtido multiplicando a matriz de rotação R pelo vetor coluna \"R\": \\( \\mathbf{R_{linha}} = \\mathbf{R} \\cdot \\mathbf{R} \\, \\) (onde o primeiro R é a matriz e o segundo o vetor posição).",
+      "\"R linha\" é o vetor original \"R\" somado ao determinante da matriz de rotação.",
+      "\"R linha\" é o vetor obtido pela adição dos coeficientes do vetor posição com os elementos da matriz de rotação.",
+      "\"R linha\" é obtido pela inversão da matriz de rotação multiplicada pelo vetor posição."
+    ],
+    "correct_answer_index": 0
+  }
+]

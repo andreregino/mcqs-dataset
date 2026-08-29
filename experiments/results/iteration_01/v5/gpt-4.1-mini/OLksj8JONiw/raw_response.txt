@@ -1,0 +1,79 @@
+```json
+{
+  "planning": {
+    "central_concepts": [
+      "Forças intermoleculares e seus tipos (íon-dipolo, dipolo-dipolo, dipolo induzido)",
+      "Polaridade molecular e momento dipolar resultante",
+      "Ligação de hidrogênio e sua influência nas propriedades físicas",
+      "Influência do tamanho e eletronegatividade nos pontos de ebulição",
+      "Interações e propriedades físicas de moléculas apolares"
+    ],
+    "concept_relations": [
+      "A polaridade molecular determina o tipo de interação intermolecular predominante (dipolo-dipolo em moléculas polares e dipolo induzido em apolares).",
+      "Ligação de hidrogênio é um tipo especial e mais forte de interação dipolo-dipolo, ocorrendo apenas quando o hidrogênio está ligado a F, O ou N.",
+      "O tamanho da molécula e a eletronegatividade dos átomos influenciam a intensidade das forças intermoleculares e, consequentemente, o ponto de ebulição.",
+      "Moléculas apolares apresentam forças intermoleculares mais fracas, baseadas em dipolos induzidos, cuja intensidade aumenta com a superfície molecular.",
+      "A dissolução de sais em água depende da interação entre íons e moléculas polares, através do processo de solvatação."
+    ],
+    "common_misconceptions": [
+      "Supor que moléculas com ligações polarizadas sempre são polares no conjunto (ex.: CO2 é polar erroneamente).",
+      "Confundir ligação iônica com ligação de hidrogênio ou forças dipolo-dipolo.",
+      "Achar que a ligação de hidrogênio ocorre em qualquer molécula com hidrogênio.",
+      "Considerar que o tamanho da molécula não influencia a força das interações intermoleculares.",
+      "Negligenciar a existência e influência dos dipolos induzidos em moléculas apolares."
+    ]
+  },
+  "questions": [
+    {
+      "stem": "Considerando a molécula de dióxido de carbono (CO2), que possui ligações covalentes polares entre carbono e oxigênio, por que essa molécula é considerada apolar?",
+      "alternatives": [
+        "Porque a geometria linear da molécula faz com que os momentos de dipolo das ligações se anulem, resultando em momento de dipolo total zero.",
+        "Porque o carbono é um átomo menos eletronegativo do que o oxigênio, tornando a molécula completamente apolar.",
+        "Porque o dióxido de carbono é formado por átomos do mesmo elemento químico, o que garante sua apolaridade.",
+        "Porque as ligações são iônicas e não covalentes, eliminando a polaridade na molécula."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Qual é o principal motivo da água possuir um ponto de ebulição muito maior que o esperado para outras moléculas da mesma família que apresentam ligações covalentes polares?",
+      "alternatives": [
+        "A presença da ligação de hidrogênio entre as moléculas de água, que gera fortes interações intermoleculares específicas.",
+        "O tamanho da molécula de água é muito maior, aumentando a superfície de contato e, consequentemente, a força intermolecular.",
+        "A água é apolar, portanto suas interações são baseadas em dipolos induzidos, que são muito fortes.",
+        "Porque o oxigênio na água forma ligações iônicas com o hidrogênio, gerando uma rede cristalina."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Quando o cloreto de sódio (NaCl) é dissolvido em água, o que explica, a nível microscópico, o processo de dissolução do sal no líquido?",
+      "alternatives": [
+        "A solvatação, em que as moléculas de água cercam os íons Na⁺ e Cl⁻ com as extremidades de cargas opostas, facilitando sua dispersão.",
+        "A formação de ligações covalentes entre os íons do sal e a água, fazendo com que o NaCl se transforme em uma nova molécula.",
+        "A neutralização das cargas dos íons por meio da troca de elétrons com as moléculas de água.",
+        "A inexistência de interações entre as moléculas de água e o sal, resultando apenas na separação física das partículas."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Sobre as interações entre moléculas apolares, quais das características abaixo são corretas?",
+      "alternatives": [
+        "As interações ocorrem por meio de dipolos temporários ou induzidos, com intensidade crescente conforme aumenta o tamanho da molécula.",
+        "São interações permanentes e fortes, semelhantes às ligações de hidrogênio que ocorrem em moléculas polares.",
+        "Não existem interações entre moléculas apolares pois elas não possuem cargas elétricas.",
+        "A eletronegatividade dos átomos nessas moléculas produz dipolos permanentes que explicam sua alta temperatura de ebulição."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Comparando hidretos das famílias 4A a 7A, observa-se que moléculas menores como NH3, H2O e HF apresentam pontos de ebulição muito maiores que o esperado. Qual a razão principal para essa exceção à tendência geral de aumento do ponto de ebulição com o tamanho da molécula?",
+      "alternatives": [
+        "A presença da ligação de hidrogênio — uma interação intermolecular excepcionalmente forte entre átomos de H ligados a N, O ou F — que eleva significativamente as temperaturas de ebulição.",
+        "Porque essas moléculas são apolares e o aumento do tamanho não afeta sua natureza.",
+        "Devido à baixa eletronegatividade dos átomos envolvidos, o que enfraquece as interações intermoleculares.",
+        "Porque seus momentos de dipolo resultantes são nulos, eliminando qualquer interação dipolar."
+      ],
+      "correct_answer_index": 0
+    }
+  ]
+}
+```

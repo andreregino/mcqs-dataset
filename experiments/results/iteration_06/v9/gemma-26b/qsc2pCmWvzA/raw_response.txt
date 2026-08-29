@@ -1,0 +1,54 @@
+```json
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação está realizando a pesquisa do 'estado da arte' para seu Projeto Integrador sobre segurança em nuvem. Ele encontra um artigo científico extremamente relevante e com alto número de citações, porém, publicado em 2014. Ao tentar utilizar este artigo para justificar a existência de um 'gap' (lacuna) de pesquisa atual, o estudante comete um erro de análise técnica. Por quê?",
+    "alternatives": [
+      "O número de citações indica que o problema já foi resolvido por outros pesquisadores, tornando o artigo irrelevamente acadêmico.",
+      "A data de publicação sugere que a tecnologia evoluiu e que o problema descrito pode já ter sido solucionado, não representando mais um 'gap' atual.",
+      "Artigos com muitas citações não servem para identificar lacunas, pois focam apenas no que já é consolidado e não no que é experimental.",
+      "O erro reside no fato de que pesquisas de 'estado da arte' devem se limitar exclusivamente a ferramentas modernas como o Google Trends, ignorando bases tradicionais."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considere o seguinte trecho de um relatório de projeto: 'O objetivo deste trabalho é desenvolver um aplicativo de monitoramento de sensores. A conclusão deste relatório detalha as linguagens de programação utilizadas e o banco de dados escolhido para a implementação.' Com base nos conceitos de metodologia de pesquisa apresentados na aula, identifique a falha na estrutura desse relatório.",
+    "alternatives": [
+      "A conclusão não deve mencionar tecnologias, pois estas pertencem apenas à etapa de desenvolvimento.",
+      "O relatório falha ao não apresentar uma hipótese de que o aplicativo terá impacto no mercado.",
+      "O erro é não ter utilizado o Google Scholar para validar as linguagens de programação citadas.",
+      "A conclusão está incorreta porque ela deveria ser a resposta direta ao objetivo e à questão norteadamente proposta, e não apenas um resumo técnico."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um empreendedor de tecnologia deseja realizar uma análise estratégica para abrir uma nova startup. Ele precisa de dois tipos de informações: 1) Entender o volume de interesse e a evolução da busca por 'aplicativos de logística' ao longo dos últimos meses no Brasil; 2) Encontrar a base teórica e científica mais confiável para fundamentar o desenvolvimento tecnológico do seu produto. Para atender a ambos os objetivos, a combinação de ferramentas mais adequada é:",
+    "alternatives": [
+      "Utilizar o ResearchGate para medir a evolução do interesse e o Google Scholar para encontrar a base teórica.",
+      "Utilizar o Mendeley para medir a evolução do interesse e o Google Trends para encontrar a base teórica.",
+      "Utilizar o Google Trends para medir a evolução do interesse de mercado e o Google Scholar para encontrar a base teórica científica.",
+      "Utilizar o Google Scholar para medir a evolução do interesse e o SciELO para identificar tendências de busca no Brasil."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Avalie a seguinte proposta de projeto: 'Desenvolveremos um novo sistema de navegação GPS global, competindo diretamente com o Google Maps, pois acreditamos que criar uma nova categoria de serviço é a única forma de inovação real.' Com base na lógica de 'Busca de Gaps' e 'Estado da Arte' apresentada pelo professor, essa proposta é:",
+    "alternatives": [
+      "Inovadora, pois a criação de uma nova categoria de serviço é o único modo de atender a uma demanda que o Google Maps ainda não atendeu.",
+      "Inviável, pois a identificação de um gap não exige a criação de uma nova categoria, mas sim encontrar uma demanda ou melhoria dentro do que já existe, como o exemplo do Waze.",
+      "Correta, pois o uso de ferramentas experimentais exige que o pesquisador ignore o que já foi resolvido para focar no desconhecido.",
+      "Incompleta, pois o projeto só teria valor se utilizasse o ResearchGate para encontrar usuários que já utilizam o Google Maps."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Se um pesquisador identificar que o interesse por um determinado termo de pesquisa em uma ferramenta de análise de tendências está em queda constante nos últimos três anos, qual seria a inferência mais lógica para a sua 'Busca de Gaps'?",
+    "alternatives": [
+      "O tema é uma oportunidade emergente e deve ser o foco principal do projeto.",
+      "O tema provavelmente já foi saturado ou o gap já foi respondido, indicando que a oportunidade de inovação está diminuindo.",
+      "O pesquisador deve focar em ferramentas experimentais, pois o interesse do público não afeta a validade científica da pesquisa.",
+      "A pesquisa de negócios deve ser substituída por uma pesquisa puramente acadêmica para recuperar o interesse do assunto."
+    ],
+    "correct_answer_index": 1
+  }
+]
+```

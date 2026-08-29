@@ -1,0 +1,104 @@
+ ```json
+[
+    {
+        "stem": "A sociologia da educação compreende que o processo educativo humaniza o ser humano ao longo da história e da cultura. Considerando essa definição, por que a escola, tal como a conhecemos hoje, surgiu especificamente na modernidade, e não em períodos anteriores como a Idade Média?",
+        "alternatives": [
+            "Porque apenas na modernidade os seres humanos nasceram biologicamente inacabados, necessitando de instituições especializadas.",
+            "Porque a modernidade trouxe transformações sociais complexas — como novas classes sociais, industrialização e capitalismo — que exigiram uma instituição específica para a formação de jovens, além de fortalecer a integração cultural dos estados nacionais.",
+            "Porque na Idade Média o processo de humanização era biológico e automático, não necessitando de mediação cultural.",
+            "Porque a escola medieval era privada e exclusiva da Igreja, impedindo acesso às classes populares."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Segundo o texto, um ser humano torna-se 'realmente humano' do ponto de vista sociológico quando:",
+        "alternatives": [
+            "Completa seu desenvolvimento biológico e neural, adquirindo capacidade de raciocínio abstrato.",
+            "Atinge a maioridade civil e obtém documentos que comprovam sua cidadania.",
+            "Torna-se consciente da realidade social em que vive e capaz de atuar na construção e transformação dessa realidade ao longo da história.",
+            "Domina as técnicas de leitura e escrita, superando o estágio de analfabetismo funcional."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um gestor escolar afirma que a desigualdade social é uma 'distorção passageira' do sistema que pode ser corrigida através de programas compensatórios na escola, sem necessidade de mudanças estruturais na sociedade. Essa concepção está alinhada à qual função da educação escolar identificada no texto?",
+        "alternatives": [
+            "Função redentora, pois considera a desigualdade como mero desvio passível de correção pelas instituições escolares.",
+            "Função transformadora, pois propõe programas ativos para resolver problemas sociais.",
+            "Função reprodutora, pois reconhece a desigualdade como estrutural e natural.",
+            "Função democrática, pois pressupõe a neutralidade da escola na correção de distorções."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar o fracasso escolar de estudantes deClasses populares, um professor conclui que 'algumas crianças simplesmente não nasceram com o dom para estudar, enquanto outras têm talento natural'. Segundo a crítica da função reprodutora apresentada no texto, qual o equívoco fundamental desse raciocínio?",
+        "alternatives": [
+            "Desconsiderar o papel da família na primeira infância.",
+            "Sobrestimar a capacidade pedagógica da escola pública.",
+            "Ignorar a existência de distorções estruturais que poderiam ser corrigidas.",
+            "Naturalizar diferenças sociais como diferenças individuais, atribuindo à vítima a responsabilidade exclusiva pelo fracasso e legitimando as desigualdades."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Durante o regime militar, houve grande expansão da escola pública brasileira, acompanhada, no entanto, por investimentos insuficientes na qualidade do ensino. Qual foi, segundo o texto, a principal intenção política por trás dessa combinação de expansão com baixa qualidade?",
+        "alternatives": [
+            "Implementar a pedagogia de Paulo Freire de massificação da educação popular.",
+            "Controlar indiretamente o acesso da população ao ensino universitário, que era foco de resistência ao regime.",
+            "Preparar o terreno para a privatização neoliberal das décadas seguintes.",
+            "Eliminar o analfabetismo técnico necessário à industrialização nacional."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um município implementa uma política de matrículas em massa na rede pública, ampliando drasticamente o acesso, mas mantendo salários docentes baixos, formação inicial precária e infraestrutura deteriorada. Posteriormente, justifica-se que a educação é um 'serviço' que deve ser 'adquirido' no mercado por quem busca qualidade. Esse conjunto de medidas caracteriza a lógica de qual projeto educacional?",
+        "alternatives": [
+            "O projeto nacional-popular de desenvolvimento econômico e inclusão.",
+            "A pedagogia crítica inspirada em Paulo Freire.",
+            "A agenda neoliberal e a política de 'inclusão excludente', que amplia acesso ao mesmo tempo em que aprofunda a crise de qualidade.",
+            "O desenvolvimentismo técnico-estatal do período militar."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um especialista propõe que as escolas públicas devem copiar o modelo das escolas privadas de elite, pois estas demonstram melhor desempenho em avaliações padronizadas. Avaliando essa proposta segundo o argumento da autora, qual seria a crítica fundamental?",
+        "alternatives": [
+            "Que as escolas privadas não possuem, de fato, melhor infraestrutura que as públicas.",
+            "Que as avaliações padronizadas são instrumentos antiquados e devem ser abolidas.",
+            "Que a qualidade da escola privada atende a interesses de consumo, competição e individualismo, sendo inadequada para a escola pública que deve formar para a cidadania e transformação social.",
+            "Que o governo nunca investiu suficiente nas escolas públicas para permitir essa comparação."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Compare as abordagens educacionais dos governos militares (pós-1964) e dos governos neoliberais (pós-1996). Embora distintas em suas retóricas, em que aspecto elas se assemelham quanto ao resultado social da educação, segundo a análise da autora?",
+        "alternatives": [
+            "Ambas mantiveram mecanismos que, apesar de expandir o sistema escolar, reproduziram desigualdades: a primeira através do controle técnico e limitação de acesso ao ensino superior; a segunda através da precarização, flexibilização estatal e mercantilização do ensino.",
+            "Ambas priorizaram a pedagogia crítica de Paulo Freire como ferramenta de conscientização política.",
+            "Ambas eliminaram completamente a influência privada na educação nacional.",
+            "Ambas garantiram a mesma qualidade de ensino para todas as classes sociais, democratizando efetivamente o conhecimento."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma escola declara-se 'técnicamente neutra', afirmando ensinar apenas 'competências cognitivas' sem se envolver em questões ideológicas ou políticas. No entanto, seu currículo silencia as histórias de grupos marginalizados e canoniza apenas produções culturais europeias. Segundo o conceito de não-neutralidade e a função transformadora apresentados no texto, qual seria a atitude pedagógica adequada para esta instituição?",
+        "alternatives": [
+            "Manter a neutralidade técnica para evitar a chamada 'doutrinação ideológica'.",
+            "Reconhecer que a alegada neutralidade esconde relações de poder e promover uma aprendizagem crítica que instrumentalize os estudantes para perceber e questionar essas exclusões.",
+            "Focar exclusivamente na preparação para o mercado de trabalho, deixando questões culturais para a família.",
+            "Adotar a função redentora, oferecendo aulas extras de história geral aos alunos que demonstrarem interesse."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Analise a seguinte afirmação sobre a política educacional do governo Lula (2003-2010): 'Diferentemente dos governos anteriores, rompeu-se com o neoliberalismo na educação ao priorizar a escola pública e manter as privatizações apenas como exceção necessária'. De acordo com a análise crítica da autora, esse posicionamento contém qual problema?",
+        "alternatives": [
+            "Erra ao atribuir ao governo Lula a manutenção das privatizações, pois estes governos as extinguiram.",
+            "Confunde o período militar com o governo Lula quanto à expansão universitária.",
+            "Falha ao considerar que, segundo a autora, o governo Lula não rompeu com o neoliberalismo, mas sim aprofundou suas políticas, mantendo flexibilização estatal e lógica de mercado.",
+            "Desconhece que o período Lula implementou exclusivamente o projeto nacional-popular freiriano."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

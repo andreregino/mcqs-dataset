@@ -1,0 +1,41 @@
+[Música] 
+
+Olá, pessoal! Eu sou o professor Hamilton e, nas próximas três aulas, vamos tratar da História do Pensamento Evolutivo, nas aulas 5, 6 e 7. Existe uma ênfase muito grande entre os pesquisadores que trabalham atualmente com ensino de ciências, no uso da história da ciência como ferramenta no ensino das ciências. E é isso que vamos explorar nessas próximas aulas.
+
+Na aula de hoje, falaremos um pouco sobre o pensamento evolutivo, especialmente na Antiguidade. Ao me referir à Antiguidade, estou pensando na Antiguidade Clássica, em particular na civilização grega, que se desenvolveu entre os séculos VI antes de Cristo até o século V depois de Cristo, quando ocorreu a queda do Império Romano. Vamos focar nos primeiros séculos antes de Cristo, quando a civilização grega floresceu na península que hoje conhecemos como Grécia, no sul da península balcânica, no Peloponeso, na Ásia Menor e no sul da Itália.
+
+Nesses locais, surgiram os primeiros pensadores, conhecidos como {pré-socráticos}, que foram, na civilização ocidental, os primeiros a tentar articular e organizar uma explicação racional para os fenômenos naturais, distinta das explicações mitológicas e místicas. O que eles tentaram fazer foi criar um discurso que os gregos associavam à ideia de {Logos}, ou seja, montar um estudo racional sobre os fenômenos naturais.
+
+Podemos identificar vários desses pensadores, alguns dos quais se dedicaram ao fenômeno biológico. Hoje, iremos estudar o apogeu desse pensamento, que se cristalizou nas figuras de dois pensadores pós-socráticos, ou seja, que viveram após Sócrates: Platão e o seu discípulo, Aristóteles.
+
+Começando pelo mestre, Platão era um filósofo que tinha diversos interesses, mas um deles, talvez o central, era a busca pelo que os gregos chamavam de {episteme}. A tradução atual seria algo como conhecimento verdadeiro, um conhecimento justificado e verdadeiro. Como podemos entender essa ideia de episteme? Esse conhecimento verdadeiro seria aquele que não muda; ou seja, a verdade não muda. Não existe algo que era verdadeiro ontem e é falso hoje. Se a verdade é algo que entendemos como eterno, imutável e independente da opinião de cada um, não é possível que um tenha uma opinião e outro, uma diferente, ambas sendo verdadeiras. 
+
+Os gregos diferenciavam episteme de {doxa}, que para eles correspondia à ideia de opinião, uma vez que cada época histórica e cada pessoa possui sua própria opinião, que muda com o tempo. A episteme, por sua vez, é fixa. Platão estava interessado em entender como podemos alcançar essa episteme, esse conhecimento verdadeiro.
+
+Uma das vias para isso poderia ser a dos sentidos, mas, para Platão, os sentidos são fontes inseguras para a obtenção do conhecimento, sendo mais confiáveis a razão. Por meio da razão, consigo compreender esse conhecimento verdadeiro. Como consequência, Platão formula sua famosa teoria das ideias, ou das formas ideais.
+
+Imaginem a forma ideal de um triângulo ou de um círculo. O triângulo perfeito existe apenas na mente de cada um de nós, mas um triângulo físico, por mais bem feito que seja, sempre apresentará alguma imperfeição. A forma ideal do triângulo é eterna e imutável, representando a verdadeira episteme que Platão busca, ou seja, o conhecimento verdadeiro está nesse mundo das ideias.
+
+Platão acreditava que o mundo das ideias possui mais realidade do que o mundo físico, que obtemos através dos sentidos. Para ele, a realidade física é ilusória, um reflexo imperfeito do mundo das ideias. Essa teoria sugere que existem formas ideais, como a forma ideal de um cavalo, da qual derivam os cavalos particulares, que são imperfeitos e têm características acidentais, como tamanho e cor. Essa essência, a forma ideal do cavalo, é fixa e imutável.
+
+A partir dessas ideias, Platão propõe o essencialismo e o fixismo. O mundo real, que importa conhecer, é composto por essências fixas e eternas. Essas características serão muito marcantes ao longo da história do pensamento biológico.
+
+O discípulo de Platão, Aristóteles, entrou na academia de Platão aos 18 anos e passou 20 anos estudando com seu mestre, até fundar sua própria escola, o Liceu. Ao contrário de Platão, Aristóteles tinha uma visão mais realista do mundo e estava mais preocupado com a realidade física das coisas. Ele queria entender como essas coisas mudam e se desenvolvem, e é considerado o pai da biologia, tendo exercido grande influência nas ciências naturais.
+
+Uma das características marcantes do pensamento aristotélico é a Teoria das Quatro Causas. Para Aristóteles, "conhecer é conhecer as causas". Existem quatro tipos de causas. A primeira é a causa material, que se refere à matéria de que uma coisa é feita. Por exemplo, a causa material de uma estátua de bronze é o próprio bronze. 
+
+A segunda causa é a causa eficiente, que diz respeito a algo que deu forma àquela estátua, como o escultor que, com seus golpes de ferramenta, moldou o bronze. 
+
+A terceira é a causa formal, que aproxima Aristóteles do seu mestre Platão, embora ele tenha rompido com a teoria das ideias. A causa formal corresponde à essência ou natureza de um ser. Se quisermos saber a natureza de um cavalo, devemos entender suas características essenciais, que definem o que ele é.
+
+Por último, a causa final representa a finalidade última da existência de qualquer ser. Aristóteles acreditava que o universo é essencialmente teleológico, ou seja, para cada coisa existe um fim. Ele afirmava que "a natureza não faz nada em vão", e, portanto, conhecendo a causa final e a causa formal, podemos entender melhor a essência das coisas e suas finalidades.
+
+Outra característica importante de Aristóteles, devido à sua observação meticulosa, foi a criação da primeira classificação hierárquica dos seres vivos, que ia desde o mais simples até o mais complexo, culminando no homem. Ele desenvolveu essa escala natural, que ainda influencia a biologia moderna.
+
+Esse pensamento, que remonta a mais de 2000 anos, teve grande impacto na história da ciência ocidental, incluindo na biologia. Podemos observar isso em obras como "A Escola de Atenas", de Rafael, onde Platão e Aristóteles são retratados de forma emblemática.
+
+Resumindo, discutimos algumas características do pensamento Platônico e Aristotélico que influenciaram o entendimento da biologia até a Renascença e além dela, chegando ao pensamento de Darwin. As características marcantes incluem o essencialismo, a teleologia e a ideia de uma escala natural com o homem no centro, o que continua a ser um obstáculo no ensino da biologia moderna.
+
+Nas próximas aulas, veremos como esse pensamento foi se modificando até chegar à figura central deste bloco de aulas: Darwin. Até lá, pessoal! 
+
+[Música]

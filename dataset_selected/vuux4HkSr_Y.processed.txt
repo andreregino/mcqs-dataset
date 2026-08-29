@@ -1,0 +1,30 @@
+[Música] 
+
+Olá, meu nome é Poliana e hoje nós vamos dar continuidade ao curso de Biologia Geral. O tema da nossa aula será ideias atuais sobre adaptação e seleção natural. Eu vou dar um enfoque maior na abordagem molecular, retomando um pouco do que vocês já viram nas aulas anteriores.
+
+Vou iniciar a minha aula falando sobre a teoria da evolução das espécies. Essa teoria foi elaborada de forma independente por dois pesquisadores, {Charles Darwin} e {Alfred Russel Wallace}. No momento em que esses pesquisadores formularam essa teoria, eles ainda não conheciam os elementos biológicos que eram responsáveis pela variabilidade dos indivíduos e, também, desconheciam como esses elementos biológicos eram transmitidos de uma geração para outra. 
+
+Foi somente com os experimentos de um outro pesquisador, o monge austríaco {Gregor Mendel}, que os mecanismos da hereditariedade foram então descritos. Mendel formulou o que chamamos hoje de primeira e segunda lei de Mendel. Ele utilizou, para isso, ervilhas, por serem fáceis de cultivar e apresentarem características muito bem definidas. Mendel elegeu sete características para o seu estudo. 
+
+Aqui, vou dar um dos exemplos que Mendel utilizou nos seus experimentos: a cor das sementes das ervilhas. Ele cruzou linhagens puras de ervilhas que só produziam sementes verdes com linhagens de ervilhas puras que só produziam sementes amarelas. O que Mendel observou na primeira geração foi que a cor amarela dominava a cor verde. Assim, todos os descendentes dessa primeira geração apresentaram a cor amarela nas sementes. 
+
+Mas Mendel não finalizou os seus experimentos nesse momento. Ele cruzou as plantas dessa primeira geração e a surpresa foi que os descendentes provenientes dessa segunda geração apresentaram sementes verdes, porém numa proporção bem menor. A partir daí, Mendel pôde concluir que a cor das sementes era determinada por dois fatores, o que constitui a primeira lei de Mendel. 
+
+Após isso, Mendel passou a fazer cruzamentos com características em pares e observou que não existia uma dependência entre essas características. Portanto, os descendentes recebiam essas características de forma independente. O fato de uma ervilha carregar uma cor de semente não era preponderante para que ela possuísse uma flor branca. Assim, esses caracteres eram passados de maneira independente, o que constitui a segunda lei de Mendel.
+
+Após os experimentos de Mendel, houve um grande interesse da comunidade científica em entender onde esses elementos biológicos estavam dentro da célula e como eles eram transmitidos de uma geração para outra. Vários pesquisadores começaram a estudar os mecanismos de divisão celular. Aqui, eu vou citar o mecanismo de divisão de {meiose}. Esse mecanismo é muito importante para compreendermos como a variabilidade acontece no indivíduo. O processo de meiose permite que os gametas sexuais possuam metade do material genético do indivíduo, de forma que, na fecundação, ocorre uma mistura do material genético. Os descendentes sempre vão ter metade do material genético que foi proveniente da mãe e metade do material proveniente do pai. 
+
+Esse fator contribui essencialmente para a variabilidade gênica do indivíduo. Hoje sabemos que os elementos biológicos responsáveis pela variabilidade gênica são os genes. O gene é a estrutura que sofre modificações e é a menor unidade do cromossomo responsável pela codificação de uma proteína. Este assunto está sendo tratado de forma resumida, mas pode ser melhor compreendido no material que foi disponibilizado para vocês e também no material complementar. É muito importante que vocês consultem esse material para uma melhor compreensão.
+
+Além da mistura do material genético que ocorre no processo da meiose, existem outros mecanismos que também contribuem para a variabilidade gênica do indivíduo, como as mutações e as recombinações gênicas. Essas variabilidades conferem a diversidade das populações, que sofre uma influência direta da seleção natural, culminando na evolução das espécies.
+
+As mutações podem ter origem interna e externa. Quando uma mutação tem origem interna, significa que ela foi provocada durante o desenvolvimento do indivíduo, ou seja, durante a embriogênese. Mas uma mutação também pode ocorrer por meio de agentes externos, como raios ultravioleta. Essas mutações podem conferir vantagens ao indivíduo, desvantagens ou, ainda, não proporcionar nenhum tipo de modificação, considerando-se, nesse último caso, uma mutação silenciosa.
+
+As possíveis consequências dessas mutações podem ser variadas. Por exemplo, uma mutação pode ocorrer em um gene e resultar numa perda de função, o que significa que esse gene será desligado e o produto gênico (ou seja, a proteína) deixará de ser expressa naquele indivíduo. Por outro lado, pode ocorrer uma mutação gênica que leve à produção de maiores quantidades de proteínas, processo que chamamos de ganho de função. Esse também é um mecanismo que pode ser encontrado no material complementar, sendo importante que vocês façam uma leitura sobre isso.
+
+A partir desse breve resumo que passei, podemos agora compreender um pouco mais da teoria sintética da evolução. Isso significa que podemos unir a teoria da seleção das espécies, proposta por Darwin e Wallace, com o conhecimento de biologia molecular que se desenvolveu até agora. Sabemos que os elementos biológicos responsáveis pelas modificações são os genes, que sofrem alterações. Essas alterações são responsáveis pela variabilidade dos indivíduos, que sofre efetivamente a pressão da seleção natural, que é a pressão do meio ambiente. É exatamente esse processo que vai conferir ao indivíduo se ele estará melhor ou pior adaptado ao meio ambiente.
+
+Lembro a vocês que todo esse material está disponível na apostila, onde ele é abordado de forma mais detalhada. É muito importante que vocês consultem esse material para uma melhor compreensão. Espero que esses tópicos motivem o conhecimento de vocês. Obrigado e até a próxima aula! 
+
+[Música] 
+[Música]

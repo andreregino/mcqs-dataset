@@ -1,0 +1,31 @@
+[Música] 
+
+Bem-vindos à aula quatro do nosso curso de Inteligência Artificial. Hoje, vamos começar a falar sobre jogos. Anteriormente, vimos buscas por soluções de problemas e agora abordaremos o que chamamos de busca competitiva, onde temos mais de um agente procurando a solução, competindo para encontrar a melhor situação primeiro. 
+
+Até agora, não havia interação; tudo dependia de um único agente. Ele tinha controle sobre suas ações e poderia buscar a melhor solução livre de interferências. Porém, no contexto de jogos, temos um oponente imprevisível. O agente precisa considerar todos os movimentos possíveis do oponente para escolher a melhor estratégia. Vamos focar em jogos com dois jogadores, embora essas estratégias possam ser estendidas para mais jogadores.
+
+No caso simples, temos dois oponentes: o que chamamos de {max} e o que chamamos de {min}. O jogador max, que começa, tentará maximizar a escolha dos melhores valores para si, enquanto o oponente tentará escolher o pior valor para o jogador max. 
+
+Se olharmos essa ideia de jogos como um problema de busca, podemos definir algumas funções. Temos a função sucesso, que determina para qual estado cada ação leva, e a ideia de teste de objetivo. Aqui, introduzimos uma novidade: uma função de utilidade que fornece um valor numérico para cada estado terminal, ou seja, cada estado em que chegamos a uma solução no final do jogo.
+
+Um exemplo clássico é o jogo da velha. Inicialmente, temos nove posições vazias. O jogador que começa, max, tem nove possibilidades de jogar. Quando o próximo jogador, min, fizer sua jogada, ele olhará as posições em que max já colocou o 'X' e decidirá onde colocar o 'O'. Os jogadores alternam jogadas, completando o tabuleiro. Os estados terminais do jogo, onde o jogo termina, são representados como nós em uma árvore de busca.
+
+A função de utilidade no jogo da velha é simples: não temos pontuação; temos apenas vitória, derrota ou empate. Portanto, atribuímos utilidades: -1 para a derrota de max, 0 para o empate e +1 para a vitória de max. O que realmente importa é que o melhor valor deve significar a vitória do jogador max.
+
+Vale destacar que o jogador max não pode apenas se concentrar em seus próprios interesses; ele deve considerar os movimentos do oponente. Assim, ele precisa pensar em uma estratégia diferente da anterior, chamada {estratégia contingente}. Essa estratégia funciona independentemente das escolhas do jogador min.
+
+O cálculo da utilidade mínima para cada nó será baseado na suposição de que o min sempre escolherá a opção que for melhor para ele, ou seja, a pior para max. Essa abordagem é chamada de minimax. É a melhor estratégia para jogos determinísticos, onde não há acaso envolvido. O algoritmo minimax realiza uma busca completa na árvore de jogo e, se houver estados terminais apropriados, ele garantirá uma solução ótima.
+
+Entretanto, com jogos mais complexos, como o xadrez, onde não podemos calcular todos os estados por causa da extensa árvore de possíveis jogadas, utilizamos um algoritmo chamado poda alpha-beta. A poda alpha-beta permite analisar valores antes de ter um resultado total. Se ao explorar um ramo percebemos que um valor é maior que outro que já temos, podemos podar esse ramo. Essa abordagem economiza tempo e recursos computacionais.
+
+No xadrez típico, a profundidade da árvore varia em torno de 100. Portanto, expandir a árvore inteira não é viável, e é preciso tomar decisões que podem não ser perfeitas. Para lidar com isso, substituímos a função de utilidade por uma heurística. Quando não conseguimos chegar a terminais, usamos uma avaliação heurística para atribuir valores a nós não terminais.
+
+Essas heurísticas devem ser rápidas e simples, refletindo as chances reais de ganho do jogador. As características e pesos usados para calcular o valor de um nó são aprendidos a partir de jogos anteriores, utilizando algoritmos de aprendizado automático que analisam muitas jogadas.
+
+Por fim, discutimos jogos de azar. Em jogos onde há um elemento de aleatoriedade, como dados, usamos o que chamamos de {nós de acaso}. Neles, as jogadas dependem de elementos aleatórios, e calculamos a utilidade esperada, que consiste em uma média ponderada pelas probabilidades dos resultados.
+
+Esses são os principais algoritmos para jogos adversários. Na próxima aula, veremos uma maneira diferente de representar problemas usando lógica. 
+
+[Música] 
+
+[Música]

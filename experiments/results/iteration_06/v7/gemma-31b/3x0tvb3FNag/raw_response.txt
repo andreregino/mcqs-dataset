@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Uma escola de periferia implementa um programa de 'reforço escolar intensivo' para alunos com baixo rendimento, partindo da premissa de que a defasagem escolar é um problema pontual que pode ser resolvido com mais horas de aula, sem questionar as condições socioeconômicas dos estudantes. À luz das funções da educação escolar discutidas no texto, essa abordagem caracteriza-se como:",
+        "alternatives": [
+            "Função reprodutora, pois assume que o fracasso escolar é fruto de uma incapacidade natural do aluno.",
+            "Função redentora, pois tenta corrigir a distorção do rendimento sem enfrentar as causas estruturais da desigualdade.",
+            "Função transformadora, pois utiliza a escola como instrumento para equiparar as oportunidades de aprendizado.",
+            "Função integradora, pois busca a manutenção do Estado Nacional através da homogeneização do conhecimento."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considere a seguinte afirmação de um gestor educacional: 'O sucesso de um aluno depende exclusivamente de seu esforço e dedicação; se ele não progride, é porque não possui o dom ou a disciplina necessária para os estudos'. De acordo com a perspectiva da sociologia da educação apresentada no texto, qual é o equívoco fundamental desse raciocínio?",
+        "alternatives": [
+            "O erro está em ignorar que a educação redentora poderia corrigir a falta de 'dom' do aluno através de métodos pedagógicos.",
+            "O equívoco reside em confundir a função transformadora com a função reprodutora, já que o esforço individual é a base da transformação social.",
+            "A falha está em atribuir a responsabilidade do fracasso exclusivamente ao indivíduo, legitimando a função reprodutora ao mascarar a desigualdade social como mérito pessoal.",
+            "O raciocínio é incorreto porque a sociologia da educação afirma que o 'dom' é uma característica biológica que a escola deve aprimorar, e não ignorar."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um governo anuncia a universalização do acesso ao ensino fundamental, atingindo 99% das crianças em idade escolar. No entanto, paralelamente, observa-se a precarização dos salários docentes e a ausência de investimentos em infraestrutura, resultando em índices de aprendizagem estagnados. Esse cenário exemplifica o conceito de:",
+        "alternatives": [
+            "Educação desenvolvimentista, pois prioriza a expansão quantitativa para fomentar o crescimento econômico nacional.",
+            "Inclusão excludente, pois amplia o acesso formal à escola, mas mantém a exclusão via baixa qualidade do ensino.",
+            "Humanização técnica, pois foca na eficiência e produtividade do sistema escolar em detrimento da crítica social.",
+            "Pedagogia libertadora, pois democratiza o acesso ao saber elaborado, independentemente da qualidade material."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Analise a relação entre a política educacional do regime militar brasileiro (1964-1985) e o controle social. Com base no texto, qual a consequência direta da opção por uma escola 'técnica e menos política' e do baixo investimento na qualidade do ensino público naquele período?",
+        "alternatives": [
+            "A criação de uma elite intelectual técnica capaz de gerir o Estado sem a necessidade de interferência política.",
+            "O fortalecimento da escola pública como centro de resistência democrática contra a agenda neoliberal.",
+            "A limitação indireta do acesso da população às universidades, reduzindo a formação de quadros críticos capazes de contestar o regime.",
+            "A superação do conflito entre a escola pública e a Igreja Católica, consolidando a prioridade da família na educação."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "A definição de 'ser humano' para a sociologia da educação apresentada no texto não se refere ao nascimento biológico, mas a um processo de humanização. Considerando a análise da autora sobre a dualidade atual entre a escola pública de má qualidade e a escola privada de alta qualidade, qual a conclusão mais precisa sobre a 'humanização' promovida pelas elites nas escolas privadas?",
+        "alternatives": [
+            "A humanização é plena, pois a alta qualidade técnica do ensino privado garante que o aluno se torne consciente de sua realidade social.",
+            "A humanização é incompleta ou distorcida, pois, embora haja qualidade técnica, a formação é voltada para a competição e o individualismo, e não para a transformação social.",
+            "A humanização é inexistente, pois a sociologia da educação afirma que a humanização só pode ocorrer em instituições públicas e gratuitas.",
+            "A humanização é idêntica à da escola pública, mudando apenas o nível de certificação e o acesso a estatísticas de desempenho."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

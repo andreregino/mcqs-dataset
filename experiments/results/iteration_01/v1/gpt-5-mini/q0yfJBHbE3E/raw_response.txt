@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Por que o projeto \"Guias de Potenciais Educativos dos Territórios\" foi apontado no texto como um exemplo interessante de parceria na gestão pública?",
+        "alternatives": [
+            "Porque partiu de uma necessidade identificada pela prefeitura de São Paulo e contou com patrocínio e incentivo da Fundação Itaú Social, integrando pesquisa e debate público sobre educação integral.",
+            "Porque foi uma iniciativa exclusivamente privada do Itaú Social que substituiu políticas públicas municipais na educação integral.",
+            "Porque consistiu em um programa de capacitação para professores financiado apenas por universidades e organizações da sociedade civil.",
+            "Porque implementou imediatamente o modelo de tempo integral em todas as escolas municipais sem necessidade de mapeamento do território."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Segundo o Censo Escolar de 2023 citado no texto, qual é a proporção aproximada de alunos do ensino fundamental matriculados em escolas de tempo integral nas redes públicas de São Paulo e qual é a média nacional mencionada?",
+        "alternatives": [
+            "São Paulo: 21,9%; Média nacional: 17,5%.",
+            "São Paulo: 17,5%; Média nacional: 21,9%.",
+            "São Paulo: 30%; Média nacional: 22%.",
+            "São Paulo: 13%; Média nacional: 17,5%."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "No mapeamento dos \"potenciais educativos\" realizado pelo projeto, quais dos seguintes elementos foram avaliados como recursos que poderiam articular a educação integral?",
+        "alternatives": [
+            "Existência de clubes esportivos próximos, equipamentos de biblioteca, acesso à internet para continuidade dos estudos e espaços culturais promovidos pelo município.",
+            "Somente a qualificação acadêmica dos professores e a nota média dos estudantes no exame nacional.",
+            "A disponibilidade exclusiva de recursos financeiros da escola, sem considerar o entorno territorial.",
+            "O número de alunos matriculados em tempo integral sem análise das infraestruturas culturais ou de saúde locais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Sobre o programa Bolsa Verde, qual alternativa descreve corretamente características da segunda fase iniciada em 2023, conforme o texto?",
+        "alternatives": [
+            "Tem caráter socioeconômico e ambiental, destina-se a famílias que vivem em unidades de conservação de uso sustentável (como reservas extrativistas), oferece R$ 600 por trimestre e ações de assistência técnica e inclusão socioprodutiva.",
+            "É voltado apenas a áreas urbanas e prioriza exclusivamente o pagamento de transferência de renda sem qualquer assistência técnica.",
+            "Foi extinto em 2016 e não foi retomado posteriormente.",
+            "Paga R$ 600 por mês a qualquer família em situação de pobreza urbana, sem vínculo com conservação ambiental."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual afirmação expressa corretamente a distinção feita no texto entre voluntariado corporativo e participação cidadã em espaços como orçamentos participativos?",
+        "alternatives": [
+            "As motivações dos voluntários corporativos e dos cidadãos que participam de conselhos ou orçamentos participativos podem ser diferentes, e a gestão do voluntariado precisa ser sensível a essas diferenças.",
+            "As motivações são idênticas: tanto funcionários quanto cidadãos participam pelos mesmos benefícios financeiros e imediatos.",
+            "O texto afirma que apenas empresas podem promover voluntariado e o governo não tem papel relevante nessa mobilização.",
+            "A participação cidadã em conselhos substitui totalmente o trabalho voluntário em hospitais e escolas, pois são atividades equivalentes."
+        ],
+        "correct_answer_index": 0
+    }
+]

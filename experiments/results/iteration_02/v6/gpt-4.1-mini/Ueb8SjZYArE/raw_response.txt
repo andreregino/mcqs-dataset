@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Qual é a condição matemática fundamental que a matriz de rotação deve satisfazer para garantir a preservação das distâncias e ângulos durante uma rotação?",
+        "alternatives": [
+            "A matriz transposta é igual à matriz inversa e o determinante da matriz é 1.",
+            "A soma dos elementos da matriz é igual a zero e o determinante da matriz é 1.",
+            "A matriz é simétrica e o determinante da matriz é zero.",
+            "A matriz transposta é igual à matriz original e o determinante da matriz é -1."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere um objeto rígido sofrendo uma rotação em torno do eixo Z com ângulo \u03B8(t) variando no tempo. Se a posição do ponto no objeto é dada pelo vetor R, qual a expressão correta para a velocidade instantânea do ponto, assumindo que R não varia no tempo?",
+        "alternatives": [
+            "A velocidade é dada por \u03C9 vetor multiplicado por R, onde \u03C9 = d\u03B8/dt vezes o versor K.",
+            "A velocidade é dada pelo gradiente da matriz de rotação multiplicado por R.",
+            "A velocidade é diretamente proporcional a R sem depender do vetor \u03C9.",
+            "A velocidade é dada pelo inverso da matriz de rotação multiplicado por dR/dt."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que, para representar uma rotação em torno do eixo Y com ângulo \u03B1, basta usar a matriz de rotação em torno do eixo X com \u03B2 = \u03B1. Por que essa afirmação é incorreta?",
+        "alternatives": [
+            "Porque cada eixo tem sua matriz de rotação específica, e trocar eixos modifica a posição dos cossenos e senos na matriz.",
+            "Porque a rotação em torno de Y e X são iguais, bastando apenas substituir o ângulo.",
+            "Porque a rotação em torno do eixo X é sempre inversa à do eixo Y, independentemente do ângulo.",
+            "Porque matrizes de rotação só existem para o eixo Z."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao combinar três rotações seqüenciais segundo os ângulos de Euler (\u03C6, \u03B8, \u03C8) para alinhar sistemas de referência, qual é o principal desafio para expressar o vetor velocidade angular resultante dessa rotação geral?",
+        "alternatives": [
+            "É a complexidade de relacionar os versores das rotações intermediárias (\u2111 linhas, K linhas) aos versores fixos (\u2111, J, K), pois dependem dos ângulos de Euler.",
+            "É o fato de que as velocidades angulares de rotações sequenciais simplesmente se somam vetorialmente sem variação de base.",
+            "É que o vetor velocidade angular é sempre zero para rotações combinadas.",
+            "É impossível definir vetor velocidade angular em rotações compostas por ângulos diferentes."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um aluno afirma que a matriz transposta de uma matriz de rotação é obtida simplesmente trocando \u03B8 por -\u03B8 na matriz de rotação em torno do eixo Z. Esta afirmação está correta? Justifique.",
+        "alternatives": [
+            "Sim, porque a matriz transposta equivale à matriz inversa, que corresponde à rotação pelo ângulo negativo -\u03B8.",
+            "Não, porque a matriz transposta nunca equivale à rotação por -\u03B8, sendo uma operação independente.",
+            "Sim, mas apenas para rotações em torno dos eixos X e Y, não para o Z.",
+            "Não, pois a transposição da matriz de rotação é a matriz original multiplicada por -1."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

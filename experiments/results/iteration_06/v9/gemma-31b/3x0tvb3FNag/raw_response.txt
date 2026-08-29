@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um pesquisador da sociologia da educação observa a trajetória de um indivíduo que, embora tenha frequentado a escola e obtido diplomas, mantém uma postura passiva diante das injustiças sociais, aceitando a hierarquia vigente como algo natural e imutável. Com base na perspectiva de Marília Tozoni Reis apresentada no texto, pode-se afirmar que esse indivíduo:\n\nA) Completou seu processo de humanização, pois a escola cumpriu seu papel de integração cultural e certificação profissional.\nB) Não atingiu a plenitude do processo de 'tornar-se humano', uma vez que a humanização sociológica exige a consciência da realidade e a capacidade de transformá-la.\nC) Foi vítima de uma função redentora da educação, que falhou ao não corrigir as distorções biológicas de sua personalidade.\nD) Evidenciou a eficácia da função transformadora, pois a escola o preparou para a convivência harmônica dentro de uma sociedade hierarquizada.",
+        "alternatives": [
+            "Completou seu processo de humanização, pois a escola cumpriu seu papel de integração cultural e certificação profissional.",
+            "Não atingiu a plenitude do processo de 'tornar-se humano', uma vez que a humanização sociológica exige a consciência da realidade e a capacidade de transformá-la.",
+            "Foi vítima de uma função redentora da educação, que falhou ao não corrigir as distorções biológicas de sua personalidade.",
+            "Evidenciou a eficácia da função transformadora, pois a escola o preparou para a convivência harmônica dentro de uma sociedade hierarquizada."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considere a seguinte fala de um gestor escolar: 'A função da nossa escola é oferecer cursos de reforço e bolsas para alunos carentes, pois acreditamos que a educação pode corrigir as desigualdades do sistema capitalista, eliminando as disparidades sociais'. \n\nDe acordo com a análise da professora Marília Tozoni Reis, qual é o equívoco teórico fundamental no raciocínio desse gestor?",
+        "alternatives": [
+            "O gestor assume uma postura reprodutora, pois ignora que a escola é a única instituição capaz de gerar mobilidade social absoluta.",
+            "O erro reside em acreditar que a escola é neutra, quando, na verdade, ela deveria focar exclusivamente na formação técnica e produtivista.",
+            "O equívoco está em confundir a função transformadora com a reprodutora, negligenciando o papel do Estado na educação pública.",
+            "O erro está em adotar uma visão redentora, que trata a desigualdade social como uma mera distorção corrigível, ignorando que ela é um elemento estrutural do capitalismo."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Historicamente, a escola é descrita como uma 'instituição moderna'. Analisando as transformações ocorridas na transição da Idade Média para a Modernidade, qual fator foi determinante para que a escola assumisse a função educadora que antes pertencia a clãs e famílias?",
+        "alternatives": [
+            "A necessidade de uma instituição especializada para formar indivíduos aptos aos novos papéis sociais impostos pela industrialização e pelo capitalismo.",
+            "O desejo inerente da burguesia em democratizar o acesso ao conhecimento filosófico para combater o poder da Igreja Católica.",
+            "A transição do poder da burguesia para a monarquia, que exigia a padronização cultural da população para manter a estabilidade feudal.",
+            "O surgimento dos estados nacionais, que visavam prioritariamente a eliminação da cultura popular em favor de uma pedagogia técnica."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A política educacional neoliberal, mencionada no texto, é caracterizada pelo conceito de 'inclusão excludente'. Ao avaliar a viabilidade dessa proposta para a formação da cidadania, conclui-se que ela é contraditória porque:",
+        "alternatives": [
+            "Promove a privatização do ensino enquanto mantém a qualidade da escola pública em níveis idênticos aos da escola privada.",
+            "Foca na formação política e crítica dos alunos, mas limita o acesso físico às salas de aula por meio de burocracias.",
+            "Amplia o acesso quantitativo ao sistema escolar, mas sucateia a qualidade do ensino, priorizando a certificação em detrimento da formação humana consciente.",
+            "Substitui a pedagogia desenvolvimentista do regime militar por uma pedagogia marxista, embora mantenha a estrutura de mercado."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Compare a 'função reprodutora' com a 'função transformadora' da educação escolar no que diz respeito ao insucesso escolar de um aluno. Qual a diferença fundamental entre as duas abordagens?",
+        "alternatives": [
+            "A função reprodutora busca corrigir a falha do aluno via reforço escolar, enquanto a transformadora ignora a falha por considerá-la irrelevante.",
+            "A função reprodutora atribui a culpa do fracasso ao mérito ou natureza do aluno, enquanto a transformadora instrumentaliza o aluno para questionar as estruturas sociais que geram a desigualdade.",
+            "A função reprodutora utiliza a cultura popular para integrar o aluno, enquanto a transformadora foca na racionalidade e eficiência técnica.",
+            "A função reprodutora vê o fracasso como uma distorção do sistema, enquanto a transformadora vê o fracasso como um processo natural de seleção biológica."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

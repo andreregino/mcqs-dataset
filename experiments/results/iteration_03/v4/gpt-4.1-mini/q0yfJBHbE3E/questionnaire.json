@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Considerando o estudo de caso do projeto \"Guias de Potenciais Educativos dos Territórios\" em São Paulo, qual ação melhor representa uma aplicação eficaz dos conceitos de rede colaborativa para favorecer a educação integral?",
+    "alternatives": [
+      "Integrar os espaços culturais, esportivos e de saúde como extensões da escola, baseando-se no mapeamento dos potenciais educativos do território.",
+      "Ampliar exclusivamente o número de escolas em tempo integral sem articular com outros setores do município.",
+      "Concentrar o foco no currículo escolar formal, deixando de lado o contexto social e cultural dos alunos.",
+      "Promover atividades extracurriculares apenas dentro dos muros da escola, sem diálogo com a comunidade local."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analisando o programa Bolsa Verde, qual aspecto evidencia a importância da articulação entre proteção ambiental e inclusão social nas políticas públicas?",
+    "alternatives": [
+      "Ao destinar recursos para famílias que vivem em unidades de conservação e oferecer assistência técnica, o programa promove conservação ambiental articulada ao desenvolvimento socioeconômico local.",
+      "O programa foca exclusivamente no pagamento trimestral de benefícios financeiros, sem considerar a capacitação técnica dos beneficiários.",
+      "Beneficiários do programa são tratados de forma isolada, sem integração com outras políticas territoriais ou sociais.",
+      "A política prioriza grandes empreendimentos industriais em detrimento das comunidades tradicionais próximas às unidades de conservação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte afirmação: \"A expansão da educação em tempo integral em São Paulo, com 21,9% dos alunos matriculados, reflete uma resposta integral às demandas sociais e educacionais da população.\" Qual critério melhor qualifica esta avaliação?",
+    "alternatives": [
+      "Correta, pois o percentual indica um avanço no atendimento à demanda priorizada por 30% dos responsáveis pelos estudantes, incluindo fatores territoriais e socioeducativos.",
+      "Incorreta, pois a simples ampliação percentual não assegura que os programas atendam as necessidades específicas dos territórios ou promovam educação integral real.",
+      "Correta, porque o número absoluto de alunos em tempo integral garante a universalização do acesso a essa modalidade no município.",
+      "Incorreta, já que a expansão das escolas em tempo integral ignora os potenciais educativos identificados pela pesquisa."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Aplicando os conhecimentos sobre redes colaborativas, qual desafio mais frequentemente dificulta a articulação entre governo, sociedade civil e empresas em ações voluntárias?",
+    "alternatives": [
+      "Motivações distintas entre os agentes, que podem resultar em diferentes expectativas e formas de engajamento no trabalho voluntário.",
+      "A ausência total de canais de participação cidadã por parte do Estado.",
+      "A inexistência de espaços físicos adequados para receber voluntários em escolas e hospitais.",
+      "A obrigatoriedade do trabalho voluntário para colaboradores de empresas, que reduz sua efetividade."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao analisar os objetivos dos Objetivos de Desenvolvimento Sustentável (ODS) no contexto do programa Bolsa Verde, qual relação demonstra um entendimento mais correto sobre sustentabilidade socioambiental?",
+    "alternatives": [
+      "A sustentabilidade engloba a preservação ambiental associada à promoção da inclusão socioeconômica das populações que vivem em territórios protegidos.",
+      "A sustentabilidade é alcançada apenas com o pagamento financeiro regular feito aos beneficiários do programa.",
+      "O foco do programa deve ser exclusivamente ambiental, sem preocupação com questões sociais ou econômicas.",
+      "A sustentabilidade é garantida unicamente por ações imediatas de conservação, dispensando planejamento a longo prazo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No contexto das políticas públicas brasileiras discutidas, como a centralização e descentralização influenciam a efetividade das parcerias em gestão pública?",
+    "alternatives": [
+      "A descentralização pode favorecer a adaptação das ações às necessidades locais, enquanto a centralização pode garantir coesão e recursos, demandando equilíbrio para o sucesso das parcerias.",
+      "A centralização total das decisões é sempre mais eficaz por evitar conflitos locais e acelerar processos administrativos.",
+      "A descentralização deve ser evitada, pois fragmenta as políticas e impede a ação conjunta entre os atores envolvidos.",
+      "As parcerias não sofrem impacto da centralização ou descentralização, pois dependem apenas da vontade das organizações envolvidas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analisando os potenciais educativos identificados no estudo do programa São Paulo Integral, como a presença de clubes esportivos, bibliotecas e acesso à internet contribui para a educação integral?",
+    "alternatives": [
+      "Eles ampliam o aprendizado para além da sala de aula, integrando atividades culturais, esportivas e tecnológicas que favorecem o desenvolvimento integral do aluno.",
+      "Esses elementos são acessórios e não influenciam diretamente a qualidade do currículo escolar formal.",
+      "Focam apenas no entretenimento, o que pode dispersar o aluno do conteúdo educacional oficial.",
+      "São exclusividades que não devem ser consideradas em projetos educativos públicos devido a limitações orçamentárias."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao avaliar o papel do voluntariado corporativo em relação ao voluntariado tradicional no contexto das parcerias sociais, qual das seguintes análises é a mais adequada?",
+    "alternatives": [
+      "O voluntariado corporativo possui motivações vinculadas à cultura organizacional e benefícios institucionais, ao passo que o voluntariado tradicional geralmente envolve motivações pessoais e comunitárias distintas.",
+      "Motivações de voluntários corporativos e tradicionais são idênticas, independentemente do contexto em que atuam.",
+      "O voluntariado corporativo é menos relevante para a gestão pública, pois não conecta colaboradores de empresas a causas sociais.",
+      "O voluntariado tradicional é sempre mais eficiente que o corporativo, pela ausência de interesses organizacionais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Aplicando o conceito de trabalho em rede, qual ação contribui para restabelecer e fortalecer uma rede colaborativa diante de transformações sociais e desafios emergentes?",
+    "alternatives": [
+      "Atualizar constantemente as estratégias de atuação das organizações parceiras, considerando pesquisas locais e mudanças nas demandas sociais.",
+      "Manter o formato inicial da rede sem considerar novas necessidades ou feedbacks dos participantes.",
+      "Focar exclusivamente na formalização de contratos, priorizando burocracia em detrimento do diálogo entre membros da rede.",
+      "Concentrar a gestão exclusivamente em uma instituição líder, desconsiderando a participação igualitária dos parceiros."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao pensar na implementação da educação integral destacada no estudo de caso, qual avaliação crítica explica por que a simples ampliação do horário escolar não é suficiente para essa modalidade?",
+    "alternatives": [
+      "Educação integral requer a articulação de múltiplos espaços e serviços (saúde, cultura, esporte) e uma abordagem contextualizada, não só aumento do tempo em sala de aula.",
+      "Basta ampliar o tempo em sala de aula para garantir a educação integral, pois o currículo será naturalmente cumprido.",
+      "Educação integral é um conceito abstrato que não pode ser mensurado por ações concretas nas escolas.",
+      "O aumento do tempo escolar prejudica o desenvolvimento integral do aluno, pois limita suas atividades fora da escola."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "stem": "Qual intervalo de anos o professor recomenda priorizar ao buscar o estado da arte para aplicativos móveis com acesso a banco de dados em nuvem?",
+        "alternatives": [
+            "Publicações dos últimos 1 a 2 anos, para garantir máxima atualidade.",
+            "Publicações dos últimos 3 anos, podendo estender até 5 anos quando necessário.",
+            "Trabalhos com 6 ou 7 anos ou mais, por serem mais consolidados.",
+            "Não limitar por ano: quanto mais antigo, melhor para fundamentar o histórico."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "LEMBRAR",
+        "bloom_category": "O aluno precisa recordar a recomendação temporal indicada pelo professor para a busca do estado da arte."
+    },
+    {
+        "stem": "Assinale a opção que melhor descreve o que o autor chama de 'gap' em pesquisa aplicada a aplicativos para smartphone.",
+        "alternatives": [
+            "Uma lacuna entre o que existe hoje (estado da arte) e uma necessidade ou demanda que ainda não foi atendida, indicando oportunidade de pesquisa ou inovação.",
+            "Um artigo com poucas citações que deve ser automaticamente desprezado por falta de relevância.",
+            "A diferença técnica entre duas plataformas de nuvem concorrentes.",
+            "Um erro conceitual em estudos antigos que impede o uso de metodologias modernas."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "COMPREENDER",
+        "bloom_category": "O aluno precisa compreender e distinguir o conceito de 'gap' como oportunidade de pesquisa a partir do estado da arte."
+    },
+    {
+        "stem": "Considere o seguinte cenário: você compilou uma planilha com os 10 trabalhos mais recentes na área e identificou limitações recorrentes descritas nas conclusões. Como você deve proceder para transformar essas observações em uma questão norteadora do seu projeto integrador?",
+        "alternatives": [
+            "Escolher o trabalho mais citado e replicar exatamente sua proposta, assumindo que isso resolve a lacuna.",
+            "Formular uma questão norteadora que foque especificamente na limitação identificada e que possa ser testada ou resolvida pelo seu aplicativo.",
+            "Ignorar limitações pouco citadas e priorizar apenas as que aparecem em revisões sistemáticas antigas.",
+            "Desenvolver imediatamente um produto sem vincular a limitação a um objetivo ou hipótese clara."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "APLICAR",
+        "bloom_category": "O aluno precisa aplicar a identificação de gaps para formular uma questão norteadora e converter limitações da literatura em objetivo/hypótese do projeto."
+    },
+    {
+        "stem": "Compare Google Scholar e Google Trends: qual é a principal diferença entre essas ferramentas ao buscar lacunas (gaps) para um projeto integrador?",
+        "alternatives": [
+            "Google Scholar indexa publicações acadêmicas e citações; Google Trends mostra o interesse/popularidade de termos ao longo do tempo na web.",
+            "Google Trends fornece artigos revisados por pares; Google Scholar mede o volume de buscas por termos.",
+            "Ambas fornecem essencialmente o mesmo tipo de dado, apenas com interfaces diferentes.",
+            "Google Scholar fornece análise de cliques e regiões como fonte de marketing, enquanto o Trends é usado apenas para catalogar periódicos."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "ANALISAR",
+        "bloom_category": "O aluno precisa analisar e diferenciar o tipo de informação (acadêmica vs. interesse de busca) oferecida por duas ferramentas modernas."
+    },
+    {
+        "stem": "Avalie a seguinte afirmação: 'Trabalhos com muitas citações são sempre as melhores fontes para identificar gaps de pesquisa.' Qual crítica está mais alinhada com o texto?",
+        "alternatives": [
+            "Concordo totalmente: muitas citações garantem que o tema ainda tem lacunas relevantes a serem exploradas.",
+            "Discordo: trabalhos muito citados podem indicar soluções consolidadas; trabalhos com poucas citações podem revelar lacunas não exploradas e, portanto, oportunidades de pesquisa.",
+            "A afirmação é irrelevante: o número de citações nunca deve ser considerado ao buscar gaps.",
+            "Parcialmente correta: só trabalhos publicados em revistas de alto fator de impacto devem ser usados para identificar lacunas."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "AVALIAR",
+        "bloom_category": "O aluno precisa avaliar criticamente o valor do número de citações na identificação de gaps e justificar por que trabalhos pouco citados podem ser relevantes."
+    }
+]

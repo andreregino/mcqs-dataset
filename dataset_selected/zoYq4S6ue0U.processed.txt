@@ -1,0 +1,27 @@
+E aí, nós vamos iniciar agora o terceiro módulo da nossa disciplina de TCC. Vocês já definiram o tema e fixaram os objetivos. Agora, vamos concluir o projeto de pesquisa escolhendo qual método será utilizado para atingir esses objetivos. 
+
+Vamos lá! Iniciaremos o módulo sobre material e métodos. Nesses itens, descrevemos todos os materiais e métodos que utilizaremos para atingir os objetivos. Essa é a proposta que estabelecemos lá no início da disciplina. Já escolhemos o tema, limitamos a área e agora falta apenas o último item: elaborar um método de trabalho.
+
+O método de trabalho deve descrever como desenvolveremos a pesquisa. Precisamos indicar o que usaremos como material. O método é, basicamente, a descrição dos procedimentos que vamos utilizar para obter nossos resultados. É importante lembrar que, se existe um método normalizado pelas normas brasileiras ou internacionais, devemos utilizá-lo. Esses métodos são considerados os melhores por pesquisadores e se tornaram normas. Se não houver um método normalizado para a minha pesquisa, eu terei que criar o meu e descrever em detalhes. 
+
+A descrição desse método deve ser tão detalhada que um outro pesquisador, realizando uma pesquisa em outro local, consiga repetir o estudo. Portanto, precisamos fixar alguns parâmetros de acordo com o tipo de pesquisa realizada: se é uma pesquisa puramente bibliográfica, descritiva ou experimental. 
+
+Caso a pesquisa envolva pessoas, precisarei descrever claramente as características delas, como sexo, faixa etária e nível escolar. Também é necessário especificar o ambiente da pesquisa, pois ele pode influenciar os resultados. Precisamos indicar como serão coletados e analisados os dados. Por exemplo, se eu for realizar uma pesquisa de opinião sobre uma determinada classe de profissionais, posso pesquisar todos os profissionais ou apenas uma amostra. 
+
+Se a pesquisa for prática, é fundamental avaliar as variáveis dependentes e independentes, e descrever no método como será feita a análise dos dados. Costumo perguntar aos alunos: qual método vocês usam para fazer café de manhã? Para isso, precisamos de materiais como café, açúcar, água, uma fonte de calor e um filtro. Se faltar algum desses itens, o café não ficará pronto. 
+
+Sobre o método, existem diferentes maneiras de fazer café: algumas pessoas colocam o pó e o açúcar no filtro e despejam água quente, enquanto outras podem optar por diferentes métodos de preparo. É preciso descrever o método em detalhes. O mesmo se aplica aos materiais necessários para a pesquisa, que incluem instalações físicas, equipamentos de medição, softwares, questionários e outros insumos. 
+
+Aqui entram os órgãos de fomento à pesquisa, como a FAPESP, CNPq e CAPES, que fornecem materiais. Qualquer aluno matriculado em um curso de pós-graduação pode solicitar financiamento a esses órgãos.
+
+Vamos analisar o exemplo que utilizamos na última aula, sobre tratores agrícolas. Trato-se de uma pesquisa descritiva sobre os níveis de ruído dos tratores em um determinado momento. Não há sujeitos envolvidos, apenas os tratores que serão medidos. O ambiente de pesquisa se estende por todo o território nacional, mas utilizaremos uma amostra. Consultamos um estatístico que indicou a necessidade de avaliar 300 tratores para obter um nível de confiança de 95%.
+
+A variável a ser medida é o tipo de operação agrícola, já que diferentes operações geram ruídos distintos. O método de medição a ser utilizado deve ser normatizado, conforme as normas brasileiras.
+
+As instalações físicas e o equipamento de medição, que foi comprado e de alta precisão, também foram especificados. Isso me permitiu realizar a pesquisa de forma adequada.
+
+Se eu fosse trabalhar no desenvolvimento de um software para identificação de cédulas de dinheiro, por exemplo, não haveria necessidade de considerar pessoas ou ambientes físicos. Nesse caso, focaríamos na parte teórica e no desenvolvimento do aplicativo.
+
+Fechamos assim o nosso terceiro bloco e concluímos nosso projeto de pesquisa. Agora, a pesquisa está pronta para ser executada. Concluam o método, escrevam o material que usarão e verifiquem como apresentar esse projeto ao seu orientador, que fará a primeira avaliação do nosso TCC. 
+
+Obrigado! [Música]

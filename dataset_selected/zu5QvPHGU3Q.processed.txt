@@ -1,0 +1,27 @@
+Hoje, na nossa aula de Informática, falaremos sobre a evolução dos computadores. Vamos abordar o computador sob a perspectiva de ser um produto da engenharia e o papel que ele desempenha na sociedade atual. 
+
+Começaremos discutindo como os computadores surgiram, desde sua concepção até o produto que conhecemos hoje. Quando pensamos em computadores, normalmente imaginamos um desktop, que é o modelo tradicional. Um computador é composto por várias unidades: um gabinete, um monitor, um teclado e outros dispositivos periféricos. No entanto, a definição de computador vai muito além dessa visão.
+
+Historicamente, os computadores existiram em formas como os mainframes, e atualmente temos também os supercomputadores, como o Watson da IBM. O Watson ganhou notoriedade em 2011 por participar de um famoso programa de perguntas e respostas nos Estados Unidos, chamado "Jeopardy!", onde venceu dois campeões humanos. O interessante desse programa é que as perguntas frequentemente contêm trocadilhos e brincadeiras que poderiam confundir qualquer um que não fosse humano, mas o Watson conseguiu superar esses desafios.
+
+Além dos desktops e supercomputadores, os computadores estão presentes em dispositivos portáteis como notebooks, netbooks, tablets e smartphones. Também encontramos computadores em dispositivos embarcados, que realizam funções específicas, como em câmeras digitais, máquinas de cartão e até em TVs inteligentes, as Smart TVs.
+
+É importante destacar os sistemas críticos, onde a falha de um computador pode apresentar riscos significativos, inclusive a vida humana. Exemplos clássicos incluem computadores que controlam aviões, equipamentos médicos, missões da NASA e usinas nucleares.
+
+Se olharmos para a definição de "computador" no dicionário, perceberemos que muitos dos aspectos discutidos não estão incluídos. Inicialmente, a palavra “computador” se referia a quem realizava cálculos, seja uma pessoa ou uma máquina. Essa função de "calculador" já existia desde a década de 40, quando pessoas eram contratadas para fazer cálculos complexos.
+
+Um exemplo disso é a tabela astronômica do século XV, utilizada por navegadores para determinar a latitude a partir da posição dos astros. Da mesma forma, temos tabelas de logaritmos de Kepler, de 1624, e uma tabela de marés do porto de Setúbal, em 1933, que também dependiam de cálculos humanos.
+
+Essas funções de cálculo foram facilitadas pelo uso de calculadoras, como o ábaco, uma das ferramentas mais antigas. Já no século 17, surgiram máquinas calculadoras manuais, como a calculadora de Schickard de 1623 e a Pascaline de 1642, criada por Blaise Pascal para auxiliar seu pai.
+
+Um marco importante na computação foi o trabalho de Charles Babbage, um cientista inglês que, em 1822, propôs construir um "engenho das diferenças". Embora nunca tenha sido concluído, Babbage sonhou em criar uma máquina programável, a "máquina analítica". Ele utilizou cartões perfurados, uma técnica já existente, e sua proposta envolvia conceitos que lembram a estrutura dos computadores modernos.
+
+Outro pioneiro foi o alemão Konrad Zuse, que, enquanto estudante, criou a Z1, uma máquina mecânica que usava lógica binária. Babbage e Zuse estiveram na vanguarda do desenvolvimento de computadores, que evoluíram de máquinas mecânicas para eletromecânicas e, finalmente, eletrônicas, com o advento das válvulas eletrônicas e transistores.
+
+O primeiro computador eletrônico, considerado um marco, foi o ABC (Atanasoff-Berry Computer), construído em 1941. Durante a Segunda Guerra Mundial, surgiu o Colossus, que decodificava criptografias alemãs, e o ENIAC, que, embora originalmente fosse um computador para cálculos balísticos, acabou influenciando significativamente a evolução dos computadores.
+
+Na década de 50, com a transição para transistores, começamos a ver computadores mais compactos e acessíveis. A evolução dos circuitos integrados na década de 60 possibilitou pequenas instituições, como universidades e hospitais, possuírem seus próprios computadores.
+
+Os microprocessadores surgiram nos anos 70, nos levando a uma era onde um chip moderno pode conter bilhões de transistores, permitindo que os computadores estejam cada vez mais presentes em nosso cotidiano.
+
+Na próxima aula, exploraremos ainda mais esses tópicos. Espero que tenham adquirido uma visão geral sobre como os computadores chegaram à forma em que os conhecemos hoje. Agradeço a todos e até a próxima!

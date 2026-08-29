@@ -1,0 +1,23 @@
+Vamos estudar um movimento muito simples e interessante. É claro que nós vamos aqui desprezar a resistência do ar, que é fundamental nesse caso. Podemos estudar isso quando levamos em conta a presença de forças viscosas. Curiosamente, Galileu já entendia isso, que o movimento é simples quando desprezamos as forças de resistência do ar.
+
+Vamos falar, a rigor, de forças ou movimentos sob gravidade constante. Quando a força da gravidade é constante, é importante ver sob que circunstâncias isso se aplica. O que gosto de ressaltar sobre esse tema é que podemos estudar um movimento nesse caso, tanto na superfície de Marte quanto em qualquer planeta, incluindo a Terra. Claro que estudar um movimento próximo da superfície do Sol não é interessante, já que lá é extremamente quente. 
+
+Então, nosso foco será em movimentos próximos das superfícies dos planetas e, em particular, na Terra. Este movimento é bastante comum e é conhecido também como o movimento dos projéteis. Esse seria um outro título para esta aula, mas quero chamar a atenção para a universalidade da aplicação deste tipo de dinâmica: a dinâmica de forças gravitacionais constantes.
+
+Por que podemos admitir a gravidade como sendo constante? A gravidade, rigorosamente, não é constante, pois depende da distância ao centro da Terra. De acordo com a figura, se temos uma maçã a uma altura h da superfície terrestre, a questão é under quais circunstâncias podemos considerar a força da gravidade constante. A força gravitacional em módulo é dada por {g} = (M * m) / r², onde M é a massa da Terra, m é a massa do corpo em movimento e r é a distância da maçã até o centro da Terra. A força da gravidade pode ser expressa como {g} = (M * m) / (h + {R})², onde {R} é o raio da Terra.
+
+Agora, veja, se a altura ({h}) sobre {r} for muito pequena, como 1 sobre 1.000, por exemplo, não tem problema desprezar. Então, a força gravitacional é dada por {g} ~ (M * m) / {R}². Nomeamos essa constante da gravidade como G. A força vai diminuindo à medida que você se distanciar do centro da Terra.
+
+Em um estudo empírico do movimento dos projéteis, o primeiro foi feito por Galileu através de experiências. No caso do movimento na superfície terrestre, quando a altura ({h}) sobre o raio da Terra for muito menor que 1, temos um movimento bidimensional, que na verdade ocorre sob a ação de forças gravitacionais. O movimento é sempre bidimensional; isso sabemos por conta da conservação do momento angular.
+
+Um exemplo típico de movimento de um projétil é a bala de um canhão disparada a partir da boca do canhão, a uma altura {h} da superfície terrestre. Consideramos a superfície terrestre como sendo plana, que é outra aproximação. Portanto, colocamos nosso referencial em um determinado ponto, a origem dele. Neste referencial, chamamos o eixo vertical de {y} e o eixo horizontal de {x}. Por exemplo, {x} = {x₀} em {t₀} nas condições iniciais, e o projétil sai com uma velocidade inicial {v₀}.
+
+Nossas condições iniciais são baseadas no referencial cartesiano, e as componentes do movimento são essenciais para as contas. O eixo {x} ao longo da superfície terrestre é admitido como plano e o eixo {y} é perpendicular à superfície terrestre. A força peso é {m * g} com vetor {j}, pois estamos adotando um eixo {y} perpendicular à superfície.
+
+Nesse referencial, a componente {F_x} é igual a zero. Assim, {F_y} = - {m * g}. A aceleração {a_x} é igual a zero por conta da escolha do referencial, pois {v_x} é constante. Portanto, ao longo do eixo {x}, o movimento é uniforme. No eixo {y}, temos {v_y} = {v₀_y} - {g} * {t}, onde {t} é o tempo e a coordenada {y} do projétil descreve um movimento uniformemente variado. Galileu previa que nós temos aqui uma superposição, uma combinação de dois movimentos: um movimento vertical uniformemente variado e um movimento horizontal, que é uniforme.
+
+Os exemplos abordados seguem a definição da trajetória, que, com as equações do movimento, permitem determinar alcance máximo, altura máxima, tempo de queda e a velocidade com que o projétil atinge o solo. O importante é sempre manter a clareza nas condições iniciais para que possamos fazer corretamente os cálculos.
+
+(Considere que a trajetória é parabólica e os cálculos de tempo e alcance levam em conta as equações fundamentais do movimento dos projéteis.) 
+
+O movimento dos projéteis foi estudado por Galileu, que compreendeu tudo sobre esse movimento. O que fizemos aqui foi utilizar a dinâmica newtoniana para estudar o movimento dos projéteis, sempre pensando em responder questões como a altura máxima, o alcance do projétil e quanto tempo leva para alcançar a altura máxima.

@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Qual a principal razão para priorizar a busca por artigos e informações dos últimos três anos no desenvolvimento de aplicativos para smartphones com banco de dados em nuvem?",
+    "alternatives": [
+      "Tecnologias e demandas evoluem rapidamente e pesquisas mais antigas podem conter gaps já preenchidos.",
+      "Artigos mais antigos são menos confiáveis, independentemente do tema.",
+      "Para evitar sobrecarregar a pesquisa com muitos resultados que não são relevantes.",
+      "Porque os aplicativos só começaram a ser desenvolvidos nos últimos três anos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante argumenta que, ao identificar um trabalho com muitas citações, esse trabalho necessariamente contém lacunas para serem exploradas em seu projeto integrador. Qual é o erro nesse raciocínio?",
+    "alternatives": [
+      "Trabalhos muito citados tendem a ser referências consolidadas e provavelmente já responderam seus gaps.",
+      "Mais citações indicam que o trabalho não apresentou resultados confiáveis.",
+      "Trabalhos com muitas citações são difíceis de entender e, por isso, não servem para projetos práticos.",
+      "O número de citações não tem relação com a qualidade do trabalho."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere dois projetos integradores que buscam criar aplicativos com acesso a banco de dados em nuvem. Projeto A busca um produto já amplamente desenvolvido e referenciado; Projeto B busca uma lacuna pouco explorada em aplicativos similares. Sobre a abordagem para identificar gaps, qual comparação é mais adequada?",
+    "alternatives": [
+      "Projeto B está mais alinhado ao conceito de busca de gaps, ao identificar oportunidades recentes e não respondidas.",
+      "Projeto A é melhor porque utiliza soluções já validadas e consolidadas no mercado.",
+      "Ambos projetos têm o mesmo potencial para identificar gaps, pois dependem da base teórica usada.",
+      "Projeto A deve ignorar o estado da arte e trabalhar somente em inovações tecnológicas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se em um projeto integrador, o aluno cria um aplicativo para smartphone sem uma questão norteadora clara, qual das consequências é a mais provável?",
+    "alternatives": [
+      "O projeto pode perder foco e não conseguir responder a necessidade do cliente de maneira precisa.",
+      "O aplicativo terá maior chance de ser inovador, pois não está amarrado a perguntas específicas.",
+      "Será mais fácil avaliar o impacto do projeto por não estar limitado a uma questão inicial.",
+      "O trabalho acadêmico ganha em criatividade e flexibilidade, atraindo mais citações."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante a análise de tendências com o Google Trends, um aluno observa que o interesse por uma palavra-chave caiu consideravelmente nos últimos meses. Qual inferência correta pode ser feita sobre esse dado para o projeto integrador?",
+    "alternatives": [
+      "O tema pode estar saturado ou em declínio, indicando menor oportunidade para um produto novo.",
+      "O tema é o mais promissor, pois indica que muitas pessoas já aprenderam sobre ele.",
+      "Um interesse menor significa que há mais espaço para inovação e menos concorrência direta.",
+      "É recomendável focar só em temas com interesse constante para garantir o sucesso imediato."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante usa exclusivamente Google Scholar para buscar artigos e ignora fontes como ResearchGate ou Mendeley. Qual avaliação crítica pode ser feita acerca dessa estratégia na busca por gaps?",
+    "alternatives": [
+      "Ele perde a oportunidade de encontrar discussões atuais e redes colaborativas que indicam necessidades emergentes.",
+      "Essa estratégia é ideal, pois Google Scholar é o único repositório confiável de artigos científicos.",
+      "Redes sociais acadêmicas são irrelevantes para análises científicas e podem comprometer a credibilidade do trabalho.",
+      "Mendeley e ResearchGate não apresentam informações recentes, então não são úteis para avaliação de gaps."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um projeto integrador propõe desenvolver um aplicativo muito semelhante ao Google Maps, sem uma inovação clara ou gap identificado. A partir das ideias do texto, qual é a avaliação mais precisa sobre essa proposta?",
+    "alternatives": [
+      "O projeto provavelmente terá pouco impacto porque não está explorando uma lacuna ou necessidade real não atendida.",
+      "O projeto tem alta chance de sucesso, pois usa uma plataforma já testada e popular.",
+      "É recomendável reproduzir projetos consolidados para garantir aceitação no mercado.",
+      "Desenvolver algo similar ao já existente é a melhor estratégia para identificar gaps não resolvidos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se a busca por gaps focar somente nas ferramentas e métodos tradicionais de pesquisa (como consulta a revistas científicas em Word), qual será a principal limitação enfrentada pelo estudante?",
+    "alternatives": [
+      "A lentidão e possível desatualização em relação às tendências e discussões mais recentes em redes e plataformas modernas.",
+      "A qualidade da pesquisa será superior, mas com menos quantidade de artigos encontrados.",
+      "Acesso facilitado às informações, sem risco de encontrar dados irrelevantes ou incompletos.",
+      "Maior garantia de conseguir explorar só gaps bem delimitados, aumentando a precisão do projeto."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Imagine que um pesquisador identifica em um artigo o final destacando uma lacuna para futuros estudos. Qual o papel desse trecho na busca de gaps para um projeto integrador?",
+    "alternatives": [
+      "Esse trecho é essencial, pois aponta diretamente oportunidades concretas para avanços no tema pesquisado.",
+      "Normalmente contém apenas críticas negativas que não devem ser usadas para formar hipóteses.",
+      "Serve para justificar que o trabalho original não tem validade científica adequada.",
+      "Indica que o tema está esgotado e não vale a pena trabalhar nele."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Suponha que a constante de atualização tecnológica fosse reduzida drasticamente, fazendo o desenvolvimento de aplicativos para nuvem se dar muito mais lentamente. Qual seria o impacto direto na busca por gaps em projetos integradores?",
+    "alternatives": [
+      "Os gaps encontrados permaneceriam relevantes por mais tempo, permitindo maior aprofundamento nas pesquisas existentes.",
+      "Haveria maior dificuldade para encontrar gaps, pois todos os temas já estariam esgotados rapidamente.",
+      "A velocidade da pesquisa científica se manteria inalterada, sem afetar a identificação de gaps.",
+      "A demanda por novos aplicativos tornaria a busca de gaps desnecessária."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Considere as moléculas de dióxido de carbono (CO2) e de água (H2O). Por que o CO2 é gasoso à temperatura ambiente enquanto a água é líquida, mesmo com ligações C=O e O–H ambas polares?",
+        "alternatives": [
+            "Porque a geometria linear do CO2 faz com que os momentos de dipolo das ligações C=O se cancelem, enquanto a geometria angular da água produz uma resultante de dipolo que gera fortes interações intermoleculares.",
+            "Porque o oxigênio no CO2 atrai elétrons com menos intensidade que no H2O, então as ligações C=O são menos polares e não permitem interação suficiente.",
+            "Porque as moléculas de CO2 são maiores que as de água e, por isso, têm menos movimento térmico, tornando-as menos propensas a formar líquido.",
+            "Porque o CO2 só forma forças de dipolo induzido, enquanto a água forma exclusivamente ligações de hidrogênio, e essas são infinitamente mais fortes."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao colocar sal de cozinha (NaCl) em água agitada, o sólido se dissolve. Qual é a interação fundamental que explica por que os íons Na+ e Cl- se separam do retículo e ficam dispersos na água?",
+        "alternatives": [
+            "Interações íon-dipolo: as moléculas polares da água se orientam com seus polos apropriados ao redor dos íons, estabilizando-os em solução.",
+            "Formação de ligações de hidrogênio covalentes entre Na+/Cl- e as moléculas de água, que substituem as ligações iônicas do sólido.",
+            "Interações dipolo-dipolo entre a água e os íons, semelhantes às que ocorrem entre duas moléculas polares.",
+            "Apenas forças de dispersão (dipolos induzidos) entre a água e os íons; as cargas inteiras dos íons não têm papel relevante."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Dadas as três fórmulas isoméricas de C5H12 (n-pentano linear, 2-metilbutano levemente ramificado e neopentano fortemente ramificado), qual delas tende a apresentar o maior ponto de ebulição e por quê?",
+        "alternatives": [
+            "n-pentano, porque sua estrutura linear aumenta a superfície de contato entre moléculas, intensificando as forças de dispersão (dipolos induzidos).",
+            "neopentano, porque a forte ramificação aumenta o empacotamento e, portanto, a energia necessária para vaporizar a substância.",
+            "Todas têm o mesmo ponto de ebulição porque têm igual massa molecular; a massa determina exclusivamente o ponto de ebulição.",
+            "2-metilbutano, porque a ramificação intermediária cria dipolos permanentes que elevam o ponto de ebulição em relação ao linear."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Você tenta dissolver NaCl em duas amostras idênticas de solvente: água e etanol (CH3CH2OH). Com base nas interações intermoleculares discutidas, qual solvente dissolverá mais NaCl e por qual razão?",
+        "alternatives": [
+            "Água, porque apresenta interações íon-dipolo mais fortes (maior polaridade e melhor solvatação de íons) do que o etanol, apesar de o etanol também poder formar ligações de hidrogênio.",
+            "Etanol, porque sua cadeia orgânica aumenta as forças de dispersão com os íons, favorecendo a dissolução de sais maiores como o NaCl.",
+            "Ambos dissolvem exatamente a mesma quantidade de NaCl, pois ambos têm um grupo –OH capaz de fazer ligações de hidrogênio com íons.",
+            "Nenhum deles dissolverá NaCl significativamente, pois a presença de ligações O–H impede a interação com íons carregados."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma: “O elevado ponto de ebulição do HF em relação aos outros hidretos dos halogênios deve-se apenas à grande diferença de eletronegatividade entre H e F.” Qual é o principal equívoco desse raciocínio?",
+        "alternatives": [
+            "Ignorar que, além da polaridade, HF forma ligações de hidrogênio direcionais e particularmente fortes (H ligado a F), o que eleva muito o ponto de ebulição.",
+            "Atribuir o efeito à eletronegatividade é incorreto porque a eletronegatividade do flúor é, na verdade, menor que a do cloro.",
+            "Confundir massa atômica com eletronegatividade: o ponto de ebulição depende exclusivamente da massa do átomo ligado ao hidrogênio, não da polaridade.",
+            "Assumir que HF não apresenta dipolos permanentes — na verdade, HF é apolar e depende só de forças de dispersão."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Classifique, de modo geral para moléculas pequenas em água, a intensidade relativa dessas interações: (1) íon–dipolo (2) ligação de hidrogênio (3) forças de dispersão (London). Qual ordem é mais correta na maior parte dos casos?",
+        "alternatives": [
+            "Íon–dipolo > ligação de hidrogênio > forças de dispersão, porque cargas inteiras geram interações mais fortes que dipolos parciais, e forças de dispersão são as mais fracas para moléculas pequenas.",
+            "Forças de dispersão > ligação de hidrogênio > íon–dipolo, pois as dispersivas dominam sempre que há muita superfície molecular.",
+            "Ligação de hidrogênio > íon–dipolo > forças de dispersão, porque ligações de hidrogênio são sempre mais fortes que interações com íons.",
+            "Íon–dipolo = ligação de hidrogênio = forças de dispersão; não há tendência geral, tudo depende apenas da temperatura."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Suponha que você prolongue a cadeia de um hidrocarboneto linear adicionando dois carbonos. Segundo o texto, qual consequência direta isso terá sobre o ponto de ebulição e por quê?",
+        "alternatives": [
+            "O ponto de ebulição aumentará, porque a superfície molecular maior intensifica as interações por dipolos induzidos (forças dispersivas).",
+            "O ponto de ebulição diminuirá, pois cadeias mais longas flexionam-se mais e diminuem as colisões intermoleculares eficazes.",
+            "O ponto de ebulição permanecerá praticamente o mesmo, já que o aumento de massa é compensado por maior liberdade rotacional da cadeia.",
+            "O ponto de ebulição dependerá somente da presença de heteroátomos; o acréscimo de carbonos não altera as interações intermoleculares."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Alguém propõe: “Basta inserir um único grupo –OH em qualquer hidrocarboneto para torná-lo miscível em água.” Avalie essa proposta conforme os conceitos do texto.",
+        "alternatives": [
+            "A proposta é falha: um único –OH pode aumentar a afinidade por água, mas a solubilidade dependerá da razão entre a porção polar e a massa/área hidrofóbica; em cadeias longas o –OH isolado pode não tornar a molécula miscível.",
+            "A proposta é correta: qualquer –OH sempre confere miscibilidade total com água, pois permite formação de ligações de hidrogênio suficientes.",
+            "A proposta é irrelevante, pois a solubilidade numa mistura depende apenas da densidade dos compostos, não de grupos funcionais.",
+            "A proposta é verdadeira somente para hidrocarbonetos contendo um número par de carbonos; para números ímpares, o –OH não ajuda."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um colega diz que metano (CH4) pode formar ligação de hidrogênio com água porque o hidrogênio do metano é próximo do oxigênio da água. Qual argumento do texto permite refutar corretamente essa afirmação?",
+        "alternatives": [
+            "O hidrogênio precisa estar ligado a um átomo fortemente eletronegativo (F, O ou N) para apresentar carga parcial positiva suficiente; em CH4 o H está ligado a C pouco eletronegativo, logo não atua como doador de ligação de hidrogênio.",
+            "Metano é apolar e, por isso, nunca consegue qualquer interação com água, nem mesmo forças de dispersão.",
+            "Apenas íons podem interagir com água de modo significativo; moléculas neutras como CH4 não têm interação alguma.",
+            "O hidrogênio do metano está quimicamente inerte e não pode aproximar-se do oxigênio da água por repulsão eletrônica."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Duas amostras A e B têm a mesma fórmula molecular e massa, mas A é linear e B é altamente ramificada. Segundo os princípios do texto, qual é a explicação mais completa para A geralmente apresentar ponto de ebulição maior que B?",
+        "alternatives": [
+            "A superfície externa maior e mais alongada de A aumenta as interações de dipolo induzido (forças dispersivas) entre moléculas, exigindo mais energia para vaporizar; B, por ser compacta, tem menor contato intermolecular e ponto de ebulição menor.",
+            "B sempre teria ponto de ebulição maior porque a ramificação facilita o empacotamento e, portanto, aumenta as forças intermoleculares em comparação com a cadeia linear.",
+            "Ambas têm pontos de ebulição idênticos porque só a massa determina as forças intermoleculares dispersivas; a forma molecular não influencia.",
+            "A apresenta maior ponto de ebulição apenas se as moléculas forem polares; para apolares a ramificação e linearidade não alteram as interações."
+        ],
+        "correct_answer_index": 0
+    }
+]

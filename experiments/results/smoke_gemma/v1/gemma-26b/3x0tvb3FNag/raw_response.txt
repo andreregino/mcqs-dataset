@@ -1,0 +1,34 @@
+```json
+[
+    {
+        "stem": "De acordo com a análise da professora Marília Tozoni Reis sobre as funções da educação escolar, qual das alternativas abaixo descreve corretamente a função 'reprodutora'?",
+        "alternatives": [
+            "Busca corrigir as distorções sociais e as desigualdades inerentes ao sistema capitalista através da escola.",
+            "Promove a instrumentalização dos alunos para a prática social transformadora e a crítica social.",
+            "Legitima as desigualdades sociais e atribui o fracasso escolar ao mérito ou a supostas diferenças naturais dos alunos.",
+            "Atua como um mecanismo de integração cultural para a manutenção dos Estados Nacionais modernos."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto descreve a política educacional neoliberal, consolidada na LDB de 1996, como um processo de 'inclusão excludente'. O que caracteriza esse fenômeno?",
+        "alternatives": [
+            "A redução do número de matrículas na rede pública para garantir que apenas os alunos mais qualificados tenham acesso ao ensino.",
+            "A ampliação do acesso à escola pública, acompanhada por uma crise de qualidade e pela precarização do trabalho docente.",
+            "O fortalecimento da escola pública como o único meio de ascensão social, combatendo a privatização do ensino.",
+            "A substituição total da educação de massa por um modelo de ensino técnico focado exclusivamente no desenvolvimento industrial."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Para a sociologia da educação, o processo de 'humanização' do indivíduo está intrinsecamente ligado a qual condição?",
+        "alternatives": [
+            "Ao desenvolvimento biológico completo das características humanas que o indivíduo possui ao nascer.",
+            "À capacidade de assimilar passivamente os valores e concepções de mundo dos grupos que detêm o poder.",
+            "Ao processo histórico e cultural que permite ao ser humano tornar-se consciente da realidade social e capaz de atuar em sua transformação.",
+            "À obtenção de certificações técnicas e estatísticas que comprovem a eficiência e a produtividade do aluno no mercado."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

@@ -1,0 +1,21 @@
+[Música] 
+
+Olá, bem-vindos a mais uma aula de resolução de exercícios da prova da Univesp de 2022. A questão que vamos resolver diz o seguinte: um estudante comprou três livros - um de álgebra, um de cálculo e um de geometria - pagando um total de R$ 240. Sabendo que o livro de cálculo custou R$ 40 a menos que a soma dos valores dos outros dois livros, qual foi o valor do livro de cálculo?
+
+A princípio, este problema pode parecer bastante inofensivo, mas ao começarmos a ler, notamos que são três livros: um de álgebra, um de cálculo e um de geometria, o que nos leva a usar três letras diferentes. Vamos organizar as informações: se “A” é o preço do livro de álgebra, “C” é o preço do livro de cálculo e “G” é o preço do livro de geometria, a soma dos três livros é representada pela equação A + C + G = 240. Essa é a primeira equação que conseguimos extrair.
+
+Agora, ele menciona que o livro de cálculo custou R$ 40 a menos que a soma dos outros dois livros. Isso significa que a equação do livro de cálculo é: C = (A + G) - 40. Portanto, temos que o preço do livro de cálculo (C) é igual à soma dos outros dois preços (A + G) subtraída de 40. 
+
+Perceba que temos uma equação com três incógnitas. Frequentemente, buscamos mais uma equação para formar um sistema e resolvê-lo, mas a pergunta é especificamente sobre o valor do livro de cálculo, e não temos informações suficientes para formar uma terceira equação.
+
+A dica que quero passar é: concentre-se em encontrar o valor do livro de cálculo, pois essa é a informação que precisamos. Você pode tentar certas abordagens, mas o que importa agora é determinar o preço do livro de cálculo. 
+
+Vamos reescrever a equação da soma dos outros dois livros, considerando que a soma é igual a cálculo + 40. Então escrevemos: A + G = C + 40. Agora, na primeira equação, onde temos A + G, podemos substituir pela expressão C + 40. 
+
+Substituindo na equação original, temos: C + 40 = 240. 
+
+Isso nos leva à nova equação: C = 240 - 40. Ao resolver, encontramos que C = 200, o que significa que o livro de cálculo custou R$ 100.
+
+Com isso, já sabemos que o total dos livros de álgebra e geometria é R$ 140, porém não temos informações suficientes para saber quanto custou cada um deles. Essa é a resolução do exercício. Nos vemos na próxima! 
+
+[Música]

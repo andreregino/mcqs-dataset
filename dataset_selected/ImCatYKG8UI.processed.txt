@@ -1,0 +1,39 @@
+[Música] 
+
+Olá, alunos! Bem-vindos à nossa terceira aula do curso de Matemática. Na aula de hoje, vamos falar um pouquinho sobre algumas situações que envolvem raciocínio lógico. Não é uma aula completa de lógica, mas abordaremos aspectos importantes que são fundamentais quando estamos estudando Matemática e ciências exatas em geral.
+
+A lógica matemática é uma área do conhecimento que se encontra na interface entre a filosofia e a Matemática propriamente dita. Dentro da filosofia, há uma área de estudo chamada lógica, e na Matemática, existe também a lógica. Assim, a lógica matemática conecta essas duas áreas. Os estudos de lógica são muito importantes para a compreensão do nosso raciocínio, e geralmente, se considera que a origem dos estudos formais de lógica remonta à civilização grega, onde o nome de Aristóteles é frequentemente citado como um marco importante no início desses estudos.
+
+Precisamos nos preocupar com questões que se relacionam ao nosso cotidiano. A relevância de se preocupar com lógica na formação universitária é evidente em duas coisas: a primeira é que reflexões sobre questões lógicas garantem rigor de pensamento, e a segunda é que proporcionam rigor de linguagem. Antes de passarmos para os exemplos da aula, gostaria de compartilhar uma reflexão.
+
+Rigor de linguagem é vital para qualquer profissional. Precisamos ter clara a ideia de que a linguagem científica, a linguagem técnica e a linguagem tecnológica são mais estáveis e possuem um nível de rigor que muitas vezes a linguagem do cotidiano não apresenta. A linguagem que utilizamos diariamente tem uma finalidade de comunicação e um papel social muito importante. Como as sociedades são dinâmicas, frequentemente as palavras mudam de sentido. Observamos isso em gírias, por exemplo, onde palavras adquirem novos significados à medida que a sociedade se transforma.
+
+Na linguagem científica, queremos que os conceitos e os significados se mantenham fixos, sem mudanças de cidade para cidade ou de década para década. Assim, a linguagem matemática é muito mais estável do que a linguagem cotidiana. Às vezes, o significado comum de uma palavra se afasta do sentido matemático. Quando falamos de "ou" na linguagem cotidiana, utilizamos frequentemente um sentido de exclusão: "você vai fazer isso ou aquilo", como se fossem opções excludentes. 
+
+Em matemática, no entanto, usamos "ou" para indicar uma reunião de conjuntos. Por exemplo, podemos ter um conjunto formado pelos números pares ou ímpares. Assim, o "x" pode pertencer ao conjunto dos números pares ou ímpares. 
+
+Na aula de hoje, falaremos sobre o conceito de implicação, que é crucial em raciocínios matemáticos. Essa ideia de "A implica B" é frequentemente usada em contextos lógicos e matemáticos. No nosso cotidiano, cada vez que dizemos "eu deduzo que, então eu concluo", usamos implicitamente a ideia de implicação. Na matemática, representamos isso com uma flecha. Vamos ver exemplos de uso e cuidados que devemos ter com esse conceito de implicação.
+
+É importante não ter problemas se, em certos contextos, usamos a implicação de forma diferente. Por exemplo, em uma aula de História, um professor pode fazer um resumo sobre a Idade Média e, ao falar sobre a transição para o Renascimento, indicar essa passagem com uma flecha. Isso é um recurso gráfico interessante, mas não representa a implicação matemática. Em matemática, a implicação é um conceito precisa: "A implica logicamente B" significa que a validade da afirmação A garante a validade da afirmação B.
+
+Um exemplo em matemática: se afirmo que "x = 2", isso implica que "x ao quadrado = 4". A validade da frase inicial "x = 2" acarreta que a frase "x ao quadrado = 4" também é verdadeira.
+
+Outro exemplo: se "x é um número primo e é maior que 2", então "x é ímpar". Lembrem-se de que o único número primo par é o 2, e ao afirmarmos que x é maior que 2, excluímos essa possibilidade.
+
+Além disso, se "x ao cubo é 8", isso implica que "x é a raiz cúbica de 8". Essa é a ideia básica da implicação. Muitas vezes usamos a mesma ideia na forma inversa. Dizer que "A implica B" é equivalente a afirmar que "não B implica não A". Se B for falso, então A também é falso. Esse é um princípio lógico que devemos sempre considerar.
+
+Um exemplo disso está na sentença "se x ao quadrado é diferente de 4, então x é diferente de 2". Se x fosse igual a 2, x ao quadrado seria igual a 4. Logo, ao dizermos que x ao quadrado é diferente de 4, concluímos que x não pode ser 2. Essa forma de raciocínio é crucial para expressar ideias com precisão em Matemática.
+
+Devemos notar a diferença entre implicação e equivalência. O símbolo de implicação é uma flecha única, enquanto a equivalência, que é uma ideia mais forte, é representada por uma flecha dupla. A equivalência significa que "A implica B" e "B implica A". 
+
+Por fim, devemos sempre tomar cuidado ao usar implicações. Se parto de uma sentença verdadeira, todas as derivações a partir dessa afirmação tendem a ser verdadeiras. No entanto, se começo com uma afirmação falsa, posso chegar a uma sentença verdadeira, mas isso não valida a afirmação inicial. Um exemplo curioso: se eu duvido se "2 = 0" é verdadeiro, posso fazer uma série de implicações e chegar a uma conclusão verdadeira, mas isso não prova que "2 = 0" realmente é verdadeiro.
+
+Verificamos que na lógica e na Matemática, uma implicação é válida apenas se fundamentada em afirmações verdadeiras. 
+
+Em matemática, enfatizamos a importância de usar esses conceitos corretamente ao escrever e expressar ideias, seja em relatórios, exercícios ou provas.
+
+Existem situações onde validações requerem um raciocínio genérico, enquanto para contestar uma afirmação basta um contraexemplo. Por exemplo, se afirmamos que todos em um grupo são nascidos em grandes centros urbanos, precisamos verificar todos. Para provar o contrário, basta encontrar uma pessoa que não se encaixe nesse critério.
+
+Um exemplo famoso na história da matemática envolve o polinômio x ao quadrado + x + 41, que produziu, para valores inteiros de x, números primos, até que se chegou a x = 41, resultando em um número composto. Isso ilustra como um único exemplo pode invalidar uma afirmação.
+
+Ok, até a próxima [Música]

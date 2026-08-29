@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Uma matriz 3×3 satisfaz R^T R = I (ou seja, é ortogonal) e tem determinante igual a -1. Qual é a classificação correta dessa transformação?",
+    "alternatives": [
+      "Matriz de rotação propriamente dita (rotações com det = +1).",
+      "Reflexão pura (apenas reflete o espaço).",
+      "Rotação imprópria: uma transformação ortogonal que inclui uma reflexão (rotação+reflexão).",
+      "Matriz singular (não inversível, já que det ≠ 0 implica singularidade)."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Por que, em geral, o resultado de aplicar duas rotações finitas em 3D (por exemplo, uma em torno de X e outra em torno de Y) depende da ordem em que são aplicadas?",
+    "alternatives": [
+      "Porque as matrizes de rotação em 3D, em geral, não comutam: R1·R2 ≠ R2·R1, logo a sequência altera a transformação resultante.",
+      "Porque os ângulos das rotações se somam de forma diferente dependendo da ordem (os ângulos se somam não linearmente).",
+      "Porque para rotações a transposta da matriz não é a inversa, então trocar a ordem altera a inversão dos ângulos.",
+      "Porque o determinante das rotações muda com a ordem, e isso altera a natureza da transformação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere um corpo rígido girando em torno do eixo z com ângulo θ(t). Um ponto do corpo tem posição fixa r no referencial ligado ao corpo. Qual expressão dá corretamente a velocidade v desse ponto no referencial inercial?",
+    "alternatives": [
+      "v = (dθ/dt) k × r  (o vetor velocidade angular ω = (dθ/dt) k faz v = ω × r).",
+      "v = (dθ/dt) · r  (multiplicação escalar simples entre taxa angular e r).",
+      "v = 0, pois a posição r é fixa no referencial do corpo (logo ṙ = 0).",
+      "v = (dθ/dt) (k · r)  (produto escalar entre eixo e posição gerando um escalar multiplicador)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Suponha que uma rotação geral seja dada pela composição R = Rz(φ) · Rx(θ) · Rz(ψ) (primeiro Rz(φ), depois Rx(θ), depois Rz(ψ)). Qual expressão representa corretamente a inversa R^{-1} dessa composição?",
+    "alternatives": [
+      "R^{-1} = Rz(-ψ) · Rx(-θ) · Rz(-φ)  (inverter a ordem e trocar os ângulos por seus negativos).",
+      "R^{-1} = Rz(-φ) · Rx(-θ) · Rz(-ψ)  (aplicar sinais negativos sem inverter a ordem).",
+      "R^{-1} = Rz(φ)^T · Rx(θ)^T · Rz(ψ)^T  (usar transposta de cada fator mantendo a mesma ordem).",
+      "R^{-1} = Rz(ψ) · Rx(θ) · Rz(φ)  (apenas inverter os ângulos entre rotações sem mudar sinais)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual das quantidades abaixo construída a partir de vetores é um escalar (isto é, invariável frente a rotações do sistema de coordenadas)?",
+    "alternatives": [
+      "O produto escalar R1 · R2 (número que não muda sob rotação).",
+      "O produto vetorial R1 × R2 (um vetor que, em geral, muda de componentes sob rotação).",
+      "A matriz cujas entradas são (R1)_i (R2)_j (um tensor de posto 2 cujas componentes mudam sob rotação).",
+      "Cada componente isolada de um vetor, por exemplo R_x, que permanece igual após a rotação."
+    ],
+    "correct_answer_index": 0
+  }
+]

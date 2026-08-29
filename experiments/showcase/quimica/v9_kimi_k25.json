@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um engenheiro de materiais analisa uma amostra desconhecida e identifica que ela é composta por átomos com número atômico 8 e número de massa 16. Ao verificar a estrutura nuclear desses átomos, quantos nêutrons ele encontrará em cada um?",
+    "alternatives": [
+      "16 nêutrons, pois o número de massa indica apenas a quantidade de nêutrons",
+      "8 nêutrons, resultante da diferença entre o número de massa e o número atômico",
+      "24 nêutrons, calculados pela soma do número atômico com o número de massa",
+      "8 nêutrons, idênticos ao número de elétrons presentes na eletrosfera"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante de engenharia afirma que o modelo atômico de Thomson descreve o átomo como uma esfera maciça e indestrutível de matéria positiva, sem nenhuma estrutura interna. Qual é o equívoco presente nessa afirmação?",
+    "alternatives": [
+      "Confunde o modelo de Thomson com o de Dalton, que propunha a divisibilidade contínua da matéria",
+      "Confunde com o modelo de Rutherford, que propunha o espaço vazio ao redor do núcleo",
+      "O erro está em afirmar que não há estrutura interna, pois Thomson propunha elétrons incrustados na matéria positiva",
+      "Confunde com o modelo de Bohr, que propunha órbitas circulares definidas"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considere um átomo neutro de oxigênio em seu estado fundamental. Se esse átomo perder um elétron por ionização, o que ocorrerá com suas propriedades elétricas?",
+    "alternatives": [
+      "O átomo passará a ter carga negativa, pois haverá excesso de elétrons em relação aos prótons",
+      "O átomo manterá a neutralidade elétrica, pois a perda será compensada pela reorganização da eletrosfera",
+      "A massa atômica diminuirá drasticamente, tornando-se igual ao número de massa dos prótons isolados",
+      "O átomo se tornará um íon positivo, pois o número de prótons superará o de elétrons restantes"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um átomo de oxigênio (Z=8) tem sua configuração eletrônica distribuída segundo o princípio de Aufbau. Analisando o último elétron a ser inserido no orbital 2p, qual conjunto completo de números quânticos (n, l, m, s) descreve corretamente esse elétron, considerando a regra de Hund?",
+    "alternatives": [
+      "(2, 1, -1, -1/2) ou qualquer combinação válida do conjunto permitido para o segundo elétron no mesmo orbital",
+      "(2, 0, 0, +1/2) correspondente ao subnível s da segunda camada",
+      "(2, 1, +2, -1/2) representando uma orientação possível no subnível p",
+      "(2, 1, 0, 0) descrevendo o spin nulo no orbital"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare os modelos atômicos de Bohr e de Schrödinger quanto à descrição da posição do elétron ao redor do núcleo. Qual diferença fundamental os distingue?",
+    "alternatives": [
+      "Ambos tratam o elétron como partícula clássica seguindo trajetória definida, diferindo apenas no formato geométrico",
+      "Bohr propõe órbitas circulares definidas e determinísticas, enquanto Schrödinger propõe orbitais como regiões de probabilidade de encontrar o elétron",
+      "Schrödinger mantém a ideia de trajetória elíptica de Sommerfeld, enquanto Bohr propunha apenas círculos perfeitos",
+      "Não há diferença conceitual relevante, pois ambos descrevem o elétron em movimento contínuo ao redor do núcleo"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um engenheiro precisa determinar a configuração eletrônica de um átomo de ferro (Z=26) para prever suas propriedades magnéticas. Considerando o fenômeno da penetração orbital e a ordem crescente de energia, qual distribuição eletrônica correta ele deverá encontrar para os elétrons de valência?",
+    "alternatives": [
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s², seguindo a ordem numérica simples das camadas",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁸, preenchendo completamente o subnível d antes de ocupar o 4s",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶, respeitando a ordem energética 4s < 3d",
+      "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁶, pulando o subnível d por ser energéticamente desfavorecido"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Avalie a seguinte proposta argumentativa: 'Como o modelo quântico de Schrödinger é o mais atual e completo, devemos ensinar apenas esse modelo e abandonar completamente as contribuições de Rutherford e Bohr no currículo de engenharia'. Essa proposta é adequada?",
+    "alternatives": [
+      "Sim, pois os modelos anteriores estão totalmente refutados e não possuem utilidade científica atual",
+      "Não, pois todos os modelos atômicos possuem a mesma precisão explicativa para todos os fenômenos químicos",
+      "Sim, pois Bohr errou completamente ao propor níveis quantizados, o que impede sua aplicação didática",
+      "Não, pois modelos anteriores, como o de Bohr, ainda são úteis para explicar fenômenos específicos como transições eletrônicas"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um projeto de engenharia requer um material com alta condutividade elétrica. O engenheiro analisa que, para metais, a mistura de subníveis de energia (como 4s e 3d) e a proximidade entre camadas fazem com que os elétrons de valência estejam fracamente ligados ao núcleo. Considerando o cálcio (Z=20) e o zinco (Z=30), qual propriedade física resulta dessa configuração eletrônica específica mencionada no texto?",
+    "alternatives": [
+      "Baixa energia de ionização que permite a mobilidade dos elétrons de condução, característica dos metais",
+      "Comportamento isolante elétrico, típico de não-metais com camadas completas",
+      "Dureza extrema e fragilidade, resultado da formação de reticulados covalentes rígidos",
+      "Inércia química similar aos gases nobres, por possuírem configuração estável completa"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao estudar a equação de Schrödinger, um aluno desenha no caderno o orbital 2p como uma trajetória oval definida, onde o elétron percorre continuamente o caminho desenhado. Qual falha conceitual grave está presente nessa representação?",
+    "alternatives": [
+      "O erro está em desenhar o núcleo fora do centro, quando ele deve estar em um dos focos da elipse",
+      "Confunde o orbital (região de probabilidade estatística descrita pela função de onda) com a órbita clássica de trajetória determinada",
+      "O spin do elétron não pode ser representado em duas dimensões, exigindo um desenho tridimensional",
+      "O elétron não pode estar ao redor do núcleo, mas sim incrustado dentro dele, segundo o modelo atual"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Segundo o princípio da exclusão de Pauli (implícito no texto quando menciona que cada orbital comporta dois elétrons com spins opostos), o que ocorreria fisicamente se dois elétrons de um átomo ocupassem o mesmo orbital possuindo exatamente os mesmos quatro números quânticos (n, l, m, s)?",
+    "alternatives": [
+      "A atração nuclear sobre ambos aumentaria exponencialmente, estabilizando o átomo",
+      "Ocorreria emissão imediata de fótons visíveis por transição eletrônica espontânea",
+      "Configuração impossível/estado quântico proibido, violando o princípio fundamental da mecânica quântica",
+      "A massa atômica efetiva dobraria na região desse orbital"
+    ],
+    "correct_answer_index": 2
+  }
+]

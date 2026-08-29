@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Duas substâncias são CO2 (gás carbônico) e H2O (água). Considerando apenas as forças intermoleculares e a geometria molecular, qual terá ponto de ebulição mais alto e por quê?",
+        "alternatives": [
+            "CO2, porque as ligações C=O são polares, então a molécula é polar e se atrai fortemente.",
+            "H2O, porque sua geometria angular gera um dipolo permanente que permite fortes interações entre moléculas (CORRETA).",
+            "Ambas têm ponto de ebulição semelhante, pois possuem ligações covalentes polares.",
+            "CO2, porque sua massa molar é maior e ponto de ebulição aumenta com massa (ERRO: ignora geometria e tipo de interação)."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao dissolver cloreto de sódio (NaCl) em água, qual é a interação intermolecular fundamental que facilita a separação dos íons do sólido e sua dispersão na solução?",
+        "alternatives": [
+            "Interação íon–dipolo entre os íons Na+ e Cl− e as moléculas polares de água (CORRETA).",
+            "Formação de ligações de hidrogênio entre Na+ e os hidrogênios da água (ERRO: confunde solvatação com H‑bond envolvendo íons metálicos).",
+            "Reações covalentes entre Na+ e as moléculas de água que formam novos compostos solúveis (ERRO: confunde dissolução com reação química).",
+            "Forças de dispersão induzidas que rompem a rede iônica sem envolvimento da polaridade da água (ERRO: minimiza o papel do dipolo da água)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Existem três isômeros de C5H12 (n‑pentano, isopentano e neopentano). Com base nas interações intermoleculares descritas no texto, qual isômero terá o maior ponto de ebulição e por quê?",
+        "alternatives": [
+            "n‑pentano, porque é linear e tem maior área de contato entre moléculas, aumentando as forças de dispersão (CORRETA).",
+            "Neopentano, porque mais ramificações sempre aumentam as interações entre moléculas (ERRO: generaliza incorretamente o efeito da ramificação).",
+            "Todos têm pontos de ebulição idênticos, pois possuem a mesma fórmula molecular (ERRO: confunde massa molar com superfície molecular).",
+            "Isopentano, porque estruturas mais compactas dispersam melhor a nuvem eletrônica e elevam o ponto de ebulição (ERRO: inverte relação entre compacidade e área de contato)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual das alternativas expressa corretamente a condição necessária para que ocorra uma ligação de hidrogênio (conforme o texto)?",
+        "alternatives": [
+            "Qualquer átomo de hidrogênio que esteja próximo a outro átomo com alta eletronegatividade formará ligação de hidrogênio (ERRO: não especifica a ligação covalente prévia).",
+            "A ligação de hidrogênio ocorre quando o hidrogênio está covalentemente ligado a F, O ou N e interage com um par de elétrons livres de outra molécula (CORRETA).",
+            "Ligação de hidrogênio é o mesmo que interação íon‑dipolo entre um íon e um H ligado a qualquer átomo (ERRO: confunde categorias de interação).",
+            "A força de ligação de hidrogênio independe de diferenças de eletronegatividade entre os átomos envolvidos (ERRO: ignora a origem eletrostática da interação)."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Por que moléculas como H2O, NH3 e HF apresentam pontos de ebulição muito mais altos do que outros hidretos de suas famílias, contrariando a tendência simples de aumento com tamanho atômico?",
+        "alternatives": [
+            "Porque nessas moléculas ocorre ligação de hidrogênio entre as unidades, aumentando fortemente a atração intermolecular (CORRETA).",
+            "Porque seus átomos centrais são simplesmente maiores, aumentando a superfície e as forças de dispersão (ERRO: ignora que são os menores átomos do período).",
+            "Porque a massa molar desses hidretos é sempre muito maior que a dos demais hidretos, determinando o ponto de ebulição (ERRO: contradiz dados experimentais).",
+            "Porque elas formam redes iônicas na fase líquida, como sais fundidos (ERRO: confunde comportamento molecular com iônico)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Comparando butano (C4) e hexano (C6) em condições ambientes, qual explicação melhor justifica por que o hexano tem ponto de ebulição significativamente maior?",
+        "alternatives": [
+            "Hexano forma ligações de hidrogênio mais intensas que o butano, elevando seu ponto de ebulição (ERRO: ambos são apolares, sem H‑bond).",
+            "Hexano é mais polar que o butano, resultando em forças dipolo‑dipolo maiores (ERRO: ambos são essencialmente apolares).",
+            "Hexano possui maior superfície molecular e massa, o que aumenta as forças de dispersão (dipolos induzidos) e eleva o ponto de ebulição (CORRETA).",
+            "Butano ioniza mais facilmente na fase líquida, reduzindo seu ponto de ebulição comparado ao hexano (ERRO: ionização não relevante aqui)."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Suponha que você precise escolher um solvente para dissolver uma grande quantidade de NaCl. Qual dentre estes solventes será, em geral, o mais eficiente e por quê?",
+        "alternatives": [
+            "Etanol, porque é polar e pode formar ligações de hidrogênio, portanto dissolve tão bem sais quanto a água (ERRO: subestima a capacidade de solvatação específica da água).",
+            "Água, porque sua alta polaridade e capacidade de organizar dipolos ao redor de íons (solvatação) permite estabilizar cátions e ânions na solução (CORRETA).",
+            "Hexano, porque sua grande superfície interage fortemente com íons por forças de dispersão (ERRO: solvente apolar não solubiliza sais iônicos).",
+            "Metanol, porque moléculas menores sempre dissolvem sais melhor que a água (ERRO: generalização sem considerar constante dielétrica e capacidade de solvatação)."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Entre os haletos de hidrogênio HF, HCl e HBr, qual apresenta o maior ponto de ebulição e qual é a razão mais plausível segundo as interações intermoleculares discutidas?",
+        "alternatives": [
+            "HBr, porque possui maior massa molar e, portanto, maiores forças de dispersão (ERRO: ignora forte H‑bond em HF).",
+            "HCl, porque a diferença de eletronegatividade entre H e Cl é a maior entre os três (ERRO: é menor que H‑F).",
+            "HF, porque além das forças de dispersão, forma ligações de hidrogênio muito fortes entre moléculas (CORRETA).",
+            "Todos têm pontos de ebulição proporcionais apenas à sua polaridade, sem outras contribuições (ERRO: negligencia H‑bond e massa)."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considere as interações intermoleculares típicas: íon–dipolo, ligação de hidrogênio, dipolo–dipolo (permanente) e forças de dispersão (dipolo induzido). Qual das alternativas apresenta uma ordem razoável de intensidade média dessas interações (da mais forte para a mais fraca)?",
+        "alternatives": [
+            "Ligação de hidrogênio > íon–dipolo > dipolo–dipolo > dispersão (ERRO: geralmente íon–dipolo é mais forte que H‑bond).",
+            "Íon–dipolo > dipolo–dipolo > ligação de hidrogênio > dispersão (ERRO: subestima H‑bond frente a dipolo–dipolo).",
+            "Íon–dipolo > ligação de hidrogênio > dipolo–dipolo > dispersão (CORRETA: ordem compatível com intensidades típicas).",
+            "Dispersão > dipolo–dipolo > ligação de hidrogênio > íon–dipolo (ERRO: inverte a escala típica de forças intermoleculares)."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Dentre isômeros de C6H14, como n‑hexano (cadeia linear) e 2,2‑dimetilbutano (altamente ramificado), qual tende a apresentar maior ponto de ebulição e qual é a justificativa adequada?",
+        "alternatives": [
+            "2,2‑Dimetilbutano, porque ramificações aumentam a polaridade e, com isso, o ponto de ebulição (ERRO: ramificação tende a reduzir área de contato).",
+            "Ambos têm o mesmo ponto de ebulição, pois massa molar igual implica ebulição igual (ERRO: ignora forma e área de contato).",
+            "n‑Hexano, porque a cadeia linear oferece maior área superficial de contato e, portanto, forças dispersivas mais intensas (CORRETA).",
+            "2,2‑Dimetilbutano, porque moléculas mais compactas dispersam melhor elétrons e aumentam as interações (ERRO: interpreta erroneamente efeito da compacidade)."
+        ],
+        "correct_answer_index": 2
+    }
+]

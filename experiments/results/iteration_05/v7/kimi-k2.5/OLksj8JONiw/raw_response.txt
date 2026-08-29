@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considerando as interações intermoleculares discutidas, qual é a diferença fundamental entre o processo de solvatação do NaCl em água e a atração entre moléculas de água pura?",
+        "alternatives": [
+            "A solvatação envolve atração eletrostática entre cargas inteiras (íons) e cargas parciais (dipolos), enquanto entre moléculas de água ocorre atração apenas entre cargas parciais.",
+            "A solvatação é uma reação química que forma novas substâncias iônicas, enquanto a atração entre moléculas de água é uma simples mistura física sem interações eletrostáticas.",
+            "Na solvatação não há envolvimento de cargas elétricas, apenas forças mecânicas de agitação que separam os íons.",
+            "A atração entre moléculas de água envolve cargas inteiras positivas e negativas, enquanto a solvatação envolve apenas atração entre cargas parciais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um químico precisa escolher um solvente para dissolver eficientemente um sólido cristalino composto por íons metálicos e ânions. Analisando exclusivamente as forças intermoleculares, qual característica molecular do solvente seria mais adequada?",
+        "alternatives": [
+            "Moléculas polares com alto momento de dipolo, possibilitando fortes interações íon-dipolo com as espécies iônicas.",
+            "Moléculas apolares de grande superfície molecular, pois o tamanho compensa a falta de polaridade na interação com íons.",
+            "Moléculas com geometria linear simétrica, como o CO2, que possuem ligações polares capazes de interagir com cátions e ânions simultaneamente.",
+            "Moléculas contendo exclusivamente ligações covalentes apolares, que não criam interferências eletrostáticas com o cristal iônico."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "De acordo com os critérios específicos apresentados para formação de ligações de hidrogênio, qual das seguintes substâncias apresentaria esse tipo de interação intermolecular?",
+        "alternatives": [
+            "HF (fluoreto de hidrogênio)",
+            "HCl (cloreto de hidrogênio)",
+            "H2S (sulfeto de hidrogênio)",
+            "CH4 (metano)"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante analisa a molécula de CO2 e afirma: 'Como o dióxido de carbono possui ligações covalentes polares entre carbono e oxigênio, ele deve apresentar momento de dipolo resultante diferente de zero e, consequentemente, ter ponto de ebulição maior que o metano devido às interações dipolo-dipolo.' Qual é o erro conceitual fundamental nesse raciocínio?",
+        "alternatives": [
+            "O estudante desconsiderou que a geometria linear simétrica do CO2 anula os vetores momento de dipolo, tornando a molécula apolar apesar das ligações polares.",
+            "O erro está na comparação com o metano, pois ambos sendo apolares deveriam ter necessariamente o mesmo ponto de ebulição.",
+            "O estudante confundiu ligação covalente polar com ligação iônica, sendo que o CO2 na verdade forma cristais iônicos.",
+            "O CO2 é de fato polar e o raciocínio sobre o ponto de ebulição está correto; o erro seria apenas na comparação com o metano."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar frações de petróleo, um engeniero observa que, ao aumentar a cadeia carbônica de hidrocarbonetos lineares (de C4 para C10), ocorre aumento progressivo e significativo do ponto de ebulição. Qual explicação baseada nas forças intermoleculares justifica sistematicamente essa observação experimental?",
+        "alternatives": [
+            "O aumento da superfície molecular amplifica as interações de dipolos induzidos (forças de dispersão), exigindo mais energia térmica para rompê-las.",
+            "As ligações C-H tornam-se progressivamente mais polares com o aumento da cadeia carbônica, intensificando as interações dipolo-dipolo.",
+            "Hidrocarbonetos maiores formam ligações de hidrogênio intermoleculares mais numerosas devido ao maior número de átomos de hidrogênio disponíveis.",
+            "O aumento do comprimento da cadeia altera a geometria molecular para formas assimétricas, criando polaridade permanente nas moléculas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Compare as interações intermoleculares predominantes em HF(l) e em HCl(l) à temperatura ambiente. Qual análise é mais precisa quanto às forças envolvidas e suas consequências nas propriedades físicas?",
+        "alternatives": [
+            "HF apresenta ligações de hidrogênio (interações muito fortes), enquanto HCl apresenta apenas forças de dispersão mais fracas, apesar de ambos serem polares.",
+            "Ambos apresentam ligações de hidrogênio de intensidade similar, pois ambos são halogenetos de hidrogênio e possuem ligações covalentes polares.",
+            "HCl deve apresentar interações intermoleculares mais intensas que o HF porque o átomo de cloro é maior e mais polarizável que o flúor.",
+            "Ambos são substancialmente apolares e interagem apenas por forças de dispersão de London, sem diferença significativa na natureza das interações."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se a molécula de água apresentasse geometria molecular linear simétrica (hipotética), em vez de angular, qual seria a consequência mais provável para suas propriedades físicas, mantendo-se inalterada a diferença de eletronegatividade entre oxigênio e hidrogênio?",
+        "alternatives": [
+            "O ponto de ebulição seria drasticamente menor, pois a molécula se tornaria apolar e perderia as ligações de hidrogênio, restando apenas fracas forças de dispersão.",
+            "O ponto de ebulição seria maior devido ao empacotamento mais eficiente das moléculas lineares, favorecendo interações dipolo-dipolo mais intensas.",
+            "Não haveria alteração significativa, pois a polaridade das ligações O-H individuais determina as propriedades, independentemente da geometria molecular.",
+            "A água se tornaria uma substância iônica líquida à temperatura ambiente devido à maior proximidade dos átomos na geometria linear."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a seguinte proposta para acelerar a dissolução de cloreto de sódio em laboratório: 'Substituir a água por hexano (C6H14), pois sua cadeia carbônica maior proporciona maior superfície de contato e interação com os íons de sódio e cloreto.' Qual é a principal limitação físico-química que inviabiliza essa proposta?",
+        "alternatives": [
+            "O hexano é apolar e incapaz de estabelecer interações íon-dipolo efetivas; sem solvatação adequada, os íons não são separados do cristal.",
+            "A cadeia do hexano é excessivamente volumosa, criando impedimento estérico que impede o contato físico com os íons pequenos do NaCl.",
+            "O hexano reage quimicamente com o cloreto de sódio, formando cloro gasoso e hexano clorado, impedindo a dissolução física.",
+            "A proposta é tecnicamente válida, mas requer aquecimento acima de 100°C para que as forças de dispersão superem as forças iônicas do cristal."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analisando o gráfico de pontos de ebulição dos hidretos das famílias 4A a 7A, um estudante explica a anomalia da água (ponto de ebulição muito maior que o H2S) afirmando: 'Isso ocorre apenas porque o oxigênio é mais eletronegativo que o enxofre, criando uma ligação covalente mais polar no H2O.' Essa explicação está incompleta porque desconsidera que:",
+        "alternatives": [
+            "Alta eletronegatividade por si só não garante ligação de hidrogênio; é necessário que o hidrogênio esteja ligado especificamente a F, O ou N em moléculas pequenas.",
+            "O enxofre é na verdade mais eletronegativo que o oxigênio, tornando a explicação baseada na eletronegatividade falsa desde a premissa.",
+            "A eletronegatividade não influencia o ponto de ebulição; apenas a massa molecular determina as forças intermoleculares nos hidretos.",
+            "A água na verdade tem ponto de ebulição inferior ao esperado, e o estudante confundiu os dados do gráfico."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Na destilação fracionada do petróleo, observa-se que o isobutano (2-metilpropano) apresenta ponto de ebulição (-11,7°C) inferior ao butano normal (n-butano, -0,5°C), apesar de ambos possuírem a mesma fórmula molecular (C4H10) e serem apolares. Considerando os conceitos de forças intermoleculares e estrutura molecular discutidos, qual é a melhor explicação para essa diferença de propriedades físicas?",
+        "alternatives": [
+            "O isobutano, por ser ramificado, possui menor superfície de contato molecular (forma mais esférica), reduzindo as interações de dipolos induzidos comparativamente ao butano linear.",
+            "A ramificação no isobutano cria assimetria molecular que gera momento de dipolo permanente, tornando-o polar e alterando o tipo de interação intermolecular.",
+            "O butano normal forma ligações de hidrogênio intramoleculares que aumentam sua energia de vaporização e, consequentemente, seu ponto de ebulição.",
+            "A ramificação aumenta a polarizabilidade eletrônica das moléculas de isobutano, o que deveria aumentar, e não diminuir, seu ponto de ebulição."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

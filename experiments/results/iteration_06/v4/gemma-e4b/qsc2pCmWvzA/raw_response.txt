@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Em um projeto de pesquisa, o texto enfatiza a distinção entre o 'Estado da Arte' e a 'Busca de Gaps'. Se um estudante utiliza o Google Trends para medir o interesse público em um tema, qual erro de raciocínio ele comete ao considerar esse dado como prova científica de um gap de pesquisa?",
+        "alternatives": [
+            "Assumir que o volume de buscas reflete a profundidade das lacunas teóricas, tratando a ferramenta como um medidor de impacto acadêmico.",
+            "Ignorar que o Google Trends é uma pesquisa de negócios, e não científica, pois ele rastreia o interesse do usuário na internet.",
+            "Confundir a evolução do tema (tendência) com a necessidade de um novo desenvolvimento tecnológico, o que é um erro metodológico.",
+            "Priorizar o aspecto mercadológico da pesquisa, esquecendo que o objetivo principal do projeto é a inovação técnica."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um projeto integrador exige a correta articulação entre Objetivo, Questão Norteadora e Hipótese. Se um estudante formula uma hipótese que é, na verdade, uma simples descrição do problema (ex: 'O sistema é lento') em vez de uma afirmação testável de solução (ex: 'A implementação de X reduzirá a latência em Y%'), qual falha conceitual ele está cometendo?",
+        "alternatives": [
+            "Falha na identificação do cliente, pois o problema não foi bem definido.",
+            "Erro na fase de escrita, pois a conclusão não será clara.",
+            "Confundir a hipótese (que deve ser uma conjectura passível de comprovação) com a constatação do problema (que é a necessidade do cliente).",
+            "Desconsiderar o estado da arte, pois o problema já deve estar documentado em trabalhos anteriores."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao analisar um artigo científico com alto número de citações, o pesquisador pode se deparar com a ideia de que o gap já foi preenchido. Contudo, o texto sugere uma nuance importante. Avalie a estratégia mais prudente para identificar um gap de pesquisa nesse cenário:",
+        "alternatives": [
+            "Descartar o trabalho, pois um alto número de citações indica que ele é o 'estado da arte' definitivo e não há espaço para melhorias.",
+            "Focar apenas na metodologia do trabalho citado, pois é o ponto mais provável de inovação ou falha que possa ser explorado.",
+            "Revisitar a conclusão do trabalho, pois é ali que os autores frequentemente apontam as limitações ou as futuras direções de pesquisa (os gaps).",
+            "Ignorar o artigo, pois a alta citação implica que o problema já foi totalmente resolvido pela comunidade acadêmica."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto recomenda que, ao buscar tendências, o foco deva ser nos últimos três a cinco anos, pois temas mais antigos tendem a ter seus gaps já respondidos. Se um estudante se concentra exclusivamente em trabalhos de 2014, mesmo que sejam metodologicamente ricos, qual risco metodológico ele está assumindo?",
+        "alternatives": [
+            "Risco de perder a credibilidade científica, pois o artigo não está publicado em uma revista de alto impacto.",
+            "Risco de desconsiderar as ferramentas modernas, como Google Scholar, que são mais ágeis.",
+            "Risco de analisar um tema que, devido à rápida evolução tecnológica (especialmente em aplicações de nuvem), pode já ter sido superado ou mitigado por inovações recentes.",
+            "Risco de não conseguir diferenciar a pesquisa tradicional (Scopus) da pesquisa moderna (Google Trends)."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considerando a finalidade do projeto integrador ser gerar impacto e ser um produto viável, a busca por um 'gap' não deve ser apenas um 'melhoramento' incremental de algo que já existe (como apenas refazer um Google Maps). Qual é a implicação mais estratégica de buscar um gap que vá além da mera melhoria?",
+        "alternatives": [
+            "Garantir que o projeto tenha uma base teórica robusta, cumprindo os requisitos acadêmicos.",
+            "Assegurar que o projeto tenha uma justificativa de negócio mais forte, pois o mercado está sempre disposto a pagar por 'mais do mesmo'.",
+            "Permitir que o projeto se posicione como um agente de inovação disruptiva, atendendo a uma demanda não resolvida ou explorando uma nova fronteira tecnológica.",
+            "Simplificar a pesquisa, pois focar em algo que já existe minimiza a complexidade da coleta de dados."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

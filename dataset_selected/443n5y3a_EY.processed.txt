@@ -1,0 +1,55 @@
+**Aula: Introdução aos Testes de Hipóteses - Análise de Variância (ANOVA)**
+
+Olá, bem-vindos à nossa aula sobre Análise de Variância, também conhecida como ANOVA. Eu sou a professora Melina Nassif Mantovani, e hoje vamos discutir como utilizar essa ferramenta estatística para comparar médias de diferentes grupos.
+
+A ANOVA é um tipo de teste de hipóteses muito utilizado quando queremos comparar os valores das médias de três ou mais amostras. Para duas amostras, podemos usar o teste t. No entanto, para três, quatro ou até cinco grupos, a ANOVA é a técnica adequada.
+
+**Objetivos da ANOVA:**
+O objetivo principal da ANOVA é comparar as médias de três ou mais amostras independentes. Há alguns pressupostos importantes a serem considerados:
+1. As amostras devem ser extraídas de populações com distribuição normal.
+2. As populações devem ter variâncias iguais, o que chamamos de homogeneidade de variâncias.
+3. As amostras não precisam ter o mesmo tamanho, ou seja, elas podem ter diferentes quantidades de dados.
+
+**Variáveis:**
+Na ANOVA, temos duas variáveis: 
+- A variável dependente, que é a quantitativa (neste caso, a nota dada pelos clientes).
+- A variável independente, que é a qualitativa (as marcas de creme dental).
+
+**Exemplo Prático:**
+Imaginemos uma situação em que uma empresa de pesquisa fez um teste cego com quatro marcas de creme dental. Os dados coletados têm notas dadas por seis clientes para cada marca. 
+
+| Marca       | Nota 1 | Nota 2 | Nota 3 | Nota 4 | Nota 5 | Nota 6 | Média | Variância |
+|-------------|--------|--------|--------|--------|--------|--------|-------|-----------|
+| Marca 1    | 15,1    | 15,0   | 14,9   | 15,7   | 15,4   | 15,1   | 15,2  | 0,088     |
+| Marca 2    | 14,9    | 15,2   | 14,9   | 14,8   | 14,9   | 15,3   | 15,0  | 0,04      |
+| Marca 3    | 15,4    | 15,2   | 16,1   | 15,3   | 15,2   | 15,2   | 15,4  | 0,124     |
+| Marca 4    | 15,6    | 15,5   | 15,8   | 15,3   | 15,7   | 15,7   | 15,6  | 0,032     |
+
+Aqui, estamos supondo que a percepção dos clientes sobre as diferentes marcas é diferente. A nossa variável dependente é a nota e a independente as marcas de creme dental.
+
+**Cálculo da ANOVA:**
+A ANOVA utiliza a distribuição F para determinar a significância das diferenças entre as médias. A fórmula para calcular a estatística F observada é:
+
+\[ F = \frac{\text{soma de quadrados entre}}{k - 1} \bigg/ \frac{\text{soma de quadrados dentro}}{n - k} \]
+
+Onde:
+- k é o número de grupos.
+- n é o tamanho total da amostra.
+
+**Hipóteses:**
+Sempre que realizamos um teste, formulamos duas hipóteses:
+- H0: Todas as médias são iguais.
+- H1: Pelo menos uma média é diferente.
+
+**Resultados:**
+Após calcular a estatística F e compará-la com o valor crítico da tabela F, podemos tomar uma decisão. Se F observado é maior que F crítico, rejeitamos a H0. Também podemos utilizar o valor p. Se o valor p for menor que o nível de significância (por exemplo, 0,05), rejeitamos H0.
+
+No exemplo da avaliação das marcas, depois de calcular F, se encontrarmos que \( F_{observado} = 5,63 \) e este for maior que \( F_{crítico} = 3,098 \), podemos concluir que pelo menos uma média é diferente.
+
+**Conclusão:**
+A ANOVA é uma poderosa ferramenta para comparar três ou mais grupos independentes. Esta aula estabeleceu os fundamentos para que você possa aplicar essa técnica em seus próprios dados. Na próxima aula, exploraremos testes post hoc, que nos ajudam a descobrir quais grupos são diferentes.
+
+Obrigado por assistirem e até a próxima!
+
+[Aplausos]  
+[Música]

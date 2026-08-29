@@ -1,0 +1,35 @@
+Essa história daquele composto é irônica, mas ele apresenta um caráter covalente. A alegação é que o valente é mais equivalente e regularizado. Isso quer dizer que ele tem um caráter iônico. Então, os melhores modelos são esses modelos mistos, que consideram todas essas contribuições.
+
+Quando vocês lembram que ontem eu falei para vocês um pouco sobre teoria, que hoje em dia fazemos muitas contas para obter informações teóricas, resolvendo cálculos, o que nós fazemos quando alimentamos o computador com informação é mais ou menos isso: contar para ele, pelo menos em algumas situações, sobre o tipo de interação que pode existir ali. Ou então, ele mesmo calcula, por exemplo, a contribuição iônica. Vários modelos que descrevem ligação química levam em conta essa situação.
+
+Antes de concluir o que estava falando ontem, eu gostaria de destacar algumas coisas sobre a primeira visita à ligação covalente. Enquanto não falamos de orbitais, ontem eu perguntei algo sobre ligação dupla e alguém mencionou a ligação sigma. Não posso falar especificamente sobre a ligação sigma agora, mas isso é algo que nós discutiremos na próxima visita.
+
+Neste momento, estamos analisando a ligação covalente de um ponto de vista mais clássico. Falamos das estruturas de Lewis, que são essenciais para entendermos a geometria molecular. É importante que vocês compreendam a importância de ter essas estruturas bem escritas para entendermos a geometria molecular e as regras gerais para a ligação covalente.
+
+Qual é a regra geral? Quanto maior for o átomo, maior a distância que separa. Estou pensando agora, por exemplo, em uma ligação em uma molécula de hidrogênio. Olhemos a ligação entre hidrogênio e o que a energia que eu preciso fornecer para romper essa ligação. Na molécula de H2O e na molécula de I2, tenho dois exemplos de moléculas atômicas. A única diferença entre elas é o tamanho dos átomos.
+
+Vamos considerar: a energia necessária para romper a ligação entre os átomos de hidrogênio é quase 440 quilojoules por mol. Enquanto isso, a energia para a molécula de iodo é apenas 151 quilojoules por mol. Portanto, apesar de eu não poder usar a equação de Coulomb para descrever a ligação covalente, a ligação covalente tem uma natureza eletrostática. Eu tenho os núcleos, que atraem a eletrosfera do átomo e as elétricas, que se repelem. É desse balanço de forças que se estabelece a ligação covalente.
+
+Se olharmos para qualquer outro exemplo, como cloro e iodo, perceberemos que, apesar do cloro ser menor que o iodo, ele ainda é maior que o hidrogênio. A energia de ligação é 243 quilojoules por mol. Então, a ligação covalente é uma primeira aproximação, sendo mais forte quando menores forem os átomos envolvidos.
+
+É importante prestar atenção nas ligações múltiplas. Aqui, estou tratando apenas de ligações simples, mas se considerarmos ligações múltiplas, como uma ligação dupla entre carbono e uma ligação tripla entre carbono, a energia de uma ligação simples carbono-carbono é 350 quilojoules por mol, enquanto a ligação dupla tem uma energia de 611 quilojoules por mol e a tripla tem 835 quilojoules por mol. Portanto, quanto maior for a ordem da ligação, que descreve a intensidade da ligação química, mais próxima essas ligações estarão.
+
+A ordem da ligação é numerada: ligação simples tem ordem 1, ligação dupla tem ordem 2 e ligação tripla tem ordem 3. Entretanto, posso ter valores intermediários de ordem de ligação. Por exemplo, a energia de uma ligação simples de nitrogênio é 240 quilojoules por mol, enquanto a de uma ligação tripla é 945 quilojoules por mol. A ligação simples é sempre mais fraca que a dupla, e a dupla é sempre mais fraca que a tripla. Não confundam, pois a ligação pi é mais fraca que a ligação sigma, mas isso não significa que a ligação dupla seja mais fraca que a simples.
+
+Continuando, eu posso sempre olhar para uma correlação entre a ordem de ligação e a distância entre os átomos. Quanto mais forte é a ligação, mais próximos estão os átomos. Quando eu mencionei que no benzeno a ordem de ligação entre carbono-carbono não é nem 1 nem 2, é porque todos os átomos de carbono têm a mesma distância separando-os, que é intermediária entre uma ligação simples e uma dupla.
+
+Se o benzeno tivesse uma dupla que ficasse pulando, eu deveria ser capaz de detectar uma ligação dupla carbono-carbono, que é mais curta, e uma ligação simples que é mais longa. O Victor me perguntou por que, em alguns casos, um par isolado fica na posição equatorial e em outras situações fica na posição axial. Sobre o VSEPR, todas essas espécies químicas aqui são isoeletrônicas; elas produzem o mesmo número de pares de elétrons. A diferença é que o número total de pares de elétrons é igual, mas o número de pares isolados e ligados será diferente.
+
+No SF4, eu tenho apenas um par isolado, então a geometria é de uma bipirâmide trigonal. O par isolado, no SF4, prefere ficar na posição equatorial. Em uma geometria de bipirâmide trigonal, se o par isolado ficar na posição axial, ele exerceria uma repulsão mais intensa com os pares ligados.
+
+A geometria do SF4 é distorcida, formando o que chamamos de "geometria de gangorra". Nessa configuração, a repulsão intensa do par isolado leva a uma alteração nos ângulos de ligação, tornando-os maiores do que seriam de forma ideal. Similarmente, no IF3, o arranjo minimiza a repulsão, com os pares isolados ocupando a posição equatorial.
+
+No caso do SF6, como todos os pares são ligados, não há problema em dizer que a geometria molecular será a mesma que a dos pares eletrônicos. O máximo de repulsão nesse caso é o arranjo octaédrico.
+
+É importante lembrar que, ao falarmos de ligações duplas, o tratamento é o mesmo que para ligações simples. Durante o nosso curso, discutiremos algumas substâncias que têm ligações únicas.
+
+Uma molécula interessante é a BF3. Essa estrutura é de fato válida. Observe que o flúor possui oito elétrons, enquanto o boro possui apenas seis. Essa violação da regra do octeto ocorre em várias situações e o boro não precisa completar oito elétrons para ser estável, a ponto de conseguir estabilizar essa espécie. 
+
+A regra do octeto é uma diretriz empírica que ajuda a entender como os átomos se organizam. Existem muitos outros exemplos de sistemas que não respeitam essa regra. Os radicais livres são uma dessas espécies químicas altamente reativas que não têm todos os seus elétrons compartilhados, possuindo elétrons isolados. Eles estão envolvidos em processos como morte celular e envelhecimento.
+
+Radicais livres provocam danos e são relevantes nos estudos sobre câncer de pele, por exemplo. Um radical é uma espécie química que possui elétrons desaparelhados; esses elétrons não estão emparelhados e, por isso, são bastante ativos. Portanto, sempre que falarmos em estruturas de Lewis e em geometria, estamos nos referindo à distribuição de pares eletrônicos, levando em consideração que existem espécies químicas que não seguem a regra do octeto.

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de Física, ao revisar o conteúdo de Mecânica Analítica, tenta diferenciar a natureza de diversas grandezas físicas sob a ótica de transformações de coordenadas. Ele afirma que a massa de um corpo e a sua velocidade linear são, ambas, grandezas invariantes por rotação, pois não dependem da orientação do referencial adotado.",
+    "alternatives": [
+      "A afirmação está correta, pois ambas as grandezas são escalares e, portanto, não sofrem alteração quando o sistema de coordenadas é rotacionado.",
+      "A afirmação está incorreta, pois a massa é um tensor de posto 1, enquanto a velocidade é um tensor de posto 0.",
+      "A afirmação está incorreta, pois embora a massa seja invariante (escalar), a velocidade é uma grandeza vetorial e se transforma conforme a matriz de rotação do referencial.",
+      "A afirmação está correta, pois a invariância por rotação é uma propriedade exclusiva de grandezas vetoriais de posto 1."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considere que um software de simulação física precise validar se uma matriz $M$ (3x3) representa adequadamente uma rotação rígida de um objeto no espaço $\\mathbb{R}^3$, sem causar distorções ou espelhamentos no objeto. Com base nas condições matemáticas para a definição de uma rotação, qual critério deve ser obrigatoriamente satisfeito para que $M$ seja considerada uma matriz de rotação?",
+    "alternatives": [
+      "A matriz deve ser simétrica ($M = M^T$), garantindo que a transformação seja linear e preserve a origem.",
+      "A matriz deve ser ortogonal ($M^T M = I$) e possuir determinante igual a $+1$.",
+      "O determinante da matriz deve ser igual a $-1$, assegurando que o vetor posição seja invertido após a transformação.",
+      "A matriz deve ser a transposta da matriz de identidade, independentemente do valor do seu determinante."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Imagine que um engenheiro esteja modelando a tensão em um material. Ele define a tensão como a combinação de duas grandezas vetoriais (de posto 1). De acordo com a teoria de tensores apresentada no texto, se ele construir essa nova grandeza a partir do produto de componentes de dois vetores, qual será a classificação e a propriedade de transformação dessa nova grandeza?",
+    "alternatives": [
+      "Será um tensor de posto 2, transformando-se de acordo com o produto de duas matrizes de rotação.",
+      "Será um tensor de posto 0 (escalar), pois a soma de dois vetores resulta em uma grandeza invariante por rotação.",
+      "Será um tensor de posto 1, transformando-se de forma análoga ao vetor posição através de uma única matriz de rotação.",
+      "Será uma grandeza escalar, desde que a soma dos índices $i$ e $j$ seja mantida diferente."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um drone executa um movimento de rotação pura em torno de seu próprio eixo vertical (Z), com uma velocidade angular $\\omega$ constante. Um sensor de medição está posicionado no centro de rotação (origem) e outro sensor está posicionado na ponta de uma hélice, a uma distância $R$ do centro. Comparando a velocidade linear $\\vec{v}$ medida pelos dois sensores, é correto afirmar que:",
+    "alternatives": [
+      "Ambos os sensores registrarão a mesma velocidade linear, pois a velocidade angular $\\omega$ é constante para todo o corpo rígido.",
+      "O sensor no centro terá a maior velocidade linear, pois está no ponto de menor inércia do sistema.",
+      "A velocidade linear no sensor da hélice será nula, já que a rotação ocorre em torno do eixo Z e a posição é fixa.",
+      "O sensor da hélice registrará uma velocidade linear maior que o sensor do centro, pois a velocidade linear depende do produto vetorial entre a velocidade angular e o vetor posição $\\vec{R}$."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um aluno tenta descrever a orientação de um satélite no espaço utilizando os Ângulos de Euler. Ele propõe a seguinte sequência de rotações: primeiro, uma rotação em torno do eixo X; segundo, uma rotação em torno do eixo Y; e terceiro, uma rotação em torno do eixo Z. Ao analisar a proposta, o professor aponta que há um erro conceitual na sequência descrita.",
+    "alternatives": [
+      "O erro está em utilizar três ângulos, pois a rotação mais geral possível exige apenas dois ângulos para definir a posição de um corpo rígido.",
+      "O erro está na ordem das rotações, pois a definição de Ângulos de Euler exige a sequência específica: eixo Z (ângulo $\\phi$), depois a linha nodal (ângulo $\\theta$) e, finalmente, o novo eixo Z' (ângulo $\\psi$).",
+      "O erro está em ignorar que a matriz de rotação final deve ter determinante igual a $-1$ para representar a orientação espacial.",
+      "O erro está em assumir que as rotações são independentes, quando na verdade a rotação em torno do eixo Z deve ser sempre a última a ser executada."
+    ],
+    "correct_answer_index": 1
+  }
+]

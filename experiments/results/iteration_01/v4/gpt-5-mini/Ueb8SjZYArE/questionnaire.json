@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Sabendo que uma matriz de rotação R satisfaz R^T R = I, quais conclusões podem ser corretamente tiradas a partir dessa igualdade?",
+    "alternatives": [
+      "R é uma matriz ortogonal; portanto sua inversa é R^T, e det(R) = ±1; escolher det(R)=+1 distingue rotações puras de reflexões (CORRETA).",
+      "R é sempre uma matriz simétrica, porque R^T = R; logo R é igual à sua transposta (ERRO: confunde 'R^T R = I' com 'R^T = R', erro de identificação de propriedade).",
+      "A igualdade implica que as colunas de R são ortogonais entre si e têm norma unitária, mas det(R) deve ser necessariamente −1, indicando que rotações invertem orientação (ERRO: interpreta erroneamente o sinal do determinante; confunde ortogonalidade com inversão de orientação).",
+      "R^T R = I implica que R é diagonalizável por uma matriz ortogonal, portanto todas as rotações são equivalentes a escalamentos em eixos principais (ERRO: confunde propriedades de ortogonalidade com propriedades de diagonalização e escalamento)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere um corpo rígido que gira em torno do eixo Z com ângulo θ(t). Para um ponto fixo no corpo com posição r (em coordenadas do corpo), qual expressão vetorial representa corretamente a velocidade v do ponto no referencial inercial quando r não varia no referencial do corpo?",
+    "alternatives": [
+      "v = ω × r, onde ω = (dθ/dt) k (CORRETA — uso do produto vetorial entre velocidade angular e posição).",
+      "v = (dθ/dt) r, isto é, a velocidade é apenas a taxa angular multiplicada pela posição (ERRO: trata giro como escalar multiplicando posição, ignorando direção do deslocamento; confunde produto vetorial com multiplicação escalar).",
+      "v = R · (dr/dt), onde R é a matriz de rotação; como r é fixo no corpo, v = 0 (ERRO: confunde derivada no referencial rotativo com derivada no referencial inercial; ignora contribuição de R dependente do tempo).",
+      "v = (dθ/dt) k · r, isto é, um produto escalar entre ω e r (ERRO: confunde produto vetorial com produto escalar, produzindo um escalar invés de vetor)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Dadas duas rotações finitas não nulas em torno de eixos diferentes (por exemplo, 90° em torno de X e 90° em torno de Y), qual afirmação sobre a combinação dessas rotações é correta?",
+    "alternatives": [
+      "Em geral as rotações em torno de eixos diferentes não comutam: a ordem em que são aplicadas altera a orientação final (CORRETA — não comutatividade das rotações em 3D).",
+      "As rotações sempre comutam contanto que os ângulos somem ao mesmo valor (ERRO: raciocínio incorreto que reduz rotações vetoriais a soma escalar de ângulos; ignora eixo de rotação resultante).",
+      "Duas rotações de 90° em torno de eixos ortogonais são sempre equivalentes a uma única rotação de 180° em torno de um eixo fijo (ERRO: assume uma redução simples que não é válida; confunde composição com inversão linear simples).",
+      "As rotações não comutam apenas quando envolvem ângulos pequenos; para rotações finitas a ordem já não importa (ERRO: pressupõe falsamente que não comutatividade é efeito de aproximação infinitesimal)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "A expressão geral da velocidade angular para a sequência de ângulos de Euler apresentada é ω = φ̇ K + θ̇ I' + ψ̇ K'. Por que essa forma torna-se algebraicamente mais complicada quando expressamos ω em termos dos versores fixos (I, J, K) e dos próprios ângulos de Euler?",
+    "alternatives": [
+      "Porque os versores I' e K' dependem dos ângulos de Euler e, ao escrevê‑los em (I, J, K), suas componentes envolvem funções trigonométricas dos ângulos, levando a combinações lineares das derivadas (CORRETA — necessidade de expandir versores móveis em função da base fixa).",
+      "Porque a matriz de rotação correspondente deixa de ser ortogonal quando os ângulos variam no tempo, exigindo termos extras de correção (ERRO: confunde tempo‑dependência com perda de ortogonalidade; ortogonalidade persiste para cada instante).",
+      "Porque só é possível somar vetores angulares se as rotações forem pequenas; para ângulos finitos a soma direta de termos φ̇ K, θ̇ I' e ψ̇ K' é inválida (ERRO: confunde linearidade de vetores com aproximações infinitesimais; soma de vetores é válida independentemente do tamanho dos ângulos).",
+      "Porque o determinante das matrizes de rotação deixa de ser +1 quando há três rotações sucessivas, exigindo uma renormalização das componentes (ERRO: interpreta erroneamente efeito de composição como alteração do determinante; produto de matrizes de rotação ainda tem determinante +1)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "A partir da definição no texto de grandezas escalares, vetoriais e tensoriais, qual das combinações abaixo resulta em uma grandeza escalar invariável sob rotações?",
+    "alternatives": [
+      "O produto escalar a·b entre dois vetores a e b, pois contrai índices e permanece igual em qualquer referencial rotacionado (CORRETA — construção padrão de escalar invariante).",
+      "O produto tensorial a ⊗ b (ou seja, a_i b_j), pois suas componentes não mudam sob rotação (ERRO: confunde tensor de posto 2 com escalar; produto externo transforma com duas matrizes de rotação).",
+      "O vetor resultado do produto vetorial a × b, já que seu módulo representa a área formada pelos vetores e, portanto, é invariante (ERRO: produto vetorial é um vetor, não um escalar; módulo é invariante apenas sob rotações próprias, mas direção muda).",
+      "A soma das componentes a_x + b_x, porque a soma componente a componente é independente do sistema de coordenadas (ERRO: soma de componentes é dependente da base escolhida e, portanto, em geral não invariante)."
+    ],
+    "correct_answer_index": 0
+  }
+]

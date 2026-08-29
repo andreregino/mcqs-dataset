@@ -1,0 +1,5 @@
+A gente não vai se restringir ao {oscilador} harmônico. Nós vamos também tratar de fenômenos ondulatórios. Novamente, ondas estão entre os fenômenos físicos mais importantes que conhecemos. Um {oscilador} como esse aqui funciona totalmente por conta da compreensão de oscilações e de fenômenos ondulatórios.
+
+Colocar o sistema para {oscilar} é algo que vocês podem perceber como difícil, pois é complicado manter uma oscilação só numa direção. Mas, até 12 vezes, uma dezena de tudo o que eu vejo é uma função que parece uma função {senoidal}. 
+
+[Música]

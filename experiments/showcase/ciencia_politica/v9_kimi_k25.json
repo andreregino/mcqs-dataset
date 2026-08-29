@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um município enfrenta graves problemas de desnutrição infantil e decide construir centros de alimentação e nutrição, além de estruturar um sistema permanente de vigilância alimentar. Segundo a tipologia apresentada no texto, essa ação configura uma política pública predominantemente:",
+    "alternatives": [
+      "distributiva, pois distribui benefícios alimentares imediatos à população vulnerável.",
+      "redistributiva, pois redistribui recursos financeiros entre camadas sociais desiguais.",
+      "constitutiva, pois cria estruturas permanentes e sistemáticas de tratamento de um problema social.",
+      "regulatória, pois controla a distribuição de alimentos no território municipal."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao analisar a implantação de uma nova política de transporte público em uma capital, um gestor precisa responder às três perguntas essenciais citadas no texto. Para compreender as especificidades territoriais que justificam essa política nesse local específico, o gestor deve focar prioritariamente na questão:",
+    "alternatives": [
+      "\"por que\", que envolve análise territorial com referências históricas, culturais e geográficas.",
+      "\"como\", que se refere ao monitoramento e avaliação contínua do sistema implementado.",
+      "\"o que\", que indica o tema específico demandado pela coletividade naquele momento.",
+      "\"quando\", que estabelece o cronograma de implementação das ações de curto prazo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O texto aponta que o Brasil passou de 8% de voluntários em 2001 para 34% em 2021. Considerando o contexto internacional comparativo apresentado, esse aumento expressivo indica:",
+    "alternatives": [
+      "a superação da necessidade de políticas públicas distributivas pelo Estado.",
+      "a substituição efetiva das organizações do terceiro setor pelo setor privado.",
+      "uma tendência de diminuição da participação cívica em organizações sociais.",
+      "um avanço na maturidade cidadã e no equilíbrio entre Estado, mercado e sociedade."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Para garantir acesso universal à energia elétrica durante uma crise hídrica, o governo estabelece subsídios que reduzem temporariamente a tarifa para todas as famílias, sem distinção de renda. Simultaneamente, debate-se a criação de um imposto progressivo sobre o consumo excessivo de energia, onde quem consome mais paga taxas maiores que financiam o acesso de famílias de baixa renda. Essas medidas correspondem, respectivamente, às políticas:",
+    "alternatives": [
+      "redistributiva e regulatória.",
+      "distributiva e redistributiva.",
+      "constitutiva e distributiva.",
+      "regulatória e constitutiva."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Em situações de calamidade pública, como uma pandemia, o planejamento governamental tradicional em três etapas temporais (curto, médio e longo prazo) sofre alterações significativas. Considerando os exemplos textuais sobre a COVID-19, é correto afirmar que:",
+    "alternatives": [
+      "o planejamento de longo prazo é suspenso até a normalização da crise.",
+      "as três temporalidades são articuladas simultaneamente de forma dinâmica e urgente.",
+      "a construção de leitos e a pesquisa de vacinas caracterizam ações exclusivamente paliativas.",
+      "a avaliação contínua é substituída por medidas provisórias imediatas sem monitoramento."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um estudante de gestão pública afirma: \"Políticas constitutivas são aquelas implementadas apenas em situações emergenciais, como a criação rápida de hospitais de campanha durante uma pandemia, pois tratam de problemas sociais que exigem soluções imediatas.\" Identifique o equívoco conceitual nessa afirmação:",
+    "alternatives": [
+      "Confunde políticas constitutivas com regulatórias, que controlam recursos em emergências.",
+      "Reduz o conceito ao aspecto distributivo, ignorando a redistribuição de renda.",
+      "Estabelece incorretamente que políticas constitutivas são necessariamente redistributivas.",
+      "Associa características de urgência às políticas constitutivas, que visam estruturação sistêmica de longo prazo."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Compare-se a experiência inglesa mencionada, onde as organizações são chamadas de \"voluntárias\", com a realidade brasileira descrita no texto. A diferença fundamental entre essas abordagens reside no fato de que:",
+    "alternatives": [
+      "no Brasil, o voluntariado ocorre exclusivamente em hospitais e clubes, diferentemente da Inglaterra.",
+      "na Inglaterra, a ênfase na essência voluntária das organizações indica maturidade cidadã no equilíbrio entre setores, enquanto no Brasil ainda se constrói essa cultura.",
+      "no Brasil, o percentual maior de voluntários indica organizações mais maduras que as inglesas.",
+      "na Inglaterra, o voluntariado substitui ações do Estado, enquanto no Brasil complementa políticas públicas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um governo implementa política habitacional que construiu rapidamente 10 mil unidades para famílias em situação de rua, mas não criou mecanismos de gestão comunitária nem capacitou os moradores para manutenção das estruturas. Segundo os critérios textuais sobre impacto e qualidade de vida, avalie essa proposta:",
+    "alternatives": [
+      "Insuficiente, pois política pública efetiva exige não apenas resolver o problema, mas criar condições para que a coletividade o enfrente democraticamente.",
+      "Adequada, pois o impacto imediato na resolução da demanda populacional é o critério prioritário em qualquer circunstância.",
+      "Inadequada, pois políticas habitacionais devem ser obrigatoriamente redistributivas e não constitutivas.",
+      "Satisfatória, pois o estabelecimento de parcerias com o terceiro setor não é necessário em crises habitacionais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Integrando os conceitos de tipologias de políticas, parcerias intersetoriais e temporalidades de planejamento, analise o seguinte cenário: Diante de uma seca prolongada, um estado (1) cria urgentemente leis que estruturam um sistema permanente de sombreamento hídrico, (2) estabelece subsídios imediatos para reduzir a conta de água de toda a população, (3) implementa impostos diferenciados que redistuem recursos dos grandes consumidores para famílias vulneráveis, e (4) regulamenta o uso racional da água por empresas. Essa estratégia demonstra:",
+    "alternatives": [
+      "a predominância exclusiva de políticas regulatórias devido à urgência da crise.",
+      "a substituição do planejamento de longo prazo por ações emergenciais imediatas.",
+      "a articulação simultânea das quatro tipologias políticas, combinando urgência com estruturação sistêmica e controle.",
+      "a incompatibilidade entre políticas redistributivas e distributivas em situações de escassez."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O poema de Fernando Pessoa (Alberto Caeiro) citado no final do texto sugere um \"olhar nítido\" que \"anda pelas estradas olhando para a direita e para a esquerda, e de vez em quando, olhando para trás\", buscando \"aquilo que nunca antes eu tinha visto\". Aplicado à gestão social e políticas públicas, essa metáfora indica que o gestor ideal deve:",
+    "alternatives": [
+      "evitar planejamentos prévios, adotando apenas soluções emergenciais criativas.",
+      "manter vigilância constante, atualização crítica e disposição para transformação, sem apegar-se a modelos únicos.",
+      "focar exclusivamente na retrospective histórica dos problemas sociais para entendê-los.",
+      "priorizar a admiração estética dos cenários sociais em detrimento da ação prática."
+    ],
+    "correct_answer_index": 1
+  }
+]

@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "No contexto do projeto \"Guias de Potenciais Educativos dos Territórios\", o que define o conceito de educação integral apresentado no texto?",
+        "alternatives": [
+            "A ideia de que a educação integral deve focar exclusivamente no aumento da carga horária escolar para o período integral.",
+            "Uma abordagem que rompe as limitações do horário e do território da sala de aula, integrando o aluno aos recursos culturais e sociais do seu entorno.",
+            "Um modelo pedagógico que prioriza o uso de tecnologias digitais e livros em detrimento das características culturais do território.",
+            "Um sistema de ensino que limita o aprendizado ao cumprimento estrito do currículo pedagógico definido pela Secretaria de Educação."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Sobre o programa Bolsa Verde, em sua segunda fase (iniciada em 2023), é correto afirmar que o programa possui um caráter:",
+        "alternatives": [
+            "Puramente assistencialista, focado apenas no pagamento de uma renda complementar para famílias em extrema pobreza urbana.",
+            "Socioeconômico e ambiental, destinado a famílias em unidades de conservação, visando o desenvolvimento local e a preservação da natureza.",
+            "Agrário-extrativista, com o objetivo de expandir a fronteira agrícola e aumentar a produção industrial em áreas de floresta.",
+            "Meramente financeiro, sem previsão de assistência técnica ou de inclusão socioprodutiva para os beneficiários."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao discutir a gestão de redes colaborativas e o mapeamento de 'potenciais educativos', o texto sugere que:",
+        "alternatives": [
+            "A política pública deve ser implementada de forma centralizada, ignorando as especificidades de cada região.",
+            "A responsabilidade pela educação deve ser transferida integralmente das instituições públicas para o terceiro setor.",
+            "O uso de equipamentos e espaços comunitários (como clubes, bibliotecas e centros culturais) deve ser articulado para complementar a formação do aluno.",
+            "A análise de território deve focar apenas na infraestrutura física das escolas, sem considerar o contexto social ao redor."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem: "Com base na discussão sobre o voluntariado e o trabalho em rede, como o texto descreve a estrutura desse arranjo social?",
+        "alternatives": [
+            "Como uma estrutura unidirecional, onde o governo apenas recebe as ações promovidas pelas empresas.",
+            "Como um sistema de motivações idênticas, onde o cidadão e o funcionário corporativo possuem os mesmos objetivos ao colaborar.",
+            "Como um processo composto por três elementos fundamentais: quem pratica, quem promove e quem recebe a ação.",
+            "Como um modelo de centralização de esforços, onde as organizações da sociedade civil ditam as pautas de todos os outros atores."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Qual é a relação estabelecida no texto entre os Objetivos de Desenvolvimento Sustentável (ODS) e as políticas públicas mencionadas?",
+        "alternativos": [
+            "Os ODS são metas globais que não possuem relação direta com programas locais, como o Bolsa Verde ou a educação integral.",
+            "Os programas locais, como o Bolsa Verde, alinham-se aos ODS ao buscarem objetivos como a erradicação da pobreza e a ação contra as mudanças climáticas.",
+            "Os ODS focam exclusivamente no combate à criminalidade, enquanto os programas citados focam apenas no desenvolvimento econômico.",
+            "A implementação dos ODS depende da eliminação de programas socioambientais para que a agenda climática seja cumprida."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

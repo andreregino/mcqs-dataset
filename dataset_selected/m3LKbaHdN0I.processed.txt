@@ -1,0 +1,25 @@
+Aqui está então a dedução da relação entre o momento angular orbital e o momento de dipolo magnético. Vamos explorar isso de uma forma simples para um elétron que está em uma órbita circular.
+
+O elétron está se movendo para lá, numa massa em movimento. O momento angular orbital é representado pelo vetor vermelho que está para cima. Ele está em uma órbita circular e está girando de forma que este vetor é perpendicular à órbita. É trivial deduzir isso, evidentemente, em mecânica clássica.
+
+Agora, na propriedade magnética, se o elétron está se movendo para lá, trata-se de uma carga negativa se deslocando, portanto, temos uma corrente indo na direção contrária. Essa corrente está para baixo e, consequentemente, o momento de dipolo magnético também está para baixo. A relação está, portanto, simplesmente deduzida a partir da equação {μ = qT/A}, onde {μ} é mediado pela carga {q}, {T} é o período que ele leva para dar uma volta e {A} é a área da circunferência, que é {πr²}. Substituindo isso, conseguimos chegar facilmente a essa relação.
+
+Quero chamar a atenção para o número dois aqui; lembrem-se dele, pois será importante daqui a pouco. Agora, vamos complicar um pouco mais as coisas. Até agora, discutimos apenas o momento angular orbital, mas existe também um momento magnético intrínseco ao elétron. O estudo do hidrogênio revelou nos primeiros anos do século 20 que o elétron possui um momento angular intrínseco, que é uma característica inerente a ele, assim como sua massa e sua carga. 
+
+Em outras palavras, não conseguimos desligar esse momento angular intrínseco; ele é intrínseco ao elétron. Isso se aplica a qualquer elétron que você pegar, seja um elétron de um átomo de hidrogênio, de uma galáxia distante, de um átomo de urânio ou um elétron livre. Todos esses elétrons têm um momento angular intrínseco, e tentativas de desligá-lo não terão sucesso. Esse momento angular intrínseco é chamado de *spin*.
+
+A diferença crucial é que o momento angular que depende do movimento do elétron pode ser zero, enquanto o momento angular intrínseco é sempre constante, como a carga do elétron. Este é um aspecto fundamental: o *spin* é sempre presente, independentemente do estado onde o elétron se encontra.
+
+Uma das evidências mais marcantes do *spin* foi o experimento realizado por Stern e Gerlach em 1922. O objetivo desse experimento era comprovar a quantificação espacial e que o momento angular só pode ter direções discretas. Para isso, eles aqueceram prata até vaporizar e, em seguida, permitiram que um feixe de átomos de prata passasse por um campo magnético produzido por um ímã.
+
+O ímã fornecia um campo magnético altamente homogêneo, que forçava os átomos a se orientarem em relação ao seu momento dipolo magnético. Uma placa era posicionada para capturar a trajetória dos átomos após a interação com o campo magnético. 
+
+Inicialmente, enquanto o campo magnético estava desligado, os átomos saíam do forno e deixavam apenas uma linha na placa. Após ligar o campo magnético, esperava-se que, devido aos momentos angulares orbitais e ao momento de dipolo magnético, os átomos se separassem em diferentes direções, ao invés de aparecer uma única linha.
+
+Porém, o que foi observado foi surpreendente: os átomos se dividiram em duas manifestações, em número par, em vez de um número ímpar, como se esperava, indicando uma quantificação da direção do momento angular. O resultado experimental foi inesperado e demonstrou a existência do *spin*.
+
+Finalmente, a prata foi escolhida para este experimento porque os átomos são eletricamente neutros e, portanto, não seriam afetados pela carga elétrica, mas sim pelas propriedades magnéticas. O último elétron na configuração eletrônica da prata tem um momento angular orbital que é zero, mas o *spin* é intrínseco e responsável por suas propriedades magnéticas.
+
+Assim, a dedução das fórmulas relacionadas ao momento de dipolo magnético mostra que a força atuando sobre os átomos depende da variação do campo magnético ao longo da direção z. Isso significa que a deflexão é diretamente proporcional a essa variação. Quanto maior a variação, maior a deflexão.
+
+Esses conceitos foram demonstrados por Stern e Gerlach, e as imagens do resultado deste experimento evidenciam a quantificação dos estados do momento angular intrínseco. É importante compreender que, embora os átomos sejam neutros, suas propriedades magnéticas são determinadas pelo último elétron, destacando a importância do *spin* como uma característica essencial dos elétrons.

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de engenharia observa que a massa de um objeto permanece a mesma, independentemente de o referencial de medição estar inclinado ou rotacionado em relação a outro. Com base nas definições de transformações apresentadas no texto, como se classifica a massa e qual a justificativa teórica para essa classificação?",
+    "alternatives": [
+      "É uma grandeza escalar, pois é invariante sob a operação de rotação do referencial.",
+      "É uma grandeza vetorial, pois sua magnitude não se altera, embora a direção do referencial mude.",
+      "É um tensor de posto 2, pois relaciona a massa do objeto com a geometria do espaço tridimensional.",
+      "É uma matriz de rotação, pois define a transformação linear entre dois sistemas de coordenadas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere a afirmação: 'Qualquer matriz 3x3 que possua determinante igual a 1 é, necessariamente, uma matriz de rotação'. Avalie a validade dessa afirmação com base nos requisitos matemáticos expostos no texto.",
+    "alternatives": [
+      "A afirmação é falsa, pois a matriz também deve satisfazer a condição de que sua transposta seja igual à sua inversa (RᵀR = I) para preservar distâncias e ângulos.",
+      "A afirmação é verdadeira, pois o determinante igual a 1 é a única condição suficiente para definir uma rotação no espaço tridimensional.",
+      "A afirmação é falsa, pois para ser uma rotação o determinante da matriz deve ser obrigatoriamente igual a 0.",
+      "A afirmação é verdadeira, mas apenas se a matriz for uma matriz coluna, transformando o vetor posição em um escalar invariante."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se quisermos construir uma grandeza física a partir do produto de componentes de duas grandezas vetoriais (posto 1), qual será a natureza do resultado e como ele se comporta matematicamente durante uma rotação de referencial?",
+    "alternatives": [
+      "O resultado será um tensor de posto 2, transformando-se de acordo com o produto de duas matrizes de rotação.",
+      "O resultado será um escalar (posto 0), pois o produto de dois vetores sempre elimina a dependência do referencial.",
+      "O resultado será um novo vetor de posto 1, transformando-se da mesma forma que o vetor posição original.",
+      "O resultado será um tensor de posto 3, exigindo a aplicação de três matrizes de rotação para sua transformação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Imagine um ponto P fixo em um corpo rígido que está rotacionando com uma velocidade angular constante Ω ao redor do eixo Z. Se a distância do ponto P ao eixo de rotação for duplicada, o que acontece com a velocidade linear do ponto P?",
+    "alternatives": [
+      "A velocidade linear dobra, pois v = Ω × R, tornando a velocidade diretamente proporcional ao módulo do vetor posição.",
+      "A velocidade linear permanece a mesma, pois a velocidade angular Ω é constante e independente da posição do ponto.",
+      "A velocidade linear é reduzida à metade, pois existe uma relação inversamente proporcional entre o raio e a velocidade em rotações.",
+      "A velocidade linear quadruplica, pois a energia cinética de rotação depende do quadrado da distância ao eixo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao analisar a transição de um referencial fixo para um referencial preso a um corpo rígido através dos Ângulos de Euler (φ, θ, ψ), por que é necessário realizar uma sequência de três rotações distintas em vez de uma única rotação simples?",
+    "alternatives": [
+      "Para permitir o alinhamento completo e independente dos três eixos (X, Y, Z) do referencial fixo com os três eixos do referencial do corpo.",
+      "Porque uma única matriz de rotação 3x3 é matematicamente incapaz de alterar a posição de mais de um eixo simultaneamente.",
+      "Para garantir que o determinante da matriz final seja igual a 1, o que não ocorreria em uma rotação única.",
+      "Para anular a influência da 'linha nodal', que só pode ser eliminada se as rotações forem fracionadas em três etapas."
+    ],
+    "correct_answer_index": 0
+  }
+]

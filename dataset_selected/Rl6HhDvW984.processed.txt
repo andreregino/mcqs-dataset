@@ -1,0 +1,19 @@
+[Música] 
+
+Olá, sejam muito bem-vindos, alunos de Engenharia da Computação! Sou João e é com muito prazer que me apresento a vocês. Nesta aula, vou apresentar inicialmente a mim mesmo e, em seguida, falarei sobre a disciplina de Sistemas Operacionais, a qual trabalharemos durante 28 aulas.
+
+A minha formação é na área de Sistemas de Ciências da Computação. Tenho graduação, mestrado e PhD em Ciências da Computação. Após a graduação, trabalhei durante 10 anos como desenvolvedor de programas e também como analista de sistemas. Durante esse período, atuei na área de suporte e instalação de redes de computadores. Isso foi por volta de 1990, um ano em que talvez alguns de vocês ainda não tinham nascido.
+
+Na disciplina de Sistemas Operacionais, vamos abordar o conceito de sistemas operacionais, que é fundamental, uma vez que ele é considerado um software básico. Como software básico, ele permite que outros softwares sejam criados a partir dele. O que vamos aprender? Além dos conceitos de sistemas operacionais, abordaremos programação concorrente e paralela. Por que isso é importante? Porque a programação concorrente e paralela dá suporte a softwares para arquiteturas que hoje em dia são amplamente comercializadas, como as arquiteturas multicore.
+
+Não adianta adquirir um computador ou uma plataforma onde vocês não estejam explorando totalmente essa arquitetura. Criar uma aplicação sequencial não é suficiente se a arquitetura permite uma programação concorrente ou paralela. Vou mostrar a importância desse tipo de programação e como criar essas aplicações, diferenciando concorrência de paralelismo. Em seguida, falarei sobre a gerência de recursos. Que recursos são esses? Recursos do próprio sistema computacional, como memória, processador e dispositivos de entrada e saída, assim como os arquivos.
+
+Voltando um pouco, por que essa disciplina é importante? Hoje em dia, temos várias arquiteturas e sistemas operacionais diferentes, como Android, um sistema operacional para smartphones. Os smartphones atuais têm suporte para paralelismo, e, portanto, é crucial que vocês aprendam a programar para esses dispositivos multicore, que já vêm com suporte de hardware para isso. Esses conceitos serão essenciais para que vocês possam criar aplicações, conhecer um pouco sobre sistemas operacionais, como Linux, Windows e macOS. Todos esses sistemas operacionais têm a função de fazer a interface e gerenciar recursos.
+
+Atualmente, alguns dispositivos possuem recursos bastante escassos. Por exemplo, um smartphone possui recursos mais limitados do que os desktops, e, para isso, precisamos criar sistemas que sejam compatíveis com esse gerenciamento de recursos. Muitos de vocês já ouviram falar sobre a Internet das Coisas, que possui um sistema operacional em dispositivos para que a aplicação final possa ser programada e executada. Exemplos de dispositivos na Internet das Coisas incluem geladeiras e carros, todos eles integram o que chamamos de Internet das Coisas, que tem sido amplamente utilizada. Empresas de consultoria, como a Maquens, têm promovido muito esses ambientes.
+
+Esses ambientes são diferentes dos ambientes de desktop, mas todos eles possuem, por baixo, o conceito de sistemas operacionais. Sejam bem-vindos ao curso de Sistemas Operacionais! Vamos ter um aprendizado teórico, mas também prático, pois tenho essa experiência tanto no Brasil quanto no exterior. Após o doutorado, trabalhei como desenvolvedor em uma área que chamamos de sensores sem fio, onde fiz a programação desses sensores, que também possuem sistemas operacionais voltados para ambientes com recursos escassos.
+
+Muito obrigado e espero ver vocês na aula um de Sistemas Operacionais! Obrigado. 
+
+[Música] [Música]

@@ -1,0 +1,62 @@
+[
+    {
+        "stem": "Considere um gestor público que deseja ampliar a educação integral em uma escola localizada em um território com diversas demandas sociais. Com base no estudo de caso apresentado, qual estratégia ele deve priorizar para implementar uma educação integral eficaz?",
+        "alternatives": [
+            "Focar exclusivamente na ampliação do horário escolar e no currículo formal.",
+            "Articular parcerias com equipamentos de saúde, cultura, esporte e o terceiro setor do território.",
+            "Investir apenas na infraestrutura física da escola, como salas e biblioteca.",
+            "Contratar mais professores para atender apenas ao currículo escolar previsto."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "APLICAR",
+        "bloom_category": "O aluno precisa aplicar o conceito da educação integral e das parcerias estratégicas em redes colaborativas a um cenário de gestão escolar."
+    },
+    {
+        "stem": "Compare o programa Bolsa Verde em sua primeira fase (2011-2016) e na segunda fase (a partir de 2023). Qual a principal diferença em relação ao seu foco e público-alvo?",
+        "alternatives": [
+            "A primeira fase atendia famílias urbanas a partir de 2023, enquanto a segunda atendia famílias rurais entre 2011 e 2016.",
+            "Na primeira fase o foco era somente econômico, e na segunda somente ambiental.",
+            "A primeira fase envolvia famílias em extrema pobreza apoiando conservação ambiental, e a segunda inclui famílias em unidades de conservação de uso sustentável com caráter socioeconômico e ambiental.",
+            "Ambas as fases tinham foco exclusivo em pequenos agricultores, sem envolver comunidades tradicionais."
+        ],
+        "correct_answer_index": 2,
+        "bloom_level": "ANALISAR",
+        "bloom_category": "O aluno deve analisar as diferenças entre duas fases de um programa socioambiental para compreender sua evolução e abrangência."
+    },
+    {
+        "stem": "Considerando as parcerias estratégicas discutidas, avalie a afirmação: \"A mobilização do trabalho voluntário deve ser realizada sem considerar as motivações específicas de diferentes grupos etários para garantir a inclusão de todos.\" Qual é a principal limitação dessa visão?",
+        "alternatives": [
+            "Ignorar motivações particulares pode reduzir a efetividade da gestão do voluntariado e o engajamento dos participantes.",
+            "Essa visão favorece a uniformidade e simplifica a organização.",
+            "As motivações individuais são irrelevantes para o sucesso do voluntariado.",
+            "Os grupos etários possuem motivações idênticas, então não há limitação."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "AVALIAR",
+        "bloom_category": "O aluno deve avaliar a limitação de uma abordagem que desconsidera motivações específicas na gestão do voluntariado."
+    },
+    {
+        "stem": "Explique como o estudo dos potenciais educativos dos territórios contribui para uma implementação equitativa da política pública de educação integral.",
+        "alternatives": [
+            "Ao garantir que todas as escolas recebam o mesmo investimento financeiro sem análise local.",
+            "Por meio da análise dos recursos e demandas locais, como equipamentos culturais, esportivos e sociais, que influenciam o aprendizado integral.",
+            "Focando apenas no conteúdo do currículo e no desempenho acadêmico dos alunos.",
+            "Limitando a participação das comunidades e focando exclusivamente no ensino formal."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "COMPREENDER",
+        "bloom_category": "O aluno precisa compreender a importância do mapeamento dos potenciais educativos para a equidade em políticas públicas educacionais."
+    },
+    {
+        "stem": "De que maneira o programa Bolsa Verde está alinhado com os Objetivos de Desenvolvimento Sustentável (ODS) e quais impactos pode promover no contexto socioambiental brasileiro?",
+        "alternatives": [
+            "Promove apenas a qualificação técnica, sem relação com metas globais.",
+            "Contribui para erradicação da pobreza, redução das desigualdades, preservação ambiental e ação contra a mudança climática por meio do apoio às famílias em unidades de conservação sustentável.",
+            "Foca exclusivamente em ações econômicas, sem considerar a conservação ambiental.",
+            "Atende somente populações urbanas e seus desafios sociais."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "ANALISAR",
+        "bloom_category": "O aluno deve analisar as conexões entre o programa Bolsa Verde e os ODS, identificando seus impactos socioambientais."
+    }
+]

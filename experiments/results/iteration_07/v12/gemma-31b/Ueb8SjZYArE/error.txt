@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Um físico está analisando a massa de um objeto e a sua representação vetorial de posição em dois referenciais diferentes, onde o segundo referencial foi obtido através de uma rotação do primeiro. Com base na definição de grandezas escalares e vetoriais apresentada no texto, qual das seguintes afirmações descreve corretamente a relação entre esses dois referenciais?",
+        "alternatives": [
+            "As componentes do vetor posição permanecerão as mesmas, mas a massa do objeto será alterada devido à transformação linear.",
+            "A massa do objeto permanecerá a mesma em ambos os referenciais, enquanto as coordenadas do vetor posição serão transformadas por uma matriz de rotação.",
+            "Tanto a massa quanto as coordenadas do vetor posição são invariantes por rotação, pois a rotação preserva a distância da origem.",
+            "As coordenadas do vetor posição permanecem invariantes, enquanto a massa se transforma de acordo com o produto de matrizes de rotação."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante de mecânica analítica propõe que qualquer matriz quadrada 3x3 que preserve a distância entre a origem e um ponto (mantendo o módulo do vetor posição) é, necessariamente, uma matriz de rotação. Avalie a validade dessa afirmação considerando as condições matemáticas para definir uma rotação.",
+        "alternatives": [
+            "A afirmação é correta, pois a preservação da distância é a única condição necessária para que a matriz transposta seja a inversa.",
+            "A afirmação é incorreta, pois a preservação da distância garante que a matriz seja ortogonal, mas não garante que o determinante seja igual a 1.",
+            "A afirmação é correta, pois se o módulo do vetor é preservado, o determinante da matriz será automaticamente igual a 1.",
+            "A afirmação é incorreta, pois a preservação da distância implica que a matriz transposta seja diferente da matriz inversa."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considere a construção de grandezas físicas a partir de vetores. Se um pesquisador combina as componentes de duas grandezas vetoriais para criar um novo objeto matemático que se transforma de acordo com o produto de duas matrizes de rotação, como esse novo objeto deve ser classificado e qual a sua principal característica de transformação?",
+        "alternatives": [
+            "Trata-se de um tensor de posto 2, que se transforma via a aplicação de duas matrizes de rotação, diferindo de um vetor que usa apenas uma.",
+            "Trata-se de um tensor de posto 1, pois foi construído a partir de vetores, transformando-se de forma análoga ao vetor posição.",
+            "Trata-se de uma grandeza escalar, pois a soma dos produtos de componentes vetoriais elimina a dependência do referencial.",
+            "Trata-se de um vetor de posto 2, que mantém a mesma direção e sentido do vetor posição original após a rotação."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Em um sistema onde um corpo rígido rotaciona em torno de um eixo fixo (Z), analisa-se a velocidade linear de dois pontos distintos: o ponto A, localizado sobre o eixo de rotação, e o ponto B, localizado a uma distância 'r' do eixo. Utilizando a relação $\vec{v} = \vec{\omega} \times \vec{r}$ discutida no texto, qual a conclusão correta sobre a dinâmica desses pontos?",
+        "alternatives": [
+            "Ambos os pontos possuem a mesma velocidade linear, pois a velocidade angular $\omega$ é a mesma para todo o corpo rígido.",
+            "O ponto A possui velocidade linear máxima por estar no centro da rotação, enquanto o ponto B possui velocidade reduzida.",
+            "A velocidade do ponto B é independente da distância 'r', dependendo exclusivamente da taxa de variação do ângulo $\theta$.",
+            "O ponto A tem velocidade linear nula porque o vetor posição $\vec{r}$ é paralelo ao vetor velocidade angular $\vec{\omega}$, resultando em um produto vetorial zero."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Para descrever a orientação de um satélite no espaço, um engenheiro utiliza os Ângulos de Euler ($\phi, \theta, \psi$). Se ele desejar calcular a matriz de rotação final que leva o referencial fixo ao referencial do satélite, qual a implicação fundamental da ordem das rotações descrita no texto?",
+        "alternatives": [
+            "A ordem das rotações é irrelevante, pois a matriz resultante é a soma das matrizes de rotação de cada ângulo.",
+            "O resultado final é a multiplicação de três matrizes específicas (Z, X' e Z''), e a alteração da sequência de eixos resultaria em uma orientação final diferente.",
+            "A matriz final é obtida apenas pela rotação em torno do eixo Z, já que os ângulos $\theta$ e $\psi$ servem apenas para ajustar a linha nodal.",
+            "A matriz de rotação mais geral é idêntica a qualquer uma das matrizes de rotação simples (X, Y ou Z), desde que os ângulos sejam somados."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Você encontra um artigo citado 22 vezes durante a revisão de literatura. Qual é a interpretação mais adequada, considerando o objetivo de identificar gaps para um projeto integrador?",
+        "alternatives": [
+            "Indica que o trabalho é influente e que a lacuna que ele abordou provavelmente já foi atendida — avalie seu conteúdo antes de considerá-lo um gap aberto.",
+            "Mostra que o trabalho é o melhor a ser seguido sem necessidade de ler o texto: número de citações é prova suficiente de qualidade.",
+            "Sinaliza imediatamente que esse tema é um bom gap para explorar, pois muitas citações significam oportunidade de pesquisa.",
+            "Significa que trabalhos com poucas citações são sempre mais promissores para encontrar gaps relevantes."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O professor recomenda focar pesquisas nos últimos três anos (até, no máximo, cinco). Qual é a justificativa mais coerente para essa orientação em projetos de aplicativos com backend em nuvem?",
+        "alternatives": [
+            "Tecnologias e práticas de aplicativos móveis e serviços em nuvem evoluem rapidamente; as soluções recentes refletem o estado da arte relevante para identificar gaps atuais.",
+            "Porque trabalhos mais antigos não são confiáveis e devem ser ignorados em qualquer pesquisa acadêmica.",
+            "Para garantir que você inclua a história completa do tema, desde seus primórdios até hoje.",
+            "Porque filtros cronológicos aumentam automaticamente o número de citações dos trabalhos selecionados."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Cenário: você pretende desenvolver um app para uma necessidade urbana específica. Ao cruzar dados, encontra alta procura no Google Trends por termos relacionados ao problema, mas poucas publicações acadêmicas recentes no Google Scholar. Qual conclusão e ação são mais apropriadas?",
+        "alternatives": [
+            "Descartar o tema: alta procura pública e poucas publicações indicam que não há interesse acadêmico suficiente para justificar o projeto.",
+            "Considerar uma oportunidade real de gap aplicado: alta demanda pública com pouca produção acadêmica sugere demanda prática não atendida — investigar causas e validar com usuários.",
+            "Concluir que o tema já está saturado, já que ferramentas públicas registram muita procura.",
+            "Ignorar o Trends e focar apenas no Scholar, pois a ausência de publicações indica que não existe problema relevante."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante afirma: 'Google Scholar e ResearchGate são intercambiáveis quando queremos medir qual tema tem maior interesse público'. Qual é o equívoco central nesse raciocínio?",
+        "alternatives": [
+            "Confundir plataformas acadêmicas (que indexam e divulgam produção científica) com métricas de interesse público: Scholar e ResearchGate refletem atividade acadêmica, não necessariamente busca ou demanda do público geral.",
+            "Achar que ResearchGate não permite acesso a trabalhos recentes — na verdade, ele sempre publica somente artigos antigos.",
+            "Supor que ambas fornecem dados de séries temporais sobre buscas do público, como faz o Google Trends.",
+            "Considerar que apenas plataformas pagas têm credibilidade; Scholar e ResearchGate não são confiáveis por serem grátis."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Compare abordagens tradicionais (Scopus, SciELO) e ferramentas mais modernas/gratuitas (Google Scholar, Google Trends, ResearchGate) para buscar gaps. Qual afirmação é a mais precisa?",
+        "alternatives": [
+            "Ferramentas modernas substituem totalmente as tradicionais, pois são mais rápidas e sempre mais completas.",
+            "Bases tradicionais oferecem curadoria e publicação revisada (menos ruído), enquanto ferramentas modernas trazem rapidez e cobertura ampla (mais ruído); o ideal é combinar ambas com filtros adequados.",
+            "Scopus e SciELO são redundantes e desnecessárias quando se usa Google Scholar; não há vantagem em usá-las.",
+            "Google Trends é equivalente a Scopus para avaliar se um gap existe, porque ambos medem interesse científico."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Avalie a proposta: 'Desenvolver um aplicativo que replique as funcionalidades principais do Google Maps como projeto integrador, para demonstrar competência técnica'. Qual é a avaliação mais crítica e correta?",
+        "alternatives": [
+            "É pouco viável como proposta de inovação: replicar um produto amplamente consolidado dificilmente caracteriza um gap; é preferível identificar uma necessidade específica não atendida e propor solução ou extensão.",
+            "É uma excelente escolha porque clonar um sistema complexo demonstra capacidade técnica e garantirá aceitação no mercado automaticamente.",
+            "É a melhor estratégia acadêmica, já que usar APIs públicas do Google elimina quaisquer barreiras de pesquisa e implementação.",
+            "É inviável apenas por questões legais: qualquer trabalho que use mapas é proibido em projetos integradores."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Causa e consequência: se uma equipe limitar sua revisão bibliográfica rigorosamente aos últimos três anos, qual risco metodológico importante ela corre?",
+        "alternatives": [
+            "Perder referências fundamentais e abordagens conceituais estabelecidas (fundamentação teórica), o que pode levar a hipóteses mal fundamentadas apesar de captar o estado recente da técnica.",
+            "Garantir automaticamente que o projeto apresentará um gap genuíno, já que somente pesquisas novas são relevantes.",
+            "Aumentar a chance de encontrar trabalhos com mais citações, porque artigos antigos costumam ter menos repercussão.",
+            "Eliminar a necessidade de discutir hipóteses, pois os trabalhos recentes respondem a todas as perguntas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Cenário: todas as publicações recentes sobre um determinado problema vêm de um mesmo país e há pouca presença internacional. Qual inferência prudente o grupo deve fazer ao identificar gaps para o projeto?",
+        "alternatives": [
+            "A concentração geográfica sugere que o tema pode estar bem desenvolvido apenas naquela região; isso pode indicar uma oportunidade de investigar aplicabilidade ou lacunas em outros contextos/regiões.",
+            "Concluir que o problema não existe fora daquele país, então não é um gap internacionalmente relevante e deve ser descartado.",
+            "Assumir que, por vir de um único país, a qualidade da pesquisa é inferior; por isso o tema é ideal para replicação sem mudanças.",
+            "Interpretar que a comunidade internacional não tem interesse no tema, logo não há justificativa para pesquisar."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que é importante envolver o cliente/usuário na identificação de gaps do projeto integrador, em vez de apenas escolher um problema 'interessante' para os desenvolvedores?",
+        "alternatives": [
+            "Porque entender quem usa o sistema e suas necessidades garante que o gap identificado seja relevante, útil e tenha impacto real — sem isso, o projeto pode resolver algo que ninguém precisa.",
+            "Porque o cliente resolve automaticamente questões técnicas e fornece todas as soluções necessárias para o desenvolvimento.",
+            "Porque a opinião do usuário substitui a revisão bibliográfica: se o usuário reclama, não é preciso buscar literatura.",
+            "Porque escolher o que os desenvolvedores acham interessante garante inovação maior do que seguir opiniões externas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Análise de erro: um colega decide usar apenas o número de citações de cada artigo como critério para selecionar trabalhos que definem o estado da arte. Qual crítica metodológica é mais pertinente a esse procedimento?",
+        "alternatives": [
+            "Contar citações isoladamente é enganoso: métricas são afetadas por idade do artigo, campo de pesquisa, autocitações e moda acadêmica; é preciso analisar conteúdo, métodos, recência e contexto antes de concluir que um gap existe ou não.",
+            "O número de citações é a melhor e suficiente medida de qualidade científica; portanto, outros critérios são supérfluos.",
+            "Baixo número de citações prova que o artigo apresenta uma lacuna ideal para pesquisa — sempre escolha os menos citados para achar gaps.",
+            "Bases de dados normalizam citações por área automaticamente, então não há necessidade de triangulação com outras métricas."
+        ],
+        "correct_answer_index": 0
+    }
+]

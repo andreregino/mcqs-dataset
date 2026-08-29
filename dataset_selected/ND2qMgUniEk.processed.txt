@@ -1,0 +1,39 @@
+[Música] 
+
+Olá, alunos de engenharia da Univesp! Meu nome é Valério Almeida e eu vou acompanhar vocês no curso de Resistência dos Materiais. Este curso tem o intuito de fornecer conceitos elementares sobre o comportamento de materiais e estruturas. Até então, vocês estavam acostumados a trabalhar na mecânica e na física com corpos rígidos. 
+
+Os corpos rígidos eram representados como partículas, onde você aplicava uma força e, a partir desse ponto representativo da partícula, associava espaço, velocidade, aceleração, quantidade de movimento, força de atrito e outras grandezas físicas clássicas da mecânica. Entretanto, agora vamos estudar os sólidos deformáveis. Em vez de focarmos no movimento da partícula, iremos investigar o que acontece dentro do corpo em relação às grandezas físicas que o caracterizam.
+
+Por exemplo, aqui temos um cabo que estou segurando, que pode representar uma estrutura, como um cabo de aço em uma ponte de cabos. Suponha que uma extremidade esteja fixada e na outra eu exerça uma força. Se o cabo está preso, vocês perceberão que a distância entre os dois pontos iniciais se alonga. Esse alongamento ocorreu em função da força exercida, que deformou e fez variar o comprimento inicial das fibras do material. Na verdade, os cristais existentes nesse material moveram-se entre si, resultando em um deslocamento, que chamaremos de deformação — uma variação de forma.
+
+Com a movimentação das partículas, cada ponto de fibra está sujeito a forças internas, que tentarão movimentar essas partículas umas em relação às outras, provocando o alongamento. Contudo, o material possui uma capacidade resistente própria, criando um confronto entre a força aplicada e a força que o material tenta resistir. Esse processo nos levará a mensurar as relações entre as forças internas que atuam nas fibras e a resistência do material.
+
+Vamos pensar em um exemplo: se aumentarmos a força para 100 kg, 200 kg ou até 1 tonelada, o material irá romper as ligações em um determinado limite, que depende de suas propriedades. Portanto, estamos interessados no movimento relativo ou interno do material, que é a Mecânica dos Corpos Deformáveis. As grandezas internas que estudamos são chamadas de tensões e deformações. 
+
+Podemos encontrar tensões em diversas estruturas, desde um elástico, um cabo de suporte, até a parede de uma piscina ou a asa de um avião. Importante ressaltar que devemos assegurar que as estruturas não sofram deslocamentos excessivos, pois isso poderia comprometer sua utilização. Por exemplo, um cabo de aço segurando um outdoor precisa respeitar limites de deformação a fim de manter a posição do outdoor.
+
+Em uma estrutura com uma ação, como o peso de um carro, precisamos avaliar o que acontece internamente. Essa avaliação envolve as forças internas, que devem ser medidas e comparadas com a capacidade resistente do material, que pode ser madeira, aço ou concreto. 
+
+O escopo da resistência dos materiais pode ser simplificado em um diagrama. No projeto de uma ponte, por exemplo, as ações podem incluir o vento atuando na estrutura e o peso do veículo. A transmissão dessas ações gera esforços solicitantes, que por sua vez geram tensões e deformações. É fundamental limitar a estrutura à sua capacidade resistente para garantir a segurança e a funcionalidade do projeto.
+
+Ao começarmos a estudar as estruturas, elas podem ser classificadas em três tipos: estruturas lineares, superfícies e sólidos. Estruturas lineares são aquelas onde uma dimensão é significativamente maior que as outras. Estruturas de superfície possuem dimensões mais equilibradas, enquanto os sólidos têm dimensões equivalentes. No nosso curso básico de resistência dos materiais, focaremos em estruturas reticuladas, que são compostas por barras.
+
+Ao analisar as estruturas reticuladas, representaremos as ações e as forças em um plano. Muitas estruturas estão em condição de equilíbrio estático, onde a aceleração resultante é zero e também não há movimento. 
+
+Discutindo o conceito de apoio, identificamos três tipos principais: 
+
+1. **Apoio de Primeiro Gênero**: Nesse apoio, ocorre um movimento de rotação, mas só o movimento translacional em uma direção é impedido.
+2. **Apoio Fixo**: Impede os movimentos translacionais e só permite a rotação.
+3. **Engaste**: Impede completamente todos os movimentos — tanto translacionais quanto rotacionais.
+
+Nessa estrutura, as cargas atuantes serão medidas. Um exemplo simples é uma barra apoiada, submetida a uma força. Se essa força for aplicada em um ponto fixo, causará movimento rotacional. Estruturas com menos vínculos para impedir movimentos são hipoestáticas, enquanto aquelas com vínculos suficientes são isostáticas. Estruturas hiperestáticas têm vínculos em excesso e exigem um tratamento diferente.
+
+As ações que atuam nas estruturas podem ser de várias naturezas, como o peso próprio da estrutura e cargas externas. Cargas concentradas, como o peso de um veículo, geram concentração de força, enquanto forças distribuídas, como o peso de uma parede, devem ser tratadas como forças em um sistema equivalente para facilitar o cálculo. 
+
+Por exemplo, ao ter uma barra com um carregamento distribuído, podemos calcular sua força equivalente a partir da área do retângulo formado pela distribuição, encontrando assim uma força concentrada que gera os mesmos efeitos. 
+
+Em resumo, as ações e as suas reações devem ser calculadas para garantir a estrutura em equilíbrio, sendo fundamental considerar as equações de equilíbrio em nossos cálculos. Nós estudaremos essas relações e sua representatividade na prática, com o objetivo de desenvolver um entendimento mais profundo sobre a resistência dos materiais e a mecânica associada.
+
+Assim, vamos iniciar nossos estudos sobre estruturas reticuladas e suas características, focando na mecânica dos corpos deformáveis.
+
+[Música]

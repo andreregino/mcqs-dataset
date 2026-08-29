@@ -1,0 +1,104 @@
+ ```json
+[
+    {
+        "stem": "Ao preparar uma solução fisiológica dissolvendo cloreto de sódio em água distilada, ocorre o processo de solvatação descrito no texto. Considerando as interações intermoleculares envolvidas, como se organizam as moléculas de água ao redor dos íons Na⁺ e Cl⁻ durante esse processo?",
+        "alternatives": [
+            "As regiões parcialmente negativas (oxigênio) das moléculas de água orientam-se para os cátions Na⁺, enquanto as regiões parcialmente positivas (hidrogênios) orientam-se para os ânions Cl⁻",
+            "As moléculas de água organizam-se aleatoriamente ao redor de ambos os íons, pois são polares e interagem indistintamente com cargas positivas e negativas",
+            "As regiões parcialmente positivas (hidrogênios) das moléculas de água orientam-se para os cátions Na⁺, enquanto as regiões negativas (oxigênio) orientam-se para os ânions Cl⁻",
+            "Os íons Na⁺ e Cl⁻ não interagem com as moléculas de água, pois as forças iônicas no cristal de NaCl são mais fortes que quaisquer interações intermoleculares"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A diferença fundamental entre as interações intermoleculares predominantes no metano líquido (CH₄) e na água líquida (H₂O) reside no fato de que:",
+        "alternatives": [
+            "No metano, surgem dipolos temporários por distorções ocasionais da nuvem eletrônica, enquanto na água existem dipolos permanentes resultantes da diferença de eletronegatividade entre oxigênio e hidrogênio",
+            "O metano apresenta dipolos permanentes devido à geometria tetraédrica, enquanto a água apresenta dipolos temporários gerados por distorções térmicas",
+            "Ambos apresentam dipolos permanentes, mas os do metano são mais fracos porque o carbono é menos eletronegativo que o oxigênio",
+            "O metano não apresenta interações intermoleculares, pois é uma molécula apolar, enquanto a água apresenta ligações covalentes entre suas moléculas"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando o conceito de ligação de hidrogênio apresentado, qual das seguintes substâncias deve apresentar ponto de ebulição anormalmente elevado em relação aos outros compostos de sua família no período?",
+        "alternatives": [
+            "HCl (ácido clorídrico)",
+            "H₂S (sulfeto de hidrogênio)",
+            "HF (fluoreto de hidrogênio)",
+            "PH₃ (fosfina)"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um estudante analisa o gráfico de pontos de ebulição dos hidretos das famílias 4A a 7A e observa que a água (H₂O) tem ponto de ebulição maior que o do H₂S. Ele conclui que essa diferença ocorre porque a molécula de água é menor, facilitando as colisões entre moléculas. Qual é o erro conceitual nesse raciocínio?",
+        "alternatives": [
+            "O estudante confundiu a tendência geral da família 6A com a anomalia; na verdade, a água deveria ter ponto de ebulição menor que o H₂S se seguisse apenas o fator tamanho, mas apresenta valor elevado devido às ligações de hidrogênio",
+            "O estudante errou ao considerar o tamanho molecular; moléculas maiores é que têm pontos de ebulição mais altos devido à maior massa atômica do oxigênio",
+            "O estudante deveria ter comparado a água com o H₂Se, e não com o H₂S, pois o enxofre está no período errado para a comparação",
+            "O estudante está correto; a água tem ponto de ebulição elevado exatamente porque suas moléculas menores se atraem mais fortemente pelas forças de dispersão de London"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um técnico de laboratório precisa escolher entre usar hexano (C₆H₁₄) ou metano (CH₄) como solvente para uma reação que deve ocorrer à temperatura ambiente (25°C) sem que o solvente evapore rapidamente. Considerando exclusivamente as forças intermoleculares discutidas, qual escolha é mais adequada e qual a justificativa correta?",
+        "alternatives": [
+            "O hexano é mais adequado, pois sua maior superfície molecular proporciona intensas forças de dispersão (dipolos induzidos), resultando em ponto de ebulição (69°C) superior à temperatura ambiente",
+            "O metano é mais adequado, pois sua menor superfície molecular permite maior volatilidade, mantendo o sistema em equilíbrio líquido-vapor estável",
+            "O hexano é mais adequado porque, sendo maior, possui ligações de hidrogênio mais fortes que mantêm o estado líquido",
+            "Ambos são igualmente adequados, pois como hidrocarbonetos apolares, suas interações intermoleculares são idênticas e não dependem do tamanho da cadeia carbônica"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere três processos distintos: (I) a dissolução de cloreto de sódio em água, (II) a formação de gotículas de água pura em uma superfície, e (III) a liquefação do gás metano. Comparando as interações intermoleculares dominantes em cada caso, qual análise é mais precisa?",
+        "alternatives": [
+            "Todos os três processos são governados por forças de dispersão de London (dipolos induzidos) de igual intensidade",
+            "I envolve interação íon-dipolo (mais forte), II envolve ligações de hidrogênio (intermediária), e III envolve forças de dispersão (mais fracas)",
+            "I envolve ligações iônicas puras, II envolve forças covalentes entre moléculas, e III envolve dipolos temporários",
+            "Todos envolvem ligações de hidrogênio, mas com intensidades diferentes devido às diferentes eletronegatividades dos elementos presentes"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao analisar a série de hidrocarbonetos metano (CH₄), butano (C₄H₁₀) e decano (C₁₀H₂₂), um estudante estabelece uma relação causa-efeito sobre seus pontos de ebulição crescentes (-164°C, -0,5°C e 174°C, respectivamente). Qual explicação está alinhada aos conceitos apresentados na aula?",
+        "alternatives": [
+            "O aumento da cadeia carbônica aumenta a polaridade das ligações C-H, criando dipolos permanentes mais fortes entre as moléculas",
+            "O aumento da superfície molecular permite maior contato entre as moléculas, intensificando as forças de dispersão (dipolos induzidos) e exigindo mais energia para romper as interações intermoleculares",
+            "Moléculas maiores formam ligações de hidrogênio intramoleculares mais estáveis, elevando o ponto de ebulição",
+            "A massa molar maior faz com que as moléculas se movimentem mais lentamente, dificultando a transição para o estado gasoso por inércia"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um químico propõe substituir a água por etanol (CH₃CH₂OH) como solvente na extração de sal marinho, argumentando que ambos são líquidos polares à temperatura ambiente e capazes de interagir com íons. Avalie esta proposta considerando as interações intermoleculares específicas:",
+        "alternatives": [
+            "A proposta é viável, pois o etanol, sendo polar, forma ligações de hidrogênio tão eficientes quanto a água para solvatar os íons Na⁺ e Cl⁻",
+            "A proposta é limitada porque, embora o etanol possua uma ligação O-H capaz de interagir com íons, ele possui apenas uma tal ligação por molécula e uma cadeia etila apolar significativa, resultando em solvatação menos eficiente que a água, que tem duas ligações O-H e geometria menor",
+            "A proposta é inviável porque o etanol é apolar devido à cadeia carbônica, não sendo capaz de interagir com íons de forma alguma",
+            "A proposta é superior à água porque o etanol tem maior massa molecular, proporcionando forças de dispersão mais intensas que estabilizam melhor os íons em solução"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante afirma: 'O dióxido de carbono (CO₂) deve ter ponto de ebulição mais alto que a água (H₂O) porque possui maior massa molecular e ligações duplas carbono-oxigênio mais fortes'. Identifique o erro conceitual fundamental nesse raciocínio:",
+        "alternatives": [
+            "O erro está em considerar as ligações intramoleculares (duplas C=O) como determinantes do ponto de ebulição, ignorando que o CO₂ é apolar (sem momento dipolar resultante) e não forma ligações de hidrogênio, enquanto a água forma ligações de hidrogênio intermoleculares muito fortes",
+            "O erro está apenas na comparação das massas moleculares; na verdade, a massa da água é maior devido ao hidrogênio duplo",
+            "O estudante está correto; o CO₂ de fato tem ponto de ebulição mais alto, mas isso não foi mencionado no texto",
+            "O erro está em assumir que ligações duplas são mais fortes que simples; na verdade, ligações simples O-H são sempre mais fortes que duplas C=O"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analisando os isômeros de C₅H₁₂ — pentano (cadeia normal), isopentano (metilbutano) e neopentano (dimetilpropano) — observa-se que seus pontos de ebulição diminuem progressivamente (36°C, 28°C e 9,5°C). Qual relação causa-efeito explica corretamente essa variação, segundo os conceitos de forças intermoleculares?",
+        "alternatives": [
+            "Quanto maior o grau de ramificação, menor a superfície molecular efetiva disponível para contato entre moléculas, reduzindo a intensidade das forças de dispersão (dipolos induzidos) e, portanto, o ponto de ebulição",
+            "A ramificação aumenta a polaridade das ligações C-H, mas como as moléculas ficam mais compactas, as ligações de hidrogênio se tornam intramoleculares em vez de intermoleculares, facilitando a ebulição",
+            "Isômeros mais ramificados possuem menor massa molar efetiva, resultando em menor energia cinética necessária para a transição de fase",
+            "A geometria ramificada permite maior alinhamento dos dipolos permanentes, mas como os polos iguais se repelem, as moléculas se separam mais facilmente"
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

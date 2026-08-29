@@ -1,0 +1,31 @@
+[Música] 
+
+Olá, pessoal! Sejam bem-vindos novamente à nossa disciplina de Processamento de Linguagem Natural. Hoje, vamos falar um pouco sobre modelos de linguagem, focando nos modelos n-gramas.
+
+Os tópicos que vamos abordar na aula de hoje incluem uma introdução aos modelos de linguagem e um foco específico nos modelos n-gramas. Para começarmos, vamos retomar nossa definição inicial sobre o que é linguagem. O que estamos discutindo esta semana é como a ordem das palavras determina a expressão dos nossos vocábulos.
+
+A importância de entender a ordem de ocorrência das palavras é crucial. Vamos considerar um exemplo: a frase "Cada macaco no seu...". O que podemos colocar nessa lacuna? Lembramos da expressão "cada macaco no seu galho". Portanto, a palavra que deve ser colocada ali é "galho". Outro exemplo é comparar duas sentenças: "macaco cada no seu" ou "cada macaco no seu galho". A segunda é a que faz mais sentido e, portanto, é a correta. Isso ilustra como podemos estimar a ordem correta das palavras em uma frase.
+
+Para ensinar o computador a determinar a próxima palavra em uma sequência, usamos a probabilidade de ocorrência. Aqui, a probabilidade da palavra "galho" ser a palavra a ser completada na frase "cada macaco no seu..." é baseada na probabilidade de "galho" dado que "cada macaco no seu" já ocorreu. Essa probabilidade se relaciona diretamente com a utilização de estatísticas e conceitos probabilísticos.
+
+Vamos avaliar a probabilidade das frases que discutimos. Naturalmente, precisamos de informações, ou seja, de corpos textuais que nos ajudem a determinar qual sequência de palavras é mais provável. Uma aplicação desses modelos é na geração de texto. Por exemplo, se começarmos com a frase "cada macaco no seu..." precisamos calcular a probabilidade das palavras que podem surgir a seguir. 
+
+Outra aplicação é a tradução de textos. O Google Tradutor, por exemplo, não traduz palavra por palavra, mas sim leva em conta a probabilidade de como as palavras estão organizadas na língua-alvo, acertando a ordem correta das palavras na frase traduzida. Isso se reflete em como as palavras são agrupadas e organizadas, levando em consideração a frequência e o uso em contextos anteriores.
+
+Além disso, é possível usar modelos de linguagem para correção de texto, verificando sentenças que não fazem sentido e sugerindo as correções mais prováveis. O modelo de linguagem calcula a probabilidade de uma sequência de palavras, permitindo prever a próxima palavra ou a ocorrência de uma sequência específica.
+
+Os modelos n-gramas são sequências de n palavras. Um unigrama é uma sequência de uma única palavra, um bigrama é formado por duas palavras e um trigrama por três. Por exemplo, considerando a frase "cada macaco no seu galho", teríamos:
+
+- Unigramas: cada, macaco, no, seu, galho
+- Bigrams: cada macaco, macaco no, no seu, seu galho
+- Trigrams: cada macaco no, macaco no seu, no seu galho
+
+Esses modelos ajudam a calcular probabilidades e analisar sequências em grandes corpora de textos. Usamos esses n-gramas para verificar, por exemplo, quantas vezes "galho" aparece após "seu".
+
+Na prática, veremos essas aplicações na nossa aula prática no final da semana. Vocês podem se familiarizar com as implementações em linguagem de programação que utilizaremos. 
+
+Na próxima vídeo aula, começaremos a ver como representar esses textos de forma estruturada, algo fundamental para problemas como a classificação de textos.
+
+Até a próxima, pessoal! Um abraço.
+
+[Música] [Música]

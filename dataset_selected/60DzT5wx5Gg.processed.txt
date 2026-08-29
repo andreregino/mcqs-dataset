@@ -1,0 +1,39 @@
+[Música] 
+
+Olá, pessoal! Na segunda parte sobre ferramentas computacionais para o desenvolvimento de soluções para cidades inteligentes, eu vou continuar falando sobre algumas plataformas, agora com foco na gestão do tráfego e na gestão de resíduos. Também abordarei algumas ferramentas de visualização de dados.
+
+É importante ressaltar que todas as ferramentas, assim como as que apresentamos anteriormente, como o Open Remote Dojo, e a que discuti, embora não esteja nos slides, o Home Assistant, farão uso de recursos que nos auxiliem. Tudo que pode ser reproduzido ou encapsulado, a fim de diminuir a complexidade do desenvolvimento de soluções, será apresentado.
+
+Em relação às plataformas de tráfego, elas são sistemas que utilizam diversas tecnologias, muitas delas complexas, para monitoramento, análise e otimização do fluxo de veículos nas vias urbanas. Os modais em grandes cidades apresentam variáveis distintas, mas todos, de alguma forma, utilizam vias com regramento. Para que esses modais funcionem interligadamente e que o reflexo seja sempre positivo para o usuário, eles precisam ser monitorados continuamente. O monitoramento nessas plataformas é um aspecto fundamental.
+
+Todos os dispositivos computacionais que fazem parte das soluções relacionadas à mobilidade têm o monitoramento como uma questão primordial. Esse monitoramento só é viável se os dispositivos e sensores estiverem conectados e tiverem acesso à energia ininterrupta ou a baterias em caso de falta de energia. Por exemplo, ônibus elétricos só funcionariam com cabo, mas a adoção de ônibus elétricos com baterias tem se tornado comum nas cidades. Se não houver uma solução energética, isso afeta todos os outros modais, como o metrô.
+
+O monitoramento permite a mitigação de problemas e tende a melhorar a segurança viária, além de focar no cidadão como prioridade principal e otimizar o tempo de deslocamento. Essas plataformas são construídas para minimizar o tempo de deslocamento.
+
+Elas dependem de sensores e de sistemas de controle existentes, que fornecem dados para outros sistemas mais complexos e permitem a integração com aplicativos móveis. A interação do cidadão com os modais traz benefícios diretos, como a redução de congestionamentos, a diminuição da emissão de gases e a melhora da eficiência do transporte público. 
+
+Entretanto, é importante lidar com os dados sensíveis dos usuários, considerando as questões éticas de privacidade. A legislação vigente deve sempre ser respeitada no desenvolvimento de soluções para garantir que a maior parte das soluções que tornam nossas vidas mais fáceis em relação ao deslocamento envolva a obtenção de dados, levando em conta a privacidade e a conformidade legal.
+
+Com relação ao sistema de controle inteligente, haverá a implementação de sensores, câmeras e dispositivos de comunicação que transportam dados. A coexistência tecnológica deve ser considerada, pois os canais de comunicação não são padronizados e sua velocidade varia em função da tecnologia utilizada. Isso impacta diretamente na resiliência do sistema ao longo do tempo e na discussão sobre melhorias tecnológicas, permitindo uma visão de longo prazo do projeto.
+
+A questão dos semáforos inteligentes, que se adaptam ao tráfego atual, é outro exemplo. Semáforos interligados a câmeras que contam veículos, e sensores instalados em cruzamentos que identificam quantos carros passam por minuto, podem fazer a correlação com a quantidade de usuários que entrarão no centro da cidade.
+
+Esses sistemas de monitoramento impactam a vida cotidiana da população que usa modais e as ruas. As plataformas de tráfego devem integrar dados de sensores. Por exemplo, podemos usar sensores de estacionamento para monitorar a ocupação e direcionar motoristas a áreas menos congestionadas, permitindo que o usuário saiba antecipadamente se há vagas disponíveis.
+
+O sistema de informações pode informar a probabilidade de encontrar uma vaga disponível em um determinado horário. Assim, conseguimos reduzir o tempo gasto em busca de estacionamento, melhorar o tráfego e reduzir o consumo de combustível, resultando em diversas consequências positivas.
+
+Entre algumas ferramentas de gestão de tráfego, destaco a plataforma C, que é uma ferramenta de mapas e navegação para a rápida implementação de sistemas de gerenciamento de tráfego, e a Soft Perception, que transforma qualquer câmera em um sensor inteligente que pode capturar ocupação, contar linhas, verificar trajetórias, tempo de permanência, velocidade e geolocalização.
+
+Quanto às plataformas de gestão de resíduos, elas devem facilitar a coleta, transporte, reciclagem e disposição dos resíduos. A sustentabilidade ambiental depende de soluções que considerem monitoramento em tempo real e inteligência na classificação dos resíduos. É muito mais fácil separar um resíduo na origem do que misturá-los e separar no destino, o que aumenta os custos.
+
+Devemos educar nossos cidadãos para que participem ativamente desse processo de transformação das cidades em lugares mais inteligentes. Um exemplo de ferramenta é a Vision Resíduos, uma plataforma que abrange todas as etapas da gestão de resíduos, possibilitando o controle e gerenciamento de atividades, desde contratos até a destinação final dos resíduos.
+
+Para as ferramentas de visualização de dados, elas transformam dados complexos de diversas fontes em informações facilmente processáveis. É fundamental que essas ferramentas integrem diferentes fontes e formatos de dados e apresentem informações de maneira clara e acessível, tanto para gestores quanto para cidadãos.
+
+Um exemplo é a Live Earth, que melhora as condições de vida e segurança pública nas cidades. Essas ferramentas devem considerar a análise de dados complexos e a geração de informações relevantes, como alertas sobre riscos naturais, que podem ser transmitidos aos cidadãos de forma rápida e eficaz.
+
+Com isso, conseguimos obter respostas mais rápidas e econômicas em diversas áreas, como transporte e segurança pública. Essas soluções devem ser adaptadas ao contexto das cidades, mas representam boas alternativas para a melhoria da qualidade de vida urbana.
+
+É isso que eu queria discutir com vocês nesta videoaula. Recomendo a leitura dos textos base e a participação nos fóruns sempre que possível. Não se esqueçam de visualizar os textos e vídeos de apoio disponíveis. Até a próxima!
+
+[Música]

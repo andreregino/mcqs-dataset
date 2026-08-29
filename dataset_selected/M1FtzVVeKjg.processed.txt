@@ -1,0 +1,25 @@
+[Música] 
+
+Olá! Na aula de hoje, abordaremos a teoria de geração espontânea e a formação de macromoléculas que constituem os seres vivos, que deve ter ocorrido sob condições abióticas. Em algum momento, o que conhecemos como vida evoluiu a partir de tais condições.
+
+Em 1924, o cientista russo Alexander Oparin foi a primeira pessoa a formalizar essa ideia. Ele demonstrou que os compostos orgânicos básicos, que são os constituintes das biomoléculas, não poderiam ser formados nas condições atmosféricas atuais. Isso se deve ao fato de que as condições atuais são altamente oxidantes, com uma concentração de oxigênio molecular na atmosfera em torno de 20%. 
+
+Entretanto, há cerca de 4,5 bilhões de anos, a Terra possuía uma atmosfera muito diferente, composta principalmente de vapor d'água, dióxido de carbono, sulfuros, cloro, nitrogênio, hidrogênio, amônia e metano. Essa era uma atmosfera redutora, com concentrações muito baixas de oxigênio molecular, que começaram a aumentar há cerca de 2 a 2,5 bilhões de anos, com o surgimento das primeiras formas de vida que realizavam fotossíntese.
+
+Na época, a Terra ainda estava sendo bombardeada por raios cósmicos e não possuía a camada de ozônio, o que significava que a radiação que chegava à superfície era intensa. Nesse ambiente quente e redutor, com descargas elétricas e radiação, os primeiros compostos orgânicos foram formados de maneira abiótica.
+
+As melhores evidências da formação de compostos orgânicos simples sob essas condições começaram a aparecer em 1952, com um experimento realizado por Stanley Miller e Harold Urey. Eles montaram um sistema encerrado que simulava a atmosfera primordial, composta de metano, amônia e dióxido de carbono, e adicionaram uma fonte de descarga elétrica. Após 30 dias de funcionamento, eles analisaram o material coletado e descobriram a presença de pelo menos 20 compostos orgânicos diferentes, incluindo aminoácidos, que se formaram espontaneamente.
+
+Esse experimento demonstrou que moléculas orgânicas podem ser formadas em condições abióticas que simulam o ambiente da Terra primitiva. Em 1953, Oparin publicou um livro chamado "A Origem da Vida", onde propôs que a geração espontânea da vida realmente ocorreu uma vez nos oceanos primordiais, formando o que ele chamou de "sopa primordial". Ele sugeriu que compostos orgânicos se formaram como resultado de reações catalisadas por descargas elétricas, calor e radiação.
+
+Um dos problemas que Oparin enfrentou foi a dificuldade de formar polímeros complexos a partir de monômeros simples sem um catalisador. As ligações peptídicas, por exemplo, são muito instáveis em soluções aquosas, e portanto, a formação de moléculas complexas necessitaria de um método de compartimentalização para aumentar a concentração local desses monômeros. Assim, acredita-se que os coacervados, que são vesículas formadas pela interação de moléculas em meio aquoso, poderiam ter desempenhado um papel importante nesse processo.
+
+Essas vesículas, ao aprisionarem parte dos solutos hidrofílicos, poderiam criar concentrações locais de aminoácidos que favorecessem a formação e estabilização de polímeros. À medida que essas primeiras células se formavam, elas poderiam crescer e eventualmente se reproduzir, incorporando material orgânico do ambiente.
+
+Uma questão que surge é: quais vias metabólicas e ácidos nucleicos surgiram primeiro? Sabemos que a atmosfera primordial era rica em dióxido de carbono, o que favorecia reações metabólicas simples. No entanto, a ausência de catalisadores eficazes tornava essas reações muito improváveis de ocorrerem de maneira eficiente.
+
+Essencialmente, os catalisadores em sistemas biológicos são proteínas. É possível que existissem outros tipos de catalisadores mais simples em condições abióticas. Moleculares como os ribozimas (RNAs catalíticos) podem ter sido os primeiros catalisadores biológicos. Em 2009, um estudo mostrou que era possível sintetizar nucleotídeos em condições pré-bióticas, sugerindo que pequenos RNAs poderiam ter funcionado como catalisadores primordiais.
+
+Embora ainda haja muitas lacunas na compreensão das reações que levaram à formação das primeiras células, as evidências experimentais para a evolução química da vida sob condições abióticas na Terra primitiva têm se intensificado.
+
+[Música]

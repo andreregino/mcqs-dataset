@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Ao analisar a função redentora da educação, a autora aponta que o erro conceitual reside em tratar o que é estrutural na sociedade moderna como mera distorção. Se considerarmos a desigualdade social como um componente estrutural do capitalismo, qual seria o erro de raciocínio mais comum ao adotar exclusivamente a perspectiva da função redentora da educação escolar?",
+    "alternatives": [
+      "A) Sugerir que a escola pode corrigir a desigualdade, pois o sistema capitalista sempre comporta mecanismos internos de autotratamento.",
+      "B) Assumir que a desigualdade é um desvio pontual que, se corrigido pedagogicamente, restabelecerá a harmonia social.",
+      "C) Ignorar que a desigualdade é um mecanismo funcional para a manutenção da ordem social e da acumulação de capital.",
+      "D) Focar apenas no indivíduo, culpando o aluno por não ter o mérito necessário para ascender socialmente."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "A transição do mundo feudal para o mundo moderno exigiu a formação de uma instituição especializada para a educação, como a escola. Avalie a seguinte afirmação: o surgimento da escola como conhecemos hoje foi um fenômeno puramente determinado pela necessidade de mão de obra industrial nas cidades.",
+    "alternatives": [
+      "A) A afirmação está correta, pois a industrialização e a mudança dos modos de produção foram os únicos fatores determinantes do surgimento da escola moderna.",
+      "B) A afirmação é incorreta, pois negligencia o papel das mudanças estruturais do Estado nacional e da burguesia na legitimação desse novo sistema educacional.",
+      "C) A afirmação é parcialmente correta, pois a necessidade econômica apenas justificou, mas não criou, a escola, que já existia em formas rudimentares pré-modernas.",
+      "D) A afirmação é correta, pois o fortalecimento dos estados nacionais foi apenas uma consequência secundária da expansão da produção industrial, não uma causa estrutural."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "A teoria crítica, conforme apresentada pela autora, propõe a função transformadora da educação. Em um cenário contemporâneo, onde o acesso à educação superior é amplamente garantido, mas a qualidade é desigual (polarização entre pública de má qualidade e privada de elite), como um estudante deve aplicar o conceito de 'não-neutralidade' da escola para criticar essa realidade?",
+    "alternatives": [
+      "A) Aceitar a polarização, entendendo que a competição de mercado é um fenômeno natural e que a escola privada cumpre sua função de formação para o consumo.",
+      "B) Concordar que a escola pública, por ser massiva, naturalmente deve priorizar o ensino técnico e a produtividade em detrimento da crítica social.",
+      "C) Analisar que a reprodução da desigualdade não é um acidente, mas o resultado lógico da legitimação de interesses específicos (elites) pelo sistema educacional.",
+      "D) Argumentar que, desde que haja acesso, o papel da escola se encerra, cabendo ao indivíduo transformar a sociedade por meios externos ao sistema escolar."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O texto descreve três grandes projetos de sociedade que moldaram a educação brasileira (liberal/neoliberal, desenvolvimentista/conservadora e desenvolvimento econômico nacional e popular). Ao analisar o processo de consolidação do projeto neoliberal no Brasil, qual é o erro de raciocínio que se comete ao apenas atribuir sua prevalência à agenda global, ignorando os fatores internos?",
+    "alternatives": [
+      "A) Presumir que a agenda neoliberal não possui capacidade de se adaptar às realidades sociais brasileiras, sendo um modelo totalmente externo e homogêneo.",
+      "B) Considerar que a ascensão do modelo neoliberal foi um processo linear e inevitável, sem rupturas ou resistências sociais significativas.",
+      "C) Ignorar que a flexibilização das responsabilidades estatais foi facilitada por um contexto político interno que priorizou a lógica do mercado em detrimento do investimento público.",
+      "D) Afirmar que todos os projetos sociais mencionados são intrinsecamente incompatíveis, impossibilitando qualquer síntese ou hibridismo histórico na educação brasileira."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "A sociologia da educação define o ser humano como um ser 'inacabado' que é 'produzido' em um processo histórico e cultural. Avalie a implicação dessa visão sociológica sobre o desenvolvimento da cidadania no Brasil, considerando o período militar e a subsequente agenda neoliberal.",
+    "alternatives": [
+      "A) A visão sociológica implica que a cidadania é um estado natural e inerente, que a escola, ao ser neutra, apenas facilita a manifestação desse potencial.",
+      "B) Implica que a plena humanização e a conquista da cidadania dependem diretamente da capacidade do sistema educacional de desnaturalizar as relações de poder e as estruturas de opressão.",
+      "C) Sugere que, uma vez que o Estado garante o acesso à escola, a cidadania é automaticamente adquirida, independentemente da qualidade pedagógica oferecida.",
+      "D) Postula que o desenvolvimento do indivíduo é primariamente um processo biológico e psicológico, sendo a influência social secundária e meramente complementar ao crescimento pessoal."
+    ],
+    "correct_answer_index": 1
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Qual foi o motivo para o professor desenvolver o aplicativo \"Descarte Solidário\" junto com seu filho?",
+    "alternatives": [
+      "Criar um aplicativo popular para ganhar dinheiro.",
+      "Desenvolver uma aplicação com impacto sustentável relacionada aos Objetivos do Desenvolvimento Sustentável.",
+      "Aprender uma nova linguagem de programação para o app Inventor.",
+      "Testar funcionalidades de redes sociais no aplicativo."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "No aplicativo \"Descarte Solidário\", quais tipos de materiais os usuários podem cadastrar para descarte?",
+    "alternatives": [
+      "Somente móveis e eletrodomésticos em bom estado.",
+      "Apenas lixo eletrônico que não funciona mais.",
+      "Materiais como móveis, eletrodomésticos úteis ou para descarte, incluindo lixo eletrônico.",
+      "Apenas móveis usados para doação."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Como o aplicativo trata o armazenamento dos dados cadastrados pelo usuário nesta versão mostrada no vídeo?",
+    "alternatives": [
+      "Os dados são armazenados em nuvem para compartilhamento imediato.",
+      "Os dados são salvos localmente no dispositivo, usando o TinyDB.",
+      "Os dados são enviados para um servidor remoto via internet.",
+      "Os dados não são armazenados; o aplicativo só exibe temporariamente."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual é a função do componente 'Iniciador de atividades' no aplicativo apresentado?",
+    "alternatives": [
+      "Ativar a câmera para tirar fotos do descarte.",
+      "Abrir links externos, como o site relacionado aos Objetivos de Desenvolvimento Sustentável (ODS).",
+      "Guardar dados no banco de dados local.",
+      "Mostrar o mapa com a localização do usuário."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Por que o professor usa caixas de texto e listas suspensas no cadastro do descarte?",
+    "alternatives": [
+      "Para que o usuário informe tipo, descrição e estado de conservação do item a ser descartado.",
+      "Para impedir que o usuário modifique os dados fornecidos pelo sistema.",
+      "Para evitar a entrada de dados incorretos usando apenas caixas de texto.",
+      "Para substituir a interface do usuário por comandos de texto."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual a razão do professor utilizar componentes invisíveis como câmera, sensor de localização e temporizador no aplicativo?",
+    "alternatives": [
+      "Eles são usados somente para fins estéticos da interface.",
+      "Eles ativam funcionalidades do dispositivo que não precisam aparecer na tela, como capturar localização ou obter data e hora.",
+      "Estes componentes são placeholders para uso futuro e atualmente não possuem função.",
+      "São utilizados para testar o desempenho do aplicativo."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Como o aplicativo calcula ou obtém a localização do usuário para o cadastro do descarte?",
+    "alternatives": [
+      "Pelo componente Sensor de Localização que obtém latitude, longitude e pode informar o endereço automaticamente.",
+      "O usuário deve digitar manualmente as coordenadas no campo de endereço.",
+      "Por meio do uso exclusivo do componente Maps que pergunta a localização manualmente.",
+      "A localização não é usada no aplicativo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a função do procedimento chamado 'localização' no aplicativo?",
+    "alternatives": [
+      "Iniciar o aplicativo e carregar a tela principal.",
+      "Verificar se a latitude é diferente de zero para atualizar o endereço e posicionar o marcador no mapa.",
+      "Salvar os dados do usuário no banco local TinyDB.",
+      "Ativar o teclado virtual no campo de descrição."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Por que o professor recomenda ocultar o teclado virtual quando a caixa de texto perde o foco?",
+    "alternatives": [
+      "Para impedir que o usuário digite novas informações após o cadastro.",
+      "Para evitar que o teclado continue ocupando espaço na tela quando não está em uso, melhorando a experiência do usuário.",
+      "Porque o app não suporta teclado virtual.",
+      "Para reiniciar o aplicativo automaticamente."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "De que maneira o professor sugere que o aplicativo seja testado após o desenvolvimento?",
+    "alternatives": [
+      "Somente em dispositivos Android, pois o app não roda em emulador.",
+      "Por meio do simulador do App Inventor ou baixando o aplicativo no celular para testes práticos.",
+      "Enviando para uma loja de aplicativos para avaliação pública.",
+      "Testando manualmente o código sem rodar o aplicativo."
+    ],
+    "correct_answer_index": 1
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "No contexto da aula, a \"busca de gaps\" em projetos de engenharia de computação visa principalmente:",
+    "alternatives": [
+      "Identificar lacunas ou oportunidades de pesquisa a partir do estado da arte e das necessidades atuais.",
+      "Estudar detalhadamente a trajetória histórica dos aplicativos já existentes.",
+      "Repetir trabalhos já realizados para consolidar o conhecimento clássico da área.",
+      "Evitar a utilização de ferramentas modernas e focar apenas em bases tradicionais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, qual é a importância da questão norteadora em um projeto integrador?",
+    "alternatives": [
+      "Ela orienta o trabalho e sua conclusão, direcionando a pesquisa para responder uma necessidade específica.",
+      "Serve apenas para preencher formalidades no relatório, sem impacto real na pesquisa.",
+      "É uma hipótese que deve ser validada apenas após a conclusão do projeto.",
+      "Define a ferramenta tecnológica que será usada no desenvolvimento do aplicativo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Sobre as ferramentas de pesquisa, quais das opções abaixo refletem corretamente as recomendações do texto?",
+    "alternatives": [
+      "Combinar ferramentas tradicionais como Scopus e SciELO com modernas como Google Scholar e ResearchGate para melhor atualização e abrangência.",
+      "Usar apenas ferramentas tradicionais, pois as modernas não garantem qualidade científica.",
+      "Focar exclusivamente no Google Trends, pois ele fornece dados científicos validados para pesquisa.",
+      "Ignorar ferramentas de redes sociais acadêmicas, pois são pouco relevantes para a busca de gaps."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a interpretação adequada acerca do uso do Google Trends na análise de projetos, conforme o texto?",
+    "alternatives": [
+      "Ele é uma ferramenta estratégica que indica o interesse e evolução dos temas pesquisados, mas não é uma pesquisa científica.",
+      "Substitui totalmente as bases acadêmicas tradicionais por trazer dados científicos precisos.",
+      "Deve ser usado para validar hipóteses científicas e garantir a qualidade da pesquisa.",
+      "É útil apenas para analisar pesquisas históricas e pouco relevantes no presente."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um equívoco comum em relação às citações nos trabalhos acadêmicos, segundo o texto, seria:",
+    "alternatives": [
+      "Considerar que muitos artigos citados indicam necessariamente que a lacuna de pesquisa foi preenchida e não há mais gaps.",
+      "Analisar autores recentes para identificar o estado da arte da área.",
+      "Utilizar os gaps apresentados nas conclusões dos trabalhos acadêmicos para definir novas oportunidades de pesquisa.",
+      "Filtrar informações acadêmicas para os últimos três a cinco anos para garantir atualidade."
+    ],
+    "correct_answer_index": 0
+  }
+]

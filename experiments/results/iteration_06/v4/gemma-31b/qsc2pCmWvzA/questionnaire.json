@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação deseja desenvolver um novo aplicativo de gestão de estoque em nuvem. Ao analisar o 'estado da arte', ele percebe que já existem diversas soluções robustas e amplamente adotadas no mercado. Com base nos conceitos de 'busca de gaps' apresentados, qual seria a abordagem mais adequada para a definição do seu projeto?",
+    "alternatives": [
+      "Desenvolver uma solução similar às existentes, mas focando em aprimorar a interface para torná-la mais moderna que a concorrência.",
+      "Identificar uma demanda específica não atendida pelas soluções atuais, como o Waze fez em relação ao Google Maps, para preencher essa lacuna.",
+      "Ignorar as soluções atuais e criar a ferramenta do zero, baseando-se em teorias fundamentais da computação para garantir a robustez.",
+      "Pesquisar artigos acadêmicos de dez anos atrás para entender a base teórica e replicar as funcionalidades que eram inovadoras naquela época."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um empreendedor quer descobrir em quais regiões geográficas há maior interesse por 'Bancos de Dados em Nuvem' para decidir onde abrir seu novo escritório de consultoria. Considerando as ferramentas citadas no texto, qual a escolha técnica mais coerente e por quê?",
+    "alternatives": [
+      "Google Scholar, pois permite filtrar publicações acadêmicas por país, indicando a produção científica da região.",
+      "ResearchGate, pois as discussões em redes sociais revelam a localização exata de quem está com dificuldades técnicas.",
+      "Google Trends, pois rastreia o volume de cliques e interesses de busca por região, fornecendo dados estratégicos de negócio.",
+      "SciELO, pois é a plataforma tradicional mais confiável para mapear a distribuição de softwares por continente."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Analise a seguinte estrutura de um relatório de Projeto Integrador: o aluno definiu um Objetivo Geral claro e detalhado, mas não formulou a 'Questão Norteadora'. Qual a consequência mais provável para a etapa de conclusão deste trabalho?",
+    "alternatives": [
+      "A conclusão será invalidada, pois o objetivo geral não tem valor técnico sem uma questão norteadora.",
+      "O trabalho será concluído com sucesso, pois o objetivo geral já contém implicitamente a resposta final.",
+      "A conclusão poderá se tornar um resumo descritivo do que foi feito, em vez de ser a resposta efetiva à necessidade do cliente.",
+      "Haverá a necessidade de alterar as ferramentas de pesquisa (como trocar Google Trends por Google Scholar) para corrigir a falha."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Durante a busca de gaps, um aluno encontra um artigo de 2015 com altíssimo número de citações que aponta uma falha crítica em sistemas de sincronização em nuvem. O aluno decide utilizar esse gap como a base central de seu projeto atual. Avalie a viabilidade dessa decisão com base nas recomendações do professor:",
+    "alternatives": [
+      "A decisão é correta, pois o alto número de citações garante que o gap é relevante e academicamente aceito.",
+      "A decisão é arriscada, pois em áreas de rápida evolução, gaps de mais de 6 ou 7 anos provavelmente já foram resolvidos por outros autores.",
+      "A decisão é ideal, pois buscar informações mais antigas permite ter uma base teórica mais sólida do que as tendências recentes.",
+      "A decisão é irrelevante, pois a data do artigo não influencia a identificação de um gap, apenas a ferramenta de busca utilizada."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Se um desenvolvedor deseja identificar 'dores' imediatas de outros profissionais (ex: 'como resolver o erro X no MATLAB') para encontrar oportunidades de melhoria em um software, qual a vantagem de utilizar o ResearchGate em vez de bases tradicionais como Scopus ou SciELO?",
+    "alternatives": [
+      "O ResearchGate oferece acesso a artigos revisados por pares com maior rigor técnico que as bases tradicionais.",
+      "O ResearchGate permite a interação social e a observação de discussões em tempo real, expondo lacunas práticas não registradas em artigos formais.",
+      "As bases tradicionais como Scopus não permitem a busca por palavras-chave, tornando o ResearchGate a única opção viável.",
+      "O ResearchGate é a única ferramenta capaz de filtrar publicações dos últimos três anos, enquanto o SciELO é limitado a textos antigos."
+    ],
+    "correct_answer_index": 1
+  }
+]

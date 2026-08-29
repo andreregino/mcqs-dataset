@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Considere que você deseja representar a rotação de um sólido rígido em torno do eixo Z por um ângulo θ. Ao aplicar a matriz de rotação apresentada no texto, qual das alternativas melhor descreve a consequência desta transformação sobre a distância entre dois pontos quaisquer do sólido?",
+        "alternatives": [
+            "A rotação preserva a distância entre os pontos porque a matriz é ortogonal, ou seja, satisfaz RᵀR = I e det(R) = +1.",
+            "A rotação pode alterar a distância entre os pontos já que a matriz apenas muda as coordenadas, não necessariamente preservando o módulo dos vetores.",
+            "A distância entre os pontos é ampliada ou reduzida dependendo do sinal de det(R), que pode ser negativo nessa matriz de rotação.",
+            "A transformação aplicada pelo ângulo θ corrói os ângulos, mas mantém constante o produto escalar entre os vetores posição."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma bola de futebol está sendo chutada e seu movimento inclui um giro em torno de seu eixo, além da translação. Para descrever este movimento no referencial do campo, o professor sugere o uso da matriz de rotação para um eixo 'Z'. Qual erro conceitual cometido pelo aluno que pensa que pode representar o movimento da bola apenas aplicando a matriz de rotação em torno de um eixo, desprezando a posição do centro de massa da bola?",
+        "alternatives": [
+            "Ignorar que a rotação só altera as coordenadas relativas ao centro de massa, e não a posição absoluta do sólido no espaço.",
+            "Achar que a matriz de rotação depende do referencial escolhido, enquanto ela é invariável independente do sistema de coordenadas.",
+            "Considerar que a rotação altera invariante a massa do objeto, vendo a massa como uma grandeza vetorial.",
+            "Desprezar que a matriz de rotação é uma transformação linear, acreditando que ela pode mudar a forma do objeto."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Num sistema rígido, a velocidade do ponto material é dada por v = ω × R, onde ω é o vetor velocidade angular e R o vetor posição. Suponha que uma partícula está fixada ao eixo de rotação Z, que gira a uma velocidade angular variável ω(t). Se um estudante afirmar que a velocidade da partícula é independente da distância ao eixo, qual é o equívoco interpretativo envolvido?",
+        "alternatives": [
+            "Confundir a dependência vetorial do produto vetorial, pois o módulo da velocidade depende diretamente da distância R ao eixo de rotação.",
+            "Acreditar que a direção da velocidade angular ω pode ser arbitrária, quando ela deve estar sempre alinhada ao eixo de rotação.",
+            "Supor que a velocidade instantânea de um ponto fixo em relação ao referencial não pode ser calculada por ω × R.",
+            "Entender que o vetor posição R não influencia na velocidade pois a rotação altera apenas o referencial."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao combinar três rotações sucessivas representadas pelos ângulos de Euler (φ, θ, ψ) para obter a orientação final de um corpo rígido, um aluno sugere que a ordem dos produtos das matrizes de rotação pode ser invertida sem alterar o resultado. Qual análise crítica podemos fazer dessa afirmação?",
+        "alternatives": [
+            "A ordem das rotações importa porque as matrizes de rotação, em geral, não comutam; alterar a ordem muda a orientação final.",
+            "A ordem é irrelevante pois toda matriz de rotação é ortogonal e seu inverso é sua transposta, portanto o resultado é o mesmo.",
+            "A inversão da ordem apenas trocará o determinante da matriz para -1, falsificando a condição de rotação.",
+            "Ao inverter a ordem, a matriz deixa de ser tridimensional e se torna bidimensional."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Quando o texto afirma que grandezas escalares são invariantes por rotação, como tempo e massa, e grandezas vetoriais se transformam conforme as matrizes de rotação, qual a implicação dessa distinção na análise de sistemas físicos ao trocar o referencial de observação?",
+        "alternatives": [
+            "Grandezas escalares manterão seu valor numérico constante em qualquer referencial rotacionado, enquanto grandezas vetoriais terão suas componentes alteradas de forma previsível.",
+            "Grandezas vetoriais permanecem constantes entre referenciais porque a rotação é uma transformação linear, apenas reinterpretando seus componentes.",
+            "Tempo e massa precisam ser recalculadas ao mudar o referencial de rotação para garantir a consistência do sistema.",
+            "Grandezas escalares dependem do ângulo de rotação para sua definição, enquanto vetoriais são invariantes."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

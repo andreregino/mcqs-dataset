@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Ao dissolver KBr(s) em água, como se organizam preferencialmente as moléculas de água ao redor dos íons K+ e Br-?",
+        "alternatives": [
+            "Os oxigênios das moléculas de água apontam para K+ (carga positiva) e os hidrogênios apontam para Br- (carga negativa).",
+            "Os hidrogênios das moléculas de água apontam para K+ e os oxigênios apontam para Br-, porque o hidrogênio é a parte mais eletronegativa da água.",
+            "As moléculas de água permanecem orientadas aleatoriamente; a dissolução só ocorre pela quebra da rede iônica, sem organização direcional das moléculas de água.",
+            "Os íons formam ligações covalentes com as moléculas de água, compartilhando elétrons para se manterem dissolvidos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "HF, H2O e NH3 possuem pontos de ebulição muito maiores que outros hidretos vizinhos de mesma família, contrariando a tendência de aumento do ponto de ebulição com o tamanho atômico. Qual é a explicação mais adequada para esse comportamento?",
+        "alternatives": [
+            "Essas substâncias formam ligações de hidrogênio fortes (H ligado a F, O ou N), o que aumenta significativamente a atração intermolecular e eleva o ponto de ebulição.",
+            "Átomos do segundo período têm nuvens eletrônicas mais difusas que aumentam as forças dispersivas, explicando os pontos de ebulição mais altos.",
+            "As ligações nesses hidretos são essencialmente iônicas, exigindo mais energia para separar as espécies e vaporizar a substância.",
+            "Essas moléculas se polimerizam no estado líquido, formando agregados covalentes que demandam mais energia para se separar."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere dois isômeros de C5H12: o n‑pentano (linear) e o neopentano (fortemente ramificado). Qual desses apresenta maior ponto de ebulição e por qual motivo?",
+        "alternatives": [
+            "n‑pentano — por ter maior área de superfície de contato entre moléculas, favorecendo forças de dispersão mais intensas.",
+            "Neopentano — porque a ramificação aumenta a polaridade da molécula, elevando as interações intermoleculares.",
+            "Ambos têm o mesmo ponto de ebulição, pois possuem a mesma fórmula molecular e massa molar.",
+            "Neopentano — porque a ramificação melhora o empacotamento molecular, exigindo mais energia para vaporizar."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao projetar uma coluna de destilação fracionada para uma mistura de hidrocarbonetos (C1–C20), qual fração será destilada primeiro e por que?",
+        "alternatives": [
+            "As frações leves (hidrocarbonetos com menos carbonos) saem primeiro, pois têm menor superfície molecular e, consequentemente, forças de dispersão mais fracas e pontos de ebulição menores.",
+            "As frações pesadas saem primeiro, porque o maior número de elétrons nessas moléculas absorve mais calor e as volatiliza antes das leves.",
+            "A separação ocorre principalmente por polaridade; as moléculas mais polares saem antes, independentemente do tamanho molecular.",
+            "Todas as frações vaporizam quase ao mesmo tempo; a destilação fracionada somente concentra levemente as diferenças, sem separar claramente por ponto de ebulição."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Quais são os átomos que, quando ligados diretamente a um hidrogênio (H–X), permitem a formação de ligações de hidrogênio significativas entre moléculas?",
+        "alternatives": [
+            "Flúor (F), oxigênio (O) e nitrogênio (N).",
+            "Cloro (Cl), enxofre (S) e fósforo (P).",
+            "Carbono (C), oxigênio (O) e flúor (F).",
+            "Sódio (Na), potássio (K) e magnésio (Mg)."
+        ],
+        "correct_answer_index": 0
+    }
+]

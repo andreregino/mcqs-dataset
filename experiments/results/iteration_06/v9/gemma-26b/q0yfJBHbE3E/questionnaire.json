@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "O projeto 'Guias de Potenciais Educativos dos Territórios' pode ser interpretado como um modelo de gestão por redes colaborativas porque:",
+    "alternatives": [
+      "depende exclusivamente do patrocínio de fundações privadas para substituir as políticas públicas municipais.",
+      "foca apenas no aumento da carga horária dos alunos, ignorando o contexto externo à escola.",
+      "promove a articulação entre as necessidades da gestão pública, o apoio de fundações e os recursos do território.",
+      "limita a atuação educacional ao currículo formal, sem considerar a cultura ou o esporte."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao planejar a expansão da Educação Integral em uma rede municipal, um secretário de educação defende que a medida deve focar exclusivamente no aumento do tempo de permanência dos alunos em sala de aula. De acordo com a lógica apresentada no texto, essa estratégia é insuficiente porque:",
+    "alternatives": [
+      "a educação integral exige que a escola ignore as demandas do território para focar apenas no conteúdo curricular.",
+      "a carga horária estendida impede que a escola utilize equipamentos de cultura e esporte da comunidade.",
+      "o foco deve ser apenas no cumprimento de metas de frequência, sem considerar a qualidade do aprendizado.",
+      "a educação integral pressupõe a integração da escola com os potenciações educativos e equipamentos do território."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Ao comparar a primeira e a segunda fase do programa Bolsa Verde, nota-se uma mudança de paradigma na política pública, uma vez que a segunda fase:",
+    "alternatives": [
+      "reduz o foco ambiental para priorizar apenas o pagamento de renda básica.",
+      "amplia o escopo para além do auxílio financeiro, integrando assistência técnica e inclusão socioprodutiva.",
+      "elimina o apoio às comunidades ribeirinhas para focar apenas em assentamentos de reforma agrária.",
+      "restringe o atendimento apenas a famílias que já possuem a posse definitiva da terra."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "A implementação do programa Bolsa Verde na sua fase atual exemplifica o cumprimento de quais dimensões dos Objetivos de Desenvolvimento Sustentável (ODS)?",
+    "alternatives": [
+      "Apenas a dimensão da infraestrutura urbana, focando na construção de novos centros tecnológicos.",
+      "A dimensão exclusivamente econômica, voltada para o aumento do PIB das regiões de floresta.",
+      "A intersecção entre a erradicação da pobreza, a redução das desigualdades e a ação climática.",
+      "A dimensão da educação formal, focando exclusivamente no ensino de técnicas de agricultura."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um gestor de recursos humanos afirma que 'a estratégia para engajar colaboradores no voluntariado corporativo deve ser exatamente a mesma utilizada para mobilizar cidadãos no orçamento participativo municipal'. O erro fundamental nesse raciocínio é:",
+    "alternatives": [
+      "afirmar que o voluntariado corporativo não possui responsabilidade social.",
+      "não considerar que as motivações para o voluntariado e para a participação política são distintas.",
+      "ignorar que o voluntariado corporativo é uma prática que não utiliza a internet para divulgação.",
+      "acreditar que o papel do governo é apenas o de receber, e não o de promover o voluntariado."
+    ],
+    "correct_answer_index": 1
+  }
+]

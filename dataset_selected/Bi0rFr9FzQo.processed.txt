@@ -1,0 +1,23 @@
+E aí, [Música]. Nesta vídeo-aula, vamos falar um pouco mais sobre as sentenças e estudar sua tipologia. Antes, fizemos aulas sobre as palavras e suas estruturas morfológicas e sintáticas. O curso sintático das palavras mostrou que cinco delas organizam estruturas que chamamos de {sintagmas}. Na vídeo-aula anterior, estudamos o sintagma verbal, o sintagma nominal, o sintagma adjetival, o sintagma adverbial e o sintagma preposicional. 
+
+Nesta vídeo-aula, chamei atenção para a recorrência estrutural que está por trás da organização de cada um desses sintagmas, embora desempenhem funções distintas. Assim, cada um deles possui uma estrutura que se mantém constante. Vamos começar relembrando essa recorrência estrutural e mostrando que ela começa no nível da palavra e se estende até a sentença.
+
+Podemos dizer que o {sintagma nominal} é preenchido por um radical. A posição do núcleo é preenchida por substantivos ou pronomes pessoal, a posição de especificador pode ser preenchida por artigos, pronomes demonstrativos, possessivos e quantificadores, enquanto a posição de complementador pode ser preenchida por adjetivos, sintagmas e preposicionais.
+
+Lembrando que tanto os especificadores como os complementadores são opcionais. O sintagma adjetival, por sua vez, tem como núcleo um adjetivo. Os especificadores possuem uma natureza adverbial, e o complementador pode ser um sintagma preposicional. O sintagma adverbial naturalmente terá um núcleo advérbio; o especificador também será um advérbio de natureza intensificadora, e o complementador é um sintagma preposicional. 
+
+Lembrando que, nesse caso, para que o advérbio tenha um complementador, ele precisa estar ligado a um verbo transitivo. O sintagma preposicional, por sua vez, é criado por uma preposição, é especificado pela estrutura do sintagma e complementado por sintagmas nominais; ele é a posição oblíqua da frase. O sintagma verbal tem como núcleo um verbo pleno; a posição de especificador pode ser preenchida por um verbo auxiliar ou um advérbio e o complementador por um sintagma nominal ou por um sintagma preposicional.
+
+A sentença, por fim, apresenta um núcleo, que é um verbo pleno. A posição de espectador é preenchida pelo sujeito, e como complementador, um objeto direto, indireto ou complemento oblíquo. Assim, os sintagmas assim formados dão origem às sentenças, e, ao se combinarem, dão origem à complexidade nas construções frasais.
+
+Para começarmos esse nosso estudo, é importante entendermos que no eixo sintático temos, de um lado, o sintagma e, do outro, a sentença. As sentenças estão exatamente no meio, compartilhando propriedades tanto de sintagmas quanto de sentenças. Por isso, é importante estudar as mini sentenças neste momento, logo após isso partiremos para o estudo das influências da gramática.
+
+Em diferentes situações sociais, vocês, como falantes do português, podem reconhecer expressões que vou destacar. Os exemplos dessa aula são baseados no livro "Pequena Gramática do Português Brasileiro" do Professor Castilho. 
+
+O primeiro exemplo é: "Seu doido, quanto tempo!" e mando um alô para o povo que está ouvindo lá no Sítio Santa Maria. Nesse texto, "seu doido" corresponde a uma mini sentença. Outro exemplo é: "O candidato a prefeito realizou o sonho esportivo do jeito que sempre sonhou." Aqui temos a mini sentença "negócio fechado." 
+
+No Twitter, encontramos: "Mudei de casa, tô erradicada por tempo indeterminado." Aqui, a mini sentença é "difícil." E, novamente, em um título, "Insensato Barracão" aparece como uma mini sentença. Novamente, temos: "Pague minhas dívidas, resolva meus problemas e ganhe totalmente grátis o direito de falar da minha vida." O título "Simples assim" também é uma mini sentença. Outro exemplo é "Seleção em dose dupla," e "Amigo ou vão formar?" retirado da revista "Pesquisa Fapesp."
+
+Esses exemplos mostram que, frequentemente, os verbos "ser" e "estar" são omitidos. Por isso, fica claro que as mini sentenças são construções sem um verbo em forma plena, mas que ainda assim transmitem uma ideia clara. Com isso, conseguimos observar que as mini sentenças são sintagmas que não são selecionados por um verbo em forma pessoal e são utilizados para imprimir rapidez na comunicação.
+
+Por fim, vamos estudá-las: as mini sentenças podem ser definidas como sintagmas que não são selecionados por um verbo em forma pessoal, são dotados da mesma estrutura encontrada nas sentenças e são utilizadas quando se deseja imprimir agilidade ao discurso. Durante as próximas vídeo-aulas, estudaremos as sentenças simples e complexas em profundidade. Espero que tenham compreendido, e até a próxima aula!

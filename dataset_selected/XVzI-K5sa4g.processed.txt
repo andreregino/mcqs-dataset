@@ -1,0 +1,78 @@
+[Música] 
+
+Olá, pessoal! Tudo bem? Eu sou o Professor Saul Gomes e hoje vamos estudar a disciplina de sintaxe da língua portuguesa. Vamos explorar as funções sintáticas dos sintagmas, buscando fazer um guia completo. 
+
+Vamos começar pelo sujeito, que é o protagonista do que está sendo dito. Ou seja, é o elemento que realiza ou sofre a ação expressa pelo verbo na oração, ou ainda, aquele sobre o qual se indica uma qualidade ou um estado. 
+
+Por exemplo: 
+- O funcionário consertou o computador. (sujeito: o funcionário) 
+- O cão e o gato brigaram na sala. (sujeito: o cão e o gato)
+
+Agora, vamos ver os tipos de sujeito. 
+
+O sujeito simples possui apenas um núcleo: 
+- A menina sorriu. (sujeito: a menina) 
+
+O sujeito composto possui dois ou mais núcleos: 
+- Romeu e Julieta morreram do mal de amor. (sujeito: Romeu e Julieta) 
+
+O sujeito oculto é aquele que não está explícito, mas pode ser identificado pela terminação do verbo: 
+- Visitei uma intrigante exposição. (sujeito oculto: eu) 
+- No exemplo "ele visitou um lindo jardim", o sujeito oculto é ele ou ela.
+
+O sujeito indeterminado é perceptível em duas situações: 
+1. Quando o verbo está na terceira pessoa do plural sem sujeito expresso no contexto. Exemplo: telefonaram para você. Não sabemos quem telefonou. 
+2. Quando o verbo está na terceira pessoa do singular mais a partícula "se". Exemplo: precisa-se de digitadores ou vive-se melhor no campo. Neste caso, não temos sujeito explícito, sendo sujeito indeterminado.
+
+O predicado é a parte da oração que traz a informação sobre o sujeito, ou seja, é o que se diz sobre ele. Exemplos:
+- Os operários reivindicaram aumento salarial. (predicado: reivindicaram aumento salarial) 
+- O agricultor colhe os frutos. (predicado: colhe os frutos)
+
+Os tipos de predicado são: 
+1. Verbal: o núcleo é um verbo transitivo ou intransitivo. Exemplo: O menino chegou ao colégio. (chegou: verbo)
+2. Nominal: o núcleo é um nome, um predicativo do sujeito e o verbo de ligação. Exemplo: O simulado está difícil. (está: verbo de ligação; difícil: predicativo qualificativo do sujeito)
+3. Verbo-nominal: um dos núcleos é um nome, um predicativo do sujeito ou do objeto, e o outro é um verbo transitivo ou intransitivo. Exemplo: O menino chegou machucado ao colégio. 
+
+Agora, vamos falar sobre objeto direto e objeto indireto. O objeto é o termo que recebe a ação, ou seja, é aquele a quem o sujeito dirige algum ato. 
+
+O objeto direto não requer a presença de uma preposição. Exemplo: Joana comprou um carro novo. (neste caso, "um carro novo" é o objeto direto). 
+
+O objeto indireto apresenta uma preposição em sua composição. Exemplo: Alice deu um presente a seu filho. (neste caso, "a seu filho" é o objeto indireto).
+
+Vamos diferenciar esses dois tipos de objeto de forma objetiva:
+- Objeto direto complementa o verbo sem preposição. Exemplos: Maria viu a menina. ("a menina" pode ser substituído por "a": Maria a viu).
+- Objeto indireto complementa o verbo com preposição. Exemplos: Ele enviou uma carta à amiga. ("à amiga" pode ser substituído por "lhe": Ele lhe enviou uma carta).
+
+O adjunto adnominal é o termo que acompanha um nome, modificando seu sentido ou atribuindo uma característica a ele. Exemplos: O garçom vestiu a camisa branca. (branca é um adjetivo que exerce a função sintática de adjunto adnominal, qualificando "camisa").
+
+O complemento nominal é o termo que completa o sentido de um nome, ou seja, dá um sentido a mais ou especifica esse nome. Ao contrário do adjunto, o complemento é necessário. Exemplos: O estadista tem aversão a guerras. 
+
+Vamos fazer uma diferenciação básica entre adjunto adnominal e complemento nominal:
+- O adjunto adnominal é apenas um termo acessório, não é necessário para dar sentido ao nome, enquanto o complemento nominal completa o significado de um nome e é indispensável.
+- O adjunto adnominal pode ser iniciado por preposição, enquanto o complemento sempre é iniciado por preposição.
+
+Vamos ilustrar isso com dois exemplos:
+- "Invenção do professor": o termo "do professor" indica agente, portanto é adjunto adnominal.
+- "Invenção do telefone": o termo "do telefone" indica um elemento paciente, logo será complemento nominal.
+
+O adjunto adverbial é o termo que indica as circunstâncias em que ocorrem as ações verbais. Exemplos: Antônio caminhou rapidamente; O perito procedeu com cuidado.
+
+O agente da passiva é o termo que indica quem pratica a ação quando o verbo está na voz passiva. Exemplos: A atividade foi feita pelo aluno; O projeto foi proposto pelo arquiteto.
+
+Vocativo é o termo usado para chamar ou interpelar alguém e não deve ser confundido com o sujeito da oração. Exemplos: "Sérgio, você pode me ajudar?" e "Isso não se faz, meu amigo."
+
+Aposto é o termo que serve para explicar ou especificar outro termo da oração. Exemplos: "Guilherme, o melhor jogador do time, fez um gol sensacional." 
+
+Tipos de aposto:
+1. Aposto explicativo: esclarece o substantivo e aparece isolado por vírgulas, travessões, dois pontos ou parênteses. Exemplo: "Pelé, o rei do futebol, fez mais de 1000 gols."
+2. Aposto enumerativo: enumera os termos citados anteriormente. Exemplo: "Comprei os itens que faltavam da lista escolar: lápis, caderno e borracha."
+3. Aposto resumitivo: resume em um substantivo os termos citados anteriormente. Exemplo: "Comprei bolsas, sapatos e roupas, tudo em promoção."
+4. Aposto especificativo: especifica um substantivo de uso genérico, geralmente é um nome próprio de pessoa ou lugar. Exemplo: "Fui à cidade do Rio de Janeiro."
+
+Aqui temos as referências consultadas para esta nossa aula, destacando sempre a obra fundamental de Mário Perini: Gramática Descritiva do Português Brasileiro. 
+
+Muito obrigado mais uma vez pela atenção de vocês. Hoje vimos as funções sintáticas dos sintagmas, que são noções mais comumente abordadas nas aulas da educação básica. Reforçamos o entendimento sobre sujeito, predicado, adjunto e complemento. 
+
+Até a nossa próxima aula. Abraços! 
+
+[Música]

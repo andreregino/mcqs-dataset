@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Qual é a principal função dos neurônios em uma rede multilayer perceptron (MLP) conforme explicado no texto?",
+    "alternatives": [
+      "Aprender uma superfície de separação linear, como retas, planos ou hiperplanos.",
+      "Realizar operações não lineares para separar qualquer tipo de dados.",
+      "Gerar diretamente a saída final da rede sem depender de camadas ocultas.",
+      "Calcular a distância euclidiana entre os pontos de dados para classificar as classes."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Na configuração empírica da topologia de uma rede MLP, qual é o procedimento inicial recomendado para ajustar a estrutura da rede?",
+    "alternatives": [
+      "Começar com a topologia mínima, como uma rede linear sem camadas ocultas, e aumentar a complexidade conforme necessário.",
+      "Definir de início uma rede com várias camadas ocultas e muitos neurônios para garantir o aprendizado.",
+      "Selecionar aleatoriamente o número de neurônios e camadas e ajustar após várias iterações de treinamento.",
+      "Usar diretamente algoritmos genéticos para determinar a configuração ideal sem tentativas iniciais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, o que indica um cenário de overfitting durante o treinamento da rede MLP?",
+    "alternatives": [
+      "Baixo erro de treino e erro de validação alto, indicando especialização excessiva nos dados de treino.",
+      "Erro alto tanto no treino quanto na validação, apontando insuficiência do modelo.",
+      "Erro baixo no treino e validação, mostrando um modelo ideal.",
+      "Erro alto no treino e baixo na validação, sugerindo falta de dados para treinamento."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Por que a abordagem de definir a topologia da rede observando o espaço de dados (como 2D ou 3D) não é prática para casos reais, segundo o texto?",
+    "alternatives": [
+      "Porque os dados reais frequentemente possuem alta dimensionalidade (100, 1000 ou mais dimensões), dificultando a visualização e definição manual.",
+      "Pois redes neurais sempre requerem topologias fixas independentes dos dados de entrada.",
+      "Devido à impossibilidade de representar neurônios com retas ou planos em espaços acima de 3 dimensões.",
+      "Porque o método manual não consegue lidar com peculiaridades estatísticas dos dados."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual das alternativas apresenta um método utilizado para otimizar a escolha da topologia da rede quando a busca exaustiva é inviável?",
+    "alternatives": [
+      "Utilizar algoritmos genéticos para evoluir a topologia com base em uma função de custo.",
+      "Usar apenas a busca em grade completa com todos os parâmetros possíveis.",
+      "Selecionar aleatoriamente configurações sem avaliar o desempenho.",
+      "Focar unicamente no número máximo possível de neurônios para garantir aprendizado."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No processo de treinamento da rede, qual das seguintes estratégias mencionadas no texto ajuda a acelerar a convergência e reduzir a instabilidade?",
+    "alternatives": [
+      "Incluir o termo de momento no ajuste dos pesos para incorporar inércia dos passos anteriores.",
+      "Diminuir drasticamente a taxa de aprendizado desde o início do treinamento.",
+      "Inicializar todos os pesos com valores altos para forçar a rápida convergência.",
+      "Utilizar apenas o modo padrão de treinamento, apresentando um exemplo de cada vez."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Como o texto define o modo de treinamento chamado mini-batch?",
+    "alternatives": [
+      "Treinamento em pequenos lotes de dados, intermediário entre treinamento padrão (exemplo a exemplo) e treinamento em lote (todos os exemplos de uma vez).",
+      "Treinamento exclusivo com um único exemplo durante todas as iterações.",
+      "Dividir o conjunto de dados em duas partes: uma para treino e outra para validação.",
+      "Apresentar todos os exemplos separadamente, atualizando pesos somente ao final do processo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando um problema com duas classes não linearmente separáveis, qual função a camada de saída da rede utiliza, segundo o exemplo do texto para decisão entre as classes?",
+    "alternatives": [
+      "Uma função lógica do tipo AND que combina as saídas dos neurônios das camadas ocultas.",
+      "Uma função linear que soma as saídas dos neurônios das camadas ocultas.",
+      "Uma função OR que determina se pelo menos uma condição está satisfeita.",
+      "Uma função sigmoide para transformar os dados de entrada diretamente em classes."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual o impacto de aumentar a complexidade do modelo (mais neurônios e camadas) sem cuidado, conforme explicado no texto?",
+    "alternatives": [
+      "Custo computacional maior e maior risco de overfitting devido à alta variância do modelo.",
+      "Redução imediata do erro de validação e melhor generalização para todos os casos.",
+      "Diminuição do tempo de treinamento e simplificação da topologia da rede.",
+      "Eliminação da necessidade de regularização para combater o erro de treino."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, quando é indicado reduzir a quantidade de neurônios na rede ou aplicar regularização durante o treinamento?",
+    "alternatives": [
+      "Quando o erro de validação está alto mesmo com erro de treino baixo, indicando overfitting.",
+      "Quando o erro de treino é alto, indicando que o modelo não está aprendendo nada.",
+      "Sempre que a rede for treinada com validação cruzada.",
+      "Somente quando o erro de validação e de treino estiverem ambos altos."
+    ],
+    "correct_answer_index": 0
+  }
+]

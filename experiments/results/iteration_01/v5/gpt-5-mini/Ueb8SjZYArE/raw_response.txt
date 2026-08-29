@@ -1,0 +1,114 @@
+{
+    "planning": {
+        "central_concepts": [
+            "Matriz de rotação: definição e propriedades (ortogonalidade, inversa = transposta, determinante = +1)",
+            "Matrizes de rotação elementares em torno dos eixos X, Y, Z e composição de rotações",
+            "Relação entre deslocamento angular/velocidade angular e movimento de pontos (pequeno ângulo e v = ω × r)",
+            "Construção de rotações gerais por ângulos de Euler (sequência Z–X'–Z' descrita: φ, θ, ψ)",
+            "Transformação de tensores: regra geral (posto m transforma com produto de m matrizes de rotação) e construção de tensores a partir de vetores"
+        ],
+        "concept_relations": [
+            "Uma rotação é representada por uma matriz 3×3 que é ortogonal (R^T R = I) e tem determinante +1, o que garante preservação de distâncias e ângulos (invariância de normas e produto escalar).",
+            "As matrizes de rotação elementares (R_x, R_y, R_z) descrevem rotações em torno de eixos coordenados; composições dessas matrizes (produto matricial) geram rotações gerais — a ordem importa.",
+            "Para pequenos ângulos, sin(δϕ) ≈ δϕ e cos(δϕ) ≈ 1; o deslocamento angular infinitesimal é um vetor ao longo do eixo de rotação, e a velocidade linear de um ponto rígido em rotação é dada pelo produto vetorial v = ω × r.",
+            "Os ângulos de Euler (φ, θ, ψ) permitem parametrizar a rotação geral como produto de três rotações elementares (no texto: Z por φ, X' por θ, Z' por ψ); a velocidade angular geral é combinação das derivadas temporais desses ângulos multiplicadas pelos respectivos versores (escritos em função dos ângulos).",
+            "Um tensor de posto m transforma por multiplicação por m matrizes de rotação (uma por índice); produtos de componentes de vetores produzem tensores de posto superior (por exemplo, produto externo dá tensor de posto 2)."
+        ],
+        "common_misconceptions": [
+            "Confundir ortogonalidade com determinante; pensar que qualquer matriz com R^T R = I pode ter determinante −1 e ainda ser 'uma rotação' (ignorando reflexões/impropriedades).",
+            "Achar que a ordem das rotações (ou das multiplicações matriciais) não importa — desconsiderar que rotações em 3D não comutam em geral.",
+            "Interpretar v = ω R como multiplicação escalar ou componente-a-componente em vez de reconhecer o produto vetorial v = ω × r (orientação/antissimetria).",
+            "Aplicar a aproximação de pequeno ângulo de forma inadequada (usar sin ≈ 1 ou cos ≈ 0), ou atribuir o vetor deslocamento infinitesimal ao eixo errado.",
+            "Pensar que um tensor sempre transforma como um vetor (um único R) em vez de pelo produto de várias matrizes (uma por cada índice)."
+        ],
+        "question_design": [
+            {
+                "question_index": 1,
+                "concept_alvo": "Propriedades fundamentais da matriz de rotação (ortogonalidade e determinante)",
+                "nivel_cognitivo": "Compreensão (entender e reconhecer propriedades formais)",
+                "tipo_de_raciocinio": "Reconhecimento/definição formal",
+                "distractor_basis": "Confusão entre rotação e reflexão (determinante = −1); confundir transposta com negativa; confundir determinante zero"
+            },
+            {
+                "question_index": 2,
+                "concept_alvo": "Forma da matriz de rotação em torno do eixo Z por ângulo θ",
+                "nivel_cognitivo": "Aplicação (escrever/identificar matriz específica)",
+                "tipo_de_raciocinio": "Cálculo/identificação matricial",
+                "distractor_basis": "Trocar sinais de seno (direção da rotação), inverter colunas/linhas, alterar elemento (3,3) para −1 (confundir com reflexão)"
+            },
+            {
+                "question_index": 3,
+                "concept_alvo": "Aproximação de pequenos ângulos e direção do deslocamento angular infinitesimal",
+                "nivel_cognitivo": "Compreensão/Aplicação (usar aproximação e identificar direção do vetor)",
+                "tipo_de_raciocinio": "Aplicação de aproximação assintótica e interpretação geométrica",
+                "distractor_basis": "Atribuir o vetor deslocamento ao eixo errado; confundir as aproximações básicas sin≈δ e cos≈1; sugerir aproximações claramente incorretas"
+            },
+            {
+                "question_index": 4,
+                "concept_alvo": "Velocidade de um ponto em rotação rígida (relação v = ω × r)",
+                "nivel_cognitivo": "Aplicação/Análise (reconhecer a forma vetorial correta)",
+                "tipo_de_raciocinio": "Raciocínio vetorial (produto vetorial vs produto escalar/ordem dos vetores)",
+                "distractor_basis": "Interpretar produto como escalar; inverter a ordem do produto vetorial (sinal trocado) ou usar multiplicação direta"
+            },
+            {
+                "question_index": 5,
+                "concept_alvo": "Sequência de rotações usada para os ângulos de Euler apresentada no texto (Z, X', Z')",
+                "nivel_cognitivo": "Compreensão/Análise (identificar convenção de Euler descrita)",
+                "tipo_de_raciocinio": "Sequência de operações e interpretação geométrica",
+                "distractor_basis": "Confundir com outras convenções (por exemplo Z–Y–Z ou X–Y–Z), assumir que ordem não importa"
+            }
+        ]
+    },
+    "questions": [
+        {
+            "stem": "Segundo o texto, quais propriedades caracterizam matematicamente uma matriz que representa uma rotação em 3D?",
+            "alternatives": [
+                "R^T R = I (ortogonalidade) e det(R) = +1",
+                "R^T R = I e det(R) = −1",
+                "R R^T = I e det(R) = 0",
+                "R^T = −R (matriz antissimétrica) e det(R) = +1"
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Qual das matrizes a seguir corresponde à rotação em torno do eixo Z por um ângulo θ (conforme apresentada no texto)?",
+            "alternatives": [
+                "[[cosθ, −sinθ, 0], [sinθ, cosθ, 0], [0, 0, 1]]",
+                "[[cosθ, sinθ, 0], [−sinθ, cosθ, 0], [0, 0, 1]]",
+                "[[−cosθ, −sinθ, 0], [sinθ, −cosθ, 0], [0, 0, 1]]",
+                "[[cosθ, −sinθ, 0], [sinθ, cosθ, 0], [0, 0, −1]]"
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Para um pequeno ângulo de rotação δφ em torno de Z, o texto indica uma aproximação útil. Qual afirmação está de acordo com essa aproximação e com a direção do deslocamento angular infinitesimal δω?",
+            "alternatives": [
+                "cos(δφ) ≈ 1, sin(δφ) ≈ δφ, e δω é orientado ao longo do versor K (eixo Z)",
+                "cos(δφ) ≈ 1, sin(δφ) ≈ δφ, e δω é orientado ao longo do versor I (eixo X)",
+                "cos(δφ) ≈ δφ, sin(δφ) ≈ 1, e δω é orientado ao longo do versor K",
+                "cos(δφ) ≈ 1, sin(δφ) ≈ δφ, e δω é orientado na direção do vetor posição R"
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "No caso mais simples apresentado, quando o vetor posição R de um ponto é fixo no referencial do corpo (dR/dt = 0) e a rotação é em torno de Z com velocidade angular ω, qual é a expressão vetorial correta para a velocidade linear v do ponto?",
+            "alternatives": [
+                "v = ω × R",
+                "v = ω · R",
+                "v = ω R (multiplicação escalar simples)",
+                "v = R × ω"
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Qual é a sequência de rotações (sobre quais eixos) descrita no texto para construir a rotação geral usando os ângulos de Euler φ, θ e ψ?",
+            "alternatives": [
+                "Primeiro rotação em Z por φ, depois em X' (linha nodal) por θ, e finalmente em Z' por ψ (convenção Z–X'–Z')",
+                "Primeiro rotação em Z por φ, depois em Y por θ, e finalmente em Z por ψ (convenção Z–Y–Z)",
+                "Primeiro rotação em X por φ, depois em Y por θ, e finalmente em Z por ψ (convenção X–Y–Z)",
+                "Primeiro rotação em Y por φ, depois em Z por θ, e finalmente em X por ψ (convenção Y–Z–X)"
+            ],
+            "correct_answer_index": 0
+        }
+    ]
+}

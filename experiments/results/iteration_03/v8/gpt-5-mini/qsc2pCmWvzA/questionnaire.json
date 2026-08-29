@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um estudante afirma que o Google Trends é uma ferramenta científica equivalente ao Google Scholar para validar hipóteses acadêmicas. Qual é o equívoco principal dessa afirmação?",
+    "alternatives": [
+      "O Google Trends mede o interesse de busca ao longo do tempo e não valida metodologicamente hipóteses científicas como uma revisão sistemática faria.",
+      "O Google Trends não permite filtrar por país ou região, então não pode ser usado em pesquisas locais.",
+      "O Google Trends só mostra dados de redes sociais, não de buscas na web.",
+      "O Google Trends não está ligado ao Google, portanto não é confiável."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se um pesquisador usa majoritariamente trabalhos com mais de seis anos para identificar um gap em aplicativos móveis, qual é a consequência mais provável dessa escolha?",
+    "alternatives": [
+      "Será a melhor opção porque trabalhos antigos trazem mais estabilidade teórica.",
+      "O gap pode já ter sido respondido por pesquisas mais recentes, tornando o projeto possivelmente desatualizado.",
+      "Garantirá inovação, pois lacunas antigas raramente são exploradas.",
+      "Indica que haverá aplicabilidade comercial imediata, independentemente da data das publicações."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Você encontra dois artigos: um com 22 citações e outro com 2 citações. Para decidir se ainda existe um gap de pesquisa, qual interpretação é mais adequada?",
+    "alternatives": [
+      "Um artigo com muitas citações pode indicar que a comunidade já adotou suas recomendações (possível gap atendido), enquanto um trabalho pouco citado pode sinalizar uma oportunidade ainda pouco explorada.",
+      "O número absoluto de citações é irrelevante; apenas a data de publicação importa.",
+      "Deve-se sempre escolher o trabalho mais citado como base para definir o gap, porque citações correspondem a qualidade.",
+      "Artigos com poucas citações são necessariamente de baixa qualidade e não devem ser considerados."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Comparando Google Scholar e ResearchGate para identificar gaps em temas recentes (últimos três anos), qual afirmação melhor representa suas funções complementares?",
+    "alternatives": [
+      "O Google Scholar oferece indexação ampla e filtros formais (por data, autor, periódico), enquanto o ResearchGate facilita identificar discussões emergentes, perguntas práticas e potenciais colaboradores.",
+      "O ResearchGate substitui o Google Scholar em rigor e cobertura, portanto basta usar o ResearchGate.",
+      "Ambas as ferramentas têm função idêntica; é indiferente usar uma ou outra para revisão sistemática.",
+      "O Google Scholar não permite filtrar por data, sendo inútil para pesquisas recentes."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma equipe propõe simplesmente replicar o Google Maps como projeto integrador. Como você avaliaria essa proposta com base nas orientações do texto?",
+    "alternatives": [
+      "Replicar um produto consolidado não é recomendado; é mais produtivo identificar uma lacuna específica que o Google Maps não resolve e propor uma inovação nessa direção.",
+      "Clonar um produto existente é a melhor forma de garantir publicação e aceitação acadêmica.",
+      "Recriar um sistema já disponível reduz riscos e, portanto, é sempre a estratégia ideal.",
+      "Criar uma réplica exata do Google Maps é viável porque evita a necessidade de revisão bibliográfica."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao usar o Google Scholar para buscar gaps em aplicativos de acesso a banco de dados em nuvem, qual estratégia está mais alinhada com as recomendações do texto?",
+    "alternatives": [
+      "Aplicar filtros de data para os últimos 3 (ou no máximo 5) anos e usar palavras‑chave específicas relacionadas ao aplicativo e à demanda.",
+      "Buscar sem filtros e priorizar apenas artigos clássicos de mais de dez anos para garantir fundamentação histórica.",
+      "Usar exclusivamente o número de citações como critério de relevância para aceitar que um gap foi suprido.",
+      "Pesquisar somente por nomes de aplicativos populares, sem considerar termos técnicos ou problemas específicos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O Google Trends mostra alta procura por um termo em um estado específico. Qual ação estratégica melhor aproveita essa informação para identificar uma oportunidade de projeto?",
+    "alternatives": [
+      "Concluir imediatamente que um produto global é inútil e limitar o projeto exclusivamente ao estado onde a busca é alta.",
+      "Assumir que a alta busca já garante mercado suficiente sem necessidade de entrevistas com usuários locais.",
+      "Investigar pesquisas locais, laboratórios, potenciais clientes e demandas regionais para validar se existe uma necessidade real a ser atendida.",
+      "Ignorar o resultado do Trends porque não é uma ferramenta científica."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um estudante abandona uma ideia porque encontrou um artigo com 30 citações e concluiu que o gap foi completamente resolvido. Qual é o problema conceitual dessa conclusão?",
+    "alternatives": [
+      "Assumir que um alto número de citações significa que a questão foi resolvida sem analisar o conteúdo, métodos, recência e contexto; falha em avaliar qualidade e relevância.",
+      "Confundir citações com número de downloads do pdf do artigo.",
+      "Achar que somente artigos com poucas citações contêm gaps relevantes.",
+      "Presumir que artigos muito citados são necessariamente fraudulentos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual sequência de etapas melhor reflete o procedimento recomendado no texto para identificar gaps de pesquisa aplicáveis a um projeto integrador?",
+    "alternatives": [
+      "Mapear estado da arte em plataformas acadêmicas (Scopus/Google Scholar/SciELO), filtrar pelos últimos 3–5 anos, listar os trabalhos recentes (ex.: últimos 10), analisar conclusões para identificar lacunas e usar Google Trends/ResearchGate para validar demandas emergentes.",
+      "Começar por publicar um protótipo em redes sociais e depois revisar a literatura caso recebam feedback.",
+      "Usar somente o Google Trends para validar uma hipótese e pular a revisão bibliográfica formal.",
+      "Definir a hipótese primeiro e só buscar literatura após concluir o desenvolvimento do aplicativo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Para um relatório integrador que precisa de revisão teórica sólida e também de divulgação rápida, qual combinação de ferramentas é mais adequada segundo o texto?",
+    "alternatives": [
+      "Usar Scopus/SciELO/Google Scholar para revisão rigorosa e ferramentas como PeerJ, ResearchGate e Mendeley para divulgação mais rápida, networking e acesso a versões pré‑print quando possível.",
+      "Confiar apenas no ResearchGate para toda a revisão e publicação, pois substitui bases acadêmicas.",
+      "Utilizar exclusivamente o Google Trends como base teórica por sua rapidez.",
+      "Publicar direto em redes sociais sem passar por bases acadêmicas ou periódicos para ganhar velocidade."
+    ],
+    "correct_answer_index": 0
+  }
+]

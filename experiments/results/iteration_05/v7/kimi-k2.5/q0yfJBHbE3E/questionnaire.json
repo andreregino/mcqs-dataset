@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Em relação ao Programa Bolsa Verde, compare a primeira fase (2011-2016) com a segunda fase (2023-em diante). Qual característica distingue fundamentalmente a abordagem da segunda fase em relação à primeira?",
+    "alternatives": [
+      "A segunda fase incorpora uma dimensão de desenvolvimento local e inclusão socioprodutiva, transcendendo o caráter exclusivo de transferência de renda da primeira fase.",
+      "A segunda fase restringe o benefício apenas a famílias urbanas em extrema pobreza, eliminando o foco rural da primeira fase.",
+      "A primeira fase exigia contrapartidas de conservação ambiental contínuas, enquanto a segunda fase eliminou essa exigência.",
+      "A segunda fase garante automaticamente a titulação das terras às comunidades ribeirinhas, resolvendo questões pendentes da primeira fase."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma diretora de escola pública em São Paulo deseja implementar o conceito de educação integral segundo os \"Guias de Potenciais Educativos dos Territórios\". Para isso, ela deve:",
+    "alternatives": [
+      "Mapear e articular ações com equipamentos de saúde, cultura, esporte e terceiro setor existentes no território ao redor da escola.",
+      "Estender o horário escolar sem alterar a metodologia ou conteúdos, mantendo a escola isolada das interferências externas.",
+      "Concentrar esforços exclusivamente no aprofundamento dos conteúdos curriculares tradicionais dentro das salas de aula.",
+      "Transferir a responsabilidade pedagógica integral para as famílias dos estudantes, reduzindo o papel da instituição escolar."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se uma comunidade quilombola situada em unidade de conservação adere ao Programa Bolsa Verde, qual consequência imediata é esperada em sua relação com o território, além do recebimento do benefício financeiro?",
+    "alternatives": [
+      "Assumir compromissos de monitoramento ambiental e uso sustentável dos recursos naturais.",
+      "Obter imediatamente a titularidade definitiva das terras ocupadas.",
+      "Ser excluída automaticamente dos critérios de futura reforma agrária.",
+      "Ter acesso restrito apenas ao benefício financeiro, sem qualquer formação ou assistência técnica."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um gestor público afirma que educação integral consiste simplesmente em aumentar a carga horária dos alunos para o período integral, mantendo as mesmas práticas pedagógicas e o isolamento da escola em relação à comunidade. Qual é o equívoco fundamental nesse raciocínio?",
+    "alternatives": [
+      "Ignora que a educação integral exige romper com a limitação do território escolar e articular-se com equipamentos externos de saúde e cultura.",
+      "Confunde o programa com o Bolsa Verde, que tem foco socioambiental e não educacional.",
+      "Subestima o percentual de pais que apoiam a expansão do tempo integral, que é de apenas 5% segundo o texto.",
+      "Acredita erroneamente que a Fundação Itaú Social é responsável pela gestão direta das escolas públicas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Para implementar uma política de educação integral equilibrada, um município realiza pesquisa com famílias, mapeia equipamentos culturais próximos às escolas e considera as características específicas de cada território. Segundo o modelo dos Guias, qual seria o resultado mais provável dessa abordagem?",
+    "alternatives": [
+      "Uma implementação mais equitativa que respeita as demandas específicas de cada comunidade escolar.",
+      "A eliminação automática das desigualdades educacionais existentes na rede municipal.",
+      "A centralização das decisões pedagógicas na Secretaria Municipal, ignorando as particularidades locais.",
+      "A redução do número de matrículas em escolas de tempo integral devido à complexidade do processo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare as motivações do trabalho voluntário corporativo e da participação cidadã em conselhos participativos ou orçamentos democráticos. Qual análise é mais precisa segundo o texto?",
+    "alternatives": [
+      "Embora ambos envolvam participação social, possuem motivações distintas que exigem gestão sensível e diferenciada.",
+      "São idênticas, pois em ambos os casos o Estado é o único responsável pela mobilização.",
+      "Diferem porque o voluntariado corporativo é obrigatório para os funcionários, enquanto a participação cidadã é espontânea.",
+      "São equivalentes, pois ambos eliminam a necessidade de canais institucionais de participação do governo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se o mapeamento de potenciais educativos deixasse de considerar as características culturais específicas do território onde a escola está inserida, qual impacto mais provável ocorreria na implementação da política pública?",
+    "alternatives": [
+      "Tornaria a implementação desequilibrada e menos equitativa, não atendendo adequadamente às demandas locais.",
+      "Aumentaria automaticamente o percentual de alunos em escolas de tempo integral para 100%.",
+      "Eliminaria a necessidade de parcerias com o setor privado, como ocorreu com o Itaú Social.",
+      "Garantiria a padronização rigorosa do currículo em toda a rede municipal."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte proposta para universalizar a educação integral: \"O município deve centralizar todas as decisões curriculares na Secretaria de Educação, eliminando as variações territoriais e proibindo que escolas se relacionem com equipamentos externos não-escolares\". Qual é a principal limitação dessa proposta segundo os princípios dos Guias de Potenciais Educativos?",
+    "alternatives": [
+      "Contraria a lógica de considerar a cultura e características específicas do território, além de impedir articulações necessárias com saúde e cultura.",
+      "Impossibilita o pagamento de benefícios financeiros às famílias dos estudantes.",
+      "Viola os critérios de inclusão socioprodutiva do Programa Bolsa Verde.",
+      "Impede o alcance dos Objetivos de Desenvolvimento Sustentável até 2030 de forma absoluta."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O Programa Bolsa Verde articula conservação ambiental, desenvolvimento local e participação cidadã. Considerando essa interseção, qual é o diferencial mais significativo desse programa em relação a programas convencionais de transferência de renda?",
+    "alternatives": [
+      "Vincula o benefício financeiro a contrapartidas ativas de cuidado sustentável e monitoramento ambiental pelo beneficiário.",
+      "Beneficia exclusivamente famílias urbanas em extrema pobreza, diferentemente dos programas rurais convencionais.",
+      "Garante a titularidade imediata das terras às comunidades indígenas e quilombolas.",
+      "Elimina completamente a necessidade de assistência técnica e extensão rural."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um analista afirma: \"Como o texto menciona que parcerias envolvem governos, empresas, universidades e sociedade civil trabalhando juntos, isso significa que todas essas instituições devem ter idêntica responsabilidade operacional e tomada de decisão, eliminando-se as distinções entre setor público e privado na gestão das políticas.\" Qual é o equívoco fundamental nesse raciocínio?",
+    "alternatives": [
+      "Confunde colaboração entre setores com a eliminação das especificidades institucionais e responsabilidades próprias de cada esfera (Estado, mercado, sociedade civil).",
+      "Acredita erroneamente que o voluntariado corporativo é obrigatório por lei.",
+      "Ignora que apenas o governo federal pode estabelecer parcerias na gestão pública.",
+      "Superestima o percentual de escolas de tempo integral existentes em São Paulo."
+    ],
+    "correct_answer_index": 0
+  }
+]

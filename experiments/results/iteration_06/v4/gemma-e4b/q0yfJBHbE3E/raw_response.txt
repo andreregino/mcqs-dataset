@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "O conceito de 'Guias de Potenciais Educativos dos Territórios', aplicado no estudo de caso de São Paulo, representa uma evolução na abordagem da educação integral. Qual é o principal aspecto que diferencia essa metodologia de uma simples expansão de horário escolar (tempo integral)?",
+        "alternatives": [
+            "A metodologia foca em romper com as limitações do espaço físico da sala de aula, integrando recursos e ações externas como cultura, esporte e saúde do entorno.",
+            "Ela garante que o currículo seja sempre atualizado com as diretrizes estaduais, independentemente das necessidades locais.",
+            "O foco exclusivo é na expansão do tempo de permanência do aluno, garantindo maior cobertura educacional na rede.",
+            "A pesquisa visa apenas quantificar a demanda por tempo integral, sem buscar a articulação com outros setores sociais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar a transição do programa Bolsa Verde, que passou de uma fase de apoio à conservação ambiental para uma fase com caráter socioeconômico e ambiental, qual é o erro de raciocínio que um aluno cometeria ao considerar que a segunda fase é apenas uma continuação do apoio à subsistência?",
+        "alternatives": [
+            "Confundir o foco do programa, pois ignorar que a nova fase exige que as famílias vivam em unidades de conservação, limitando o público-alvo.",
+            "Achar que o programa apenas aumentou o valor do benefício, desconsiderando a mudança na natureza do apoio.",
+            "Argumentar que a mudança é irrelevante, pois o complemento de renda ainda é o principal motor do programa.",
+            "Não perceber que o caráter socioeconômico implica a necessidade de qualificação técnica e o desenvolvimento de condições para o desenvolvimento local, indo além do simples subsídio."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "O texto diferencia o trabalho voluntário de outros arranjos de participação. Ao comparar a motivação de um cidadão participando de um orçamento democrático municipal com a de um colaborador atuando no voluntariado corporativo, qual é a análise mais precisa da distinção fundamental entre esses dois tipos de engajamento?",
+        "alternatives": [
+            "O voluntariado corporativo é sempre mais impactante, pois utiliza recursos financeiros da empresa, enquanto o cidadão apenas contribui com tempo.",
+            "A participação cidadã é determinada por leis municipais, enquanto o voluntariado corporativo é puramente uma iniciativa privada sem obrigatoriedade legal.",
+            "A motivação do cidadão reside no direito político e na fiscalização do Estado, enquanto a do colaborador está ligada à escolha individual de doação e ao crescimento pessoal dentro da organização.",
+            "Ambas as formas são idênticas, pois ambas visam o bem-estar social, sendo a diferença apenas logística e não de intenção."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considerando os Objetivos de Desenvolvimento Sustentável (ODS) apresentados, se um governo municipal deseja atacar simultaneamente a 'erradicação da fome e da miséria' (ODS 1) e a 'água limpa e saneamento para todos' (ODS 6), qual abordagem demonstra a maior compreensão da visão sistêmica defendida pelo texto?",
+        "alternatives": [
+            "Implementar um programa de doação de alimentos, sem se preocupar com a infraestrutura sanitária, pois a fome é o problema mais imediato.",
+            "Priorizar o saneamento, pois a falta de água e esgoto é um fator de risco mais grave à saúde do que a insegurança alimentar.",
+            "Desenvolver ações integradas que garantam o acesso à água potável e ao saneamento, sabendo que a melhoria das condições de saúde e moradia é um pré-requisito para o desenvolvimento econômico e combate à pobreza.",
+            "Focar apenas no complemento de renda, pois isso resolve a questão da pobreza sem a necessidade de grandes investimentos em infraestrutura."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto argumenta que as parcerias bem-sucedidas na gestão pública não são apenas sobre a soma de recursos, mas sobre a articulação de necessidades. Qual das seguintes afirmações avalia corretamente a função de uma rede colaborativa, como as estudadas, no contexto das políticas sociais brasileiras?",
+        "alternatives": [
+            "O sucesso da rede depende primariamente da força do financiamento externo (como o Itaú Social), pois o setor público por si só não tem capacidade de execução.",
+            "As redes servem apenas para divulgar projetos, atuando como um canal de comunicação entre o governo e o cidadão, sem interferir na execução da política.",
+            "Elas atuam como um mecanismo de correção de desequilíbrios e demandas reprimidas, integrando o Estado (município) com o Terceiro Setor e o setor privado para atingir uma visão mais integral da cidadania.",
+            "Sua função principal é centralizar os recursos em um único órgão governamental, garantindo maior controle sobre a aplicação dos fundos."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

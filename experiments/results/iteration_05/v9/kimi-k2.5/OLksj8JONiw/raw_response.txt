@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Um técnico de laboratório precisa armazenar amônia (NH₃), sulfeto de hidrogênio (H₂S) e fluoreto de hidrogênio (HF) em condições controladas. Considerando especificamente a ocorrência de ligações de hidrogênio entre as moléculas dessas substâncias, ele deve esperar que:",
+        "alternatives": [
+            "O H₂S apresente ponto de ebulição anormalmente alto em relação aos outros hidretos do grupo, devido à eletronegatividade do enxofre.",
+            "Tanto NH₃ quanto HF apresentem propriedades físicas distintas das esperadas pela tendência geral de seus grupos, estabelecendo ligações de hidrogênio.",
+            "Apenas o HF estabeleça ligações de hidrogênio, pois o flúor é o elemento mais eletronegativo da tabela periódica.",
+            "Todas as três substâncias estabeleçam ligações de hidrogênio, pois possuem hidrogênio ligado a átomos eletronegativos."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao dissolver cloreto de sódio em água, o processo de solvatação organiza as moléculas de água ao redor dos íons. Sobre a orientação espacial dessas moléculas durante a dissolução, é correto afirmar que:",
+        "alternatives": [
+            "O oxigênio (região parcialmente negativa) orienta-se para o Na⁺, enquanto os hidrogênios (parcialmente positivos) orientam-se para o Cl⁻.",
+            "O oxigênio orienta-se para o Cl⁻, e os hidrogênios para o Na⁺, invertendo a polaridade natural da água.",
+            "As moléculas organizam-se aleatoriamente ao redor dos íons, pois a carga dos íons neutraliza a polaridade da água.",
+            "Ocorre formação de ligações covalentes entre o oxigênio da água e o sódio, quebrando as ligações iônicas do sal."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma: \"O gás carbônico (CO₂) é uma molécula polar porque possui ligações covalentes polares entre carbono e oxigênio, com diferença de eletronegatividade significativa.\" O equívoco fundamental nessa afirmação está em:",
+        "alternatives": [
+            "Desconsiderar que a diferença de eletronegatividade entre C e O é pequena demais para criar polos significativos.",
+            "Confundir ligações iônicas com covalentes, já que o CO₂ na verdade forma íons em solução aquosa.",
+            "Atribuir incorretamente a eletronegatividade ao carbono, quando na verdade o oxigênio é menos eletronegativo.",
+            "Ignorar que a geometria linear do CO₂ faz com que os momentos de dipolo das ligações se cancelem, resultando em molécula apolar."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "O texto discute um gráfico de pontos de ebulição de hidretos das famílias 4A a 7A. Analisando as tendências e exceções apresentadas, um estudante conclui corretamente que:",
+        "alternatives": [
+            "Todos os hidretos seguem rigorosamente a tendência de aumento do ponto de ebulição conforme aumenta o período do elemento central.",
+            "As substâncias NH₃, H₂O e HF apresentam pontos de ebulição maiores que o esperado pela tendência geral devido ao estabelecimento de ligações de hidrogênio.",
+            "O metano apresenta ponto de ebulição superior ao da água devido à maior superfície molecular do carbono em relação ao oxigênio.",
+            "O aumento do ponto de ebulição nos hidretos da família 4A ocorre devido à formação de ligações de hidrogênio entre as moléculas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Na destilação fracionada do petróleo, as diferentes frações são separadas por aquecimento em uma torre de destilação. Considerando as interações intermoleculares em hidrocarbonetos discutidas no texto, qual a justificativa correta para a ordem de separação?",
+        "alternatives": [
+            "As frações mais pesadas (asfalto, parafina) são separadas primeiro porque suas ligações covalentes são quebradas com menor energia térmica.",
+            "As frações gasosas são separadas por último, pois possuem maiores forças de dispersão devido à extensa superfície molecular.",
+            "As frações mais leves (gasosas) são separadas primeiro, pois possuem menores forças intermoleculares de dispersão, exigindo menos energia para vaporizar.",
+            "A separação ocorre exclusivamente por densidade, independentemente do tamanho da cadeia carbônica ou das forças intermoleculares."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Comparando as interações entre moléculas de água (H₂O) e entre moléculas de metano (CH₄) nas condições ambientes descritas no texto, é correto afirmar que:",
+        "alternatives": [
+            "A água é líquida e o metano gasoso porque as ligações de hidrogênio na água são muito mais intensas que as forças de dispersão no metano.",
+            "Ambas as substâncias apresentam interações do mesmo tipo e intensidade, diferindo apenas na massa molecular.",
+            "O metano apresenta dipolos permanentes que resultam em forças atrativas maiores que as da água, explicando seu estado gasoso.",
+            "A diferença de estado físico ocorre porque as ligações covalentes O-H são mais fortes que as C-H, sendo quebradas no processo de vaporização do metano."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao estudar o hexano (C₆H₁₄), um estudante conclui: \"Suas moléculas são apolares, portanto não existem forças de atração entre elas, o que explica seu ponto de ebulição ser inferior ao da água.\" A falha nesse raciocínio está em:",
+        "alternatives": [
+            "Considerar o hexano como apolar, quando na verdade as ligações C-H são polares e conferem polaridade à molécula.",
+            "Acreditar que o ponto de ebulição do hexano é inferior ao da água; na verdade, é superior devido ao maior tamanho da molécula.",
+            "Ignorar que moléculas apolares podem formar ligações de hidrogênio entre si se a temperatura for suficientemente baixa.",
+            "Desconhecer que moléculas apolares interagem por forças de dispersão (dipolos induzidos), cujas intensidades dependem da superfície molecular."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "O sulfeto de hidrogênio (H₂S) e a água (H₂O) são hidretos do grupo 6A. No entanto, enquanto o H₂S é gasoso à temperatura ambiente, a água é líquida. A explicação correta para essa diferença, baseada nas interações intermoleculares, é que:",
+        "alternatives": [
+            "O átomo de enxofre é maior que o de oxigênio, diminuindo drasticamente a diferença de eletronegatividade na ligação S-H e tornando a molécula apolar.",
+            "Apesar de ambas serem polares, apenas a água estabelece ligações de hidrogênio intermoleculares, devido ao alto caráter eletronegativo específico do oxigênio.",
+            "A geometria angular do H₂S impede a formação de dipolos permanentes, ao contrário da geometria da água.",
+            "As ligações covalentes S-H são iônicas, enquanto as O-H são covalentes, alterando completamente o tipo de interação intermolecular."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O pentano (C₅H₁₂) pode existir como n-pentano (cadeia linear) e neopentano (cadeia ramificada). Considerando o conceito de superfície molecular e forças intermoleculares discutidos no texto sobre derivados do petróleo, é correto inferir que:",
+        "alternatives": [
+            "O neopentano apresenta maior ponto de ebulição porque a ramificação aumenta a superfície de contato entre as moléculas.",
+            "Ambos apresentam o mesmo ponto de ebulição, pois possuem mesma fórmula molecular e interações do tipo dipolo-dipolo permanente.",
+            "O n-pentano apresenta maior ponto de ebulição que o neopentano, pois sua cadeia linear possui maior superfície molecular, intensificando as forças de dispersão.",
+            "O neopentano é líquido à temperatura ambiente enquanto o n-pentano é gasoso, devido às ligações de hidrogênio formadas pelo formato ramificado."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um químico precisa escolher um solvente para dissolver um sal iônico. Ele avalia três opções: hexano (C₆H₁₄, apolar), água (H₂O, polar com ligações de hidrogênio) e sulfeto de hidrogênio (H₂S, polar sem ligações de hidrogênio). Considerando os princípios das interações intermoleculares e a solvatação discutidos, a escolha mais adequada e sua justificativa são:",
+        "alternatives": [
+            "A água é o melhor solvente, pois suas moléculas polares interagem fortemente com os íons do sal através de interações íon-dipolo, superando as forças iônicas do cristal.",
+            "O hexano é adequado porque, apesar de apolar, suas forças de dispersão são intensas o suficiente para separar os íons do sal pela alta superfície molecular.",
+            "O H₂S é tão eficiente quanto a água, pois ambos são polares e estabelecem ligações de hidrogênio efetivas com os cátions e ânions do sal.",
+            "Tanto o hexano quanto o H₂S são ineficazes, mas por motivos distintos: o primeiro por ser apolar e o segundo por ser molecular, recomendando-se o uso de solventes iônicos."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

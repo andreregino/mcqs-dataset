@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Em um contexto de pesquisa tecnológica, a 'Busca de Gaps' difere fundamentalmente do simples 'Estado da Arte'. Um estudante está analisando diversas soluções existentes no mercado de aplicativos com banco de dados em nuvem e percebe que, embora os sistemas existentes sejam funcionais, eles falham em atender a uma necessidade específica do usuário final. Qual é o raciocínio correto que define a relevância do 'gap' neste cenário?",
+        "alternatives": [
+            "O gap é apenas um erro de implementação que deve ser corrigido, pois o Estado da Arte já cobriu todas as funcionalidades possíveis.",
+            "O gap representa a lacuna entre o que a teoria científica atual estabelece como possível e a aplicação prática observada nos melhores aplicativos de mercado.",
+            "O gap é meramente uma oportunidade de negócio; portanto, ele deve ser definido exclusivamente por critérios de viabilidade econômica, ignorando a base teórica.",
+            "O gap é sinônimo de inovação; se o aplicativo já existe, não há gap, bastando apenas aprimorar a interface do usuário."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um pesquisador está definindo a estratégia de sua revisão de literatura. Ele precisa identificar se um tema de pesquisa está em ascensão ou se possui nichos inexplorados. Ele possui acesso tanto ao Google Scholar quanto ao Google Trends. Para qual finalidade o Google Trends se apresenta como ferramenta de análise mais estratégica e distinta em relação ao Google Scholar?",
+        "alternatives": [
+            "Para medir o volume de citações de artigos, pois o Trends oferece dados de impacto acadêmico mais rápido que os periódicos tradicionais.",
+            "Para mapear a correlação entre a demanda de mercado (interesse popular) e a evolução temporal do tópico em diferentes regiões, sem emitir juízo científico.",
+            "Para validar a robustez da teoria, comparando a frequência de menções em artigos científicos com a popularidade do tema na mídia.",
+            "Para identificar as palavras-chave mais citadas, pois o Trends agrega dados de indexação de bases de dados acadêmicas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao estruturar um Projeto Integrador, o objetivo geral do trabalho é a meta macro. A hipótese, por sua vez, é uma suposição que deve ser testada. Um estudante define que seu objetivo é 'Melhorar a eficiência na gestão de inventário para pequenas empresas'. Ele então propõe a hipótese: 'A implementação de um módulo de IA baseado em nuvem suprirá a lacuna de previsibilidade de demanda existente nos sistemas atuais'. Qual erro de raciocínio o aluno comete se ele confundir a hipótese com a conclusão do projeto?",
+        "alternatives": [
+            "Ele comete o erro de tratar a hipótese como uma afirmação de fato já comprovada, ignorando que ela é a premissa que será testada pelo projeto.",
+            "Ele falha ao vincular a hipótese diretamente ao cliente, pois a hipótese deve ser puramente teórica, sem considerar as necessidades do usuário.",
+            "Ele falha ao limitar o escopo, pois a hipótese deve ser tão ampla quanto o objetivo, permitindo soluções múltiplas sem restrições.",
+            "Ele erra ao usar terminologia técnica, pois a hipótese deve ser explicada em linguagem leiga para garantir a aceitação do mercado."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um revisor de literatura está avaliando um tema de pesquisa. Ele encontra um trabalho seminal publicado em 2016, extremamente citado e fundamental para o entendimento conceitual. No entanto, ele também identifica estudos mais recentes (2022, 2023) que aplicam novas tecnologias de IA ao mesmo problema. Seguindo as orientações de identificar o 'estado da arte' mais atualizado, qual a abordagem metodológica mais crítica?",
+        "alternatives": [
+            "Priorizar o estudo de 2016, pois a alta citação indica que o trabalho é o mais consolidado e, portanto, o mais relevante para a fundamentação teórica.",
+            "Desconsiderar os trabalhos de 2016, pois, por serem antigos, já foram superados pela evolução tecnológica da área.",
+            "Integrar ambos: utilizar o trabalho antigo para estabelecer a base conceitual (o que era conhecido) e os trabalhos recentes para identificar as inovações e os gaps atuais.",
+            "Buscar apenas trabalhos de 2023, pois a relevância de um tema decai rapidamente, e qualquer pesquisa anterior a três anos é considerada obsoleta."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um time de desenvolvimento está avaliando uma potencial oportunidade de negócio para um aplicativo. Eles percebem um alto volume de buscas por termos relacionados ao nicho (alto interesse no Google Trends) e identificam vários artigos acadêmicos sobre o tema (alta citação no Google Scholar). Eles chegam à conclusão de que o projeto é viável. Contudo, um crítico aponta que essa conclusão é apressada. Qual é a falha de raciocínio mais significativa nesta conclusão?",
+        "alternatives": [
+            "Confundir a métrica de interesse público (tendências) com a prova de viabilidade técnica, negligenciando a profundidade das soluções propostas.",
+            "Assumir que o alto número de citações implica que o gap de pesquisa já foi completamente suprido, o que é um erro de análise de mercado.",
+            "Ignorar que o Google Trends reflete preferência de cliques, e não a necessidade real de um produto, que deve ser validado com o cliente.",
+            "Tratar o Estado da Arte como um fim em si mesmo, sem correlacioná-lo com as demandas práticas do mercado, desvirtuando o propósito do projeto integrador."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

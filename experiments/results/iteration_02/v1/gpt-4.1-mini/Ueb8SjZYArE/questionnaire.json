@@ -1,0 +1,57 @@
+[
+  {
+    "stem": "Qual das alternativas a seguir descreve corretamente a principal característica da matriz de rotação apresentada no texto?",
+    "alternatives": [
+      "A matriz transposta é igual à matriz inversa, e seu determinante é igual a 1.",
+      "A matriz transposta é igual à matriz original, e seu determinante pode ser qualquer número real.",
+      "A matriz de rotação não preserva o módulo dos vetores e nem os ângulos entre eles.",
+      "O determinante da matriz é sempre zero, indicando uma transformação linear degenerada.",
+      "A matriz de rotação é simétrica e antissimétrica ao mesmo tempo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Quando aplicamos uma rotação no referencial de coordenadas, como se transformam as coordenadas de um ponto no plano XY, segundo o texto?",
+    "alternatives": [
+      "As novas coordenadas são dadas por uma combinação linear das coordenadas antigas usando seno e cosseno do ângulo de rotação.",
+      "As coordenadas permanecem inalteradas, já que o ponto está fixo.",
+      "As coordenadas trocam seus valores entre X e Y, sem influência do ângulo de rotação.",
+      "As coordenadas são somadas diretamente ao ângulo da rotação em radianos.",
+      "As coordenadas são multiplicadas apenas pelo cosseno do ângulo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "De acordo com o texto, o vetor velocidade angular ω está relacionado à taxa de variação temporal de qual grandeza e como é orientado no caso de rotação em torno do eixo Z?",
+    "alternatives": [
+      "Está relacionado à derivada do ângulo θ em relação ao tempo e é orientado ao longo do versor K (eixo Z).",
+      "Está relacionado à derivada da massa em relação ao tempo e é orientado ao longo do versor I (eixo X).",
+      "É sempre constante e orientado na direção do vetor posição.",
+      "Depende da derivada do tempo e é orientado perpendicular ao eixo Z.",
+      "Não está relacionado à variação de ângulo e é orientado em qualquer direção arbitrária."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Quais são os três ângulos chamados 'ângulos de Euler' e como eles são utilizados na construção da matriz de rotação mais geral possível para um corpo rígido?",
+    "alternatives": [
+      "São φ, θ e ψ, usados para sequencialmente rotacionar o referencial em torno dos eixos Z, X' (linha nodal) e Z' (eixo fixo do corpo).",
+      "São ângulos arbitrários sem aplicação específica na rotação de referenciais.",
+      "São ângulos associados apenas a rotações em torno dos eixos X, Y e Z simultaneamente.",
+      "São os ângulos usados exclusivamente para definir transformações lineares sem giro.",
+      "São ângulos que definem apenas rotações proporcionais no plano XY."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Sobre a construção das matrizes de rotação em torno dos eixos X, Y e Z isoladamente, qual das alternativas apresenta corretamente as propriedades dessas matrizes conforme descrito no texto?",
+    "alternatives": [
+      "Cada matriz depende do ângulo de rotação e envolve funções trigonométricas (cosseno e seno), preservando a coordenada do eixo de rotação fixo.",
+      "Todas as matrizes são idênticas e independentes do eixo escolhido para a rotação.",
+      "As matrizes de rotação só são válidas para ângulos múltiplos de 90 graus.",
+      "A rotação em torno de qualquer eixo faz com que todas as coordenadas sejam anuladas, exceto a do eixo oposto.",
+      "As matrizes de rotação sempre trocam as coordenadas X por Y e Z indistintamente."
+    ],
+    "correct_answer_index": 0
+  }
+]

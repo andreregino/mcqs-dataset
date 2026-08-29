@@ -1,0 +1,36 @@
+[Música]
+
+Olá! Hoje nós vamos falar sobre o Teorema Fundamental das integrais de linha. Primeiro, voltando um pouquinho sobre a integral de linha: se eu tenho um campo vetorial, por exemplo, em {R^3}, onde eu tenho as funções {p, q, r} nas direções {i, j, k}, se fosse em dimensão dois, não teria essa função {r} aqui, né, na direção do vetor {k}. Mas o que se faz em dimensão três também se faz em dimensão dois.
+
+A integral de linha é o produto interno do vetor {F}, definido por esse campo vetorial, vezes o vetor diferencial {dR}. Essa integral pode ser escrita como a composição de {F} com o caminho {R(t)} vezes a diferencial de {R}, que é dada por {R'(t) dt}. Então, essa é a maneira de calcular em termos das funções {pqr}. Isso dá {p \cdot x' + q \cdot y' + r \cdot z'} dt, e essa integral vai de {A} até {B}.
+
+A ideia do Teorema Fundamental para integrais de linha é comparar com o Teorema Fundamental do Cálculo em dimensão 1 no domínio dos reais. Você tem uma função {F(x)} que tem derivada contínua. O interessante é que essa integral da derivada no intervalo {AB} é igual ao valor da função, não da derivada, mas da função nos extremos. Isso cria uma ligação entre uma derivada integrada, que depende de todos os pontos entre {A} e {B}, e somente os valores na fronteira do intervalo, ou seja, a fronteira é formada pelos dois pontos {A} e {B}.
+
+A ideia aqui é conseguir um teorema que funcione mais ou menos como esse Teorema Fundamental do Cálculo. Então a derivada aqui será substituída pelo vetor gradiente, e o {dx} pelo vetor {dr}, que é o diferencial em três ou duas dimensões. O teorema diz o seguinte: se você tem uma função de {R^2} em {R} ou de {R^3} em {R}, e a curva em dimensão dois ou três é dada pelo vetor {R(t)}, onde {t} vai de {A} até {B}, se {f} é diferenciável e o vetor gradiente de {F} é contínuo, então o produto interno do gradiente por {dr} é igual ao valor da função calculada nos extremos da curva, ou seja, nos pontos {R(A)} e {R(B)}.
+
+Isso significa que o intervalo está sendo substituído pela curva. A derivada da função anteriormente é o vetor gradiente, e {dx} vira {dr}. Essa é uma versão vetorial do Teorema Fundamental do Cálculo. A integral aqui só depende dos valores inicial e final da função na curva.
+
+Temos uma prova desse teorema que é razoavelmente simples: você parametriza a curva por {R(t)}, compõe o gradiente calculado em {R(t)} e multiplica por {dr}, com o produto interno de {R'(t) dt}. Quando você faz isso, o gradiente é {dF/dx, dF/dy, dF/dz}, e {R'(t)} é {dx/dt, dy/dt, dz/dt}. A integral vai de {A} até {B}, que é o intervalo da variável {t}.
+
+Se você olhar bem, essa integral é nada mais do que uma integral da composição de {F} com {R(t)}. Ou seja, é uma função de {x(t), y(t), z(t)}. Portanto, essa função composta vai de {R} em {R}. Se você olhar isso, nada mais é do que a derivada da função composta.
+
+Usando o Teorema Fundamental do Cálculo, isso resulta no valor da função no ponto final menos o valor da função no ponto inicial, portanto, {F(R(B)) - F(R(A))}.
+
+Não somente esse teorema vale em cima de uma curva, mas também vale se você partir de uma curva em vários pedaços. A integral sobre a curva inteira é a soma das integrais sobre cada pedaço da curva. Geralmente, utilizamos onde a curva tem certos “bicos”, onde a função não é diferenciável. Então, você integra primeiro em um pedaço onde é gerenciável, depois no outro pedaço, e assim por diante.
+
+Por exemplo, temos um triângulo e quero ir do ponto {(0, 0)} até o ponto {(1, 0.5)} por dois caminhos: um na reta com {y = x} e outro no eixo {y} e depois paralelo ao eixo {x}. Então, a curva gama 1 é essa reta diagonal e a gama 2 é a união desse caminho com o outro.
+
+Como fazemos a conta? Precisamos de uma parametrização. Para gama 1, temos {R(t) = (t, t)}, onde {t} vai de {0} até {1}. Para gama 2, que é a união de duas curvas, a parametrização fica como {C2} e {C3}, onde {C2} é ao longo da linha horizontal e {C3} é vertical até {(1, 1)}. A integral será calculada para essas parametrizações.
+
+Em um exemplo simples, considere a função {F(x, y) = x^2 + y^2}. Calculamos o gradiente e obtemos {∂F/∂x = 2x} e {∂F/∂y = 2y}. Para {x(t) = t} e {y(t) = t}, examinamos a integral sobre {C1}.
+
+É importante saber o conceito de independência do caminho em integrais de linha. Uma integral é independente do caminho se só depende do ponto final e inicial. Isso acontece se o campo é conservativo, o que significa que o campo {F} é o gradiente de uma função. 
+
+Se você pegar dois pontos {A} e {B} e ligar por dois caminhos {C1} e {C2}, as integrais podem ser diferentes em geral. A independência do caminho se relaciona com a condição de que se o campo {F} é o gradiente de uma função, então a integral será independente do caminho.
+
+Finalizamos essa parte do Teorema Fundamental da integral de linha. Após isso, veremos como é importante usar o Teorema de Green para calcular várias integrais, tanto integrais de caminho quanto integrais de área.
+
+Obrigado. 
+
+[Música]
+[Música]

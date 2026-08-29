@@ -1,0 +1,47 @@
+[Música] 
+
+Olá! Nesta videoaula de hoje, nós trataremos das identidades trigonométricas e suas aplicações. Lembrando que na última videoaula, tratamos da apresentação das razões e relações trigonométricas. Apontamos sete relações interessantes deduzidas a partir do triângulo retângulo, com as quais iremos trabalhar nesta aula, trazendo exemplos, soluções, comentários e algumas recomendações.
+
+Então, esta videoaula trata das identidades trigonométricas. Vou ampliar um pouco antes de começarmos essa abordagem, falando sobre o que são as leis dos cossenos. Vimos a construção a partir de um triângulo retângulo, mas imaginemos não ter um triângulo retângulo; temos um triângulo que chamamos de triângulo qualquer. Que relações podemos estabelecer entre os ângulos internos desses triângulos e os lados que os compõem?
+
+Temos aqui o que chamamos de lei dos cossenos. A constituição dessa lei leva em consideração basicamente o ângulo ao qual nos referimos e o lado a que esse ângulo se opõe. Podemos partir do lado a em relação ao ângulo θ, ou aqui em relação ao ângulo α, e aqui o lado c, ou partir do β em relação ao lado b. Construímos então usando a relação do cosseno para poder fazer essa construção.
+
+Para determinar valores de medidas de ângulos e de lados, utilizamos a lei dos cossenos, que é expressa pela seguinte equação. Dado um triângulo de lados a, b e c e ângulos internos α, tomamos como referência o ângulo oposto ao lado c. O que temos como representação possível? Vamos partir dessa relação do cosseno de θ em relação ao lado a. 
+
+Temos que a² = b² + c² - 2bc * cos(θ). Essa primeira parte é uma extensão do teorema de Pitágoras, dado por um triângulo retângulo. Se construíssemos essa relação, chegaríamos a esta expressão. Veja: a² = b² + c² - 2bc * cos(θ). Podemos estender isso em relação ao lado b, lembrando que o lado b se opõe a β, portanto aparece o cos(β); e o lado c se opõe a α, portanto aparece na expressão o cos(α).
+
+Isso significa que, dependendo da situação que eu estiver analisando, a construção que eu faço depende exatamente do que quero calcular. Às vezes, conheço um ângulo e um lado, ou vice-versa, e aí estabeleço essa lei conforme seja mais conveniente.
+
+Temos aqui razões trigonométricas especiais para os ângulos de 30°, 45° e 60°. Vamos começar pelo ângulo de 45°. Desenhei aqui um triângulo retângulo: o lado b mede uma unidade, o lado c mede uma unidade e, aqui, o lado a, que é a hipotenusa, valerá √2. Lembrando que 1² + 1² = 2 e, em relação ao lado a, temos a = √2.
+
+Para a razão seno, considerando o ângulo B como referência, teremos seno(B) = 1/√2. Aplicando a racionalização, obtemos √2/2. O mesmo se aplica para o cosseno de 45°, que é cateto C sobre a hipotenusa a. Então, realizando a mesma racionalização, temos novamente √2/2. 
+
+Para a tangente, que é a razão seno sobre cosseno, temos que essa relação resulta em 1, uma vez que dividimos um número por ele mesmo, obtendo assim razoavelmente 1 para a tangente de 45°.
+
+Vamos avançar para os ângulos de 30°. Construímos um triângulo equilátero, os três lados com a mesma medida, que dividimos em dois triângulos retângulos. Assim, teremos ângulos de 60° e 30°. Temos características específicas para o seno, cosseno e tangente desses ângulos.
+
+Para o ângulo de 30°:
+- Seno(30°) = 1/2
+- Cosseno(30°) = √3/2
+- Tangente(30°) = 1/√3, o que se rationalizando dá √3/3.
+
+Para o ângulo de 60°:
+- Seno(60°) = √3/2
+- Cosseno(60°) = 1/2
+- Tangente(60°) = √3.
+
+Perceba que existe uma relação mútua aqui, pois os valores se trocam entre os ângulos. Essa relação se aplica nos triângulos retângulos. Observando a soma dos ângulos, sabemos que é 180°, e por isso há essa troca dos resultados.
+
+Temos uma tabela tradicional que usamos para consulta ou em provas, que se refere a esses ângulos notáveis. Normalmente, em questões, os resultados são apresentados para que você possa utilizar as razões. É importante memorizar esses valores ou saber como construí-los.
+
+Agora, vamos analisar alguns exemplos. O primeiro exemplo: dado um triângulo retângulo CDE, calcule a cotangente do ângulo E e o cosseno do ângulo D. 
+
+Faremos a relação de hipotenusa utilizando o teorema de Pitágoras e, no final, encontramos que a cotangente do ângulo E é 2 e o cosseno do ângulo D é 0.2. Como exercício, para o segundo exemplo, vamos calcular a medida dos lados de um triângulo retângulo sabendo que a altura relativa à hipotenusa é H = 4 e o ângulo agudo é B = 30°.
+
+Aqui, utilizamos \( \sin(30°) = \frac{H}{C} \), resultando que C vale 8. Para o seno de 60°, de forma similar, encontramos que B vale \( 8\sqrt{3} \). 
+
+Essas relações demonstram a aplicação direta das identidades e razões trigonométricas no cálculo de ângulos e medidas dos triângulos.
+
+Na próxima videoaula, exploraremos com mais critério as identidades trigonométricas, um ponto importante para que possamos realizar provas e demonstrações, usando esses resultados para resolver exercícios onde a aplicação das identidades se faz necessária. Até a próxima aula e bons estudos! 
+
+[Música]

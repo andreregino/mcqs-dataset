@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "No contexto do Projeto Integrador descrito, o conceito de \"Gap\" (lacuna) está intrinsecamente ligado ao \"Estado da Arte\". Qual é a principal função da identificação de um gap neste processo de pesquisa e desenvolvimento?",
+        "alternatives": [
+            "Apenas documentar o histórico de aplicativos existentes, sem buscar oportunidades de melhoria.",
+            "Determinar qual aspecto da teoria precisa ser ignorado para focar apenas na inovação.",
+            "Identificar o que precisa ser trabalhado ou melhorado para atender a uma necessidade não suprida pelo conhecimento ou tecnologia atual.",
+            "Validar se um projeto já existente, como o Google Maps, é completamente inútil no mercado."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Em relação à estrutura de um projeto integrador, o texto detalha uma sequência lógica entre objetivos, questões e conclusões. Qual é a relação correta entre esses elementos?",
+        "alternatives": [
+            "O Objetivo estabelece a conclusão, que por sua vez define a Questão Norteadora.",
+            "A Questão Norteadora é o ponto de partida que deve ser respondida pela Conclusão, e o Objetivo guia todo esse processo.",
+            "A Conclusão deve ser apresentada antes da Questão Norteadora, pois ela resume a hipótese.",
+            "O Objetivo é apenas um detalhe, enquanto a Questão Norteadora e a Conclusão são independentes."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao realizar a busca pelo Estado da Arte, qual recomendação o texto faz especificamente sobre o período de tempo das pesquisas para garantir que o gap identificado seja relevante e atualizado?",
+        "alternatives": [
+            "Focar exclusivamente em publicações com mais de dez anos, para garantir a profundidade teórica.",
+            "Priorizar informações de artigos com menos de três anos de publicação, pois são as mais dinâmicas.",
+            "Concentrar-se nos últimos três a cinco anos de pesquisa, pois temas mais antigos provavelmente já foram respondidos.",
+            "Ignorar o tempo de publicação, focando apenas na quantidade de citações que o material possui."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Quais são as diferenças conceituais entre a utilização do Google Scholar e o Google Trends, de acordo com o material apresentado?",
+        "alternatives": [
+            "O Google Scholar mede a evolução do interesse de um tema ao longo do tempo, enquanto o Trends foca em citações acadêmicas.",
+            "O Google Scholar é primariamente uma ferramenta de pesquisa científica para encontrar publicações, enquanto o Google Trends é uma pesquisa estratégica de negócios sobre o interesse do público.",
+            "Ambas as ferramentas servem exclusivamente para verificar a credibilidade de um artigo, sendo inseparáveis.",
+            "O Google Scholar é usado para analisar tendências regionais, e o Google Trends para buscar artigos em plataformas como SciELO."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O texto menciona o ResearchGate como uma ferramenta moderna de pesquisa. Qual é o principal valor estratégico que essa rede social oferece para a identificação de gaps em um projeto de pesquisa?",
+        "alternatives": [
+            "Permitir a publicação de trabalhos sem passar por processos de revisão por pares, acelerando o tempo de publicação.",
+            "Funcionar como um repositório tradicional de artigos, similar ao Scopus, mas com interface mais amigável.",
+            "Facilitar a identificação de necessidades não atendidas ao monitorar discussões e perguntas que os pesquisadores fazem sobre tópicos específicos.",
+            "Substituir totalmente a necessidade de pesquisa tradicional, dispensando o uso de bases de dados acadêmicas estabelecidas."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

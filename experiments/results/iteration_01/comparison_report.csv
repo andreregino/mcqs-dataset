@@ -1,0 +1,9 @@
+prompt,model,n_questions,n_errors,creativity_level,difficulty_level,cognitive_level,distractor_quality_level,content_dependency_level
+v1,gpt-4.1-mini,25,0,1.16,1.16,1.16,2.04,3.0
+v1,gpt-5-mini,25,0,1.08,1.16,1.12,2.0,3.0
+v3,gpt-4.1-mini,25,0,1.68,1.52,1.68,2.12,3.0
+v3,gpt-5-mini,24,1,1.58,1.46,1.67,2.08,3.0
+v4,gpt-4.1-mini,25,0,1.76,1.8,1.84,2.24,3.0
+v4,gpt-5-mini,25,0,1.56,1.52,1.6,2.4,3.0
+v5,gpt-4.1-mini,25,0,1.04,1.12,1.04,2.0,3.0
+v5,gpt-5-mini,25,0,1.0,1.12,1.0,2.0,3.0

@@ -1,0 +1,7 @@
+prompt,model,n_questions,n_errors,creativity_level,difficulty_level,cognitive_level,distractor_quality_level,content_dependency_level,relevance_level
+v4,gpt-4.1-mini,50,0,1.68,1.58,1.76,2.02,3.0,3.0
+v4,gpt-5-mini,50,0,1.68,1.68,1.68,2.76,3.0,3.0
+v7,gpt-4.1-mini,40,0,1.77,1.75,2.0,2.08,3.0,3.0
+v7,gpt-5-mini,50,0,1.72,1.76,1.84,2.18,3.0,3.0
+v8,gpt-4.1-mini,50,0,1.64,1.62,1.8,2.0,3.0,3.0
+v8,gpt-5-mini,49,1,1.63,1.67,1.69,2.16,3.0,3.0

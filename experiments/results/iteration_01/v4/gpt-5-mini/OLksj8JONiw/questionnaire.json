@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considere os hidretos HF, H₂O, NH₃ e CH₄ em condições padrão. Com base nas interações intermoleculares discutidas no texto, qual substância apresenta o maior ponto de ebulição e por quê?",
+    "alternatives": [
+      "H₂O — porque forma extensa rede de ligações de hidrogênio entre suas moléculas, exigindo mais energia para vaporização.",
+      "HF — porque o flúor é o elemento mais eletronegativo, logo HF deve ter o maior ponto de ebulição.",
+      "NH₃ — porque todos os hidretos mencionados têm H ligado a átomos eletronegativos, e a amônia tem massa molecular intermediária.",
+      "CH₄ — porque a diferença de eletronegatividade entre C e H é pequena, então as forças intermoleculares são mínimas e o ponto de ebulição será o menor."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Dadas três isômeros de C₅H₁₂ (n-pentano linear, isopentano com um grau de ramificação e neopentano altamente ramificado), qual deles terá, em geral, o maior ponto de ebulição e qual é a razão correta?",
+    "alternatives": [
+      "n-pentano — porque a cadeia linear oferece maior área de contato entre moléculas, intensificando forças de dispersão (dipolos induzidos).",
+      "neopentano — porque maior ramificação aumenta o entrelaçamento molecular e, portanto, aumenta as interações intermoleculares.",
+      "Todos têm o mesmo ponto de ebulição — como têm a mesma fórmula molecular, devem apresentar propriedades físicas idênticas.",
+      "isopentano — porque a ramificação cria heterogeneidade na molécula que favorece ligações de hidrogênio intermoleculares."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao colocar NaCl sólido em água, o sal se dissolve. Qual explicação microscópica melhor descreve esse processo conforme o texto?",
+    "alternatives": [
+      "As moléculas de água orientam-se ao redor de Na⁺ e Cl⁻ formando interações íon-dipolo (solvatação), que superam parcialmente a energia reticular e permitem a separação dos íons.",
+      "A água reage quimicamente com NaCl quebrando ligações iônicas e formando novas ligações covalentes entre Na e O, o que dissolve o sal.",
+      "A dissolução ocorre porque a água forma exclusivamente ligações de hidrogênio com os íons, e essas ligações são idênticas às que ocorrem entre moléculas polares neutras.",
+      "A única razão é o aumento da entropia; as interações entre água e íons são irrelevantes, então a dissolução acontece somente por ganho de desordem."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Para moléculas apolares como hidrocarbonetos, qual dos fatores abaixo é o mais determinante para o aumento da força de atração entre moléculas e, consequentemente, do ponto de ebulição?",
+    "alternatives": [
+      "Aumentar a superfície molecular (maior área de contato) — pois isso intensifica forças de dispersão (dipolos induzidos).",
+      "Aumentar a diferença de eletronegatividade entre os átomos da molécula — porque gera dipolos permanentes fortes mesmo em apolares.",
+      "A presença de hidrogênio ligado a átomos eletronegativos — porque sempre gera ligações de hidrogênio mesmo em hidrocarbonetos.",
+      "A transformação das ligações covalentes em ligações iônicas conforme cresce o tamanho da molécula — que elevaria muito o ponto de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare H₂O (água) e H₂S (sulfeto de hidrogênio). Apesar de o enxofre ser mais pesado que o oxigênio, a água tem ponto de ebulição muito maior. Qual é a explicação correta baseada no conteúdo apresentado?",
+    "alternatives": [
+      "A água forma ligações de hidrogênio devido ao oxigênio pequeno e altamente eletronegativo, permitindo fortes interações intermoleculares; em H₂S essas ligações não ocorrem com intensidade comparável.",
+      "H₂S tem ponto de ebulição menor simplesmente porque sua massa molecular é menor que a da água, e massa é o único critério relevante para ebulição.",
+      "A ligação H–O é covalente muito mais forte do que H–S, e essa força intramolecular é que determina o ponto de ebulição das substâncias.",
+      "H₂O é mais ácida que H₂S, e o caráter ácido é o fator direto que eleva o ponto de ebulição da água em relação ao sulfeto de hidrogênio."
+    ],
+    "correct_answer_index": 0
+  }
+]

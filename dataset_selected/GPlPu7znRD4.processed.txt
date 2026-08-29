@@ -1,0 +1,47 @@
+[MÚSICA] 
+
+Olá, alunos! Estamos terminando nosso curso de Cálculo III na Engenharia Univesp. A aula de hoje, que será a última, será uma revisão de alguns tópicos de equações diferenciais. Vou aproveitar para resolver um problema bastante bonito, teorizado. No mundo real, as coisas seriam um pouco mais diferentes, mas é um problema muito intrigante que envolve equações diferenciais.
+
+O problema é o seguinte: imagine um buraco atravessando o planeta Terra, ou seja, um buraco que passasse pelo centro da Terra e saísse em um ponto diametralmente oposto na superfície. Se nós cavássemos esse buraco até a outra extremidade e soltássemos um objeto, uma partícula de massa "M", a pergunta é: qual seria a trajetória descrita por esse objeto? 
+
+É uma pergunta teórica, mas que envolve uma ideia bonita de equações diferenciais. O movimento realizado por esse objeto, na verdade, é um movimento harmônico simples. Vou mostrar também como calcular o período do movimento e, curiosamente, a velocidade com que esse objeto passaria pelo centro da Terra. 
+
+Para ilustrar as variáveis que irei usar, farei um desenho na lousa para mostrar a Terra e como vou parametrizar o problema. Vamos até a lousa, e depois voltamos para fazer a resolução desse exercício, tá ok? 
+
+Vamos começar com a modelagem. Antes de resolver o problema que acabei de formular, precisamos entender melhor a geometria dele. Imagine a Terra como uma esfera. Vou chamar de "M" a massa da Terra e de "G" a constante de gravitação universal. Vou imaginar que temos um furo que atravessa a Terra, passando pelo centro. 
+
+A esfera tem raio "R". O que vamos fazer? Soltar uma massa "m" que será atraída em direção ao centro da Terra, descrevendo um certo movimento. O nosso exercício é a descrição desse movimento. As condições que vamos usar serão duas condições iniciais importantes. Vou usar "y" para indicar a posição da nossa partícula. A posição inicial será "R", que significa que estou colocando um sistema de coordenadas, um eixo de posições, que será uma reta vertical, orientada para cima, com zero no centro da Terra e "R" na posição inicial da partícula. 
+
+Portanto, no instante inicial, a partícula estará na posição “R” e a derivada no instante inicial será zero, pois vou soltar a partícula sem aplicá-la velocidade inicial, nem para cima, nem para baixo. Uma coisa importante é usar as leis de Newton durante a resolução do problema. Sabemos que massa atrai massa.
+
+Ao longo do movimento, vou chamar de "r" minúsculo a distância entre o centro da Terra e a posição da partícula em um certo instante. Isso representará a posição, que será o "y" na nossa equação diferencial. De acordo com a lei de Newton, quando estiver na posição “r”, a força que atuará sobre a partícula dependerá da massa que está nesse pedaço do planeta Terra entre o centro e a distância “r”. Por isso, aparecerá na nossa fórmula um "F(r)", que é a força de atração nesta posição "r".
+
+Vamos voltar às equações que vamos usar para resolver esse problema. Lembre-se: a força é massa vezes aceleração. Em mecânica newtoniana, a aceleração é a segunda derivada de uma função, que é a função posição da partícula. A força no ponto "r", como mostrei no desenho, é dada por "menos G * (M * m) / r²". Essa é a famosa lei de Newton, onde a matéria atrai matéria na razão direta do produto das massas e inversa do quadrado da distância. 
+
+As variáveis serão "G", a constante universal, "M", a massa da Terra, "m_r", a massa da esfera formada pela Terra até a distância "r" do centro, e "R", o raio da Terra. A equação se torna uma equação diferencial de ordem 2, as quais já aprendemos nas aulas. 
+
+Ao resolver esta equação diferencial, estamos modelando o problema de uma massa que tenta atravessar o planeta por esse furo imaginário que construímos. Lembre-se de que o “k²” é "G * M / R³", portanto, “k” é a raiz quadrada disso.
+
+A equação a ser resolvida é "y'' + k²y = 0". A equação característica será "Z² + k² = 0", que resulta em raízes imaginárias. As raízes são "±i*k", resultando em soluções de cosseno de "kt" e seno de "kt". 
+
+A solução geral será da forma "C₁ cos(kt) + C₂ sin(kt)". Temos duas condições iniciais: a posição inicial "y(0) = R" e a derivada "y'(0) = 0". Portanto, ao aplicar a primeira condição inicial, sabemos que "C₁ = R". 
+
+Derivando a solução geral, temos "y'(t) = -Rk sin(kt) + C₂k cos(kt)". Aplicando a condição "y'(0) = 0", obtemos "C₂ = 0". Assim, a solução particular será "y(t) = R cos(kt)". 
+
+Isso demonstra que se trata de um movimento harmônico simples. O período desta função é "T = 2π/k". No centro da Terra, a partícula passa por "y = 0", e a velocidade ao passar pelo centro pode ser calculada como "v = -Rk", que resulta em uma velocidade de "√(GM/R)".
+
+Esse problema é bonito porque ilustra uma situação hipotética, curiosa sobre como isso funcionaria. Claro, é um modelo e não é muito realista, mas é interessante do ponto de vista matemático. 
+
+Com este exercício, lembramos da importância de resolver equações diferenciais de ordem 2. Vou relembrar para vocês o procedimento que seguimos para resolver essas equações. Pegamos uma equação homogênea associada e transformamos na equação característica. 
+
+Resolvendo, obtemos dois resultados e a base das soluções da equação homogênea. Quando temos raízes complexas, aparecem seno e cosseno nas soluções. A solução geral da equação homogênea pode ser escrita como "A e^(rx) + B e^(sx)", conforme as raízes encontradas.
+
+Achando a solução particular, temos que somar a solução geral da homogênea com a particular encontrada. Um exemplo importante de equação de ordem 2 é à fórmula para uma particular de grau 1. Vamos analisar caso contrário.
+
+Ao mudarmos a função inicial, a abordagem será a mesma, precisamos considerar a forma que a equação pode assumir. Caso a função envolva exponenciais ou funções trigonométricas, nossas variáveis podem se misturar resultando em sistemas de equações que precisamos resolver.
+
+Esse é o último exercício do nosso curso. Eu espero que tenham aprendido bastante nessa disciplina. Cálculo é sempre um desafio, mas tenho certeza de que vocês vão continuar sua trajetória com sucesso. 
+
+Então, me despeço por aqui com um abraço em todos vocês. Tchau! 
+
+[MÚSICA]

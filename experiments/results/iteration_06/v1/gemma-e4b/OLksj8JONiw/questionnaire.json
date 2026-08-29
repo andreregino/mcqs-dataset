@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Em relação à determinação da polaridade de uma molécula, qual é a distinção fundamental que o texto apresenta entre o gás carbônico ($\\text{CO}_2$) e a água ($\\text{H}_2\\text{O}$), apesar de ambos possuírem ligações covalentes polares?",
+    "alternatives": [
+      "O $\\text{CO}_2$ é apolar porque suas ligações são de natureza iônica, enquanto a água possui ligações puramente covalentes.",
+      "A água é apolar porque suas ligações são mais fortes, enquanto o $\\text{CO}_2$ possui ligações fracas.",
+      "O $\\text{CO}_2$ é apolar devido à simetria geométrica, fazendo com que a soma vetorial dos momentos de dipolo seja nula, ao passo que a geometria angular da água resulta em um momento de dipolo resultante.",
+      "Ambas as moléculas são apolares, pois a eletronegatividade dos átomos envolvidos em ambas é idêntica."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O processo de dissolução do cloreto de sódio ($\\text{NaCl}$) em água é um exemplo clássico de interação iônica com moléculas polares. De acordo com o texto, como ocorre microscopicamente a solvatação dos íons ($\\text{Na}^+$ e $\\text{Cl}^-$) ao entrar em contato com a água?",
+    "alternatives": [
+      "Os íons são neutralizados imediatamente pela água, quebrando completamente a estrutura iônica do sal antes que a solvatação ocorra.",
+      "As moléculas de água circundam os íons, atraindo-se por suas cargas parciais: o oxigênio (negativo) atrai cátions ($\\text{Na}^+$), e os hidrogênios (positivos) atraem ânions ($\\text{Cl}^-$).",
+      "A água age como um solvente não polar, dispersando os íons através de forças repulsivas mútuas.",
+      "As forças eletrostáticas são anuladas pela agitação, permitindo que os íons permaneçam em estado sólido, mas dispersos na água."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao comparar interações entre moléculas polares, o texto aponta que a intensidade da força atrativa é influenciada pela diferença de eletronegatividade e pela geometria molecular. Qual das seguintes afirmações resume corretamente essa relação?",
+    "alternatives": [
+      "Quanto maior a diferença de eletronegatividade, menor a polaridade, resultando em forças atrativas mais fracas.",
+      "A geometria molecular, por si só, é mais determinante que a diferença de eletronegatividade ao definir a força de atração entre moléculas polares.",
+      "A intensidade das forças atrativas entre moléculas polares é diretamente proporcional à polaridade e à magnitude das cargas parciais, sendo a diferença de eletronegatividade um fator chave.",
+      "As forças atrativas entre moléculas polares só ocorrem se os átomos envolvidos forem do mesmo elemento químico."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "As forças de dispersão (dipolo induzido) ocorrem entre moléculas apolares, dependendo da distorção momentânea da nuvem eletrônica. O texto exemplifica essa relação ao analisar os hidrocarbonetos (como butano e hexano). Qual é a correta conclusão sobre a influência do tamanho molecular nessas interações?",
+    "alternatives": [
+      "Em moléculas apolares, o aumento do tamanho molecular diminui a superfície eletrônica, enfraquecendo as interações de dipolo induzido.",
+      "As forças de dispersão são mais fortes em moléculas menores, pois suas nuvens eletrônicas são mais facilmente distorcidas.",
+      "O aumento da superfície molecular leva a uma maior probabilidade e intensidade de dipolos induzidos, elevando o ponto de ebulição.",
+      "As forças de dipolo induzido são irrelevantes para hidrocarbonetos, sendo substituídas integralmente pelas ligações covalentes iônicas."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considerando os diferentes tipos de interações intermoleculares discutidas (dipolo induzido, dipolo-dipolo e ligação de hidrogênio), qual das seguintes sequências representa corretamente a hierarquia de força, considerando um cenário de substâncias típicas do texto?",
+    "alternatives": [
+      "Dipolo Induzido < Dipolo-Dipolo < Ligação de Hidrogênio",
+      "Dipolo-Dipolo < Dipolo Induzido < Ligação de Hidrogênio",
+      "Ligação de Hidrogênio < Dipolo-Dipolo < Dipolo Induzido",
+      "Todas as forças são equivalentes, sendo o estado líquido determinado apenas pela temperatura ambiente."
+    ],
+    "correct_answer_index": 0
+  }
+]

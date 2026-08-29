@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Uma diretora de escola pública deseja implementar a \"educação integral\" seguindo o modelo discutido nos \"Guias de Potenciais Educativos dos Territórios\". Para romper com a limitação do território em sala de aula, ela deve priorizar qual estratégia?",
+        "alternatives": [
+            "Ampliar o horário letivo com aulas de reforço obrigatórias em todas as disciplinas do currículo",
+            "Mapear clubes, bibliotecas e espaços culturais do entorno para articular ações conjuntas",
+            "Substituir parte do conteúdo programático por atividades ambientais extracurriculares",
+            "Transferir as aulas para dias de semana em período integral, mantendo o fim de semana livre"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao comparar as duas fases do Programa Bolsa Verde descritas no texto, qual diferença fundamental pode ser identificada em relação ao escopo de atuação?",
+        "alternatives": [
+            "A primeira fase atuava em áreas urbanas periféricas, enquanto a segunda foca exclusivamente em reservas indígenas",
+            "Na primeira fase o foco era o complemento de renda para famílias em extrema pobreza, enquanto a segunda agrega qualificação técnica e inclusão socioprodutiva",
+            "A primeira fase exigia monitoramento ambiental das famílias, enquanto a segunda removeu essa contrapartida",
+            "A segunda fase reduziu o número de beneficiários para 42 mil, enquanto a primeira atendia mais de 100 mil famílias"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Se uma secretaria de educação realiza o mapeamento dos potenciais educativos de um território antes de implementar políticas públicas, qual efeito esperado está diretamente relacionado a essa ação, segundo o texto?",
+        "alternatives": [
+            "A padronização das práticas pedagógicas em todas as escolas da rede, independentemente da localização",
+            "A eliminação da necessidade de currículo oficial, substituído pelas demandas comunitárias mapeadas",
+            "A centralização das decisões pedagógicas na secretaria, evitando a participação de associações de pesquisa",
+            "A implementação mais equitativa e equilibrada das políticas, respeitando as especificidades locais"
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Uma prefeitura deseja replicar em seu município a parceria bem-sucedida entre a Secretaria Municipal de Educação de São Paulo e o Itaú Social. Ao avaliar a viabilidade dessa proposta, qual fator deve ser considerado essencial para o sucesso, conforme o estudo de caso apresentado?",
+        "alternatives": [
+            "A realização de pesquisa prévia que considere as demandas específicas e a cultura do território local",
+            "A adoção obrigatória do modelo de escola em tempo integral para 100% dos alunos do ensino fundamental",
+            "A substituição das associações de pesquisa por consultorias privadas para maior agilidade",
+            "A padronização dos guias educativos para garantir a mesma qualidade em todos os municípios"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O Programa Bolsa Verde está alinhado a múltiplos Objetivos de Desenvolvimento Sustentável (ODS). Se um gestor público deseja criar uma política que atenda simultaneamente aos ODS de erradicação da pobreza, redução das desigualdades e ação contra a mudança global do clima, qual característica desse programa deveria ser observada como referência?",
+        "alternatives": [
+            "A transferência de renda condicionada exclusivamente à frequência escolar",
+            "A focalização apenas em comunidades urbanas com infraestrutura sanitária precária",
+            "A combinação de complemento de renda, preservação ambiental e qualificação profissional",
+            "A priorização de famílias que já possuem documentação completa de posse da terra"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um estudante afirma: \"O Bolsa Verde é uma forma de reforma agrária, pois garante a posse de terras às famílias ribeirinhas e quilombolas em áreas de conservação\". Qual é o equívoco presente nessa afirmação?",
+        "alternatives": [
+            "O programa atende apenas comunidades urbanas, não ribeirinhas ou quilombolas",
+            "O valor do benefício é mensal, e não trimestral como mencionado no texto",
+            "O texto indica que essas comunidades frequentemente não têm a posse de terras garantida e não atendem aos critérios da reforma agrária tradicional",
+            "O programa não envolve comunidades quilombolas, apenas indígenas"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considere que uma grande empresa propõe criar um programa voluntário conjunto, reunindo seus funcionários (voluntariado corporativo) e moradores de comunidades locais (participação cidadã) em ações idênticas, sem diferenciação de papéis. Avaliando essa proposta segundo o texto, qual crítica fundamentada pode ser apresentada?",
+        "alternatives": [
+            "O texto proíbe explicitamente que empresários participem de conselhos comunitários",
+            "As motivações para o voluntariado corporativo e a participação cidadã são distintas, exigindo gestão sensível a essas diferenças",
+            "A legislação brasileira veda o voluntariado em empresas privadas",
+            "Apenas universidades podem promover o voluntariado, conforme limitação textual"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Uma secretaria de saúde propõe articular-se com escolas de tempo integral para promover ações conjuntas de saúde, cultura e esporte. Para que essa integração efetivamente contribua para o \"cidadão integral\" mencionado no texto, qual princípio deve nortear as ações?",
+        "alternatives": [
+            "A limitação das atividades ao espaço físico das escolas para garantir segurança sanitária",
+            "A compreensão de que saúde, cultura, esporte e educação são interrelacionados na promoção dos direitos do cidadão",
+            "A priorização do atendimento médico em detrimento das atividades culturais e esportivas",
+            "A separação rigorosa das políticas para evitar a superposição de recursos financeiros"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Analise a seguinte proposta para o programa Bolsa Verde: \"transferir a gestão completa do programa, incluindo a seleção dos beneficiários e o monitoramento ambiental, para uma coordenação central em Brasília, uniformizando os critérios para todo o Brasil\". Considerando as características das redes colaborativas e da gestão territorial discutidas no texto, qual seria o provável impacto dessa mudança?",
+        "alternatives": [
+            "Aumento imediato da eficiência na detecção de acidentes ambientais nas florestas",
+            "Fortalecimento do controle social e da autonomia das comunidades locais",
+            "Possível fragilização da adaptação às especificidades territoriais e das parcerias locais que sustentam o desenvolvimento sustentável",
+            "Eliminação da necessidade de assistência técnica, pois a centralização reduziria custos operacionais"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Compare os dois estudos de caso apresentados (Guias de Potenciais Educativos e Bolsa Verde) quanto à forma de identificação das demandas. Enquanto os Guias partiram de uma pesquisa que ouviu 30% dos responsáveis pelos estudantes, o Bolsa Verde na segunda fase direcionou-se a famílias em situação específica de:",
+        "alternatives": [
+            "Extrema pobreza em grandes centros urbanos, sem vínculo com unidades de conservação",
+            "Vivência em unidades de conservação de uso sustentável, como reservas extrativistas e florestas nacionais",
+            "Propriedades rurais documentadas em áreas de expansão agrícola",
+            "Comunidades urbanas com alta taxa de violência e baixo IDH escolar"
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

@@ -1,0 +1,47 @@
+[Música] 
+
+A aula de hoje fecha um ciclo que é o ciclo das rochas. Nós vimos rochas ígneas, vimos rochas sedimentares e, nesta aula, veremos rochas metamórficas. Teremos um conhecimento teórico sobre o tema que está no capítulo 15 do "Decifrando a Terra".
+
+O metamorfismo, ou metamorfose, que é a transformação das rochas, é o processo pelo qual as rochas pré-existentes são transformadas por conta de grandes processos geológicos, como tectônica de placas, vulcanismo e terremotos. Esses processos vão transformar as rochas no sentido de gerar novos minerais, que estarão equilibrados em novas condições de pressão e temperatura, seja em ambientes profundos da crosta, intermediários ou superiores.
+
+Por definição, o metamorfismo é a mudança de uma forma para outra, envolvendo uma rocha pré-existente, que pode ser ígnea, sedimentar ou até mesmo outra rocha metamórfica. Essas transformações ocorrem no estado sólido; portanto, não há magma envolvido no processo. Basicamente, são pressão e temperatura que norteiam essa reorganização mineralógica, criando novos minerais para novas condições.
+
+Esse processo se dá na dimensão do tempo geológico, não é instantâneo. Por exemplo, a formação da cadeia andina representa a formação de novas rochas a partir de outras rochas, sendo elas rochas metamórficas. À medida que o metamorfismo progride no tempo geológico, pressões e temperaturas vão aumentando, podendo induzir a fusão do material, criando o magma. O magma é material rochoso derretido e, assim, o ciclo se repete: rochas ígneas e sedimentares se transformam em rochas metamórficas, e a fusão dessas rochas metamórficas gera magma que, ao se consolidar, cria novas rochas. Este é o ciclo das rochas.
+
+(Exibição de um croqui ilustrativo)
+
+Imagine, então, uma margem continental e o oceano, onde se depositam sedimentos, formando rochas sedimentares. Um exemplo é a foz do Amazonas, onde um volume gigantesco de água carrega sedimentos que se depositam no fundo. Esses sedimentos se compactam, devido ao próprio peso, criando uma rocha sedimentar. Se essas rochas sedimentares estiverem no limite de uma placa, onde as pressões e temperaturas são enormes, começa a haver a subducção. Essas rochas sedimentares serão transformadas em rochas metamórficas por conta do metamorfismo. Se ocorrer fusão, teremos rochas ígneas.
+
+Os exemplos de subducção, em ambientes de alta pressão e temperatura, são fundamentais para a formação de rochas metamórficas. A formação do fundo oceânico, onde as rochas são submetidas a alta temperatura e novos minerais são formados, também é crucial. Um exemplo interessante é a colisão da Índia com a Ásia, que ao longo de 40 milhões de anos criou os Himalaias, um sítio de rochas metamórficas transformadas por pressão e temperatura.
+
+A tectônica de placas, ou seja, a formação de oceanos e montanhas, é a força motriz das grandes transformações da Terra, formando rochas sedimentares, ígneas e metamórficas. Este tipo de processo é norteado por uma série de reações, que chamamos de reações físico-químicas. Apesar de as rochas permanecerem essencialmente sólidas, novos minerais são formados, em um processo chamado de recristalização, que pode ser parcial ou total, dependendo da progressão do processo. Os agentes fundamentais na recristalização são: calor, pressão e fluidos. 
+
+Quanto maior a profundidade, maior é a temperatura do planeta, formando novos minerais. A pressão é uma consequência essencial da tectônica de placas. Os fluidos, que estão associados a esse processo, atuam como catalisadores de reações químicas, induzindo a formação de novos minerais. Quanto mais profundo, menos fluidos existem; e quanto mais raso, mais fluidos temos. Esses três parâmetros atuam simultaneamente no tempo geológico, mas eventualmente um é mais importante que o outro. Se a pressão for a mais relevante, as rochas serão comprimidas, formando novos minerais e assembleias de minerais.
+
+Agora, apresento um exemplo interessante: um arenito, que é uma rocha formada por grãos de quartzo arredondados. Os arenitos são excelentes reservatórios de água, pois a água se preserva nos espaços vazios entre os grãos. Quando esse arenito é submetido a calor e pressão, os grãos se soldam e formam uma rocha metamórfica chamada de quartzito, que é um material maciço e impermeável. Assim, a água presente nos interstícios do arenito não está mais lá; já foram reservatórios de água subterrânea.
+
+As características do metamorfismo indicam que quanto maior o grau de metamorfismo, maior será a transformação. Quanto maior o grau, menos preservadas estarão as características da rocha original, que chamamos de protólito. Protólito é a rocha primária que foi transformada em uma rocha secundária, também chamada de rocha metamórfica. Esse aumento do grau de metamorfismo gera uma rocha mais densa e mais grosseira, com uma mineralogia de grãos mais grossos. Estruturas anteriores e, até mesmo, fósseis presentes na rocha primária são destruídos à medida que aumentamos a pressão e a temperatura.
+
+O metamorfismo, portanto, complica a obtenção da memória da Terra. Quando buscamos entender como era a Terra no passado, se temos rochas metamórficas, fica cada vez mais difícil recuperar a trajetória do planeta.
+
+Os tipos de metamorfismo são basicamente três:
+
+1. **Metamorfismo de contato**: Um material rochoso muito quente invade a crosta, influenciando radialmente os materiais adjacentes. Quanto mais perto do calor, mais afetadas e mais grosseiras aquelas rochas se tornam. Por exemplo, um vulcão pode aquecer as rochas próximas, metamorfizando-as.
+
+2. **Metamorfismo cataclástico ou dinâmico**: O que age aqui é a pressão, sendo a principal causa a trituração dos minerais, resultante da interação entre dois blocos rochosos. Um exemplo é a falha de San Andreas, na Califórnia, que é estudada devido aos terremotos que ocorrem regularmente, triturando as rochas da região.
+
+3. **Metamorfismo regional**: É o mais comum e abrange um grande alcance, envolvendo compressão, calor e ação de fluidos. As rochas se transformam em nível superficial, intermediário ou profundo da crosta. Nesse meio, as rochas são retorcidas devido à pressão e temperatura em profundidade.
+
+(Exibição de um croqui mostrando rochas retorcidas)
+
+No metamorfismo regional, a rocha é submetida a pressões direcionais, e novos minerais são formados, resultando em uma rocha orientada. Por exemplo, a compressão de sedimentos horizontais pode levar a deformações em profundidade, onde as rochas são expostas devido à erosão das camadas superiores.
+
+A dimensão desses processos é enorme, com rochas alteradas a profundidades de 30 a 40 km. Isso possibilita que o material se torne plástico ao longo do tempo. 
+
+Um exemplo importante é o guinice, uma rocha comum que pode ser encontrada em várias regiões do mundo. Este tipo de metamorfismo representa uma transformação da crosta por meio da dinâmica das placas tectônicas.
+
+O metamorfismo de contato pode ter implicações econômicas importantes, como a presença de recursos minerais como o cobre. Classificamos as rochas em função dos minerais característicos dessa progressão de metamorfismo, ajudando a entender a situação das antigas cordilheiras. 
+
+Assim, a rocha é classificada como metamórfica de baixo, médio ou alto grau, levando em conta a profundidade e a pressão dos minerais formados. 
+
+[Música]

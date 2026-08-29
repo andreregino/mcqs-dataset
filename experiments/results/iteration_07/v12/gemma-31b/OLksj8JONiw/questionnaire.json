@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante observa a dissolução do cloreto de sódio (NaCl) em água e tenta descrever o processo em nível microscópico. Para que a explicação esteja correta, ele deve analisar a interação entre os íons do sal e as moléculas de água.",
+    "alternatives": [
+      "O oxigênio da água, por ser a região parcialmente positiva, é atraído pelos ânions cloreto (Cl⁻).",
+      "As moléculas de água interagem com o cristal de NaCl apenas através de forças de dipolo induzido, devido à natureza iônica do sal.",
+      "A solvatação ocorre porque as extremidades de hidrogênio da água interagem com os íons Cl⁻, enquanto o oxigênio interage com os íons Na⁺.",
+      "O processo de dissolução ocorre exclusivamente devido à geometria angular da água, que impede a atração entre o Na⁺ e o oxigênio."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao comparar os hidretos de elementos do segundo período (como H₂O, NH₃ e HF) com hidretos de elementos de períodos inferiores na mesma família, observa-se que os primeiros possuem pontos de ebulição surpreendentemente mais altos do que a tendência de aumento de superfície sugeriria.",
+    "alternatives": [
+      "Essa anomalia ocorre porque a alta diferença de eletronegatividade entre o hidrogênio e átomos como F, O e N cria dipolos intensos, resultando em ligações de hidrogênio.",
+      "Isso se deve ao fato de que moléculas menores possuem maior superfície de contato, facilitando a ocorrência de dipolos induzidos mais fortes.",
+      "O fenômeno é explicado pela geometria linear dessas moléculas, que permite que as cargas parciais se distribuam de forma mais uniforme.",
+      "Essas substâncias apresentam pontos de ebulição mais altos porque suas ligações covalentes são iônicas, exigindo mais energia para a vaporização."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em uma torre de destilação fracionada de petróleo, as frações leves (gases) são separadas primeiro, seguidas pelas frações líquidas e, por fim, pelos hidrocarbonetos pesados (como o asfalto).",
+    "alternatives": [
+      "Essa separação ocorre porque as frações leves possuem ligações covalentes polares mais fortes que as frações pesadas.",
+      "A diferença nos pontos de ebulição é explicada pelo fato de que, quanto maior a molécula de hidrocarboneto, maior a superfície para a ocorrência de dipolos induzidos.",
+      "Os hidrocarbonetos pesados evaporam primeiro por possuírem moléculas menores, o que reduz a energia necessária para romper as ligações de hidrogênio.",
+      "A destilação é possível porque o petróleo é composto por moléculas polares que se separam com base na diferença de eletronegatividade entre o carbono e o hidrogênio."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considere as moléculas de dióxido de carbono (CO₂) e água (H₂O). Ambas possuem ligações covalentes polares entre seus átomos. No entanto, elas apresentam comportamentos intermoleculares drasticamente diferentes.",
+    "alternatives": [
+      "O CO₂ é um gás em temperatura ambiente porque a soma vetorial de seus momentos de dipolo é diferente de zero, gerando interações dipolo-dipolo fracas.",
+      "A H₂O apresenta ponto de ebulição elevado apenas por ser uma molécula apolar que interage via dipolos induzidos de alta intensidade.",
+      "O CO₂ interage via ligações de hidrogênio, mas sua geometria linear anula a força de atração entre as moléculas.",
+      "Embora possuam ligações polares, o CO₂ é apolar devido à sua geometria, interagindo apenas por dipolos induzidos, enquanto a H₂O é polar e forma ligações de hidrogênio."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Se compararmos duas substâncias com a mesma fórmula molecular (isômeros), como duas formas diferentes de organizar os átomos de C₅H₁₂, e notarmos que uma delas possui um ponto de ebulição menor que a outra.",
+    "alternatives": [
+      "Isso indica que a molécula com menor ponto de ebulição possui uma geometria que reduz a superfície de contato, diminuindo a intensidade das interações de dipolo induzido.",
+      "A diferença ocorre porque a molécula com menor ponto de ebulição conseguiu transformar suas interações de dipolo induzido em ligações de hidrogênio.",
+      "O ponto de ebulição menor é resultado de um aumento na polaridade da molécula, o que gera forças repulsivas entre os polos do mesmo sinal.",
+      "A variação no ponto de ebulição prova que a fórmula molecular é o único fator determinante para a força das interações intermoleculares."
+    ],
+    "correct_answer_index": 0
+  }
+]

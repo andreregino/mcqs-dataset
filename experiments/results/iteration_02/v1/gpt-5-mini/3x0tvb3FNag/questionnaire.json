@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Segundo a sociologia da educação apresentada no texto, quando um ser humano pode ser considerado \"realmente humano\"?",
+    "alternatives": [
+      "Ao nascer, por já ser biologicamente um ser humano.",
+      "Após concluir o ensino escolar formal.",
+      "Quando se torna consciente da realidade social em que vive e capaz de atuar na sua construção e transformação.",
+      "Quando recebe educação exclusivamente no âmbito familiar."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Por que a escola assumiu, a partir do final da Idade Média, a função educativa que antes cabia a clãs, tribos e famílias?",
+    "alternatives": [
+      "Principalmente por causa da invenção da imprensa, que universalizou a alfabetização.",
+      "Devido às transformações da modernidade: novas práticas sociais, formação de novas classes, industrialização e fortalecimento dos Estados nacionais, que exigiram uma instituição especializada.",
+      "Porque a família deixou de querer educar as crianças por questões econômicas.",
+      "Porque as igrejas perderam todo o interesse pela educação infantil."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual é a crítica central que a autora faz à função \"redentora\" da educação escolar?",
+    "alternatives": [
+      "Que a função redentora transforma os alunos em agentes revolucionários sem preparo.",
+      "Que ela vê desigualdades sociais apenas como distorções corrigíveis pela escola, quando na verdade são componentes estruturais do capitalismo.",
+      "Que a função redentora legitima o fracasso dos alunos ao atribuí‑lo exclusivamente às suas diferenças naturais.",
+      "Que essa função prioriza exclusivamente a formação técnica em detrimento da ética."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Como o texto caracteriza a política educacional de caráter neoliberal, especialmente após a LDB de 1996?",
+    "alternatives": [
+      "Ampliação do acesso concomitante ao aprofundamento da crise de qualidade, com privatizações e a ideia de educação como serviço a ser comprado no mercado.",
+      "Redução do acesso à escola e investimentos massivos na qualidade do ensino público.",
+      "Retomada das propostas de pedagogia crítica de Paulo Freire, com forte ênfase na formação para a cidadania.",
+      "Transformação da escola em órgão diretamente subordinado às empresas estatais, com foco exclusivo na formação técnica."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Por que, segundo a autora, a boa qualidade observada em parte da educação privada não deve ser adotada como referência única para a escola pública?",
+    "alternatives": [
+      "Porque as escolas privadas não têm equipe qualificada para lidar com a diversidade estudantil.",
+      "Porque a educação privada atende aos interesses das elites e forma para o consumo, a competição e o individualismo, objetivos diferentes dos da escola pública.",
+      "Porque a educação privada é inteiramente controlada pelo Estado e segue currículos padronizados inadequados.",
+      "Porque as escolas privadas não se preocupam com resultados nem com certificação escolar."
+    ],
+    "correct_answer_index": 1
+  }
+]

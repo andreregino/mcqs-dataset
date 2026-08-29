@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considere a dissolução de cloreto de sódio (NaCl) em água. Como as moléculas de água interagem com os íons Na⁺ e Cl⁻ durante esse processo?",
+    "alternatives": [
+      "As moléculas de água se organizam ao redor dos íons, com o oxigênio (carga negativa parcial) atraindo o cátion Na⁺, e os hidrogênios (carga positiva parcial) atraindo o ânion Cl⁻.",
+      "As moléculas de água interagem por ligação covalente com os íons, formando moléculas maiores.",
+      "As moléculas de água se repelem dos íons devido à diferença de carga, impedindo a dissolução.",
+      "Os íons Na⁺ e Cl⁻ permanecem agrupados, enquanto as moléculas de água ficam dispersas ao redor sem interação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare as forças intermoleculares em moléculas polares e apolares de acordo com o texto. Qual diferença principal explica a intensidade das interações observadas?",
+    "alternatives": [
+      "Moléculas polares possuem dipolos permanentes que atraem entre si, enquanto moléculas apolares possuem dipolos induzidos temporários que geram forças mais fracas.",
+      "Moléculas apolares possuem interações mais fortes que moléculas polares devido à sua simetria linear.",
+      "Em moléculas apolares ocorrem interações por ligações de hidrogênio, que não existem em moléculas polares.",
+      "Moléculas polares não interagem entre si, enquanto moléculas apolares sempre formam sólidos devido à alta polaridade."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte afirmação: \"A ligação de hidrogênio ocorre em todas as moléculas que possuem átomos de hidrogênio ligados a elementos eletronegativos.\" Considerando o texto, essa afirmação é verdadeira ou falsa? Justifique.",
+    "alternatives": [
+      "Falsa, pois a ligação de hidrogênio ocorre somente quando o hidrogênio está ligado a flúor, oxigênio ou nitrogênio, que apresentam elevada eletronegatividade.",
+      "Verdadeira, pois qualquer átomo eletronegativo pode formar ligação de hidrogênio com hidrogênio.",
+      "Falsa, pois a ligação de hidrogênio ocorre apenas em moléculas apolares, não nas polares.",
+      "Verdadeira, porque a ligação de hidrogênio é independente do tipo de átomo ligado ao hidrogênio."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Explique como o aumento do tamanho da superfície molecular influencia o ponto de ebulição de substâncias apolares, usando como exemplo os hidrocarbonetos apresentados no texto.",
+    "alternatives": [
+      "O aumento da superfície molecular intensifica as forças de dipolos induzidos entre moléculas apolares, elevando o ponto de ebulição, como ocorre do metano ao hexano.",
+      "O tamanho da superfície molecular não afeta o ponto de ebulição, que depende apenas da massa molecular.",
+      "Quanto maior a superfície, menor a interação intermolecular, reduzindo o ponto de ebulição.",
+      "O ponto de ebulição é determinado só pela presença de ligações de hidrogênio, não pelo tamanho da molécula."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um químico deseja separar uma mistura complexa de hidrocarbonetos do petróleo em suas frações gasosas, líquidas e sólidas. Qual princípio das forças intermoleculares o químico deve considerar ao planejar a destilação fracionada?",
+    "alternatives": [
+      "A variação nos pontos de ebulição devido à intensidade crescente das forças intermoleculares (dipolos induzidos) conforme aumenta a superfície molecular dos hidrocarbonetos.",
+      "O fato de que todas as frações possuem pontes de hidrogênio, o que dificulta a separação.",
+      "Que as frações leves têm ligações covalentes iônicas, enquanto as pesadas são moleculares apolares.",
+      "Que todas as frações têm o mesmo ponto de ebulição devido a estruturas moleculares semelhantes."
+    ],
+    "correct_answer_index": 0
+  }
+]

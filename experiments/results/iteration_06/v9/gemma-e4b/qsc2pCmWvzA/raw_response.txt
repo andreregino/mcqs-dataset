@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Considere o processo de desenvolvimento de um projeto integrador focado em aplicativos com banco de dados em nuvem. Ao se deparar com a necessidade de identificar um \"gap\" (lacuna), o estudante deve entender que este conceito transcende a mera identificação de um problema. Qual é a função primordial do \"gap\" dentro da lógica de uma pesquisa aplicada, conforme delineado no texto?",
+        "alternatives": [
+            "Garantir que o projeto se concentre na história evolutiva da tecnologia, fornecendo um contexto histórico robusto para a defesa do trabalho.",
+            "Estabelecer uma oportunidade de avanço, ou seja, definir especificamente o que precisa ser melhorado ou inovado para suprir uma necessidade não atendida pelo estado da arte.",
+            "Validar a hipótese inicial, pois o gap é o ponto de partida que já pressupõe a solução do problema pelo autor.",
+            "Cumprir o requisito de escopo, limitando a pesquisa a um único e inquestionável problema, sem margem para exploração de múltiplas oportunidades."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um pesquisador está utilizando o Google Trends para analisar a relevância de um tema específico de projeto integrador. Ele observa que o interesse por um determinado termo aumentou significativamente em uma região específica do Brasil. Com base no texto, qual é a correta interpretação desse achado, e qual a limitação metodológica que ele deve aplicar?",
+        "alternatives": [
+            "O aumento indica a validade científica da teoria, pois o interesse popular é um indicador de aceitação acadêmica da proposta.",
+            "Trata-se de uma pesquisa estratégica de mercado, onde o rastreio do clique do usuário aponta para oportunidades de negócio ou demandas regionais, e não para a comprovação científica.",
+            "Isso significa que o gap já foi respondido por outros autores, pois o interesse popular excessivo sinaliza uma saturação do tema no ambiente de pesquisa.",
+            "O dado é suficiente para concluir que a Engenharia de Computação é inerentemente mais importante que outras áreas, pois o rastreio de termos sempre favorece profissões emergentes."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Em um projeto de engenharia, a relação entre Objetivo, Questão Norteadora, Hipótese e Conclusão deve seguir uma progressão lógica e indissociável. Se um estudante define um objetivo claro para seu projeto, qual a função correta da hipótese nesse fluxo, e como ela se relaciona com a conclusão?",
+        "alternatives": [
+            "A hipótese deve ser um resumo final do projeto, pois sua função é simplesmente apresentar o resultado já alcançado, sem necessidade de discussão prévia.",
+            "A hipótese é uma projeção imaginada que sugere um impacto ou solução para o problema, servindo como a suposição que será testada e, ao final, respondida pela conclusão.",
+            "A hipótese deve ser o objetivo principal, pois ela delimita o escopo do projeto, sendo que a questão norteadora é apenas um detalhe secundário da entrega.",
+            "A hipótese deve ser ignorada, pois o projeto integrador deve focar apenas na descrição do estado da arte, sem fazer previsões sobre o impacto tecnológico."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao realizar uma revisão do estado da arte, um aluno encontra um artigo seminal sobre o tema, extremamente citado (22 citações, por exemplo), mas publicado em 2014. Em contraste, ele também encontra um artigo mais recente (2022) com poucas citações. Se o objetivo é identificar um gap de pesquisa relevante para a Engenharia de Computação atual, qual procedimento metodológico é o mais prudente a ser adotado?",
+        "alternatives": [
+            "Priorizar o artigo de 2014, pois o alto número de citações garante a maturidade e a solidez do conhecimento, sendo o fator mais relevante para a credibilidade do estudo.",
+            "Desconsiderar totalmente o artigo de 2014, pois a tecnologia evolui tão rapidamente que qualquer trabalho anterior a cinco anos já está obsoleto.",
+            "Avaliá-los em conjunto, mas dar maior peso ao artigo de 2022, pois a busca por gaps deve focar nas tendências mais recentes, mesmo que a citação ainda não tenha se consolidado.",
+            "Utilizar ambos, mas focar apenas nos resultados do artigo de 2014, pois ele apresenta um caminho tradicionalmente validado e mais seguro para o desenvolvimento do projeto."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto apresenta diversas ferramentas para a busca de gaps, dividindo-as em métodos tradicionais (como Scopus e SciELO) e ferramentas mais modernas ou estratégicas (como Google Scholar e ResearchGate). Se um engenheiro de computação deseja identificar não apenas o conhecimento publicado, mas também as 'dores' ou necessidades não atendidas por especialistas no mercado, qual ferramenta moderna ele deveria priorizar e qual o motivo?",
+        "alternatives": [
+            "Scopus, pois ele armazena todas as publicações, garantindo que nenhum gap teórico possa ser ignorado por falta de registro acadêmico formal.",
+            "Google Scholar, pois ele permite medir a frequência de uso do termo ao longo do tempo, revelando a demanda latente no campo de estudo.",
+            "ResearchGate, pois funciona como uma rede social de pesquisas, permitindo ao usuário observar as discussões e as dúvidas específicas levantadas por outros pesquisadores sobre desafios práticos.",
+            "Google Trends, pois ele é a única ferramenta capaz de rastrear a evolução do interesse em diferentes regiões, convertendo cliques em oportunidades de negócio imediato."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

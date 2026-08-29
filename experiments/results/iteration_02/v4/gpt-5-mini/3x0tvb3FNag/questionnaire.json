@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Uma escola decide substituir provas padronizadas por projetos de investigação comunitária nos quais os alunos pesquisam desigualdades locais, discutem causas históricas e propõem ações coletivas. Segundo a tipologia da professora Marília Tozoni Reis, qual função da educação escolar esse novo formato busca priorizar?",
+    "alternatives": [
+      "Função redentora — tenta corrigir distorções pontuais da sociedade por meio de adaptações curriculares.",
+      "Função transformadora — instrumentaliza o sujeito para a prática social crítica e a mudança das estruturas injustas.",
+      "Função reprodutora — reforça a ordem social existente ao legitimar capacidades individuais como explicação das desigualdades.",
+      "Neutralidade pedagógica — a escola limita-se à transmissão de saberes sem promover valores nem mudanças sociais."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Alguém afirma: “A escola é neutra porque só transmite conhecimentos objetivos; portanto não contribui para a formação de concepções de mundo.” Considerando a análise sociológica apresentada no texto, essa afirmação é:",
+    "alternatives": [
+      "Correta — a escola se limita a conteúdos objetivos e, por isso, não molda valores sociais.",
+      "Incorreta — a escola circula e legitima concepções de mundo ligadas a relações de poder, logo não é neutra.",
+      "Incorreta porque a escola sempre atua deliberadamente como máquina de doutrinação, sem espaço para reflexão crítica.",
+      "Correta e, por isso, a escola deveria ser substituída por instituições neutras como a família e o mercado."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao analisar por que a escola institucionalizada ganha centralidade e se transforma na ‘instituição moderna’ a partir do fim da Idade Média, qual explicação capta melhor as causas apontadas no texto?",
+    "alternatives": [
+      "Mudanças econômicas e sociais (industrialização, urbanização, novas formas de trabalho e classes sociais) e o fortalecimento do Estado que exigiram uma instituição especializada para integrar e formar cidadãos.",
+      "Apenas porque a família e as formas tradicionais de educação desapareceram completamente, deixando um vazio que só a escola poderia preencher.",
+      "Exclusivamente pela perda de poder da Igreja; com a Igreja enfraquecida, nada mais impedia o surgimento da escola moderna.",
+      "Principalmente por avanços tecnológicos (imprensa, máquinas) que tornaram necessária uma alfabetização em massa, sem relação direta com a formação do Estado ou mudanças no trabalho."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Diante do quadro descrito — expansão do acesso escolar acompanhada de queda relativa da qualidade e aprofundamento da privatização — qual medida pública seria mais coerente com a perspectiva da educação transformadora defendida por Marília Tozoni Reis?",
+    "alternatives": [
+      "Investir sistematicamente na formação inicial e continuada de professores, financiamento público adequado e políticas que reduzam a privatização, promovendo currículo crítico e participação democrática.",
+      "Aumentar a ênfase em avaliações padronizadas e certificados para garantir transparência e comparar escolas, supondo que certificação é sinônimo de qualidade.",
+      "Transferir a gestão e financiamento de escolas públicas para organizações privadas por meio de contratos, acreditando que o mercado resolverá ineficiências.",
+      "Reduzir investimentos nas escolas públicas e direcionar recursos a instituições privadas de alto padrão para criar exemplares de 'boas práticas' que depois seriam imitadas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um professor que atribui o baixo rendimento de um aluno exclusivamente à falta de ‘dom’ ou esforço individual está operando, segundo o texto, sob qual lógica da função educacional?",
+    "alternatives": [
+      "Função reprodutora — interpreta diferenças sociais como naturais e transfere ao indivíduo a responsabilidade pelos fracassos, legitimando desigualdades.",
+      "Função redentora — vê o problema como uma distorção social corrigível por ajustes escolares pontuais.",
+      "Função transformadora — busca instrumentalizar o aluno para a crítica social e, portanto, responsabiliza o sistema, não o indivíduo.",
+      "Neutralidade institucional — limita-se a transmitir conteúdos sem formular julgamentos sobre causas de desempenho."
+    ],
+    "correct_answer_index": 0
+  }
+]

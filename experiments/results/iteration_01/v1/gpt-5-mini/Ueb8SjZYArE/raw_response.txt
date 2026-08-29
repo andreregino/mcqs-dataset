@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "De acordo com o texto, quais condições caracterizam uma matriz de rotação R?",
+        "alternatives": [
+            "R^T R = I (R transposta é a inversa) e det(R) = +1.",
+            "R^T = R (R é simétrica) e det(R) = +1.",
+            "R R = I e det(R) = -1.",
+            "R^T R = I e det(R) = 0."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Segundo o texto, qual é o comportamento de grandezas escalares, vetoriais e tensoriais sob uma rotação?",
+        "alternatives": [
+            "Grandezas escalares são invariantes; grandezas vetoriais se transformam como o vetor posição; um tensor de posto m se transforma pelo produto de m matrizes de rotação.",
+            "Grandezas escalares mudam com a rotação; vetores são invariantes; tensores de posto m são invariantes.",
+            "Grandezas escalares são invariantes; vetores trocam de sinal; tensores de posto m se transformam pela soma de m matrizes de rotação.",
+            "Grandezas escalares são invariantes; vetores se transformam por produto de duas matrizes; tensores de posto m se transformam por produto de m^2 matrizes."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual é a matriz de rotação correta para uma rotação de ângulo θ em torno do eixo Z conforme apresentada no texto?",
+        "alternatives": [
+            "[[cosθ, -sinθ, 0], [sinθ, cosθ, 0], [0, 0, 1]]",
+            "[[cosθ, sinθ, 0], [-sinθ, cosθ, 0], [0, 0, 1]]",
+            "[[1, 0, 0], [0, cosθ, -sinθ], [0, sinθ, cosθ]]",
+            "[[cosθ, 0, sinθ], [0, 1, 0], [-sinθ, 0, cosθ]]"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Na construção da matriz de rotação mais geral usando ângulos de Euler descrita no texto, qual é a sequência de rotações realizada?",
+        "alternatives": [
+            "Rotação em torno de Z por φ; depois em torno da linha nodal (eixo X' resultante) por θ; finalmente em torno de Z' por ψ.",
+            "Rotação em torno de X por θ; depois em torno de Y por φ; finalmente em torno de Z por ψ.",
+            "Rotação em torno de Z por ψ; depois em torno de X por φ; finalmente em torno de Z por θ.",
+            "Rotação em torno de Y por θ; depois em torno de Z por φ; finalmente em torno de X por ψ."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que, conforme o texto, a expressão da velocidade angular em termos dos ângulos de Euler é mais complexa?",
+        "alternatives": [
+            "Porque os versores como I' e K' (os eixos intermediários) precisam ser expressos em função dos versores fixos (I, J, K) ou dos versores do corpo, usando os ângulos de Euler, introduzindo dependência angular adicional.",
+            "Porque as derivadas temporais dos ângulos de Euler produzem termos quadráticos que não aparecem em rotações simples.",
+            "Porque a condição det(R) = +1 torna a expressão não linear e muito mais complexa.",
+            "Porque a matriz de rotação geral é sempre simétrica e isso complica a expressão de ω."
+        ],
+        "correct_answer_index": 0
+    }
+]

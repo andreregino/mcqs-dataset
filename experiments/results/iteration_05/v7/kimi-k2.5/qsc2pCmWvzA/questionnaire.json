@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "No contexto de desenvolvimento de projetos integradores em engenharia, o conceito de \"gap\" refere-se fundamentalmente a:",
+    "alternatives": [
+      "A distância entre o estado atual da tecnologia ou conhecimento e uma necessidade específica ainda não atendida pelo mercado ou academia.",
+      "A compilação cronológica completa da evolução histórica de um aplicativo ou tecnologia desde sua origem.",
+      "O conjunto de todas as publicações acadêmicas indexadas nos últimos dez anos sobre determinado tema.",
+      "A identificação preliminar do perfil demográfico do cliente final que utilizará o produto."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, se um pesquisador decidir buscar gaps em artigos publicados há mais de sete anos sobre aplicativos mobile com banco de dados em nuvem, qual consequência mais provável afetará a validade de sua pesquisa?",
+    "alternatives": [
+      "Gaps identificados nesse período provavelmente já foram respondidos ou superados devido à velocidade de desenvolvimento da área.",
+      "As plataformas digitais não permitirão o acesso a artigos com mais de cinco anos de publicação.",
+      "O valor acadêmico das referências decresce exponencialmente, tornando-as irrelevantes metodologicamente.",
+      "Ferramentas como Google Scholar e Scopus não indexam material com mais de cinco anos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao comparar o Google Scholar e o Google Trends como ferramentas de apoio à pesquisa, qual distinção conceitual é mais precisa segundo o texto?",
+    "alternatives": [
+      "O Scholar fornece dados de natureza acadêmica e científica, enquanto o Trends evidencia comportamentos de busca e tendências de negócio.",
+      "O Scholar é uma ferramenta paga voltada para pesquisa profunda, ao passo que o Trends é gratuito e superficial.",
+      "O Scholar limita-se a analisar aplicativos mobile, enquanto o Trends abrange apenas softwares desktop corporativos.",
+      "O Scholar filtra automaticamente apenas os últimos três anos, enquanto o Trends analisa tendências históricas completas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante analisa dois artigos sobre um tema similar: o primeiro possui 22 citações e o segundo apenas 2 citações. Considerando as estratégias de busca de gaps discutidas, qual análise é mais adequada?",
+    "alternatives": [
+      "O artigo altamente citado pode indicar que o gap já foi amplamente explorado, enquanto o pouco citado pode revelar uma lacuna ainda não desenvolvida ou validada.",
+      "O artigo com apenas 2 citações deve ser descartado imediatamente por falta de credibilidade e relevância acadêmica.",
+      "O número de citações é diretamente proporcional à qualidade metodológica, portanto apenas o primeiro artigo é confiável.",
+      "Ambos devem ser ignorados em favor de ferramentas experimentais como PeerJ, únicas capazes de identificar gaps verdadeiros."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma: \"Como o termo 'Engenharia de Computação' apresenta maior volume de buscas que 'Engenharia de Produção' no Google Trends, posso concluir que existe maior demanda por profissionais da primeira área no mercado brasileiro.\" Qual é o equívoco fundamental nesse raciocínio?",
+    "alternatives": [
+      "Confundir dados de comportamento de busca na internet (tendências de interesse) com indicadores diretos de oferta/vagas de emprego.",
+      "Não aplicar o filtro temporal de três anos obrigatório em todas as análises do Trends.",
+      "Comparar duas áreas distintas da engenharia, o que invalida qualquer análise segundo o texto.",
+      "Utilizar uma ferramenta classificada como experimental em vez de tradicional para esta finalidade."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um pesquisador observa no ResearchGate a pergunta frequente: \"Como faço para aprender a programar problemas no MATLAB?\" No contexto de busca de gaps para um projeto integrador, essa observação representa:",
+    "alternatives": [
+      "Uma demanda real não atendida que pode configurar um gap válido a ser explorado no desenvolvimento do projeto.",
+      "Uma evidência de que o software MATLAB está obsoleto e deve ser substituído em projetos novos.",
+      "Uma violação de privacidade dos usuários que deve ser reportada à plataforma.",
+      "Um indicativo de que o ResearchGate não é confiável para pesquisa acadêmica séria."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se um projeto integrador estruturado adequadamente estabelece uma questão norteadora clara no início do relatório, qual relação lógica deve existir entre esta e a conclusão final do trabalho?",
+    "alternatives": [
+      "A conclusão deve responder diretamente à questão norteadora e ao objetivo inicial proposto.",
+      "A conclusão deve apresentar novas perguntas distintas da questão norteadora original.",
+      "A questão norteadora deve ser reformulada na conclusão para coincidir com os resultados obtidos.",
+      "A conclusão é um elemento independente, servindo apenas para sugerir pesquisas futuras não relacionadas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte proposta metodológica: \"Para identificar um gap inovador em aplicações mobile com acesso a banco de dados em nuvem, utilizarei exclusivamente artigos publicados entre 2010 e 2012, excluindo trabalhos mais recentes.\" Qual é a principal limitação desta estratégia?",
+    "alternatives": [
+      "A velocidade de desenvolvimento em aplicativos mobile provavelmente já tornou obsoletos ou respondidos os gaps identificados naquela época.",
+      "As plataformas Scopus e SciELO não permitem acesso a artigos com mais de dez anos.",
+      "A metodologia científica para desenvolvimento de aplicativos mudou radicalmente desde 2012.",
+      "Não será possível encontrar referências ao Google Maps em artigos tão antigos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante planeja usar apenas o Google Trends para fundamentar cientificamente a necessidade de desenvolver um novo algoritmo de compressão de dados em nuvem, baseado no aumento de buscas pelo termo. Qual falha metodológica compromete esta abordagem?",
+    "alternatives": [
+      "Utilizar uma ferramenta de análise de tendências de negócio e comportamento de busca como única evidência científica para validação técnica.",
+      "Escolher uma ferramenta gratuita quando deveria obrigatoriamente utilizar plataformas pagas como Scopus.",
+      "Analisar dados globais sem filtrar especificamente para o estado onde o projeto será desenvolvido.",
+      "Não considerar que o Google Trends só analisa dados dos últimos 12 meses."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Para identificar um gap verdadeiramente inexplorado em aplicativos de nuvem, qual estratégia integrada é mais adequada segundo os conceitos apresentados?",
+    "alternatives": [
+      "Cruzar análises do Google Scholar (filtro 3 anos) sobre acesso em nuvem com demandas não respondidas no ResearchGate, considerando tanto trabalhos consolidados quanto incipientes.",
+      "Utilizar exclusivamente o Google Trends para identificar o assunto mais clicado da semana e desenvolver o projeto sobre ele.",
+      "Limitar-se a Scopus e SciELO ignorando ferramentas modernas por considerá-las pouco confiáveis.",
+      "Selecionar apenas trabalhos acadêmicos com zero citações dos últimos 10 anos como única fonte de gaps."
+    ],
+    "correct_answer_index": 0
+  }
+]

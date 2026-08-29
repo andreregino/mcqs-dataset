@@ -1,0 +1,33 @@
+[MÚSICA] [MÚSICA] [MÚSICA] [MÚSICA] [MÚSICA]
+
+Olá, alunos dos cursos de Engenharia da UNIVESP! Ao longo desta semana, na terceira semana, nós vamos falar sobre materiais, especificamente sobre como esses materiais reagem quando estão sob a ação de um campo elétrico externo.
+
+Nesta aula de número seis, vamos abordar os materiais dielétricos. É fundamental entender como esses materiais se comportam em resposta a um campo elétrico. A corrente elétrica, por exemplo, é o resultado da ação de um campo elétrico aplicado a um material, o que provoca o movimento dos elétrons.
+
+Vamos iniciar com um breve vídeo demonstrativo sobre geradores de corrente. O primeiro deles é a "Pilha de Volta", um exemplo muito ilustrativo. 
+
+{A quantidade de elementos em uma pilha influencia diretamente a voltagem gerada.} Portanto, quanto maior o número de elementos, maior será a voltagem.
+
+Agora, reflitamos sobre a condutividade elétrica. O fato é que os materiais se comportam de forma diferente quando aplicamos uma diferença de potencial entre dois pontos. É crucial analisar se o material é um bom condutor de corrente elétrica, ou seja, se possui alta condutividade elétrica.
+
+Vamos realizar um teste de condutividade entre diferentes materiais. Os experimentos que vamos conduzir usarão uma lâmpada incandescente em série, conectada à rede elétrica, permitindo que testemos diversos materiais: metais, plástico, madeira e grafite. 
+
+Começaremos com um fio de cobre, um excelente condutor. A lâmpada acende intensamente. Em contraste, o plástico, que recobre o fio, é um mau condutor ou isolante elétrico, portanto a lâmpada não acende. O seguinte teste usa uma caneta prateada, que é feita de plástico e, embora pareça metálica, não conduz eletricidade. O mesmo se aplica ao tubo de plástico.
+
+Em seguida, um lápis mais antigo é testado. Ele possui duas partes distintas: madeira, que não é um bom condutor, e grafite, que sim. Um lápis mais recente que não contém grafite não conduz eletricidade. Por último, testamos alumínio e latão, que são bons condutores.
+
+Vale ressaltar que a condutividade elétrica varia de material para material e é medida em Siemens por metro. Materiais com baixa condutividade são classificados como isolantes, enquanto aqueles com alta condutividade são considerados condutores.
+
+Uma característica interessante dos materiais condutores, como o cobre, é que seus elétrons de valência podem ser facilmente deslocados. Quando aplicamos um campo elétrico externo a um condutor, os elétrons se acumulam na superfície, resultando em um campo elétrico interno igual a zero. Isso implica que, ao equilibrar as cargas na superfície do condutor, o campo elétrico gerado é nulo no seu interior.
+
+Continuaremos nossa aula abordando a blindagem eletrostática utilizando a Gaiola de Faraday. A experiência mostrará como um gerador de Van de Graaff pode eletrizar uma gaiola metálica, demonstrando que não há campo elétrico dentro da gaiola.
+
+Agora, vamos falar sobre a capacidade elétrica de um condutor, que é a capacidade de armazenar carga. Essa grandeza é medida em Farads e está relacionada à quantidade de carga acumulada na superfície do condutor em função da diferença de potencial.
+
+Quando consideramos um capacitor, que consiste em dois condutores carregados, temos a capacidade de armazenar energia sob a forma de campos elétricos. A energia armazenada em um capacitor pode ser calculada e ligada à sua geometria e ao material entre suas placas.
+
+Resumindo, nesta aula, discutimos a condutividade elétrica, a blindagem eletrostática e a capacidade elétrica dos condutores e capacitores. Esses conceitos são fundamentais para entendermos melhor a construção e a aplicação de circuitos elétricos.
+
+[MÚSICA] [MÚSICA] [MÚSICA] [MÚSICA] [MÚSICA] [MÚSICA] [MÚSICA] 
+
+[SEM ÁUDIO] [SEM ÁUDIO]

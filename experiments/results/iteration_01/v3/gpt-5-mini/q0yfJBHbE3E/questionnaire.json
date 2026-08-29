@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "De acordo com o Censo Escolar de 2023 citado no texto, aproximadamente que porcentagem dos alunos do ensino fundamental das redes municipais e estaduais de São Paulo está matriculada em escolas de tempo integral?",
+    "alternatives": [
+      "21,9%",
+      "17,5%",
+      "30%",
+      "35%"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Identifique qual das seguintes situações exemplifica corretamente um 'potencial educativo' mapeado pelo projeto Guias de Potenciais Educativos dos Territórios.",
+    "alternatives": [
+      "A existência de um clube esportivo próximo à escola que possa articular atividades com alunos",
+      "A implantação de um novo componente curricular apenas dentro do horário escolar",
+      "A contratação de mais professores para reduzir o tamanho das turmas",
+      "A compra de material didático para uso exclusivo em sala de aula"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em uma situação onde um gestor municipal pretende implementar políticas de educação integral com base no mapeamento de potenciais educativos, qual ação seguinte está mais alinhada com a abordagem apresentada no texto?",
+    "alternatives": [
+      "Articular a escola com equipamentos de saúde, cultura, esporte e organizações do terceiro setor do território mapeado",
+      "Aumentar exclusivamente a carga horária escolar sem promover articulação externa",
+      "Concentrar investimentos apenas em reformas físicas das unidades escolares",
+      "Transferir a responsabilidade pela oferta de atividades extracurriculares apenas para iniciativas voluntárias corporativas"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare as duas fases do Programa Bolsa Verde e identifique a principal mudança de foco entre a primeira (2011–2016) e a segunda (a partir de 2023).",
+    "alternatives": [
+      "Passou-se de um complemento de renda com ações frequentemente pouco contínuas para um programa com caráter socioeconômico e ambiental, voltado a famílias em unidades de conservação e com assistência técnica e inclusão socioprodutiva",
+      "A principal mudança foi a redução do apoio financeiro, ficando o programa centrado exclusivamente em capacitação técnica",
+      "Na segunda fase o programa deixou de contemplar populações ribeirinhas e tradicionais, concentrando-se apenas em assentamentos urbanos",
+      "A primeira fase teve como foco famílias em unidades de conservação, enquanto a segunda passou a priorizar exclusivamente famílias em cidades"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte afirmação: 'A mobilização do voluntariado, incluindo o voluntariado corporativo, pode substituir integralmente a ação estatal na oferta de serviços sociais vinculados à educação e à saúde.'",
+    "alternatives": [
+      "Incorreta: o voluntariado complementa ações estatais, mas não as substitui, pois há diferenças de motivação, sustentabilidade, escala e canais de participação que exigem políticas públicas permanentes",
+      "Correta: com ampla mobilização e uso da internet, o voluntariado pode suprir totalmente as demandas do setor público",
+      "Parcialmente correta: em áreas urbanas o voluntariado pode substituir o estado, mas em áreas remotas não",
+      "Irrelevante: voluntariado e ação estatal são fenômenos independentes e não devem ser comparados"
+    ],
+    "correct_answer_index": 0
+  }
+]

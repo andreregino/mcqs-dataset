@@ -1,0 +1,47 @@
+E aí, [Música] hoje falaremos um pouco sobre os problemas clássicos da Matemática grega. Podemos afirmar que, na Grécia antiga, a matemática era sobretudo utilizada para resolver diversos problemas. Os matemáticos gregos utilizavam a régua, o compasso e outros métodos que usavam cônicas e curvas mecânicas. 
+
+Construir os números significava construir um segmento de reta cuja medida corresponde a esse número. Dessa forma, a partir da unidade, os gregos construíram os números naturais, racionais e alguns números irracionais. Entretanto, alguns problemas de construção com régua não graduada e compasso móvel — ou seja, um compasso que não fixa medida alguma — não foram resolvidos pelos gregos. Essa restrição gerou três famosos problemas: a quadratura do círculo, a duplicação do cubo e a trissecção do ângulo, que não foram resolvidos com tais restrições.
+
+Começaremos pelos números construtíveis. Para entender o que significa construir um número com régua e compasso, vamos considerar uma reta r, determinada pelos pontos A(1) com coordenada (0,0) e B(1) com coordenada (1,0) do plano cartesiano, ou seja, o eixo das abscissas. Cada ponto dessa reta determina um único número real e, de modo análogo, cada número real corresponde a um único ponto da reta. Diremos que o número real x é construtível quando o ponto de coordenadas (x,0) sobre a reta r pode ser construído. Ou seja, quando o ponto P for construtível a partir do segmento de reta de unidade.
+
+Por exemplo, o número racional 1/2 é construtível porque o ponto médio do segmento de reta AB, que tem coordenadas (1/2, 0), pode ser construído com régua e compasso. Um dos problemas clássicos é a quadratura do círculo, que consiste em construir um quadrado que tem a mesma área de um círculo. A área de um círculo de raio R = 1 é igual a π. O problema proposto consiste em construir um quadrado de forma que a área seja igual a π.
+
+Para a solução do problema, é necessário construir o número √π. O segundo problema clássico é o da duplicação do cubo. Dado um cubo, o objetivo é construir um novo cubo que tenha o dobro do volume do cubo dado. Para um cubo de lado L, seu volume é dado por \(L^3\). Assim, o problema consiste em construir um novo cubo de lado \(L_{novo}\) cujo volume seja igual a 2L³, ou seja, \(L_{novo}^3 = 2L^3\). Para resolver o problema, é necessário construir um lado igual a \( \sqrt[3]{2}\).
+
+O terceiro problema clássico é o da trissecção do ângulo, que é construir um ângulo cuja medida é um terço da medida de um ângulo dado. Considere um ângulo de 60 graus, que pode ser construído com régua e compasso. Para construir o ângulo de 60°, trace dois círculos de mesmo raio, um centrado em O passando por A, e o outro de centro A passando por O. Esses círculos se interceptam no ponto B. No triângulo AOB, que é equilátero, o ângulo AOB é igual a 60 graus. Observe que a medida do segmento AB = cos(60°) = 1/2. Desse modo, temos outra forma de construir o número 1/2.
+
+Entretanto, para fazer a trissecção do ângulo de 60°, é necessário construir o ângulo de 20 graus. Se o ângulo de 20 graus é construtível, em consequência, o cos(20 graus) também o será. Seja \(x = \cos(20°)\). Usando a relação trigonométrica do cosseno do arco triplo, temos \( \cos(3A) = 4\cos^3(A) - 3\cos(A)\). Assim, temos:
+
+\[
+\cos(60°) = \cos(3 \times 20°) = 4x^3 - 3x
+\]
+
+Como cos(60°) = 1/2, essa equação se torna:
+
+\[
+4x^3 - 3x = \frac{1}{2}
+\]
+
+Portanto, multiplicando tudo por 2, temos:
+
+\[
+8x^3 - 6x - 1 = 0
+\]
+
+Para resolver a trissecção do ângulo, é necessário construir uma raiz da equação \(8x^3 - 6x - 1 = 0\).
+
+Conforme relato de Pitágoras em sua obra sobre o exílio, o primeiro que registrou uma tentativa de quadratura do círculo foi Anaxágoras de Clazômenas. Embora seja difícil estabelecer uma data precisa para a origem desses problemas clássicos, sabemos que Hipócrates de Quio estudou a quadratura do círculo, a duplicação do cubo e a trissecção do ângulo. Entretanto, a resposta para esses problemas só foi dada no início do século 19, por meio da teoria de Galois. 
+
+Inicialmente, a teoria de Galois foi criada precisamente para abordar questões relacionadas aos polinômios. O motivo pelo qual demorou tanto tempo para resolver esses problemas é devido a duas razões: a primeira é que as construções necessárias são impossíveis e a segunda é que uma compreensão completa desses problemas não vem da geometria, mas da álgebra abstrata, um assunto que não nasceu até o século 19.
+
+A fórmula quadrática para resolver polinômios de grau dois é um tema estudado na Educação Básica, e existem fórmulas correspondentes para resolver polinômios de grau 3 e 4, embora sejam menos familiares. Contudo, não há uma fórmula disponível para resolver polinômios de grau 5 e superiores. A resposta completa para esse problema intrigante é fornecida pela teoria de Galois.
+
+Além disso, temos o seguinte resultado: se o número A é construtível, então A é raiz de um polinômio irredutível com coeficientes racionais e o grau dele é \(2^n\). Isso também nos garante que, se A é uma raiz de um polinômio irredutível cujo grau não é uma potência de 2, então A não é construtível. Um polinômio irredutível de grau maior do que zero é um polinômio que não pode ser fatorado em polinômios de graus menores. 
+
+Por exemplo, \(x^2 + 1\) é irredutível sobre o corpo dos reais, mas redutível sobre o corpo dos complexos, uma vez que \(x^2 + 1 = (x + i)(x - i)\). Por outro lado, o polinômio \(p(x) = x^2 + 3x + 2\) pode ser fatorado como \(p(x) = (x + 1)(x + 2)\). Nesse caso, \(p(x)\) é redutível sobre os reais.
+
+O número \(\sqrt{2}\) é construtível, pois é a hipotenusa do triângulo retângulo com catetos medindo uma unidade. Note que \(\sqrt{2}\) é a raiz do polinômio \(p(x) = x^2 - 2\), que é de grau 2. Por outro lado, o número \(\sqrt[3]{2}\) é raiz do polinômio irredutível \(p(x) = x^3 - 2\) e, portanto, não é construtível.
+
+O número \(\sqrt{\pi}\) não é construtível, pois, se fosse, seria construtível, mas π é transcendente, portanto, não é construtível. O número \(\cos(20°)\) também não é construtível. Vemos que \(x = \cos(20°)\) é uma raiz do polinômio \(P(x) = 8x^3 - 6x - 1\), ou seja, \(x\) não é raiz de um polinômio irredutível de grau \(2^n\).
+
+Espero que tenham gostado. Na próxima aula, vamos falar sobre os elementos de Euclides e o método axiomático. Um abraço e até lá! [Música]

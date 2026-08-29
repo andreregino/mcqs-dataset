@@ -1,0 +1,33 @@
+[Música] 
+
+Vamos focar na análise do oscilador harmônico como um sistema conservativo. A primeira pergunta que devemos considerar é se esse tratamento é realmente apropriado. Para isso, observe este sistema: suas oscilações são harmônicas, ou seja, elas se aproximam bem de um movimento harmônico simples.
+
+Se deixássemos este sistema oscilando até o fim da aula, definitivamente, ele permaneceria em movimento se fosse um sistema ideal conservativo. Contudo, ao interromper sua oscilação, ele eventualmente pararia. A questão que se coloca é: o que acontece com a oscilação quando consideramos o amortecimento?
+
+Neste conteúdo, queremos tratar sistemas que se aproximam mais dos sistemas reais, como, por exemplo, um dispositivo que permite a oscilação de celulares até o fim do ano letivo. Observamos um determinado comportamento desse sistema. 
+
+Vamos iniciar tratando situações em que o sistema possui um leve amortecimento. Eventualmente, este sistema irá parar de oscilar. A seguir, trocaremos energia no sistema, forçando-o a oscilar — algo muito comum nos nossos celulares, onde forçamos o sistema a oscilar a uma frequência específica. Com isso, conseguimos transmitir informações através de uma perturbação externa que provoca uma resposta do sistema.
+
+Discutiremos a situação mais geralmente possível de amortecimento. O mais simples que podemos considerar é uma força de amortecimento, que chamamos de força viscosa. Por exemplo, se colocarmos este sistema em um pote com um líquido como mel e o soltarmos, ele sofrerá um amortecimento significativo. Nesse tipo de sistema, o amortecimento corresponde a uma força que é proporcional à velocidade e é contrária a ela, caracterizando uma força de resistência ao movimento.
+
+Agora, ao considerar um oscilador harmônico com amortecimento, devemos aplicar a segunda lei de Newton levando em conta essa força. Para simplificar a análise, vamos considerar o problema em uma dimensão. Podemos escrever a força de amortecimento como \( F_e = m \frac{{d^2 x}}{{dt^2}} - \alpha \frac{{dx}}{{dt}} - kx \), resultando numa nova equação diferencial que incluirá o termo de amortecimento.
+
+Esta equação se reduz à equação anterior que já discutimos. Dividindo ambos os lados por \( m \), definimos \( \omega_0^2 = \frac{k}{m} \) e \( \gamma = \frac{\alpha}{m} \). A equação diferencial agora é \( m \frac{{d^2 x}}{{dt^2}} + \gamma \frac{{dx}}{{dt}} + \omega_0^2 x = 0 \).
+
+Sistemas com essa equação possuem soluções que dependem do valor do discriminante associado à equação característica. Dependendo de \( \gamma^2 - 4 \omega_0^2 \), teremos diferentes comportamentos:
+
+1. **Se o discriminante for positivo**: Há duas raízes reais distintas.
+2. **Se o discriminante for igual a zero**: Há uma raiz real dupla.
+3. **Se o discriminante for negativo**: As raízes são complexas.
+
+Quando temos raízes complexas, podemos expressar a solução em termos de funções exponenciais com números complexos.
+
+Se identificarmos que estamos lidando com raízes complexas, a solução geral se torna expressa em termos de funções senoidais. Para determinar a solução geral, precisamos dessas soluções independentes que são obtidas a partir das raízes encontradas.
+
+Ao analisarmos diferentes casos de amortecimento (subcrítico, crítico e supercrítico), conseguimos observar como as oscilações desse sistema se comportam em cada uma dessas condições. Cada um dos casos traz um conjunto de soluções que podemos explorar, levando sempre em consideração a natureza das raízes da equação característica.
+
+Por fim, podemos afirmar que, ao elevar a oscilação a um determinado estado, o sistema se posiciona de maneira a voltar ao equilíbrio e a evolução das oscilações pode ser descrita matematicamente, permitindo prever seu comportamento em longos períodos.
+
+O que observará é que, dependendo das escolhas das constantes iniciais, teremos comportamentos distintos observados nas oscilações desse sistema, refletindo características do sistema físico em realidades. Faremos agora um experimento mental: se trabalhar corretamente com esse sistema, como as oscilações podem se comportar? É hora de observar e avaliar as implicações das informações discutidas. 
+
+[Música]

@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um pesquisador está analisando uma transformação geométrica aplicada a um conjunto de vetores em um sistema de coordenadas. Para que essa transformação seja classificada estritamente como uma rotação, conforme os princípios da mecânica analítica apresentados, quais propriedades a matriz associada a essa transformação deve obrigatoricamente satisfazer?",
+        "alternatives": [
+            "O determinante da matriz deve ser igual a -1 e a matriz transposta deve ser igual à sua inversa.",
+            "O determinante da matriz deve ser igual a 1 e a matriz transposta deve ser igual à sua inversa.",
+            "O determinante da matriz deve ser igual a 1, mas a matriz transposta não necessariamente corresponde à sua inversa.",
+            "A matriz deve ser simétrica, garantindo que a transposta seja igual à própria matriz, independentemente do determinante."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Durante um experimento de mecânica de corpos rígidos, um estudante observa que uma determinada grandeza física não sofre alteração em seus valores numéricos, independentemente de qual referencial rotacionado seja utilizado para a medição. Com base nos conceitos de invariância apresentados, como essa grandeza deve ser classificada?",
+        "alternatives": [
+            "Como uma grandeza escalar.",
+            "Como uma grandeza vetorial de posto 1.",
+            "Como um tensor de posto 2.",
+            "Como uma grandeza vetorial de transformação linear."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere uma rotação de um corpo rígido executada exclusivamente em torno do eixo Z por um ângulo $\\theta$. Ao analisar o vetor de posição de um ponto desse corpo antes e depois da transformação, o que se pode afirmar sobre a componente $z$ desse vetor?",
+        "alternatives": [
+            "A componente $z$ sofrerá uma transformação linear dependente de $\\sin(\\theta)$.",
+            "A componente $z$ será alterada proporcionalmente ao produto do seno e cosseno de $\\theta$.",
+            "A componente $z$ permanecerá invariante, sendo igual à sua coordenada original.",
+            "A componente $z$ será multiplicada pelo determinante da matriz de rotação."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O método dos ângulos de Euler descreve um processo de três rotações consecutivas para alinhar um referencial móvel a um referencial fixo. Analisando o procedimento descrito, qual é a sequência lógica e correta de eixos/planos de rotação utilizados?",
+        "alternatives": [
+            "Rotação em torno do eixo X, seguida pelo eixo Y e finalizada pelo eixo Z.",
+            "Rotação em torno do eixo Z, seguida por uma rotação em torno da linha nodal (eixo X') e finalizada por uma rotação em torno do novo eixo Z'.",
+            "Rotação em torno do eixo Y, seguida por uma rotação em torno do plano XY e finalizada por uma rotação em torno do eixo Z.",
+            "Rotação em torno do eixo Z, seguida por uma rotação em torno do eixo Y e finalizada por uma rotação em torno da linha nodal."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao calcular o vetor velocidade angular ($\\omega$) utilizando o formalismo dos ângulos de Euler, a expressão matemática torna-se significativamente mais complexa do que a simples taxa de variação de um único ângulo em um eixo fixo. Por que essa complexidade ocorre?",
+        "alternatives": [
+            "Porque a velocidade angular depende da massa do corpo rígido, que varia durante a rotação.",
+            "Porque os versores (vetores unitários) da linha nodal e do novo eixo Z' precisam ser expressos em termos da base do referencial original, dependendo dos ângulos de Euler.",
+            "Porque a rotação em torno de múltiplos eixos impede que a derivada do tempo seja aplicada individualmente a cada ângulo.",
+            "Porque o determinante da matriz de rotação deixa de ser unitário quando múltiplos ângulos são aplicados simultaneamente."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

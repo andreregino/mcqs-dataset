@@ -1,0 +1,79 @@
+```json
+{
+  "planning": {
+    "central_concepts": [
+      "redes colaborativas e parcerias estratégicas na gestão pública",
+      "educação integral e mapeamento dos potenciais educativos territoriais",
+      "programa Bolsa Verde e sustentabilidade socioambiental",
+      "Objetivos de Desenvolvimento Sustentável (ODS) e sua integração com políticas públicas",
+      "voluntariado: motivações, gestão e importância na participação social"
+    ],
+    "concept_relations": [
+      "A educação integral se integra com as redes colaborativas e políticas públicas orientadas pelos potenciais educativos territoriais para promover a cidadania plena.",
+      "O programa Bolsa Verde corresponde a uma parceria pública socioambiental que alinha ações de desenvolvimento local com objetivos globais como os ODS.",
+      "Os ODS orientam tanto iniciativas locais, como o Bolsa Verde, quanto ampliam a visão dos projetos de educação e inclusão social, reforçando a interdependência entre sust. ambiental, pobreza e educação.",
+      "A gestão do voluntariado potencializa parcerias entre governo, empresas e sociedade civil, articulando diferentes agentes em redes colaborativas para causas sociais.",
+      "A análise crítica das parcerias envolve compreender a dinâmica entre centralização e descentralização no modelo brasileiro de políticas públicas."
+    ],
+    "common_misconceptions": [
+      "Educação integral é apenas a extensão do horário escolar ou mais tempo em aula.",
+      "O programa Bolsa Verde é apenas um benefício financeiro, sem ações socioambientais.",
+      "ODS são metas muito amplas ou distantes e sem relação direta com programas locais.",
+      "Voluntariado corporativo é igual ao voluntariado comunitário em motivações e características.",
+      "Redes colaborativas funcionam automaticamente sem necessidade de articulação e gestão cuidadosa."
+    ]
+  },
+  "questions": [
+    {
+      "stem": "De acordo com o texto, qual é a principal característica que diferencia a educação integral promovida pelo projeto “Guias de Potenciais Educativos dos Territórios” da concepção tradicional de educação?",
+      "alternatives": [
+        "A educação integral rompe com a limitação do tempo e espaço da sala de aula e integra aspectos culturais e territoriais para uma formação ampla do aluno.",
+        "A educação integral consiste basicamente em aumentar a carga horária das aulas para melhorar o desempenho acadêmico.",
+        "Educação integral é a oferta exclusiva de atividades esportivas e culturais no contraturno escolar.",
+        "O foco da educação integral é fornecer apenas o conteúdo previsto no currículo escolar, sem necessidade de contextualização social."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Sobre o programa Bolsa Verde, lançado conforme o texto, assinale a afirmativa correta:",
+      "alternatives": [
+        "O programa visa atender famílias em condições socioeconômicas vulneráveis que se comprometem com a conservação ambiental, incluindo ações técnicas e socioambientais, integradas aos Objetivos do Desenvolvimento Sustentável.",
+        "O Bolsa Verde é exclusivamente um pagamento monetário trimestral sem apoio técnico ou socioambiental para as comunidades beneficiadas.",
+        "O programa atende somente populações urbanas com alto índice socioeconômico que promovem o desenvolvimento industrial.",
+        "O Bolsa Verde não possui ligação com políticas públicas ambientais ou com a sustentabilidade."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Considerando os Objetivos de Desenvolvimento Sustentável (ODS) citados no texto, qual das alternativas a seguir não corresponde a um objetivo enfatizado pelo programa Bolsonaro Verde e as políticas públicas associadas?",
+      "alternatives": [
+        "Promoção da erradicação da pobreza e da fome em comunidades vulneráveis",
+        "Garantia de energia limpa e acessível em áreas urbanas de alta densidade",
+        "Preservação ambiental por meio do uso sustentável dos recursos naturais em territórios específicos",
+        "Inclusão socioprodutiva e assistência técnica para populações tradicionais e vulneráveis"
+      ],
+      "correct_answer_index": 1
+    },
+    {
+      "stem": "No contexto do voluntariado apresentado no texto, qual dos aspectos a seguir apresenta uma compreensão correta sobre a gestão do voluntariado em parcerias públicas e privadas?",
+      "alternatives": [
+        "A gestão do voluntariado deve entender as motivações específicas de cada grupo e estimular o crescimento dos voluntários dentro das organizações, considerando diferenças entre trabalho voluntário corporativo e cidadão.",
+        "O voluntariado corporativo é idêntico ao voluntariado comunitário, com motivações e objetivos exatamente iguais.",
+        "A participação no voluntariado depende exclusivamente da oferta de vagas, não sendo relevante entender as motivações dos diferentes perfis de voluntários.",
+        "A gestão do voluntariado limita-se à divulgação das oportunidades, sem necessidade de acompanhamento dos voluntários."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Sobre a estruturação das redes colaborativas e parcerias estratégicas na gestão pública apresentada no texto, é correto afirmar que:",
+      "alternatives": [
+        "As redes colaborativas são formadas a partir da articulação entre governo, sociedade civil, empresas e universidades, exigindo uma gestão crítica e sensível às demandas sociais e territoriais.",
+        "As parcerias estratégicas funcionam bem independentemente da centralização ou descentralização das políticas públicas, sem necessidade de ajustes entre níveis de governo.",
+        "O acesso à tecnologia e à internet não interfere na mobilização e difusão dos projetos sociais e do voluntariado nas redes colaborativas.",
+        "Redes colaborativas e parcerias são exclusivamente responsabilidade do setor público, sem participação da iniciativa privada ou da sociedade civil."
+      ],
+      "correct_answer_index": 0
+    }
+  ]
+}
+```

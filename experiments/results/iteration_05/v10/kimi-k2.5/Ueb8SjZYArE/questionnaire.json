@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um estudante propõe que a matriz \\( \\begin{bmatrix} 0 & 1 & 0 \\\\ 1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} \\) representa uma rotação válida em 3D, pois suas colunas possuem módulo unitário. Considerando as condições formais que definem uma matriz de rotação, qual o erro fundamental nesse raciocínio?",
+    "alternatives": [
+      "A matriz não é ortogonal: embora as colunas sejam unitárias, não satisfazem \\( R^T R = I \\) devido à permutação dos eixos.",
+      "A matriz é válida, pois representa uma rotação de 90° em torno do eixo Z.",
+      "A matriz possui determinante zero, o que impossibilita a preservação de distâncias.",
+      "A matriz é simétrica, e matrizes de rotação devem ser sempre antissimétricas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um físico mede a temperatura de um gás em equilíbrio térmico usando dois termômetros idênticos, um fixado no referencial do laboratório e outro em um referencial que foi rotacionado de 45° em relação ao primeiro. Se ambos estão em repouso relativo (apenas orientação diferente), o que ocorre com os valores lidos, segundo a classificação de grandezas escalares apresentada?",
+    "alternatives": [
+      "As leituras são idênticas, pois a temperatura é invariante sob rotações.",
+      "A leitura no referencial rotacionado será maior devido à projeção térmica.",
+      "As leituras diferem proporcionalmente ao cosseno do ângulo de rotação.",
+      "A temperatura no referencial rotacionado apresenta sinal invertido."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Na descrição da orientação de um corpo rígido no espaço tridimensional, faz-se uso de três ângulos de Euler (\\(\\phi, \\theta, \\psi\\)). Qual a razão físico-matemática fundamental para a necessidade de exatamente três parâmetros independentes, e não dois ou quatro?",
+    "alternatives": [
+      "Dois ângulos bastariam, mas usamos três por redundância de segurança.",
+      "Três parâmetros são necessários para especificar a direção de um eixo e o ângulo de rotação em torno dele, definindo unicamente a orientação sem graus de liberdade excessivos.",
+      "Quatro parâmetros seriam necessários para descrever as três dimensões mais o tempo.",
+      "A escolha é arbitrária; poderíamos usar cinco ou seis ângulos igualmente bem."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um robô industrial precisa aplicar uma rotação de 30° em torno do eixo Z fixo do laboratório, seguida de uma rotação de 45° em torno do novo eixo X (já rotacionado). Se o vetor posição inicial é \\( \\mathbf{r} \\), qual a expressão matricial correta para a posição final \\( \\mathbf{r}' \\)?",
+    "alternatives": [
+      "\\( \\mathbf{r}' = R_X(45°) \\cdot R_Z(30°) \\cdot \\mathbf{r} \\)",
+      "\\( \\mathbf{r}' = R_Z(30°) \\cdot R_X(45°) \\cdot \\mathbf{r} \\)",
+      "\\( \\mathbf{r}' = [R_X(45°) + R_Z(30°)] \\cdot \\mathbf{r} \\)",
+      "\\( \\mathbf{r}' = R_X(45°) \\cdot R_Z(-30°) \\cdot \\mathbf{r} \\)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No estudo de tensores, constrói-se uma grandeza \\( T_{ij} = A_i B_j \\) a partir de dois vetores \\( \\mathbf{A} \\) e \\( \\mathbf{B} \\). Se transformarmos os vetores por uma rotação representada pela matriz \\( R \\), como deve se transformar o tensor \\( T \\) para manter a consistência com a regra de transformação de tensores de posto 2?",
+    "alternatives": [
+      "Transforma-se como um vetor: \\( T' = R \\cdot T \\).",
+      "Transforma-se como um escalar: permanece invariante.",
+      "Transforma-se conforme \\( T' = R \\cdot T \\cdot R^T \\), utilizando o produto matricial pela esquerda e direita.",
+      "Inverte-se o sinal: \\( T' = -T \\)."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O texto distingue entre 'rotação de um ponto mantendo o referencial fixo' e 'rotação do referencial mantendo o ponto fixo'. Analisando a estrutura matemática envolvida, qual a relação correta entre essas duas situações?",
+    "alternatives": [
+      "São fisicamente distintas: uma altera coordenadas absolutas, outra altera coordenadas relativas.",
+      "Uma preserva o módulo do vetor posição, enquanto a outra altera o módulo.",
+      "São matematicamente análogas, diferindo apenas na interpretação física, o que permite usar o mesmo formalismo matricial.",
+      "A rotação do ponto exige matrizes 3×3, enquanto a do referencial exibe matrizes 2×2."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considere a matriz de transformação: \\( \\begin{bmatrix} \\cos\\alpha & 0 & \\sin\\alpha \\\\ 0 & 1 & 0 \\\\ -\\sin\\alpha & 0 & \\cos\\alpha \\end{bmatrix} \\). Analisando a posição dos elementos não-nulos e a estrutura dos cossenos e senos, identifique a que tipo de rotação ela corresponde.",
+    "alternatives": [
+      "Rotação em torno do eixo Y.",
+      "Rotação em torno do eixo X.",
+      "Rotação em torno do eixo Z.",
+      "Não representa uma rotação propriamente dita, mas uma reflexão."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao expressar a velocidade angular \\( \\boldsymbol{\\omega} \\) em termos dos ângulos de Euler \\( (\\phi, \\theta, \\psi) \\), o texto alerta que a expressão é 'um pouco mais complexa'. Qual o obstáculo conceitual que impede a simples soma vetorial \\( \\boldsymbol{\\omega} = \\dot{\\phi}\\mathbf{K} + \\dot{\\theta}\\mathbf{I}' + \\dot{\\psi}\\mathbf{K}' \\) de ser imediatamente utilizada em cálculos de energia cinética sem cuidados adicionais?",
+    "alternatives": [
+      "Os ângulos de Euler não são independentes cinematicamente.",
+      "Os versores \\( \\mathbf{I}' \\) (linha nodal) e \\( \\mathbf{K}' \\) (eixo Z rotacionado) não coincidem com os versores fixos \\( \\mathbf{I}, \\mathbf{J}, \\mathbf{K} \\), exigindo sua decomposição na base desejada antes da soma.",
+      "A derivada temporal dos ângulos de Euler não está definida para rotações gerais.",
+      "A velocidade angular não é uma grandeza vetorial verdadeira em três dimensões."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Uma rotação preserva o produto escalar entre dois vetores: \\( \\mathbf{A} \\cdot \\mathbf{B} = (R\\mathbf{A}) \\cdot (R\\mathbf{B}) \\). Partindo da condição de ortogonalidade \\( R^T R = I \\), qual a justificativa matemática para essa preservação de ângulos (e consequentemente de comprimentos)?",
+    "alternatives": [
+      "O determinante unitário garante que a área do paralelogramo formado pelos vetores seja invariante.",
+      "A ortogonalidade implica que \\( (R\\mathbf{A}) \\cdot (R\\mathbf{B}) = \\mathbf{A}^T R^T R \\mathbf{B} = \\mathbf{A}^T \\mathbf{B} = \\mathbf{A} \\cdot \\mathbf{B} \\), mantendo o produto interno.",
+      "As colunas de R serem ortonormais implica apenas na preservação do comprimento, não do ângulo.",
+      "A matriz de rotação é simétrica, logo o produto escalar comuta."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um aluno calcula a velocidade de um ponto em um disco rígido rotacionando com velocidade angular \\( \\omega \\) e raio \\( r \\), afirmando que \\( v = \\omega r \\) (multiplicação escalar). No entanto, para uma rotação geral em 3D descrita pelo vetor \\( \\boldsymbol{\\omega} \\), essa fórmula falha. Qual o erro conceitual primordial cometido?",
+    "alternatives": [
+      "Ignorar que \\( \\omega \\) varia com o tempo, tornando a fórmula válida apenas instantaneamente.",
+      "Tratar a velocidade angular vetorial como escalar, desconsiderando que a velocidade linear resulta do produto vetorial \\( \\mathbf{v} = \\boldsymbol{\\omega} \\times \\mathbf{r} \\), sendo perpendicular a ambos.",
+      "Utilizar coordenadas polares em vez de coordenadas generalizadas.",
+      "Confundir a velocidade angular com a aceleração centrípeta."
+    ],
+    "correct_answer_index": 1
+  }
+]

@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um gestor educacional está implementando um projeto em uma comunidade que, por tradição, foca exclusivamente na cobertura curricular obrigatória, sem olhar para os recursos externos ao ambiente escolar. Ao analisar o caso dos 'Guias de Potenciais Educativos dos Territórios', o gestor deve compreender que o modelo propõe uma mudança de foco. Qual é o erro conceitual que o gestor comete ao manter o foco apenas no conteúdo programático, desconsiderando o mapeamento territorial?",
+        "alternatives": [
+            "A) Ele está negligenciando o fato de que a educação integral só pode ser alcançada por meio de investimentos financeiros maciços de parceiros privados, como o Itaú Social.",
+            "B) Ele ignora que o conceito de educação integral se restringe, no âmbito municipal, à ampliação do tempo de permanência do aluno na escola, sem envolver a comunidade.",
+            "C) Ele está tratando a educação como um fim em si mesma, ignorando a necessidade de que ela funcione como um articulador para a resolução de outras demandas sociais e territoriais da população.",
+            "D) Ele está equivocadamente presumindo que a participação dos responsáveis, como mencionado na pesquisa, é um requisito legal obrigatório para a implementação de qualquer política pública educacional."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Uma família ribeirinha, beneficiada pelo Bolsa Verde, argumenta que o programa é apenas um subsídio ambiental, pois recebe um valor fixo para 'conservar'. Comparando essa visão com a evolução do programa, qual é a limitação desse entendimento? ",
+        "alternatives": [
+            "A) Essa visão é incompleta, pois a segunda fase do Bolsa Verde transcende a mera conservação ambiental, incorporando um forte caráter socioeconômico voltado ao desenvolvimento local e à qualificação técnica dos participantes.",
+            "B) Essa visão ignora que, na primeira fase, o programa já possuía um componente socioeconômico, sendo que a retomada apenas intensificou esse foco.",
+            "C) Ela falha ao não reconhecer que a manutenção do pagamento trimestral é o fator primário que garante o monitoramento e a proteção das áreas ambientais.",
+            "D) Ela trata o programa como uma ação isolada, desconsiderando que ele está alinhado aos Objetivos de Desenvolvimento Sustentável, que são puramente ambientais e não possuem dimensão econômica."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Em um debate sobre participação social, um funcionário de uma grande corporação se mobiliza para participar de um mutirão de limpeza em uma área pública (voluntariado corporativo). Ao mesmo tempo, um morador da mesma cidade participa do orçamento participativo municipal. Embora ambos sejam ações de impacto social, qual é a principal distinção conceitual, conforme apresentado no texto?",
+        "alternatives": [
+            "A) O funcionário está atuando em um campo de iniciativa privada, enquanto o morador participa de uma estrutura estritamente governamental, e essa separação impede a comparação de motivações.",
+            "B) O mutirão é considerado um ato de 'doação' do indivíduo, enquanto o orçamento participativo é um ato de 'fiscalização', sendo estes os únicos papéis possíveis.",
+            "C) A ação do morador é mais importante, pois ela lida com o planejamento orçamentário, enquanto o voluntariado corporativo é apenas um apêndice de relações públicas da empresa.",
+            "D) As motivações subjacentes aos dois atos são distintas: uma está ligada ao engajamento corporativo/profissional, enquanto a outra reflete o exercício direto da cidadania e da participação no planejamento estatal."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Um gestor municipal, buscando promover a educação integral em sua cidade, decide investir pesadamente apenas na construção de mais salas de aula e na contratação de mais professores especializados em matérias básicas. Ele ignora, no entanto, os espaços culturais locais, os clubes esportivos da vizinhança e as bibliotecas comunitárias. Analisando a lógica da articulação de redes, qual é o risco estratégico dessa decisão focada apenas na sala de aula?",
+        "alternatives": [
+            "A) O risco é que, ao focar apenas no capital humano, a cidade pode falhar em cumprir as metas de qualidade do Censo Escolar, já que o número de professores é o principal indicador.",
+            "B) O risco é que a política pública se torne limitada e incompleta, pois a educação integral requer a interconexão de diversos setores sociais (saúde, cultura, esporte) para promover o desenvolvimento humano de maneira plena.",
+            "C) O risco é que os custos de expansão física superem os benefícios pedagógicos, tornando o projeto inviável financeiramente no médio prazo.",
+            "D) O risco é que, ao não investir em novos prédios, a infraestrutura existente se degrade mais rapidamente devido à falta de manutenção predial especializada."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um país adota os Objetivos de Desenvolvimento Sustentável (ODS) da ONU para guiar seu planejamento, priorizando a redução da pobreza e a melhoria da saúde. Contudo, o planejamento local foca apenas em criar programas de transferência de renda (erradicação da fome) sem vincular essa iniciativa a políticas de saneamento básico e acesso à energia limpa. Considerando a visão abrangente dos ODS, qual é o erro de planejamento adotado?",
+        "alternatives": [
+            "A) O país está falhando ao não conseguir mobilizar o apoio dos países do G20, que são os únicos responsáveis por fiscalizar o cumprimento das metas de erradicação da fome.",
+            "B) O foco é insuficiente, pois o combate à pobreza deve ser feito primordialmente através de incentivos fiscais para grandes indústrias, e não por ações sociais diretas.",
+            "C) O planejamento está incorreto ao tratar os ODS como metas isoladas, desconsiderando que a sua natureza exige uma visão sistêmica e a interdependência entre as diferentes dimensões sociais, ambientais e econômicas.",
+            "D) O erro reside em não reconhecer que o combate à fome é um objetivo secundário, enquanto a transição energética é o foco principal da agenda ambiental global."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

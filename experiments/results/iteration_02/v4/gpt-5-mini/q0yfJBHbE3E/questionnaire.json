@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Uma prefeitura quer ampliar o número de escolas em tempo integral, mas enfrenta orçamento limitado. Com base no modelo usado no mapeamento dos \"potenciais educativos dos territórios\" descrito no texto, qual seria a estratégia mais coerente para priorizar intervenções?",
+    "alternatives": [
+      "Realizar um mapeamento dos equipamentos e atores locais (saúde, cultura, esporte, bibliotecas, associações) e priorizar articulações que integrem esses recursos à escola (CORRETA).",
+      "Construir novas salas e contratar professores exclusivamente com recursos próprios da prefeitura, sem considerar parcerias externas (ERRO: ignora aproveitamento de recursos já existentes no território).",
+      "Dependender majoritariamente de patrocínios privados para financiar a expansão das escolas, transferindo a gestão das atividades extracurriculares às empresas (ERRO: assume que financiamento privado resolve questões de equidade e contextualização).",
+      "Focar apenas na reformulação do currículo escolar antes de mapear o território, pois o conteúdo é a primeira prioridade (ERRO: confunde prioridade curricular com necessidade de articulação local)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Comparando a primeira (2011–2016) e a segunda fase (a partir de 2023) do programa Bolsa Verde, qual interpretação melhor reflete a mudança de enfoque do programa?",
+    "alternatives": [
+      "A segunda fase amplia o caráter apenas assistencial para uma abordagem que articula renda, conservação ambiental e inclusão socioprodutiva das comunidades em unidades de conservação (CORRETA).",
+      "A segunda fase converteu o programa em um programa de transferência universal de renda para todas as famílias rurais, independentemente de conservação ambiental (ERRO: confunde foco socioambiental com transferência universal).",
+      "O programa passou a priorizar exclusivamente a proteção ambiental, cortando qualquer apoio à qualificação técnica e ao desenvolvimento local (ERRO: interpreta uma ênfase ambiental como exclusão das dimensões socioeconômicas).",
+      "A retomada do programa garantiu automaticamente a posse de terra às comunidades beneficiárias, resolvendo os conflitos fundiários locais (ERRO: generalização que confunde assistência socioambiental com regularização fundiária)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao avaliar riscos e benefícios de parcerias público–privadas como a entre a Secretaria Municipal de Educação e a Fundação Itaú para produzir guias de potenciais educativos, qual avaliação é mais equilibrada?",
+    "alternatives": [
+      "A parceria pode trazer recursos, pesquisa e visibilidade à educação integral, mas apresenta riscos como dependência de agendas privadas e necessidade de assegurar transparência e legitimidade pública (CORRETA).",
+      "Não há riscos significativos: toda parceria com fundações privadas melhora automaticamente a qualidade da educação e deve ser priorizada (ERRO: ingenuidade ao ignorar riscos de agenda e governança).",
+      "Parcerias com fundações privadas sempre conduzem à privatização do currículo e devem ser imediatamente rejeitadas (ERRO: conclusão absolutista que ignora ganhos e controles possíveis).",
+      "O único risco relevante é a corrupção; todos os demais aspectos, como influência programática privada, são irrelevantes (ERRO: estreitamento do problema a um único fator)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma ONG municipal está organizando um programa de voluntariado que envolverá estudantes universitários, servidores públicos aposentados e funcionários de empresas. Seguindo as ideias do texto sobre motivações e gestão do voluntariado, qual abordagem de gestão é mais adequada?",
+    "alternatives": [
+      "Desenvolver trajetórias diferenciadas de engajamento que considerem motivações distintas por faixa etária e tipo de voluntário (estudantes em busca de experiência, aposentados por socialização, trabalhadores por responsabilidade corporativa), com formação e reconhecimento adequados (CORRETA).",
+      "Aplicar um único conjunto de tarefas e horários padronizados para todos os voluntários, pois igualdade de tratamento é o princípio mais justo (ERRO: confunde igualdade com uniformidade, ignorando motivações variadas).",
+      "Oferecer apenas benefícios financeiros simbólicos para atrair voluntários, já que compensação monetária é a principal motivação para todo tipo de voluntariado (ERRO: superestima motivação financeira e ignora valores não-monetários).",
+      "Concentrar todo o recrutamento nas redes corporativas, porque voluntariado institucional tem maior impacto que voluntariado cidadão independente (ERRO: assume que origem institucional determina maior impacto sem considerar diversidade de ações)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se a gestão local quiser monitorar o impacto do Bolsa Verde considerando seus objetivos socioeconômicos e ambientais mencionados no texto, qual conjunto de indicadores seria mais adequado?",
+    "alternatives": [
+      "Indicadores combinados: evolução da renda das famílias beneficiárias e medidas de conservação (por exemplo, manutenção/recuperação de cobertura vegetal ou índices de biodiversidade locais) (CORRETA).",
+      "Apenas indicadores ambientais, como taxa de desmatamento, pois o principal objetivo é preservar o ambiente (ERRO: negligencia o componente socioeconômico do programa).",
+      "Somente indicadores de renda (por exemplo, aumento de renda média), já que melhoria econômica é a medida decisiva do sucesso (ERRO: ignora objetivos ambientais e sustentabilidade).",
+      "Pesquisa de opinião geral sobre satisfação com o programa como único indicador, porque percepções são suficientes para medir impacto (ERRO: confia exclusivamente em avaliações subjetivas sem medir mudanças objetivas)."
+    ],
+    "correct_answer_index": 0
+  }
+]

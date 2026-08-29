@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "No estudo de caso sobre os 'Guias de Potenciais Educativos dos Territórios', o mapeamento dos potenciais educativos tem como principal objetivo:",
+    "alternatives": [
+      "Avaliar apenas o conteúdo curricular ministrado na escola para garantir que o currículo esteja completo.",
+      "Identificar recursos e equipamentos do território (clubes esportivos, bibliotecas, acesso à internet, espaços culturais) que podem articular ações com a escola.",
+      "Medir exclusivamente a opinião dos responsáveis quanto à prioridade da educação integral.",
+      "Aferir unicamente as condições físicas da escola, como infraestrutura predial e salas de aula."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Segundo o texto, 21,9% dos alunos do ensino fundamental das redes municipais e estaduais de São Paulo estão matriculados em escolas de tempo integral, enquanto a média nacional é de cerca de 17,5%. Essa informação indica que:",
+    "alternatives": [
+      "São Paulo apresenta uma participação maior de alunos em tempo integral que a média nacional, o que configura avanço no atendimento à demanda por educação integral.",
+      "São Paulo tem índice inferior à média nacional, sugerindo atraso na expansão do tempo integral.",
+      "Quase metade dos estudantes brasileiros está matriculada em tempo integral, indicando ampla cobertura nacional.",
+      "21,9% refere-se à proporção de escolas em São Paulo que funcionam em tempo integral, não ao número de alunos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual das alternativas a seguir NÃO corresponde às características apresentadas no texto sobre a segunda fase do Programa Bolsa Verde (a partir de 2023)?",
+    "alternatives": [
+      "Oferecer pagamento trimestral de R$ 600, além de ações de assistência técnica, extensão rural socioambiental e inclusão socioprodutiva.",
+      "Destinar-se a famílias que vivem em unidades de conservação de uso sustentável, comunidades ribeirinhas e assentamentos ambientalmente diferenciados.",
+      "Ser um programa exclusivamente composto por pequenas ações pontuais e pouco contínuas, sem acesso a qualificação técnica ou inclusão socioprodutiva.",
+      "Estar alinhado com os Objetivos de Desenvolvimento Sustentável, voltado à erradicação da pobreza e redução das desigualdades."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considerando a descrição dos Objetivos de Desenvolvimento Sustentável (ODS) no texto, qual das afirmações melhor representa o escopo desses objetivos?",
+    "alternatives": [
+      "Os ODS têm foco exclusivo na preservação ambiental e nas ações contra a mudança climática.",
+      "Os ODS priorizam apenas metas econômicas, como crescimento e inovação, sem foco em questões sociais.",
+      "Os ODS reúnem metas integradas sociais, econômicas e ambientais, incluindo erradicação da pobreza, saúde, educação e consumo responsável.",
+      "Os ODS são políticas exclusivamente nacionais definidas independentemente de acordos internacionais."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Sobre o papel do voluntariado em redes colaborativas apresentado no texto, qual alternativa está em conformidade com a argumentação feita?",
+    "alternatives": [
+      "As motivações para atuar como voluntário são idênticas em todos os contextos (corporativo, acadêmico, participação cidadã), portanto a gestão pode ser padronizada.",
+      "Empresas, governos e organizações da sociedade civil promovem o voluntariado, mas as motivações variam por perfil etário e tipo de atividade; a gestão precisa ser sensível a essas diferenças.",
+      "O voluntariado é restrito a organizações do terceiro setor; governos não têm papel na mobilização e no acolhimento de voluntários.",
+      "O voluntariado corporativo e o voluntariado cidadão possuem motivações e objetivos tão distintos que não há semelhanças operacionais entre eles."
+    ],
+    "correct_answer_index": 1
+  }
+]

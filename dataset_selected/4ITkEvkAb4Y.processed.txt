@@ -1,0 +1,33 @@
+[Música] 
+
+Em resumo, o teorema do erro. Vocês pegaram essa folhinha, né? Você pegou uma de cada? Então, o teorema, eu peguei exatamente como está no livro. Eu coloquei um enunciado mais simples no papel que entreguei, mas peguei exatamente como está no livro para a gente ler. Na página 68 do livro, está aí, todo mundo tem? Olha, você pegou, André? Então, tem um enunciado simples no papel que eu entreguei no resumo, mas o enunciado como está no livro está aí. E diz assim:
+
+Primeiro, definição: um sistema de votação é uma função e está aí a definição disso. Ele pega esses diversos inputs que são os votos individuais e transforma em um resultado que é referente à preferência social. Estudando economia e essa articulação entre interesse pessoal e coletivo, ele estabeleceu algumas condições que uma boa função de bem-estar social tinha que satisfazer. As condições são:
+
+1. **Universalidade**: O voto de cada um é um voto; não há distinção. Esse é o voto do governador, esse é o voto do deputado. A universalidade é a primeira condição.
+  
+2. **Condicionalidade**: Parece bobinha, mas quem tem mais voto é quem fica na frente. Não pode criar uma condição de escolha que diga que quanto mais voto tiver, menos chances de ser eleito. É uma coisa natural: o eleito é quem tiver mais votos. Qualquer que seja o critério que eu formule, não dá para inverter a regra.
+
+3. **Independência das alternativas irrelevantes**: Uma vez que eu já fiz a minha escolha, se um candidato não existe mais, minha escolha não deve se alterar por isso. Não vou mudar de ideia porque o candidato desapareceu.
+
+4. **Soberania**: O voto não pode ser imposto a ninguém. Deve haver a universalidade junto com a liberdade de votar de acordo exclusivamente com a própria cabeça.
+
+5. **Ditadura**: Parece piada, mas é séria. Não existe uma pessoa no conjunto dos eleitores cujo voto determine o resultado da eleição. Tecnicamente, no enunciado da teoria, chama-se ditador um eleitor cuja escolha é a escolha da sociedade. Para que fazer eleição, então? É ridículo!
+
+Essas cinco condições são o mínimo que se exige para ter uma boa função de bem-estar social. Qual é essa função? Pode ser regra da maioria, pluralidade, rejeição, preferência ponderada, algum critério. Mas tem que satisfazer todas essas cinco condições.
+
+Pensando nisso, Marta, como você usaria essas condições para discutir a questão do financiamento empresarial e a quantidade de dinheiro em uma campanha? Claro, o dinheiro pode ser o ditador dessa campanha. Por exemplo, quanto posso doar ao meu candidato em comparação com quanto uma grande multinacional pode? Perfeito, Marta. A associação está perfeita. O dinheiro pode ser o ditador; quem tem o dinheiro tende a ganhar a eleição.
+
+Agora, veja, a partir dessas condições que parecem tão aceitáveis, o teorema de Arrow demonstra o seguinte: em uma eleição com mais de dois candidatos, é impossível satisfazer simultaneamente essas cinco condições. Não dá! Ele prova isso e mostra de forma interessante. Quando ele pega as quatro primeiras condições e prova que há um voto que decide, que é o voto do ditador, ele admite outras quatro e prova que furaram a idade. É uma brincadeira matemática, mas com seriedade.
+
+A moral da história é que não existe uma função de bem-estar social perfeita. Não há critério de escolha infalível. Mas a democracia, ironicamente, sugere que, por mais limitada que seja, ela é fundamental. O grande mérito da democracia é que ela prevê a autocorreção de seus erros. O que você erra em uma eleição, você conserta na próxima.
+
+Além disso, é interessante colocar o teorema de Arrow em paralelo com outros teoremas de limitação, como o teorema de Gödel e o princípio da incerteza de Heisenberg. Essas expressões são exemplos da humildade diante da ciência. O teorema de Arrow afirma que qualquer sistema pode errar. Portanto, não deve-se pretender que o critério do seu sistema é absolutamente infalível. Isso é uma forma de intolerância.
+
+E, assim, o teorema de Gödel diz que uma teoria formal, a partir de um certo tamanho, deve escolher entre ser consistente ou ser completa. Se for consistente, não pode ser completa. Esse é um teorema relevante para entendermos as limitações dos sistemas. 
+
+Por fim, o princípio da incerteza de Heisenberg demonstra que não é possível conhecer simultaneamente a posição e a velocidade de uma partícula. Isso também reflete a incerteza na política e nas decisões. Devemos ser humildes e tolerantes em nossa abordagem.
+
+A discussão sobre eleições e a relação entre elas e questões educacionais é fundamental. O voto é a expressão da consciência cívica, e a educação está no cerne dessa discussão. É preciso fomentar essa consciência, pois o que se busca é que as pessoas votem de forma consciente, não apenas por obrigação.
+
+Assim, refletimos sobre a complexidade da democracia e suas interações com o financiamento político, a participação cidadã e a educação. [Música]

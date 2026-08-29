@@ -1,0 +1,62 @@
+[
+    {
+        "stem": "Qual condição matricial caracteriza corretamente uma matriz que representa uma rotação no espaço tridimensional?",
+        "alternatives": [
+            "R^T R = I e det(R) = +1",
+            "R^T R = I e det(R) = −1",
+            "R é simétrica (R^T = R)",
+            "R^T = −R (matriz anti‑simétrica)"
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "LEMBRAR",
+        "bloom_category": "O aluno precisa lembrar a condição matemática que define uma matriz de rotação (ortogonal com determinante +1)."
+    },
+    {
+        "stem": "Por que a massa é classificada como uma grandeza escalar em relação a rotações dos referenciais?",
+        "alternatives": [
+            "Porque seu valor permanece idêntico independentemente da orientação do referencial (invariante por rotação).",
+            "Porque suas componentes transformam‑se como as de um vetor posição.",
+            "Porque ela depende do produto escalar entre vetores de posição.",
+            "Porque só é preservada para rotações infinitesimais."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "COMPREENDER",
+        "bloom_category": "O aluno precisa explicar por que certas grandezas não mudam ao aplicar uma rotação (compreender invariância escalar)."
+    },
+    {
+        "stem": "Considere um ponto fixo em um corpo rígido que gira em torno do eixo Z com ângulo θ(t). Qual expressão representa corretamente a velocidade linear v desse ponto no referencial inercial?",
+        "alternatives": [
+            "v = ω × R, com ω = (dθ/dt) k",
+            "v = dR/dt (igual a zero porque R é fixo no corpo)",
+            "v = ω · R (produto escalar entre ω e R)",
+            "v = R × ω (produto vetorial com ordem invertida)"
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "APLICAR",
+        "bloom_category": "O aluno precisa aplicar a relação entre velocidade angular e velocidade linear (v = ω × r) para um ponto fixo em um corpo em rotação."
+    },
+    {
+        "stem": "Em uma rotação de ângulo α em torno do eixo Y, qual é a expressão correta para a coordenada X' em função das coordenadas iniciais X e Z?",
+        "alternatives": [
+            "X' = cos α · X + sin α · Z",
+            "X' = cos α · X − sin α · Z",
+            "X' = cos α · X + sin α · Y",
+            "X' = −sin α · X + cos α · Z"
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "APLICAR",
+        "bloom_category": "O aluno precisa aplicar a matriz de rotação em torno do eixo Y para calcular a transformação da coordenada X."
+    },
+    {
+        "stem": "Compare diferentes sequências de rotações (por exemplo, rotações de Euler): qual afirmação sobre a ordem das rotações é correta?",
+        "alternatives": [
+            "A ordem das rotações não altera o resultado final; qualquer sequência dá a mesma orientação.",
+            "A ordem das rotações altera o resultado final, porque matrizes de rotação em geral não comutam.",
+            "A ordem só importa quando o determinante da matriz for diferente de +1.",
+            "Para ângulos muito pequenos as rotações comutam exatamente, então a ordem nunca importa nesses casos."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "ANALISAR",
+        "bloom_category": "O aluno precisa comparar e analisar o efeito de trocar a sequência de rotações, reconhecendo que rotações não comutam em geral."
+    }
+]

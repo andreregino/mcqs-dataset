@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Você e sua equipe querem desenvolver um aplicativo móvel que sincronize dados em nuvem em tempo real para um cliente específico. Segundo as orientações do conteúdo, qual deve ser o primeiro passo que alinha melhor o projeto com a proposta do módulo?",
+        "alternatives": [
+            "Definir claramente quem é o cliente, qual a necessidade (questão norteadora) e buscar gaps na literatura que justifiquem a solução (CORRETA).",
+            "Começar a implementar a solução para provar rapidamente que a ideia funciona (ERRO: confunde prototipagem precoce com pesquisa prévia necessária).",
+            "Focar em reunir a história e evolução dos aplicativos semelhantes ao longo do tempo, para contextualizar o projeto (ERRO: excesso de ênfase histórica em vez de identificar lacunas atuais).",
+            "Selecionar apenas os artigos mais citados e replicar as recomendações deles sem conversar com o cliente (ERRO: supõe que citações eliminam necessidade de validação com usuário)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao revisar a literatura, você encontra um artigo com 200 citações que discute uma solução parecida com a que planeja. Qual inferência metodologicamente mais adequada sobre a existência de um gap nesse tema?",
+        "alternatives": [
+            "Alto número de citações indica que a solução é influente, mas é necessário avaliar recência, limitações e se o gap persiste antes de concluir que não há oportunidade (CORRETA).",
+            "Como tem muitas citações, o problema já está resolvido e não há sentido em investigar mais (ERRO: confunde influência com resolução definitiva do gap).",
+            "Descartar artigos pouco citados, pois apenas trabalhos com citações são candidatos a identificar gaps relevantes (ERRO: ignora que trabalhos recentes ou nichados podem revelar lacunas).",
+            "Assumir que qualquer artigo citado frequentemente é de alta qualidade e servir como base incontestável para o projeto (ERRO: equipara quantidade de citações automaticamente à qualidade metodológica)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Você pretende usar o Google Trends para embasar decisões de mercado do seu projeto integrador. Qual é a maneira mais adequada de usar essa ferramenta segundo o conteúdo discutido?",
+        "alternatives": [
+            "Usar o Google Trends para medir o interesse público por termos-chave ao longo do tempo e por região, identificando oportunidades de negócio, mas não tratá-lo como evidência científica definitiva (CORRETA).",
+            "Substituir a revisão acadêmica pelo Google Trends, pois o tráfego de busca reflete diretamente o estado da arte científico (ERRO: confunde pesquisa de mercado com pesquisa científica).",
+            "Interpretar aumento de buscas como prova de demanda exata e estimativa precisa de usuários pagantes sem validação adicional (ERRO: assume relação causal e precisão que o Trends não fornece).",
+            "Analisar apenas o volume global de buscas sem segmentar por região ou período, e usar isso para definir o público-alvo local (ERRO: ignora variação regional e temporal relevante)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Num exercício, você encontra um estudo de 2014 que apresenta uma solução interessante. Seguindo a recomendação de recência do módulo, qual postura é mais apropriada para decidir incluí-lo na sua revisão de gaps?",
+        "alternatives": [
+            "Incluir o estudo se for relevante, mas priorizar pesquisas dos últimos 3 a 5 anos e checar se as limitações identificadas em 2014 ainda persistem (CORRETA).",
+            "Rejeitar automaticamente qualquer trabalho anterior a 3 anos, pois só os últimos três anos importam (ERRO: aplica corte temporal rígido sem considerar impacto histórico ou fundamentação teórica).",
+            "Aceitar sem crítica trabalhos antigos se eles tiverem poucas citações, pois isso indica oportunidade de pesquisa (ERRO: interpreta poucas citações como sinônimo de oportunidade sem avaliar conteúdo).",
+            "Ignorar completamente trabalhos entre 3 e 5 anos por acreditar que somente 1 ano de literatura recente é suficiente (ERRO: subestima valor de estudos recentes mas não imediatos)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Você precisa escolher canais para acompanhar pesquisas atuais e acelerar divulgação do seu projeto sem perder qualidade científica. Qual combinação melhor equilibra rapidez, visibilidade e avaliação de qualidade?",
+        "alternatives": [
+            "Usar redes e repositórios como ResearchGate para encontrar discussões e potenciais colaboradores, e periódicos/serviços com revisão por pares (ex.: PeerJ) para validação e publicação — avaliando a qualidade criticamente (CORRETA).",
+            "Confiar apenas no ResearchGate como fonte principal e meio de publicação, porque reúne pesquisadores e acelera a circulação de ideias (ERRO: assume que rede social substitui revisão por pares).",
+            "Utilizar somente ferramentas de gerenciamento de referências como Mendeley, pois organizar citações é equivalente a avaliar qualidade e divulgar resultados (ERRO: confunde organização com validação e visibilidade).",
+            "Priorizar exclusivamente a rapidez de publicação em detrimento da revisão por pares, para ganhar vantagem de tempo no mercado (ERRO: assume que velocidade compensa falta de avaliação científica)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Você montou uma planilha com os dez trabalhos mais recentes de uma área. Onde, na leitura desses artigos, é mais provável encontrar indicações explícitas de lacunas e sugestões para pesquisas futuras?",
+        "alternatives": [
+            "Nas seções de conclusão ou 'trabalhos futuros', onde autores costumam apontar limitações e oportunidades de investigação (CORRETA).",
+            "Na seção de métodos, pois é ali que os autores apresentam todas as lacunas teóricas (ERRO: confunde limitações metodológicas com indicação direta de lacunas temáticas).",
+            "Na lista de referências, já que as lacunas aparecem quando há pouca bibliografia sobre o tema (ERRO: interpreta referências como local de exposição de lacunas).",
+            "Apenas no resumo/abstract, porque ele resume tudo que o artigo deixou não resolvido (ERRO: o abstract é conciso e raramente detalha oportunidades de pesquisa)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Vocês pensam em criar um app de navegação. Levando em conta o conselho do módulo sobre 'não desenvolver um Google Maps', qual abordagem aumenta suas chances de inovação e relevância?",
+        "alternatives": [
+            "Mapear funcionalidades já existentes em grandes players e identificar demandas não atendidas ou nichos específicos que possam ser melhorados (CORRETA).",
+            "Desenvolver uma réplica com as mesmas funções do Google Maps para competir diretamente no mesmo mercado (ERRO: estratégia de cópia que ignora barreiras e saturação).",
+            "Descartar totalmente apps consolidados, pois mercado dominado significa oportunidade nula (ERRO: conclui erroneamente que dominância elimina todas as oportunidades de nicho).",
+            "Focar apenas em replicar a função mais popular sem validar se há problemas reais nessa funcionalidade (ERRO: assume que popularidade equivale a demanda por substituição)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "No contexto do projeto integrador, qual definição de hipótese é a mais adequada para orientar pesquisa e avaliação de resultados?",
+        "alternatives": [
+            "Uma suposição testável que prevê como sua solução suprirá um gap específico e que pode ser validada ou refutada pelos resultados (CORRETA).",
+            "A conclusão preliminar do trabalho, formulada antes mesmo de qualquer experimento (ERRO: confunde hipótese com conclusão).",
+            "Uma declaração vaga de intenção, sem necessidade de métricas ou critérios de teste (ERRO: trata hipótese como desejo não operacionalizável).",
+            "Um resumo da revisão bibliográfica que descreve o estado da arte sem propor um efeito a ser testado (ERRO: confunde hipótese com sumário teórico)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao usar o Google Scholar para identificar gaps em uma área, qual procedimento maximiza a chance de encontrar lacunas relevantes?",
+        "alternatives": [
+            "Combinar palavras-chave específicas com filtros de data (3–5 anos), ler métodos e resultados para detectar limitações e registrar possíveis oportunidades (CORRETA).",
+            "Selecionar apenas os artigos com maior número de citações nas primeiras páginas e assumir que eles cobrem todos os aspectos importantes (ERRO: dependência exclusiva de contagem de citações).",
+            "Pesquisar com termos genéricos e confiar no ranking padrão sem refinar filtros, para obter uma visão ampla suficiente (ERRO: excesso de generalidade impede identificação precisa de gaps).",
+            "Confiar unicamente nos primeiros resultados sem verificar outros bancos de dados, porque o Scholar já é exaustivo (ERRO: assume que uma fonte única é completa)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Você encontrou um pesquisador ativo no ResearchGate cujo trabalho parece alinhado ao seu projeto. Qual atitude representa uma interpretação e ação adequada antes de propor colaboração?",
+        "alternatives": [
+            "Verificar a relevância dos trabalhos, a qualidade metodológica e disponibilidade, alinhar objetivos antes de propor cooperação — validar credenciais e interesses (CORRETA).",
+            "Contatar imediatamente o primeiro autor que aparecer, assumindo que quem publica no ResearchGate está disponível e será parceiro ideal (ERRO: supõe disponibilidade e alinhamento sem checar).",
+            "Basear a escolha de colaborador apenas no número de seguidores ou visualizações do perfil (ERRO: confunde métricas de visibilidade com adequação científica).",
+            "Ignorar a verificação do conteúdo dos artigos, porque interações na rede social já demonstram aptidão para colaborar (ERRO: usa engajamento social como substituto de avaliação técnica)."
+        ],
+        "correct_answer_index": 0
+    }
+]

@@ -1,0 +1,47 @@
+[Música] 
+
+Olá, meu nome é Cristina Vicente e nós vamos dar a aula de número 17 do curso de Células e Tecidos sobre diferenciação e morte celular. 
+
+Os objetivos da aula de hoje são: falar sobre embriogênese, a ação de morfógenos, a renovação de células adultas usando células-tronco adultas, a origem de células-tronco embrionárias e a clonagem. 
+
+Por que é importante falar de diferenciação celular? Porque todo organismo vivo multicelular começa com uma única célula, o zigoto. Então, o processo de diferenciação, que leva a essa mudança, é muito importante e está relacionado a um conjunto de eventos que culminam na mudança da expressão gênica das células e, consequentemente, em sua diferenciação. Esse processo é muito característico da embriogênese.
+
+A embriogênese começa na fertilização com uma única célula e, ao longo dos dias, essas células se modificam e se multiplicam até que, no quinto ou sexto dia, ocorre a formação do blastocisto. Nesse blastocisto, as células são totipotentes, podendo dar origem a todos os tipos celulares. No organismo humano, existem cerca de 200 tipos diferentes de células. 
+
+Este processo se dá inicialmente pela multiplicação celular, que aumenta o número de células totipotentes. Depois, ocorre a diferenciação, onde essas células se comprometem com a formação dos órgãos e tecidos, a interação entre elas e a matriz extracelular, além da migração dessas células que darão origem aos órgãos e tecidos. Normalmente, a diferenciação das células-tronco pode ocorrer de duas maneiras: a diferenciação assimétrica e a diferenciação independente. 
+
+Na diferenciação assimétrica, a célula-tronco possui um fator indutor e, quando se divide em duas, esse fator indutor permanece em uma célula, mantendo essa célula como célula-tronco. A outra célula, que não tinha esse fator, compromete-se com a diferenciação celular, mantendo assim o polo de células-tronco constante no nosso organismo. No caso da divisão independente, as células-tronco se dividem em duas e, dependendo do estímulo ambiental, podem se manter como células-tronco ou uma pode se diferenciar enquanto a outra continua como célula-tronco.
+
+E qual é a origem das células-tronco embrionárias? Conforme vimos na região do blastocisto, temos o zigoto formado a partir da fertilização e a mórula, que se transforma em blastocisto. No interior do blastocisto, existe uma massa interna que contém todas as células totipotentes do embrião. Essas células podem ser retiradas e cultivadas. Quando cultuadas sem fatores de morfógeno, elas permanecem indiferenciadas e totipotentes. Estimuladas, podem se diferenciar nos mais variados tipos celulares. Por exemplo, a adição de ácido retinóico e insulina pode levar essas células a se tornarem adipócitos; o ácido retinóico pode induzir a formação de neurônios; fatores estimuladores de macrófagos levam à formação de macrófagos; e também podemos obter células musculares lisas, astrócitos e oligodendrócitos, dependendo do tipo de morfógeno que estamos utilizando. 
+
+Os morfógenos, de forma geral, são proteínas produzidas pelas células e liberadas no ambiente, que atuam nessas células, estimulando uma alteração no padrão de expressão gênica. Quando falamos de clonagem, devemos lembrar que o primeiro organismo mamífero clonado foi a ovelha chamada Dolly, nos anos 90. Dolly foi gerada a partir de uma ovelha negra, de cujas células somáticas foram retiradas as células de glândulas mamárias, e de uma ovelha branca, da qual foi removido o núcleo de um óvulo. Esse óvulo, então, foi fundido com a célula somática e se transformou em um zigoto, que foi colocado em uma ovelha branca, resultando no aparecimento de Dolly, o primeiro clone de mamífero que foi formado.
+
+Como se dá a diferenciação das células adultas e qual é a função dessa diferenciação? Quase todos os nossos órgãos e tecidos conhecem células-tronco adultas responsáveis pela diferenciação ou renovação deles. Por exemplo, nas células epiteliais, nossas peles perdem células todos os dias e o tecido epitelial é renovado diariamente. Esse processo ocorre porque células troncoepiteliais estão localizadas na região mais profunda da derme, e conforme se diferenciam, essas células tronco se multiplicam e se comprometem com a diferenciação celular, renovando as diferentes camadas da pele.
+
+Além disso, temos a diferenciação do tecido conjuntivo, que possui como principal célula o fibroblasto. Este fibroblasto, dependendo do estímulo que recebe, pode gerar células ósseas, células do tecido adiposo, células da cartilagem e células musculares lisas, renovando esses tecidos.
+
+E o equilíbrio entre diferenciação e morte celular é muito importante. Por isso, vamos falar um pouco sobre a morte celular. O objetivo de discutir a morte celular é diferenciar necrose de apoptose, falar sobre a ação das caspases na apoptose e comentar sobre a via extrínseca e intrínseca de apoptose, além das proteínas que regulam esse processo. 
+
+Quais são as diferenças entre necrose e apoptose? Aqui, temos três micrografias eletrônicas, duas mostrando apoptose e uma mostrando necrose. No estágio inicial da apoptose, o núcleo está se desfazendo, a cromatina forma pequenas vesículas e o citoplasma também apresenta vesículas. Quando essa célula se degrada, ela é englobada por um macrófago e retirada do sistema. No caso da necrose, a célula incha, seu material genético se degrada e seu conteúdo celular é liberado, gerando uma resposta inflamatória do organismo.
+
+Vamos diferenciar necrose e apoptose. A apoptose ocorre em células isoladas, com encolhimento celular, condensação e fragmentação do núcleo em vesículas, quebra do citoesqueleto em fragmentos menores, quebra da cromatina em regiões características, formando fragmentos de tamanhos idênticos. A ação das enzimas chamadas caspases (enzimas da apoptose) está presente, e o processo requer energia, formando corpos apoptóticos que são englobados por macrófagos. 
+
+Em contrapartida, na necrose, ocorre um aumento no tamanho celular, a célula está inchada, o conteúdo celular é liberado, o núcleo se desfaz, há a ação de enzimas lisossomais e a quebra da cromatina ocorre de forma aleatória. Esse processo não demanda energia e resulta em uma resposta inflamatória, uma vez que o conteúdo celular é lançado para o meio externo.
+
+Falando da apoptose, a enzima responsável é chamada de caspase. Essa enzima recebe esse nome porque possui o aminoácido cisteína em sua estrutura e cliva as proteínas após um resíduo do aminoácido ácido aspártico. Existem dois tipos de caspases: as inicializadoras e as executoras. Nas nossas células, as caspases estão na forma de procaspases, que precisam ser ativadas. Quando há um estímulo apoptótico, um segmento inibe a procaspase, permitindo que elas se agrupem e se tornem ativas, promovendo a degradação de proteínas citoplasmáticas, da lâmina nuclear, do DNA, entre outros.
+
+A apoptose é dividida em duas vias: a via extrínseca e a via intrínseca de apoptose. A via extrínseca recebe esse nome porque depende da interação de células do sistema imunológico, como os linfócitos T. Esses linfócitos possuem receptores de proteína da família FAS, e quando se ligam a células que apresentam o receptor de morte do tipo FAS, iniciam o processo de apoptose extrínseca, ligando as caspases do tipo 8 ou 10, que são ativadas, provocando a apoptose.
+
+Qual é a diferença entre a via extrínseca e a via intrínseca? A via extrínseca é importante para a regulação do sistema imune e depende da interação entre o receptor FAS na célula e o ligante no linfócito T. Já a via intrínseca depende da mitocôndria e do citocromo C, localizado no espaço intermembranar. O citocromo C, em condições normais, participa da fosforilação oxidativa para a formação de ATP, mas quando sai da mitocôndria para o citoplasma, sinaliza para a célula entrar em apoptose. O citocromo C se liga a uma proteína chamada Apaf no citoplasma e, junto com outras proteínas, forma um apoptossomo. Esse apoptossomo, então, ativa a caspase do tipo 9, estimulando a morte celular pela via intrínseca.
+
+A regulação da via intrínseca de apoptose é feita por proteínas da família Bcl-2. Essas proteínas controlam a liberação do citocromo C a partir da mitocôndria. Algumas são pró-apoptóticas e outras são antiapoptóticas. As proteínas da família Bcl-2 são classificadas em três grupos: antiapoptóticas (como Bcl-2 e Bcl-x), pró-apoptóticas do tipo BH1, BH2, que contém os resíduos 1, 2 e 3, e as do tipo BH3, que possuem apenas o resíduo 3. Os representantes principais das proteínas pró-apoptóticas BH123 são a BAX e a BAD. 
+
+Quando não há um estímulo apoptótico, a Bcl-2 está no citoplasma, impedindo a saída do citocromo C para o citoplasma. Quando acontece um estímulo apoptótico, a Bcl-2 é inibida, permitindo que as proteínas BH123 se unam e formem um canal para a saída do citocromo C. Além disso, proteínas inibidoras de apoptose (IAPs) também estão presentes no citoplasma e impedem a ativação de caspases em ausência de um estímulo apoptótico. Quando ocorre o estímulo, as IAPs se ligam à caspase ativa para prevenir uma apoptose indesejada.
+
+A regulação da apoptose é fundamental para a homeostase do organismo. O equilíbrio entre proliferação, diferenciação e morte celular é essencial para o funcionamento saudável do organismo. A perda desse equilíbrio pode levar ao desenvolvimento de doenças, como o câncer.
+
+Na aula de hoje, discutimos esses dois processos importantes: a diferenciação e a morte celular. 
+
+Muito obrigada! 
+
+[Música] [Música]

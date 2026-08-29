@@ -1,0 +1,104 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Considere uma rotação em torno do eixo Z por um ângulo θ. Sabemos que a matriz de rotação associada a tal operação é ortogonal e seu determinante é 1. Qual é a consequência física direta dessa propriedade da matriz de rotação?",
+        "alternatives": [
+            "A transformação preserva a distância e o ângulo entre quaisquer pares de vetores no espaço.",
+            "A matriz de rotação poderá inverter a orientação do espaço, como se fosse um reflexo.",
+            "A transformação pode alterar o tamanho dos vetores, mas preserva o produto escalar.",
+            "A transformação garante que vetores paralelos continuem paralelos, mas pode distorcer ângulos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que, ao rotacionar um referencial, o vetor posição de um ponto fixo no espaço não se altera. Qual é o erro conceitual desse raciocínio?",
+        "alternatives": [
+            "Ele confunde a rotação do referencial com o movimento do ponto; o vetor posição tem coordenadas que mudam conforme o referencial se rotaciona.",
+            "Ele não considerou que a rotação altera o módulo do vetor posição, e portanto, o vetor sim muda.",
+            "Ele entende que os ângulos são preservados, mas ignora que as distâncias não são preservadas numa rotação.",
+            "Ele supõe erroneamente que a matriz transposta de rotação é igual à matriz identidade."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um objeto sólido está sujeito a uma rotação geral expressa pelos ângulos de Euler φ, θ e ψ. Considerando que a ordem das rotações importa, qual a implicação prática disso para determinar a matriz de rotação final do objeto?",
+        "alternatives": [
+            "A matriz de rotação final depende da ordem dos ângulos usados; permutar as rotações gera matrices diferentes, representando diferentes orientações finais.",
+            "A ordem das rotações não altera a matriz, pois as rotações em torno dos eixos X, Y e Z são comutativas.",
+            "As rotações em torno de eixos diferentes são sempre independentes e, portanto, a ordem não impacta a composição final.",
+            "A ordem das rotações altera apenas o sentido do vetor velocidade angular, mas não a orientação do objeto."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere um vetor escalar e um vetor vetorial que sofrem a mesma rotação representada por uma matriz R. Qual é a principal diferença no comportamento dessas grandezas sob essa transformação?",
+        "alternatives": [
+            "O escalar permanece invariante, enquanto o vetor é transformado multiplicando-se pela matriz R.",
+            "Tanto o escalar quanto o vetor são transformados pela matriz R na mesma forma.",
+            "O vetor escalar sofre a mesma transformação vetorial, mas o vetor vetorial é invariante.",
+            "O escalar muda seu valor absoluto, enquanto o vetor mantém o mesmo módulo e direção."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma matriz de rotação em torno do eixo Y é dada por \n\n\\( \\begin{bmatrix} \\cos \\alpha & 0 & \\sin \\alpha \\\\ 0 & 1 & 0 \\\\ -\\sin \\alpha & 0 & \\cos \\alpha \\end{bmatrix} \\). \n\nSuponha que aplicamos essa rotação com um ângulo α muito pequeno, próximo de zero. Qual é a aproximação correta para a transformação das coordenadas X e Z do vetor posição?",
+        "alternatives": [
+            "X se altera pouco e Z muda aproximadamente para \(Z + \\alpha X\), considerando que \(\sin \\alpha \\approx \\alpha\) e \(\cos \\alpha \\approx 1\).",
+            "X diminui para \(X - \\alpha Z\) e Z permanece inalterado para ordem zero em \(\alpha\).",
+            "X e Z não mudam pois a rotação é em torno do eixo Y.",
+            "X e Z trocam seus valores completamente para ângulos pequenos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se a matriz de rotação R satisfaz R^T R = I e \(\det R = 1\), qual o significado geométrico dessas condições no contexto de rotações espaciais?",
+        "alternatives": [
+            "Preservação da norma dos vetores e orientação do espaço (rotação propriamente dita).",
+            "A existência de um reflexo combinado com uma rotação, invertendo orientação.",
+            "Transformação que conserva ângulos, mas pode expandir ou comprimir os vetores.",
+            "Transformação que altera o espaço de forma não ortogonal, criando distorções."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um vetor velocidade angular \(\vec{\omega}\) para uma rotação em torno do eixo Z é dado por \(\frac{d\theta}{dt} \hat{k}\). Suponha que a função \(\theta(t)\) seja uma função arbitrária do tempo. Qual a característica do vetor velocidade de um ponto fixo no objeto, expresso por \(\vec{v} = \vec{\omega} \times \vec{R}\)?",
+        "alternatives": [
+            "A velocidade é perpendicular ao vetor posição \(\vec{R}\) e ao eixo Z, dependendo da posição do ponto no objeto.",
+            "A velocidade é nula para qualquer ponto do objeto, pois o ponto é fixo.",
+            "A velocidade é paralela ao vetor posição \(\vec{R}\) devido à rotação.",
+            "A velocidade tem módulo constante para todos os pontos do objeto porque \(\vec{\omega}\) é constante."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise a seguinte afirmativa: 'A rotação do referencial e a rotação do vetor posição em relação ao referencial fixo são tratamentos análogos, podendo ser usados indistintamente para calcular novas coordenadas.' Essa afirmativa é correta? Justifique a resposta.",
+        "alternatives": [
+            "Sim, pois ambas situações são expressas por transformações lineares usando a mesma matriz de rotação e resultam nas mesmas coordenadas relativas.",
+            "Não, porque a rotação do referencial altera o vetor, enquanto a rotação do vetor posição não altera o referencial.",
+            "Não, pois a rotação do vetor posição afeta somente o módulo, e a rotação do referencial afeta os ângulos.",
+            "Sim, desde que a matriz utilizada seja simétrica, o que nem sempre ocorre."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Em relação à construção de grandezas tensoriais, um tensor de posto 2 pode ser formado a partir do produto de componentes de duas grandezas vetoriais. Considerando essa definição, qual é a transformação correta do tensor de posto 2 sob rotação com matriz R?",
+        "alternatives": [
+            "O tensor se transforma pelo produto R · tensor · R⁻¹, ou equivalentemente, pelo produto de duas matrizes de rotação, uma para cada índice do tensor.",
+            "O tensor permanece invariante, como um escalar, independente da rotação aplicada.",
+            "O tensor é transformado apenas pela matriz R num único índice, enquanto o outro índice não sofre transformação.",
+            "O tensor é transformado pelo inverso da matriz de rotação somente."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a seguinte proposta para simplificar o cálculo da velocidade angular complexa em rotações gerais: 'Podemos desprezar as variações dos ângulos de Euler e usar apenas a rotação em torno do eixo Z para modelos de corpos rígidos girando livremente.' Qual é a principal limitação dessa abordagem?",
+        "alternatives": [
+            "Essa simplificação não captura rotações em múltiplos eixos, resultando em perda das componentes importantes da velocidade angular, especialmente em corpos que rotacionam em mais de um eixo simultaneamente.",
+            "Não há limitação: no movimento de corpos rígidos, a rotação é sempre efetivamente em torno de um único eixo.",
+            "A abordagem só ignora as variações do vetor frequência, que é um componente secundário irrelevante para a dinâmica.",
+            "Essa proposta equivale a considerar as rotações de Euler completas, portanto, é rigorosa."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

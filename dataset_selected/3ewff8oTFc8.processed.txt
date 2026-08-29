@@ -1,0 +1,37 @@
+[Música] Na vídeo-aula de hoje, nós vamos iniciar nossos estudos sobre as classes de palavras, focando pontualmente na classe dos pronomes. Para começar, vamos responder às perguntas sobre o que são classes de palavras e o que é cada uma delas.
+
+Iniciaremos com uma citação do livro "Sofrendo a Gramática", do professor Pedrinho. O professor Perini faz uma crítica interessante ao ensino das classes de palavras e da gramática de um modo geral nas escolas. Ele destaca que, em geral, não se explica claramente a razão pela qual devemos separar as palavras em classes. A justificativa é semelhante à que nos leva a classificar os animais em grupos, ordens e espécies: precisamos agrupar as palavras para tratá-las com o mínimo de economia, de forma clara e eficiente. 
+
+É preciso considerar três critérios propostos por Mattoso Câmara: o critério formal, o semântico e o funcional. O reconhecimento das propriedades das palavras se dá desde o período de aquisição da linguagem, quando identificamos espontaneamente essas propriedades. Por exemplo, percebemos a distribuição preferencial das palavras em uma sentenças. Portanto, o trabalho na escola deveria ser apenas uma explicação desse conhecimento já existente em nós, enquanto falantes de nossa língua.
+
+Hoje vamos nos concentrar nas propriedades da classe dos pronomes. Primeiramente, vamos reconhecer os pronomes em alguns exemplos retirados do livro "Pequena Gramática de Português", do professor Castilho e da professora Elias. 
+
+1. No exemplo "O menino chegou", “ele” substitui e retoma “o menino”. Em "Eu também cheguei" e "Você desapareceu", estamos envolvidos com as pessoas do discurso, que são os pronomes pessoais.
+
+2. Em "Peguei a minha bicicleta", "pedir a tua bicicleta" e "peguei a nossa", os pronomes “minha”, “tua” e “nossa” estabelecem uma relação entre as pessoas e o objeto. Esses são os pronomes possessivos. 
+
+3. Em expressões como "Este computador não é meu" e "Aquele computador é da loja", "este", "esse" e "aquele" são os pronomes demonstrativos, que estabelecem uma posição em relação ao objeto mencionado, o computador.
+
+4. No exemplo "Você tem algum dinheiro aí para me emprestar?", "algum" e "nenhum" remetem a uma quantidade desconhecida de dinheiro, funcionando como pronomes indefinidos. 
+
+5. Por fim, temos frases como "O filho da vizinha que chegou ontem é estudante". Aqui, o pronome "que" assume a função de retomar "filho da vizinha", inserindo-o na sentença. Este pronome é classificado como pronome relativo.
+
+Os pronomes pessoais, possessivos, demonstrativos, indefinidos e relativos podem retomar o substantivo previamente mencionado, substituindo-o na sentença. O termo técnico para essa retomada é anáfora. No caso dos pronomes pessoais, apenas o pronome "ele", na terceira pessoa, é anafórico. Os outros pronomes, como “eu” e “você”, representam os participantes da conversa, denominadas tecnicamente de palavras idênticas.
+
+Tratamos aqui sobre classes gramaticais e como elas têm correspondência com semântica. Contudo, o estudo das classes gramaticais pode tornar-se bastante artificial se não consideramos o aspecto semântico. 
+
+Os nomes podem ser utilizados antes ou depois dos substantivos, como ocorre com os pronomes possessivos e demonstrativos. Um exemplo é "minha casa" ou "casa minha". Por outro lado, os pronomes pessoais e relativos não apresentam essa flexibilidade.
+
+Em relação aos pronomes pessoais no português brasileiro, notamos uma grande reestruturação. A primeira pessoa do plural "nós" tem sido substituída por expressões como "a gente". Por exemplo, "A gente não está sabendo como sair". Isso implica uma mudança na conjugação dos verbos para a terceira pessoa do singular.
+
+A segunda pessoa do singular "tu" tem sido frequentemente substituída por "você", que é uma forma derivada de um tratamento cerimonioso. Entretanto, existem regiões do Brasil onde "tu" ainda é usado, recuperando um distanciamento histórico.
+
+A terceira pessoa, representada por "ele", "ela", "eles" e "elas", apresenta variações em sua morfologia, além de ser utilizada com o verbo na terceira pessoa do singular, independente do contexto.
+
+Sobre os pronomes reflexivos, eles são utilizados quando as ações expressas pelo verbo se aplicam sobre o próprio sujeito. Por exemplo, "Eu me cortei com a faca". 
+
+A classe dos pronomes possessivos relaciona uma pessoa do discurso a algum possuído, como em "Meu carro é branco". Contudo, é importante ampliar essa definição, pois o que é possuído pode também ser algo consumido ou gerenciado.
+
+Por fim, os pronomes demonstrativos, que incluem "este", "essa" e "aquele", possuem funções que vão além da simples designação de termos próximos ou distantes. Eles ajudam a organizar o discurso, mantendo a continuidade em uma conversa ou texto.
+
+Na próxima vídeo-aula, começaremos nosso estudo sobre os verbos e como esse conhecimento pode nos ajudar a entender a conjugação verbal e a formação de sentenças simples. Até mais!

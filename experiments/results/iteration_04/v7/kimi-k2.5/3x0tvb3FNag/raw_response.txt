@@ -1,0 +1,104 @@
+ ```json
+[
+    {
+        "stem": "Segundo o texto, o processo de 'humanização' do ser humano implica uma distinção fundamental entre:",
+        "alternatives": [
+            "Ser biologicamente humano e desenvolver as capacidades sociais, históricas e culturais necessárias para viver em sociedade",
+            "Nascer em uma família biológica e ser educado posteriormente por instituições formais como a escola",
+            "Possuir cidadania legal e exercer ativamente os direitos políticos garantidos pela constituição",
+            "Desenvolver características genéticas herdadas e adaptá-las às normas sociais vigentes"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma escola que justifica o fracasso de alunos de comunidades pobres pela falta de mérito individual ou capacidade natural, eximindo-se de responsabilidade, está manifestando predominantemente qual função da educação escolar?",
+        "alternatives": [
+            "A função redentora, ao tentar corrigir distorções sociais através da meritocracia",
+            "A função reprodutora, ao legitimar desigualdades sociais e culpabilizar a vítima",
+            "A função transformadora, ao reconhecer as diferenças individuais como ponto de partida",
+            "A função compensatória, ao estabelecer metas diferenciadas para grupos distintos"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O surgimento da escola como instituição especializada para a educação das crianças está diretamente vinculado, segundo o texto, a:",
+        "alternatives": [
+            "A necessidade de preservação das tradições feudais e do poder da monarquia absolutista",
+            "As transformações estruturais da modernidade, incluindo industrialização, capitalismo e formação de Estados nacionais",
+            "A universalização do cristianismo e a necessidade de difusão dos textos sagrados durante a Idade Média",
+            "O desenvolvimento da psicologia científica e as descobertas sobre as fases do desenvolvimento infantil"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um gestor escolar propõe instalar laboratórios de última geração em escolas públicas de periferia para 'corrigir' a desigualdade educacional, acreditando que o acesso à tecnologia eliminará as diferenças de desempenho. Segundo a crítica da autora à função redentora, qual é o principal equívoco desse raciocínio?",
+        "alternatives": [
+            "Considerar a desigualdade como uma distorção passageira do sistema, quando ela é estrutural ao capitalismo",
+            "Acreditar que a tecnologia pode substituir o trabalho docente qualificado",
+            "Ignorar que a escola privada sempre terá mais recursos que a pública",
+            "Superestimar a capacidade de aprendizagem dos alunos de periferia"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao comparar as políticas educacionais do regime militar (1964-1985) e do período neoliberal (anos 1990 em diante), é correto afirmar que ambas compartilharam a característica de:",
+        "alternatives": [
+            "Priorizar a formação crítica e a cidadania ativa como contraponto às desigualdades sociais",
+            "Expandir o acesso à escola pública enquanto controlavam ou precarizavam a qualidade do ensino",
+            "Resistir à expansão da escola pública em favor da manutenção da educação familiar e religiosa",
+            "Investir massivamente na formação inicial de professores para garantir excelência acadêmica"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Se um estudante afirma que 'a escola pode ser neutra se os professores não discutirem política em sala de aula', qual conceito apresentado no texto demonstra o erro dessa afirmação?",
+        "alternatives": [
+            "O conceito de escola como instituição moderna ligada à democracia",
+            "A impossibilidade de neutralidade institucional, já que toda escola dissemina concepções de mundo de grupos sociais específicos",
+            "A função transformadora que exige o posicionamento político explícito do educador",
+            "A distinção entre educação escolar e processo educativo amplo"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Durante o regime militar, a expansão da escola pública ocorreu simultaneamente à manutenção de baixa qualidade no ensino. Segundo o texto, essa aparente contradição tinha como objetivo:",
+        "alternatives": [
+            "Controlar indiretamente o acesso da população ao ensino universitário, mantendo a estrutura de poder",
+            "Reduzir os gastos públicos para investir na infraestrutura urbana das grandes cidades",
+            "Atender às demandas da Igreja Católica por uma educação mais técnica e menos ideológica",
+            "Preparar mão de obra qualificada para a industrialização pesada do período"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma proposta política sugere resolver a crise da educação pública brasileira através da criação de um sistema universal de vouchers (cheques-educação), permitindo que todos os estudantes frequentem escolas privadas subsidiadas pelo Estado. Avaliando essa proposta à luz da análise da autora sobre a escola privada de elite, qual seria a principal limitação?",
+        "alternatives": [
+            "A escola privada atende aos interesses das elites, promovendo formação para consumo, competição e individualismo, não para a cidadania crítica necessária à transformação social",
+            "O custo fiscal seria proibitivo para os cofres públicos brasileiros",
+            "As escolas privadas não possuem infraestrutura física suficiente para absorver todos os alunos",
+            "A proposta violaria o princípio constitucional da gratuidade do ensino público"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um analista político afirma que 'a agenda neoliberal democratizou a educação brasileira ao ampliar radicalmente o acesso à escola pública nas décadas de 1990 e 2000'. Segundo o conceito de 'inclusão excludente' apresentado no texto, qual é o erro dessa análise?",
+        "alternatives": [
+            "Confundir a expansão quantitativa do acesso com a efetiva democratização, ignorando que a precarização da qualidade perpetua a exclusão social",
+            "Atribuir ao neoliberalismo uma política que na verdade foi implementada pelo regime militar",
+            "Superestimar o número de matrículas realizadas nesse período",
+            "Ignorar que o acesso foi ampliado apenas para o ensino superior, não para o básico"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A autora critica a função reprodutora da educação por atribuir o fracasso escolar exclusivamente ao mérito individual do aluno. Essa mesma lógica do 'mérito pessoal' articula-se, na análise da escola privada de elite contemporânea, com qual outro elemento do texto?",
+        "alternatives": [
+            "Com a promoção de valores de consumo, competição e individualismo que naturalizam as desigualdades como resultado de esforço pessoal",
+            "Com a função redentora que tenta corrigir distorções através da filantropia empresarial",
+            "Com o projeto desenvolvimentista nacional e popular que valoriza a competição no mercado global",
+            "Com a neutralidade da escola que evita discutir questões estruturais de classe"
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

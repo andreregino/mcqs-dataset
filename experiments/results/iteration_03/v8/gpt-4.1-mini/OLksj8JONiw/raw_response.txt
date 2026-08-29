@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considere uma amostra de água e uma amostra de cloreto de sódio dissolvido em água. Qual das seguintes afirmativas explica corretamente a interação entre as moléculas e íons nesse sistema?",
+        "alternatives": [
+            "Os íons Na⁺ interagem com a região parcialmente negativa da água, enquanto os íons Cl⁻ interagem com a parte parcialmente positiva das moléculas de água.",
+            "Os íons Na⁺ interagem com a parte positiva da água, e os íons Cl⁻ são repelidos pelas moléculas de água polares.",
+            "As moléculas de água ao redor dos íons Na⁺ e Cl⁻ ficam desorganizadas, causando a precipitação imediata do sal.",
+            "A dissolução do cloreto de sódio ocorre pela interação exclusiva entre os íons, sem participação das moléculas de água."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que uma molécula de dióxido de carbono é polar porque as ligações C=O são covalentes polares. Qual é o equívoco dessa afirmação?",
+        "alternatives": [
+            "Ele não considerou que a geometria linear da molécula faz com que os momentos dipolares das ligações se anulem.",
+            "Ele confundiu o conceito de dipolo temporário com dipolo permanente.",
+            "Ele ignorou a diferença de eletronegatividade entre o carbono e o oxigênio.",
+            "Ele confundiu ligação de hidrogênio com dipolo induzido."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a seguinte proposta: 'Para aumentar a temperatura de ebulição de uma substância formada por moléculas polares, basta aumentar o tamanho da molécula para amplificar a superfície de contato.' Esta avaliação é correta para todas as substâncias? Justifique.",
+        "alternatives": [
+            "Não, porque moléculas com ligação de hidrogênio podem ter pontos de ebulição maiores independentemente do tamanho da molécula.",
+            "Sim, pois maior superfície molecular sempre implica forcas intermoleculares mais fortes e maior ponto de ebulição.",
+            "Não, porque o tamanho da molécula não influencia a intensidade das forças de dipolo-dipolo.",
+            "Sim, pois moléculas menores não possuem dipolos permanentes."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se a interação entre moléculas apolares dependesse exclusivamente da polaridade permanente, qual impacto observamos nos pontos de ebulição dos hidrocarbonetos lineares ao aumentar o número de átomos de carbono?",
+        "alternatives": [
+            "Os pontos de ebulição não mudariam significativamente, pois essas moléculas são apolares e só interagem por dipolos temporários.",
+            "Os pontos de ebulição aumentariam progressivamente pelo aumento das forças dispersivas devido à maior superfície molecular.",
+            "O ponto de ebulição diminuiria porque a polaridade diminui com o aumento dos carbonos.",
+            "Os pontos de ebulição seriam independentes do tamanho molecular e só dependeriam da temperatura ambiente."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Compare a interação intermolecular entre amônia (NH₃) e metano (CH₄) quanto ao tipo e intensidade das forças envolvidas, considerando suas estruturas moleculares.",
+        "alternatives": [
+            "A amônia apresenta ligação de hidrogênio, resultando em interações mais fortes que as forças de dipolo induzido predominantes no metano, que é apolar.",
+            "O metano apresenta ligações de hidrogênio mais fortes que a amônia devido à geometria tetraédrica dos seus átomos.",
+            "As forças intermoleculares em ambos são dipolos permanentes, mas a amônia é menos polar que o metano, com consequente ponto de ebulição menor.",
+            "A interação no metano é exclusivamente iônica, enquanto na amônia são forças de London."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um laboratório deseja separar misturas de hidrocarbonetos com diferentes pontos de ebulição por destilação fracionada. Se as moléculas tiverem a mesma fórmula molecular mas estruturas diferentes (isômeros), como isso influenciará o processo?",
+        "alternatives": [
+            "Isômeros com menor superfície molecular terão pontos de ebulição menores, facilitando sua separação durante a destilação.",
+            "Isômeros com maior massa sempre terão ponto de ebulição menor, tornando a separação mais difícil.",
+            "A estrutura molecular não influencia o ponto de ebulição, apenas a fórmula molecular determina isso.",
+            "Isômeros não podem ser separados pela destilação porque possuem as mesmas propriedades físicas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que a ligação de hidrogênio ocorre apenas em moléculas que contêm hidrogênio ligado a flúor, oxigênio ou nitrogênio?",
+        "alternatives": [
+            "Porque esses átomos possuem alta eletronegatividade, gerando dipolos permanentes intensos que promovem essa ligação especial.",
+            "Porque somente o hidrogênio pode formar ligações covalentes com esses três elementos.",
+            "Porque as ligações entre hidrogênio e qualquer outro átomo são do tipo iônica e não covalente.",
+            "Porque somente esses elementos organizam as moléculas em estado gasoso."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere o seguinte cenário: um hidreto da família 4A com átomo central de silício apresenta ponto de ebulição maior que o metano (área central carbono). Qual é a explicação para essa diferença de temperatura de ebulição?",
+        "alternatives": [
+            "O silício é maior que o carbono, aumentando a superfície molecular e, consequentemente, as forças intermoleculares por dipolos permanentes e induzidos.",
+            "O silício forma ligações iônicas, enquanto o carbono forma ligações covalentes, elevando a temperatura de ebulição.",
+            "A molécula com silício é apolar enquanto o metano é polar, o que causa força intermolecular maior no silício.",
+            "O ponto de ebulição de moléculas da família 4A depende exclusivamente do peso molecular, e o silício tem peso menor que o carbono."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que as forças de dipolo induzido são tão fortes quanto ligações de hidrogênio, por isso têm efeitos similares no ponto de ebulição das substâncias. Essa afirmação é verdadeira?",
+        "alternatives": [
+            "Não, porque as forças de dipolo induzido são mais fracas e dependem fortemente do tamanho da superfície molecular, enquanto a ligação de hidrogênio é mais forte e específica.",
+            "Sim, pois ambas envolvem a interação do hidrogênio com elementos eletronegativos na molécula.",
+            "Não, porque as forças de dipolo induzido acontecem somente em líquidos e as ligações de hidrogênio acontecem em gases.",
+            "Sim, pois a intensidade dessas forças depende apenas da massa molecular."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise a consequência de aumentar a concentração de moléculas polares em uma solução: qual impacto isso terá sobre as forças intermoleculares e o estado físico da substância?",
+        "alternatives": [
+            "Aumento da atração dipolo-dipolo, tornando mais provável que a substância esteja em estado líquido, devido às forças intermoleculares mais fortes.",
+            "Redução das forças intermoleculares, favorecendo a transição para o estado gasoso da substância.",
+            "Não haverá impacto, pois as moléculas polares não influenciam as forças intermoleculares.",
+            "As forças de repulsão entre as cargas iguais se tornarão predominantes, causando a precipitação do líquido."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

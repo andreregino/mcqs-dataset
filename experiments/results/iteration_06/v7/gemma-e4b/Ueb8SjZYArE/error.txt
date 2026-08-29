@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Um estudante, ao analisar as propriedades de uma transformação que descreve uma rotação, afirma que, se um vetor de posição $\vec{R}$ é transformado para $\vec{R}'$ por uma matriz de rotação $R$, é suficiente que o módulo de $\vec{R}$ seja igual ao módulo de $\vec{R}'$. Qual é a falha mais profunda nesse raciocínio, sob a ótica da Mecânica Analítica?",
+        "alternatives": [
+            "A preservação do módulo vetorial é uma condição necessária, mas não suficiente, pois uma transformação não rotacional, como a dilatação uniforme, também preserva o módulo.",
+            "A condição de preservação de módulo é insuficiente, pois uma rotação exige, adicionalmente, que a matriz de transformação obedeça ao determinante igual a +1 para garantir a orientação do espaço.",
+            "O erro reside em equiparar módulo com a preservação de ângulos, pois o módulo é uma grandeza escalar e os ângulos são grandezas vetoriais que devem ser preservadas separadamente.",
+            "A preservação do módulo é inerente a qualquer transformação linear, portanto, essa afirmação não representa um erro conceitual específico da rotação."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considere um corpo rígido em movimento onde o ângulo de rotação $\theta$ é uma função explícita do tempo, $\theta(t)$. Se, para um ponto específico no corpo, o vetor posição $\vec{R}$ está sendo analisado, qual é a implicação física correta, segundo o formalismo cinemático apresentado?",
+        "alternatives": [
+            "A velocidade linear do ponto será sempre determinada pela taxa de variação do ângulo, $\vec{v} = (d\theta/dt) \cdot \vec{R}$, pois a velocidade angular é sempre paralela ao vetor posição.",
+            "A velocidade linear do ponto é determinada pelo vetor velocidade angular $\vec{\omega}$ multiplicado pelo vetor posição $\vec{R}$, sendo $\vec{v} = \vec{\omega} \times \vec{R}$, onde $\vec{\omega} = (d\theta/dt) \cdot \hat{k}$.",
+            "O vetor velocidade angular $\vec{\omega}$ é sempre nulo em um sistema de coordenadas inercial, pois a rotação descreve apenas a mudança de orientação, não de posição.",
+            "A velocidade do ponto depende unicamente da taxa de variação do ângulo, e não da posição, pois a rotação é uma transformação que preserva a distância, tornando o termo de posição desnecessário."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Na Mecânica Analítica, a descrição de um corpo rígido requer, em geral, ângulos de Euler ($\phi, \theta, \psi$) para mapear todas as suas orientações no espaço. Qual é a vantagem fundamental de utilizar essa sequência de rotações em comparação com a tentativa de expressar o movimento por um único ângulo de rotação em torno de um eixo fixo?",
+        "alternatives": [
+            "A utilização dos ângulos de Euler garante que todas as grandezas tensoriais do corpo sejam automaticamente invariantes sob qualquer rotação, simplificando cálculos de energia.",
+            "A sequência de rotações de Euler permite descrever o movimento de um corpo rígido em relação a um sistema de coordenadas que se move e gira junto com ele (referencial não inercial), algo impossível com uma única rotação fixa.",
+            "Ao utilizar os ângulos de Euler, o vetor velocidade angular $\vec{\omega}$ se torna sempre independente da taxa de variação de cada ângulo ($\phi, \theta, \psi$), simplificando drasticamente a dinâmica.",
+            "A abordagem de Euler permite que o movimento seja decomposto em rotações sucessivas em eixos fixos, o que, por definição, é a única forma analítica de descrever o movimento rotacional."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante propõe que, em um sistema de coordenadas rotacionado, qualquer grandeza escalar (como a massa) é inerentemente invariante. Contudo, ele argumenta que se um tensor de posto 2, $T_{ij}$, for construído a partir de vetores, a transformação dessa grandeza deve ser necessariamente definida apenas pela matriz de rotação $R$, ou seja, $T'_{ij} = R_{ik} R_{jl} T_{kl}$. Avalie a precisão dessa proposição.",
+        "alternatives": [
+            "A proposição é correta, pois, para qualquer grandeza tensorial, a transformação é dada pelo produto de matrizes de rotação cujo número de fatores é igual ao posto do tensor.",
+            "A proposição é incompleta, pois, embora a transformação seja dada pelo produto de matrizes de rotação, a transformação de um tensor de posto 2 requer a utilização de matrizes de rotação na forma inversa, $R^T$, para garantir a invariância.",
+            "A proposição está correta apenas quando o tensor é simétrico. Em geral, a transformação é determinada pela matriz de rotação $R$ e sua transposta $R^T$ simultaneamente.",
+            "O erro reside em assumir que a transformação de um tensor de posto 2 é sempre definida por duas matrizes de rotação, pois, na verdade, a transformação de qualquer tensor de posto $m$ é dada pela contracção de $m$ matrizes de rotação, conforme o conceito de somatório."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Considere uma rotação em torno de um eixo $Z$ (plano $XY$), descrita pela matriz $R_Z(\theta)$. O texto estabelece que a matriz transposta desta rotação é igual à sua inversa ($R_Z^T = R_Z^{-1}$). Se aplicarmos esta propriedade a uma rotação mais geral, descrita pelos ângulos de Euler, como afirmado no texto, qual é a consequência mais robusta que ainda se mantém verdadeira para a matriz de rotação mais geral?",
+        "alternatives": [
+            "A matriz de rotação mais geral sempre possui um determinante igual a $-1$, pois representa uma transformação que inverte a orientação espacial, assim como a matriz transposta.",
+            "A matriz inversa da rotação mais geral é obtida simplesmente invertendo a ordem das rotações de Euler, sem necessidade de realizar a transposição de cada sub-matriz.",
+            "A propriedade fundamental de que a matriz transposta é igual à matriz inversa se mantém válida para a rotação geral, $\mathbf{R}^{-1} = \mathbf{R}^T$, mesmo que a expressão seja complexa em função dos ângulos de Euler.",
+            "A matriz geral de rotação não satisfaz a condição $\mathbf{R}^T = \mathbf{R}^{-1}$, pois a combinação de três rotações em eixos não fixos altera as propriedades de ortogonalidade que definem a transformação."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

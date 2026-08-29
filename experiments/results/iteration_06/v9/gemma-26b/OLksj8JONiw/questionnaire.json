@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um pesquisador está analisando uma série de substâncias para determinar quais podem interagir via ligações de hidrogênio. Entre as opções abaixo, qual molécula possui o requisito estrutural necessário para que esse tipo de interação ocorra?",
+    "alternatives": [
+      "CH₄",
+      "HF",
+      "HCl",
+      "CO₂"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considere o processo de dissolução do nitrato de potássio (KNO₃) em água. Do ponto de vista microscópico, o que descreve corretamente o processo de solvatação dos íons?",
+    "alternatives": [
+      "Os íons K⁺ e NO₃⁻ são transformados em moléculas covalentes apolares pela presença da água.",
+      "As moléculas de água se organizam de modo que o oxigênio (carga parcial negativa) interaja com o K⁺, e os hidrogênios (carga parcial positiva) interajam com o NO₃⁻.",
+      "A água atrai apenas o cátion K⁺, deixando o ânion NO₃⁻ sem qualquer interação eletrostática.",
+      "A interação ocorre exclusivamente por dipolo induzido, onde a água deforma permanentemente a nuvem eletrônica do íon."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao comparar o ponto de ebulição do butano (C₄H₁₀) com o do hexano (C₆H₁₄), observa-se que o hexano possui um ponto de ebulição significativamente maior. Qual a explicação química para essa diferença?",
+    "alternatives": [
+      "O aumento da superfície molecular no hexano favorece uma maior intensidade de dipolos induzidos.",
+      "O hexano possui ligações polares, enquanto o butano é composto apenas por ligações apolares.",
+      "A maior massa molar do hexano altera a natureza da molécula de apolar para polar.",
+      "O aumento do tamanho da molécula reduz a força de atração entre as partículas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante de química afirma que a molécula de dióxido de carbono (CO₂) deve ser altamente polar, pois apresenta ligações covalentes entre átomos de eletronegatividades diferentes. Qual é o erro fundamental no raciocínio desse estudante?",
+    "alternatives": [
+      "As ligações C-O não são covalentes, mas sim iônicas.",
+      "O carbono é menos eletronegativo que o oxigênio, o que impede a formação de dipolos.",
+      "A geometria linear da molécula faz com que a soma vetorial dos momentos de dipolo seja igual a zero.",
+      "A molécula é apolar porque não possui cargas parciais em seus átomos."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao observar o gráfico de pontos de ebulição dos hidretos, nota-se que, embora a tendência geral seja o aumento do ponto de ebulição com o aumento do tamanho do átomo, substâncias como a água (H₂O) apresentam valores inesperadamente altos. Avalie a causa desse fenômeno.",
+    "alternatives": [
+      "A redução da superfície molecular nessas substâncias aumenta a força de dispersão de London.",
+      "A presença de ligações de hidrogênio, decorrentes da alta eletronegatividade do O e do N, intensifica a atração intermolecular.",
+      "Essas moléculas são apolares, o que exige menos energia para a transição de fase.",
+      "A diferença de eletronegatividade nessas moléculas é baixa, o que diminui a interação entre os polos."
+    ],
+    "correct_answer_index": 1
+  }
+]

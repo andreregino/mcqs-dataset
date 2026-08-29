@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Um estudante de engenharia está analisando uma transformação linear $M$ aplicada a vetores no espaço tridimensional. Ele observa que essa transformação possui duas propriedades fundamentais: 1) A distância entre quaisquer dois pontos permanece inalterada após a transformação; e 2) O determinante da matriz $M$ é igual a $1$. Com base nessas evidências, o que se pode concluir sobre a natureza da transformação $M$?",
+        "alternatives": [
+            "Trata-se de uma matriz de rotação.",
+            "Trata-se de uma matriz de reflexão, pois o determinante é unitário.",
+            "Trata-se de uma transformação de escala, pois a distância entre pontos é preservada.",
+            "Trata-se de uma translação, pois o determinante não altera a magnitude dos vetores."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Durante o estudo de um corpo rígido em rotação, um aluno precisa classificar duas grandezas físicas: a massa ($m$) do corpo e o vetor velocidade angular ($\vec{\omega}$). Ao realizar uma rotação do referencial de coordenadas, como essas grandezas se comportam?",
+        "alternatives": [
+            "Ambas são grandezas vetoriais e sofrem transformação conforme a matriz de rotação.",
+            "A massa permanece invariante por ser um escalar, enquanto as componentes do vetor velocidade angular se transformam de acordo com a matriz de rotação.",
+            "A massa muda de magnitude conforme o ângulo de rotação, enquanto a velocidade angular permanece constante.",
+            "Ambas permanecem invariantes, pois a rotação do referencial não altera as propriedades físicas do objeto."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considere um ponto $P$ cuja posição é definida pelo vetor $\mathbf{r}$. Este ponto está sendo observado a partir de um referencial que gira em torno do eixo $Z$ com uma velocidade angular constante $\omega = \frac{d\theta}{dt} \mathbf{k}$. Utilizando o formalismo matricial e a relação de velocidade apresentada no texto, qual é a expressão para a velocidade linear $\mathbf{v}$ desse ponto?",
+        "alternatives": [
+            "$\mathbf{v} = \frac{d\theta}{dt}$",
+            "$\mathbf{v} = \mathbf{r}$",
+            "$\mathbf{v} = \vec{\omega} \times \mathbf{r}$",
+            "$\mathbf{v} = \sin(\theta) \cdot \mathbf{r}$"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto descreve a construção da matriz de rotação mais geral possível utilizando os ângulos de Euler ($\phi, \theta, \psi$). Analise o procedimento de rotação e identifique qual etapa envolve a rotação em torno da 'linha nodal'.",
+        "alternatives": [
+            "A primeira rotação, que ocorre em torno do eixo $Z$ original para estabelecer a linha nodal.",
+            "A segunda rotação, realizada em torno do eixo $X'$ (a própria linha nodal).",
+            "A terceira rotação, que utiliza o ângulo $\psi$ para alinhar os eixos finais.",
+            "A definição inicial do plano de intersecção entre os planos $X, Y$ e $X', Y'$."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao trabalhar com uma matriz de rotação $R$ em torno de um eixo, um engenheiro percebe que a operação de transposição ($R^T$) é extremamente útil para encontrar a matriz inversa ($R^{-1}$). Avalie a validade dessa afirmação com base nas propriedades das matrizes de rotação discutidas no conteúdo.",
+        "alternatives": [
+            "A afirmação é incorreta, pois a transposição altera o determinante da matriz para $-1$.",
+            "A afirmação é correta, pois para matrizes de rotação, a matriz transposta é igual à sua própria inversa.",
+            "A afirmação é correza, mas apenas se o ângulo de rotação for igual a zero.",
+            "A afirmação é incorreta, pois a transposição transforma uma rotação em uma transformação de escala."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

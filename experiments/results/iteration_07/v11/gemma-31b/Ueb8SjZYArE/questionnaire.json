@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante analisa a massa de um corpo e a sua velocidade linear em diferentes sistemas de coordenadas rotacionados. Ele percebe que, enquanto a massa permanece a mesma, as componentes da velocidade mudam. Com base na definição de grandezas apresentada no texto, qual a conclusão correta?",
+    "alternatives": [
+      "A massa é considerada constante, mas isso não a define formalmente como uma grandeza escalar no contexto de rotações.",
+      "A massa é uma grandeza escalar pois é invariante sob a rotação do referencial.",
+      "A velocidade é um escalar que mudou de valor devido à rotação do sistema de coordenadas.",
+      "A massa é um tensor de posto 1, pois não possui direção nem sentido."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um aluno propõe a seguinte matriz para representar uma rotação: ela satisfaz a condição de que a transposta é igual à inversa (Rᵀ = R⁻¹), porém, ao calcular seu determinante, o resultado é -1. O que se pode afirmar sobre essa matriz?",
+    "alternatives": [
+      "Ela não é uma matriz de rotação, pois a definição exige que o determinante seja obrigatoriamente +1.",
+      "Ela é uma matriz de rotação válida, pois a preservação da distância (RᵀR = I) é a única condição necessária.",
+      "Ela representa uma rotação em torno de um eixo invertido, o que justifica matematicamente o determinante negativo.",
+      "Ela é uma matriz de rotação, mas é válida apenas para a descrição de ângulos infinitesimais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Imagine dois pontos, P1 e P2, pertencentes a um corpo rígido em rotação pura em torno de um eixo fixo. P1 está a 1 metro do eixo e P2 está a 3 metros. Sabendo que ambos compartilham a mesma velocidade angular ω, qual a relação entre suas velocidades lineares?",
+    "alternatives": [
+      "P1 possui maior velocidade linear por estar mais próximo do centro de rotação, reduzindo o arco percorrido.",
+      "P1 e P2 possuem a mesma velocidade linear, já que a taxa de variação do ângulo (ω) é idêntica para todo o corpo rígido.",
+      "P2 possui uma velocidade linear três vezes maior que a de P1, pois a velocidade linear depende da posição do ponto em relação ao eixo.",
+      "A relação entre as velocidades depende exclusivamente do determinante da matriz de rotação aplicada ao corpo."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um pesquisador está estudando uma grandeza física que, ao sofrer uma transformação de coordenadas, altera-se conforme o produto de quatro matrizes de rotação. De acordo com a classificação de postos apresentada no texto, como essa grandeza deve ser classificada?",
+    "alternatives": [
+      "Como um vetor, pois é resultado de transformações lineares sucessivas.",
+      "Como um escalar, pois o produto de múltiplas rotações pode resultar em uma identidade.",
+      "Como um tensor de posto 2, pois as matrizes de rotação utilizadas são sempre de dimensão 3x3.",
+      "Como um tensor de posto 4, pois o posto é determinado pela quantidade de matrizes de rotação no produto de transformação."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um programador tenta simular a orientação de um satélite no espaço utilizando apenas uma matriz de rotação em torno do eixo Z para ajustar a posição do aparelho. Ele percebe, porém, que o satélite não consegue atingir todas as orientações possíveis. Qual a falha conceitual na abordagem do programador?",
+    "alternatives": [
+      "Ele deveria ter utilizado a matriz transposta em vez da original para inverter o sentido da rotação.",
+      "Ele ignorou que a rotação geral de um corpo rígido exige a combinação de três rotações sucessivas, como os ângulos de Euler.",
+      "Ele deveria ter utilizado a aproximação de ângulos pequenos para que a rotação fosse infinitesimal e, portanto, mais abrangente.",
+      "Ele deveria ter utilizado um referencial fixo em vez de um referencial preso ao corpo para evitar a dependência de eixos."
+    ],
+    "correct_answer_index": 1
+  }
+]

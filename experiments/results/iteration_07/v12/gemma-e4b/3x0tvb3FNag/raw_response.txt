@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Ao analisar as funções da educação escolar, a sociologia da educação diferencia a função reprodutora da função transformadora. Se a função reprodutora é caracterizada pela legitimação e reprodução das estruturas sociais existentes, qual é o erro de raciocínio que um estudante comete ao confundir a função reprodutora com a simples 'manutenção do status quo' sem considerar seu caráter ideológico?",
+        "alternatives": [
+            "A. O erro reside em não perceber que a função reprodutora não se limita à simples manutenção, mas atua ativamente na legitimação das desigualdades, transformando-as em aparente destino natural do indivíduo.",
+            "B. O erro é achar que a reprodutividade implica que a escola deve necessariamente falhar, pois o seu papel seria apenas espelhar a realidade sem tentar corrigi-la.",
+            "C. O erro é considerar que a função reprodutora só existe em sociedades não capitalistas, sendo irrelevante para o contexto moderno.",
+            "D. O erro é acreditar que, uma vez que a escola reproduz desigualdades, ela automaticamente cumpre sua função transformadora."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O texto enfatiza que, para a sociologia da educação, o ser humano é produzido e construído ao longo de um processo histórico e cultural, superando o estado de 'ser inacabado' ao nascer. Considerando essa perspectiva, qual é a implicação sociológica mais profunda dessa visão de humanização?",
+        "alternatives": [
+            "A. Que a biologia define o potencial máximo de desenvolvimento humano, e a cultura serve apenas como um complemento opcional. (Distrator: Confunde a capacidade biológica com o determinismo cultural).",
+            "B. Que a capacidade de ser plenamente humano está condicionada à adesão passiva às normas sociais estabelecidas pela família e pelo clã. (Distrator: Reduz a agência humana à passividade).",
+            "C. Que a condição de 'ser humano' em sociedade é um projeto histórico e cultural que exige a consciência e a capacidade de intervenção na realidade social. (Resposta Correta: Reflete o conceito de humanização como um processo ativo e histórico).",
+            "D. Que, uma vez que o indivíduo adquire o conhecimento básico, sua humanização está completa, tornando irrelevantes os processos de transformação social subsequentes. (Distrator: Representa uma visão estática e incompleta do desenvolvimento humano)."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Historicamente, a escola moderna se consolida com o advento da industrialização e do capitalismo, assumindo um papel institucional de integração cultural, como afirma o texto. Se considerarmos que a escola moderna, por definição, carrega concepções de mundo e não é neutra, qual é o principal risco sociológico ao tratar a educação como um mero mecanismo de 'transmissão cultural' neutra?",
+        "alternatives": [
+            "A. Subestimar a função redentora da escola, pois ignorar que a transmissão cultural sempre implica um filtro de interesses de poder. (Resposta Correta: Reconhece que a transmissão não é neutra, mas sim um ato político).",
+            "B. Ignorar o papel da família e do clã, que eram as instituições primárias antes da modernidade. (Distrator: Foca em um erro cronológico, e não no erro conceitual da neutralidade).",
+            "C. Promover um ideal de homogeneidade social, forçando todos os indivíduos a aderir ao mesmo modelo de produção industrial. (Distrator: É uma consequência possível, mas não o principal risco conceitual da neutralidade).",
+            "D. Assumir que a escola, ao transmitir cultura, está cumprindo sua função meramente reprodutora, sem espaço para o desenvolvimento crítico. (Distrator: Confunde o risco da neutralidade com o resultado de uma função específica)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A professora Tozoni Reis critica a função redentora da educação, argumentando que ela tende a considerar como 'distorção' aquilo que é, na verdade, estrutural na sociedade moderna (exemplo: a desigualdade social dentro do capitalismo). Qual é o erro de raciocínio que se comete ao adotar exclusivamente a perspectiva da função redentora para resolver problemas sociais profundos?",
+        "alternatives": [
+            "A. Assumir que a escola possui um poder de intervenção ilimitado sobre as leis econômicas globais, desconsiderando os determinantes macroestruturais do sistema. (Resposta Correta: O erro é superestimar a capacidade da escola isolada, ignorando a estrutura maior).",
+            "B. Negar que a educação possa, sob certas condições, gerar melhorias sociais tangíveis, focando apenas na impossibilidade estrutural. (Distrator: É o oposto do erro, pois a função redentora visa justamente a melhoria).",
+            "C. Limitar a análise ao aspecto moral, julgando a desigualdade como falha ética do indivíduo, e não como um produto do sistema. (Distrator: É um erro de análise, mas não captura a profundidade da crítica estrutural feita pela autora).",
+            "D. Priorizar a reforma pedagógica sobre a reforma política, crendo que a mudança de métodos de ensino resolverá a questão da desigualdade. (Distrator: Embora seja um debate real, não captura a essência da crítica de que a desigualdade é estrutural ao modo de produção)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O texto descreve a ascensão do modelo neoliberal na educação brasileira, caracterizado pela 'inclusão excludente' e pela privatização. Em contrapartida, o modelo de desenvolvimento econômico nacional e popular (anos 60/70) defendia um projeto de sociedade diferente. Ao comparar esses modelos, qual é a inferência mais precisa sobre a natureza do poder na educação brasileira, segundo a análise sociológica apresentada?",
+        "alternatives": [
+            "A. Ambos os modelos, neoliberal e desenvolvimentista, visavam, fundamentalmente, a expansão do acesso, sendo a diferença apenas metodológica. (Distrator: Ignora a natureza ideológica e os objetivos distintos de cada modelo).",
+            "B. O neoliberalismo e o desenvolvimentismo nacionalista representam formas distintas de controle social, sendo que a lógica do mercado se impôs ao projeto popular pela sua eficiência aparente. (Resposta Correta: Captura o conflito ideológico e o mecanismo de imposição do modelo dominante).",
+            "C. A privatização, inerente ao neoliberalismo, sempre resultou em melhor qualidade, o que prova a superioridade da lógica de mercado sobre qualquer projeto estatal. (Distrator: É uma simplificação extrema e ignora a crítica da autora sobre a qualidade e a elite atendida).",
+            "D. Ambos os projetos priorizaram o crescimento econômico em detrimento da formação cidadã, sendo a diferença apenas o grau de intervenção estatal. (Distrator: Reduz ambos os projetos a um único foco, negligenciando a crítica à formação cidadã em ambos os contextos)."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

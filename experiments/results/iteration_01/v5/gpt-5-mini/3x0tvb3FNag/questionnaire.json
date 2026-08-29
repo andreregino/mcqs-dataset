@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Segundo o texto lido, por que a sociologia da educação considera a educação um processo de humanização?",
+    "alternatives": [
+      "Porque, embora sejamos biologicamente humanos ao nascer, a vida em sociedade exige aprendizagens históricas e culturais que formam comportamentos e consciência social.",
+      "Porque a educação é essencialmente a transmissão de conhecimentos técnicos necessários ao trabalho na modernidade.",
+      "Porque somente a escola é capaz de humanizar; outras instâncias como família e clã perderam essa função na modernidade.",
+      "Porque a humanização ocorre automaticamente com o desenvolvimento biológico das crianças, sem necessidade de práticas culturais sistemáticas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O texto afirma que \"a escola não é neutra\". Essa afirmação significa, principalmente, que:",
+    "alternatives": [
+      "A escola dissemina concepções de mundo e valores dos grupos sociais que disputam o poder, promovendo algumas ideias e não outras.",
+      "A escola, por definição, trata igualmente todas as culturas e visões de mundo, sendo neutra em suas ações.",
+      "A escola só transmite conhecimentos técnicos e científicos, sem qualquer influência de valores sociais.",
+      "A neutralidade da escola depende exclusivamente da postura individual dos professores, não da instituição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a principal crítica que a autora faz à função 'redentora' da educação escolar?",
+    "alternatives": [
+      "Que ela atribui à família e à igreja a responsabilidade exclusiva pela educação das crianças.",
+      "Que ela reduz os problemas educacionais a falhas individuais, culpando os alunos pelo fracasso escolar.",
+      "Que ela trata desigualdades estruturais do capitalismo como meras distorções que poderiam ser corrigidas apenas pela ação da escola.",
+      "Que ela preconiza a neutralidade política da escola como solução para conflitos sociais."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "De acordo com o texto, quais transformações históricas contribuíram para a escola assumir a função educadora na modernidade?",
+    "alternatives": [
+      "A industrialização, a urbanização e a formação de novas classes sociais, que exigiram uma instituição especializada para formar crianças e jovens.",
+      "A volta do poder monárquico e a centralização do ensino nas cortes reais.",
+      "A intensificação das funções do clã e da tribo, que transferiram a responsabilidade educacional para instituições locais.",
+      "A redução do papel do Estado e a privatização imediata de toda a educação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo a análise da professora Marília Tozoni Reis, qual foi um efeito central da agenda neoliberal sobre a educação pública brasileira desde os anos 1990?",
+    "alternatives": [
+      "Ampliou radicalmente o acesso à escola pública, mas aprofundou a crise de qualidade, estimulou privatizações e consolidou a visão da educação como serviço no mercado.",
+      "Reduziu a privatização do ensino e fortaleceu de modo universal a qualidade da escola pública.",
+      "Eliminou a desigualdade educacional ao priorizar certificação e uso de estatísticas para distribuir recursos.",
+      "Transformou a escola pública no principal agente de redistribuição econômica e de redução imediata das desigualdades."
+    ],
+    "correct_answer_index": 0
+  }
+]

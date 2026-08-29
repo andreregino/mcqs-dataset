@@ -1,0 +1,51 @@
+[Música]
+
+Na aula de hoje, nós vamos estudar cargas em movimento, que podem constituir um caminho fechado. Um caminho fechado por uma carga em movimento chama-se circuito. Portanto, a maior parte da aula será dedicada a resolver circuitos, que, no fundo, nada mais é do que calcular correntes.
+
+Antes de começarmos propriamente a fazer cálculos, vamos conceituar o que é um circuito elétrico. Neste primeiro slide, a ideia de um circuito é uma associação, um arranjo de componentes elétricos que constituem um caminho (ou mais) para o percurso da corrente. Os componentes que conhecemos bem são, pelo menos, o resistor e um capacitor. Já houve uma aula dedicada a esses dois. Hoje, nós vamos conhecer um terceiro elemento, embora já tenhamos informações básicas sobre ele, que é a fonte de força eletromotriz.
+
+Então, o que significa resolver um circuito elétrico? Resolver um circuito é calcular o valor e o sentido que cada corrente tem no percurso que ela puder descrever. Para manter uma corrente em um circuito, é necessário ter um dispositivo que mantenha uma diferença de potencial entre dois de seus extremos. 
+
+Antes de discutir melhor essa afirmação, vamos fazer uma analogia mecânica que eu acho que ajuda muito a entender o papel de uma fonte de força eletromotriz. Você está vendo aqui uma plataforma. Existe um desnível entre a plataforma superior e a plataforma inferior. Eu tenho um conjunto de bolinhas que começo a soltar. Então, eu as solto, elas caem em uma canaleta e passam por uma plataforma de nível mais baixo. Quando meu estoque de bolinhas acabar, esse fluxo, ou essa corrente de bolinhas, acabará. 
+
+O que é preciso fazer, ou qual é uma possível solução para manter o fluxo? Agora, a corrente de bolinhas precisa que alguém venha aqui, pegue uma bolinha daqui de baixo e leve essa bolinha para lá. Ele leva, joga, leva, joga, porque a bolinha sozinha não vence essa diferença de potencial gravitacional que lhe é adversa. Assim, acontece com a carga elétrica; ela precisa que um agente externo forneça energia para constituir, assim, um caminho fechado para a corrente.
+
+Vamos pensar no circuito elétrico mais elementar, que é constituído de uma bateria. Essa bateria mantém entre os seus terminais uma diferença de potencial constante. As cargas que constituem uma corrente são cargas positivas, então a corrente sai daqui. Quando a carga chega a um potencial mais alto e, depois, a um potencial mais baixo, encontra um campo elétrico adverso dentro da bateria. Assim, uma carga positiva sozinha não vence um campo elétrico adverso.
+
+Por analogia com as bolinhas, é necessário que algum agente forneça energia potencial elétrica para essa carga. Para que ela ganhe energia potencial, precisamos de uma fonte de força eletromotriz, cujo símbolo nos circuitos é \( \mathcal{E} \). Portanto, qual o papel da fonte? Fornecer energia para uma carga de modo a levá-la de um potencial mais baixo para um potencial mais alto.
+
+Agora, vamos definir o que é uma força eletromotriz. Esse nome pode causar confusão porque, na verdade, não estamos falando de força nenhuma. Por razões históricas, dá-se esse nome. A força eletromotriz é a razão entre o trabalho ou a energia que ela fornece por uma carga \( dq \). Assim, podemos dizer que a força eletromotriz está medida em volts. De maneira ampla, classifica-se as fontes de força eletromotriz em duas grandes classes: a fonte ideal, que não tem resistência nenhuma à passagem de corrente, e a fonte real, que tem uma pequena resistência interna.
+
+Vamos discutir dois possíveis métodos para calcular a corrente em um circuito que só tem um caminho, chamado de malha. Nesse circuito, a corrente flui da seguinte forma: a fonte fornece energia para passar de um ponto ao outro. O primeiro método para calcular a corrente é através da energia, que é uma conservação de energia. 
+
+Por exemplo, a potência dissipada em um resistor \( P = I^2R \) e a energia \( dU = PD \cdot dt \). A energia dissipada na resistência pela fonte leva à relação \( \mathcal{E} dq = I \cdot dt \), sendo a corrente \( I = \frac{dq}{dt} \). Por conservação de energia, a energia fornecida pela fonte é igual à energia dissipada. Logo, temos que:
+
+\[
+\mathcal{E} I = RI
+\]
+
+Portanto, a corrente \( I = \frac{\mathcal{E}}{R} \) para o circuito mais simples, que contém apenas uma fonte ideal e um resistor. Se a fonte tiver uma resistência interna \( r \), então a corrente será \( I = \frac{\mathcal{E}}{R + r} \). 
+
+Caso haja várias resistências penduradas, a corrente diminuirá. Agora, um segundo método para calcular correntes é através do potencial. A diferença de potencial \( V_A - V_B \) é a integral do campo elétrico através de um caminho. 
+
+Podemos quebrar essa diferença de potencial em vários pedaços. Se começarmos em um ponto e dermos uma volta no circuito fechado, a soma das variações de potencial será nula, segundo a Regra de Kirchhoff.
+
+Em um circuito com resistores em série, a diferença de potencial total é a soma das diferenças através de cada resistor. Portanto, a resistência equivalente para resistores em série é dada pela soma: 
+
+\[
+R_{eq} = R_1 + R_2 + R_3
+\]
+
+Para resistores em paralelo, a resistência equivalente \( R_{eq} \) é dada por:
+
+\[
+\frac{1}{R_{eq}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3}
+\]
+
+Esses conceitos são fundamentais para resolver circuitos. Vamos fazer um exemplo prático com um circuito contendo resistores e fontes de tensão para solidificar esses entendimentos. 
+
+A gente pode começar a analisar um circuito com uma resistência \( R_1 \), uma fonte \( \mathcal{E}_1 \), uma resistência \( R_2 \) e uma fonte \( \mathcal{E}_2 \). O objetivo será determinar a corrente no circuito e a diferença de potencial entre dois pontos. Vamos aplicar as regras de Kirchhoff para resolver esse circuito.
+
+Para corrente em um circuito, devemos aplicar as regras individualmente a cada nó e malha. Isso permitirá calcular todos os valores de corrente e entender o comportamento do circuito de forma integral.
+
+[Música]

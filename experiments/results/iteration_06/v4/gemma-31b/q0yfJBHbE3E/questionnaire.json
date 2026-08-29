@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Se um Secretário Municipal de Educação desejasse aplicar o conceito de 'educação integral' conforme descrito no projeto dos 'Guias de Potenciais Educativos', qual das seguintes ações seria a mais coerente com essa abordagem?",
+    "alternatives": [
+      "Mapear bibliotecas, clubes e centros culturais do entorno escolar para integrá-los ao processo de aprendizagem dos alunos. (CORRETA - Aplica o conceito de romper a limitação da sala de aula e utilizar os potenciais do território)",
+      "Ampliar a carga horária das escolas de 5 para 8 horas diárias, mantendo a estrutura curricular vigente. (ERRO: confunde 'educação integral' com 'escola de tempo integral'/quantidade de horas)",
+      "Substituir o currículo nacional por um currículo baseado exclusivamente nas características do território local. (ERRO: interpreta 'ir além do currículo' como 'substituir o currículo')",
+      "Firmar parcerias com empresas de tecnologia para equipar todas as salas de aula com computadores modernos. (ERRO: foca em recursos materiais/ferramentas em vez da dimensão integral do cidadão e do território)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao comparar a primeira fase (2011-2016) com a segunda fase (a partir de 2023) do programa Bolsa Verde, qual é a mudança fundamental na lógica de atuação da política pública?",
+    "alternatives": [
+      "A transição de um modelo de transferência de renda com ações pontuais para um modelo de desenvolvimento socioeconômico e ambiental integrado. (CORRETA - Analisa a evolução de 'pequenas ações não contínuas' para um caráter socioeconômico)",
+      "A mudança do foco em famílias em extrema pobreza para a exclusão de quem não possui a posse formal da terra. (ERRO: contradiz o texto, que afirma que populações sem posse de terra são assistidas)",
+      "A substituição da responsabilidade do Estado pelo monitoramento ambiental, transferindo-a integralmente aos beneficiários. (ERRO: ignora que o Estado continua provendo assistência técnica e extensão rural)",
+      "A alteração do público-alvo, deixando de atender ribeirinhos para focar exclusivamente em reservas indígenas. (ERRO: reduz o escopo do programa, ignorando a diversidade de comunidades citadas)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O programa Bolsa Verde é citado como alinhado aos Objetivos de Desenvolvimento Sustentável (ODS) da ONU. De que maneira o programa operacionaliza, na prática, a intersecção entre a erradicação da pobreza e a ação contra a mudança global do clima?",
+    "alternatives": [
+      "Ao condicionar a sobrevivência financeira de comunidades vulneráveis à preservação e monitoramento dos ecossistemas locais. (CORRETA - Analisa a relação de dependência mútua entre renda e preservação)",
+      "Ao priorizar a erradicação da fome através de transferências financeiras incondicionais, independentemente do impacto ambiental. (ERRO: ignora a condicionalidade do compromisso de cuidar da região)",
+      "Ao focar na implementação de indústrias de inovação tecnológica dentro das reservas extrativistas para gerar empregos. (ERRO: confunde ODS de crescimento econômico/indústria com a realidade socioambiental do Bolsa Verde)",
+      "Ao garantir a posse da terra para todos os beneficiários como pré-requisito para o recebimento do auxílio trimestral. (ERRO: confunde o suporte do estado com a garantia jurídica de propriedade da terra)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "A parceria entre a Prefeitura de São Paulo e a Fundação Itaú Social para a criação dos 'Guias de Potenciais Educativos' exemplifica a gestão de redes colaborativas. O que diferencia esse arranjo de uma contratação de serviço público tradicional?",
+    "alternatives": [
+      "A sinergia entre diferentes atores (Estado, terceiro setor e pesquisa) para resolver uma demanda reprimida de forma multidimensional. (CORRETA - Analisa a natureza da rede colaborativa e a complexidade do problema)",
+      "A transferência total da gestão educacional municipal para a iniciativa privada, reduzindo os custos do governo. (ERRO: assume erroneamente que a parceria é uma terceirização da gestão)",
+      "A utilização de ferramentas digitais e sites para a divulgação de dados, tornando o processo transparente. (ERRO: confunde a ferramenta de comunicação com a estrutura da rede colaborativa)",
+      "O foco exclusivo no aumento estatístico do percentual de alunos em tempo integral para superar a média nacional. (ERRO: confunde um indicador de resultado com a natureza da parceria estratégica)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O texto discute que as motivações de um voluntário corporativo são diferentes das de um cidadão que participa do orçamento participativo. Se um gestor de projetos ignorar essas diferenças na mobilização de pessoas, qual seria a consequência mais provável?",
+    "alternatives": [
+      "Uma queda na eficácia do engajamento, pois as estratégias de motivação não estariam alinhadas aos perfis e expectativas de cada grupo. (CORRETA - Aplica a análise sobre motivações distintas ao risco de gestão)",
+      "Um conflito jurídico imediato, já que o orçamento participativo é uma obrigação legal do cidadão, enquanto o voluntariado é opcional. (ERRO: assume erroneamente que a participação cidadã é uma obrigação legal)",
+      "A impossibilidade de utilizar a internet para divulgar as vagas, pois voluntários corporativos não utilizam redes sociais. (ERRO: cria uma limitação inexistente sobre o uso de tecnologia)",
+      "Um aumento nos custos operacionais, visto que voluntários corporativos exigem remuneração financeira superior aos voluntários civis. (ERRO: contradiz a própria definição de 'voluntariado')"
+    ],
+    "correct_answer_index": 0
+  }
+]

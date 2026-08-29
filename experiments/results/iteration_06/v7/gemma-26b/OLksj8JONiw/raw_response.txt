@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Ao comparar as interações intermoleculares presentes no metano ($CH_4$) e no metanol ($CH_3OH$), qual conclusão é correta quanto à natureza dessas forças?",
+        "alternatives": [
+            "O metano apresenta dipolos permanentes, enquanto o metatorial apresenta apenas dipolos induzidos.",
+            "O metanol apresenta ligações de hidrogênio, uma interação mais forte que as forças de dispersão de London presentes no metano.",
+            "Ambos interagem exclusivamente por dipolos induzidos, pois o carbono é um elemento de baixa eletronegatividade.",
+            "A intensidade das interações no metano é maior que no metanol devido à maior superfície de contato da molécula de $CH_4$."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um químico sintético desenvolveu dois isômeros do decano ($C_{10}H_{22}$): um de cadeia linear e outro altamente ramificado. Sabendo que as interações de dipolo induzido dependem da superfície de contato molecular, como o ponto de ebulição do isômero ramificado se comportará em relação ao linear?",
+        "alternatives": [
+            "Será maior, pois a ramificação aumenta a densidade da nuvem eletrônica, intensificando a força de London.",
+            "Será menor, pois a forma ramificada reduz a superfície de contato efetiva entre as moléculas, dificultando a interação.",
+            "Será igual, pois a força de London depende exclusivamente do número total de elétrulos da molécula, que é idêntico nos isômeros.",
+            "Será maior, pois a ramificação cria dipolos permanentes no centro da molécula que não existiam na forma linear."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante, ao analisar o gráfico de pontos de ebulição de hidretos, afirmou: 'O ponto de ebulição da água é excepcionalmente alto porque a molécula de $H_2O$ é muito mais pesada e possui uma superfície molecular muito maior que a do $HF$ ou da $NH_3$'. Qual é o equívoco conceitual nessa afirmação?",
+        "alternatives": [
+            "O erro está em acreditar que o peso molecular é o único fator que determina o ponto de ebulição de substâncias polares.",
+            "O erro está em ignorar que a água possui ligações de hidrogênio, que elevam o ponto de ebulição além da tendência prevista pela massa molecular.",
+            "O erro está em afirmar que a água é mais pesada, visto que o $HF$ e o $NH_3$ possuem massas moleculares superiores.",
+            "O erro está em considerar a geometria angular, pois a massa molecular não tem relação com a intensidade das forças intermoleculares."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considere uma molécula de dióxido de carbono ($CO_2$), que possui ligações polares, mas é uma molécula apolar devido à sua geometria linear. Se substituirmos o átomo de carbono central por um átomo que force a molécula a adotar uma geometria angular, mantendo a natureza das ligações, qual seria o impacto mais provável sobre as propriedades físicas da substância?",
+        "alternatives": [
+            "O ponto de ebulição diminuiria, pois a molécula passaria a ter um momento de dipolo resultante maior.",
+            "A substância deixaria de apresentar interações de London, pois essas forças só existem em moléculas apolares.",
+            "A substância passaria a apresentar interações dipolo-dipolo permanentes, o que tenderia a aumentar seu ponto de ebulição.",
+            "A substância permaneceria apolar, mas suas interações de dipolo induzido seriam intensificadas pela nova geometria."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Em um processo de destilação fracionada de uma mistura de hidrocarbonetos, observa-se que o aumento da cadeia carbônica de $C_4$ (butano) para $C_6$ (hexano) eleva significativamente o ponto de ebulição. Avalie a eficidade do uso do 'tamanho da superfície molecular' como critério de separação para uma mistura complexa contendo isômeros (moléculas com a mesma fórmula molecular, mas estruturas diferentes).",
+        "alternatives": [
+            "O critério é insuficiente, pois isômeros possuem superfícies de contato distintas e, portanto, pontos de ebulição diferentes.",
+            "O critério é perfeito, uma vez que a força de London é o único fator que determina a volatilidade de compostos apolares.",
+            "O critério é eficaz, dado que a ramificação não altera a intensidade das forças de dipolo induzido em hidrocarbonetos.",
+            "O critério é limitado, pois apenas a diferença de eletronegatividade entre os átomos pode alterar o ponto de ebulição em cadeias saturadas."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

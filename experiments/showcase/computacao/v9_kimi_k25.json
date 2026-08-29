@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um engenheiro de dados precisa classificar clientes em dois grupos distintos. Ao analisar a distribuição dos dados em duas dimensões, ele percebe que é possível traçar uma única linha reta que separa perfeitamente as duas classes, sem nenhuma sobreposição. Considerando os princípios de configuração de topologia discutidos no texto, qual a arquitetura mais adequada e eficiente para resolver esse problema?",
+    "alternatives": [
+      "Uma MLP com duas camadas ocultas, contendo 10 neurônios cada, para capturar nuances não lineares dos dados",
+      "Um único neurônio perceptron, capaz de aprender a reta de separação linear",
+      "Três neurônios em uma camada oculta, formando um polígono convexo ao redor de uma das classes",
+      "Uma rede sem camada de entrada, apenas com neurônios de saída, simplificando o processamento"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao analisar as curvas de erro de treinamento de uma Multilayer Perceptron, um estudante observa que, após mil épocas, tanto o erro no conjunto de treino quanto no de validação permanecem altos e próximos entre si, sem sinais de redução significativa. O estudante conclui que a rede sofre de superajuste (overfitting) e propõe a aplicação imediata de técnicas de regularização. Qual o equívoco fundamental no raciocínio desse estudante?",
+    "alternatives": [
+      "Ele confunde underfitting (viés alto) com overfitting; a solução adequada seria aumentar a complexidade do modelo ou o tempo de treino, e não regularizar",
+      "Ele interpreta corretamente o cenário, mas a regularização é inadequada neste caso específico",
+      "Ele deveria ter aumentado a taxa de aprendizado em vez de preocupar-se com regularização",
+      "O cenário descrito é fisicamente impossível, pois erros altos em treino e validação sempre indicam falta de dados"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere que um pesquisador está trabalhando com um conjunto de dados que evoluiu de 2 atributos (X1, X2) para 5.000 atributos, mantendo o mesmo padrão de separação subjacente. Se ele pretendesse utilizar o método manual de \"traçar retas ou planos visualmente\" para definir a topologia da rede neural, qual seria a consequência direta e inevitável dessa mudança de dimensionalidade?",
+    "alternatives": [
+      "O número de neurônios na camada de saída deveria ser multiplicado por 2.500 para manter a proporção dimensional",
+      "A separação linear se tornaria automaticamente suficiente, eliminando a necessidade de camadas ocultas",
+      "O método de força bruta se tornaria o único viável, tornando os métodos empíricos obsoletos",
+      "Tornar-se-ia impossível visualizar os dados para traçar manualmente as superfícies de separação, inviabilizando essa abordagem heurística visual"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Compare o método de busca em grade (grid search) com o método empírico incremental para configuração de topologia de redes neurais, conforme discutido no contexto de problemas de alta dimensionalidade. Qual alternativa melhor descreve a diferença fundamental entre essas abordagens, considerando a viabilidade prática?",
+    "alternatives": [
+      "Busca em grade explora exaustivamente um espaço pré-definido de hiperparâmetros, enquanto o método empírico adapta dinamicamente a arquitetura baseada no feedback do erro de treino/validação, podendo convergir mais rapidamente sem testar todas as combinações",
+      "Busca em grade é restrita a redes com apenas uma camada oculta, enquanto o método empírico permite múltiplas camadas",
+      "Método empírico requer obrigatoriamente a utilização de validação cruzada k-fold, enquanto busca em grade utiliza apenas divisão simples treino-teste",
+      "Busca em grade garante encontrar a arquitetura globalmente ótima, enquanto o método empírico converge sempre para mínimos locais ruins"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um cientista de dados diagnosticou dois cenários distintos em seus experimentos: (Cenário X) O erro de treino é baixo, mas o erro de validação é alto e crescente; (Cenário Y) Tanto o erro de treino quanto o de validação são altos e similares. Considerando o comportamento do viés (bias) e da variância, qual o par diagnóstico-intervenção adequado?",
+    "alternatives": [
+      "Cenário Y indica underfitting (alto viés), sugerindo aumento de neurônios/camadas; Cenário X indica overfitting (alta variância), sugerindo regularização ou redução de complexidade",
+      "Ambos os cenários indicam falta de dados, sendo a única solução viável a coleta de mais amostras",
+      "Cenário Y indica overfitting, exigindo parada antecipada; Cenário X indica underfitting, exigindo mais épocas de treino",
+      "Cenário Y indica taxa de aprendizado muito alta; Cenário X indica taxa de aprendizado muito baixa"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um pesquisador iniciou a configuração empírica de uma rede partindo da topologia mais simples possível (sem camadas ocultas), mas observou que o erro de treino permanece estagnado em patamar elevado. Simultaneamente, ele está utilizando uma taxa de aprendizado fixa e relativamente baixa, sem empregar o termo de momento. Como esses fatores se relacionam na análise da causa do problema?",
+    "alternatives": [
+      "A ausência de momento é irrelevante em regiões de alto erro, sendo a topologia a única culpada",
+      "A taxa de aprendizado pequena prova que o erro elevado é estritamente devido à arquitetura insuficiente",
+      "O erro alto demonstra definitivamente a necessidade de se adicionar imediatamente múltiplas camadas ocultas",
+      "O erro persistente pode ser tanto por incapacidade do modelo linear (viés) quanto por lentidão/instabilidade na convergência devida aos hiperparâmetros de otimização"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Avalie a seguinte proposta para um problema de classificação: \"Utilizar uma MLP profunda com 8 camadas ocultas e 200 neurônios em cada camada, mesmo sabendo que o problema pode ser adequadamente resolvido com uma única camada oculta contendo apenas 3 neurônios. A arquitetura maior garantirá generalização superior e tempo de treinamento equivalente.\"",
+    "alternatives": [
+      "A proposta é adequada pois redes maiores sempre generalizam melhor, independentemente da complexidade do problema",
+      "A proposta é inadequada pois viola o princípio da parcimônia, aumentando custo computacional desnecessário e elevando o risco de overfitting sem benefício na generalização",
+      "A proposta é necessária apenas se o conjunto de dados for pequeno (menos de 1000 amostras)",
+      "A proposta é indiferente desde que se utilize mini-batches de tamanho 1 durante o treinamento"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante sugere inverter a estratégia empírica apresentada no texto: começar com uma rede excessivamente complexa (muitas camadas e neurônios) e, gradualmente, remover estruturas até observar o aumento do erro de validação. Ele argumenta que assim \"chega-se mais rápido a uma solução aceitável\". Identifique a falha lógica primária nessa abordagem invertida.",
+    "alternatives": [
+      "A falha é técnica: não é possível remover neurônios de uma rede já treinada sem re-treinamento completo",
+      "O método é matematicamente equivalente ao proposto no texto, apenas com ordem reversa das operações",
+      "A estratégia é válida apenas para problemas com menos de 100 dimensões, tornando-se inválida em alta dimensionalidade",
+      "A estratégia inverte a lógica de parcimônia e pode resultar em convergência impraticável ou estagnação em mínimos locais ruins, além de alto custo computacional inicial"
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Considere uma MLP treinando em uma região do espaço de parâmetros onde o gradiente é muito pequeno (platô), utilizando taxa de aprendizado fixa e relativamente alta, mas sem termo de momento. O treinamento apresenta oscilações instáveis sem progresso consistente. Se o pesquisador introduzir um termo de momento significativo mantendo a mesma taxa de aprendizado alta, qual o efeito esperado mais provável sobre a dinâmica de otimização?",
+    "alternatives": [
+      "A oscilação será completamente eliminada e a convergência será imediata para o mínimo global",
+      "O momento pode ajudar a atravessar a região plana, mas a taxa alta mantém o risco de instabilidade e overshooting em vales estreitos posteriores",
+      "O momento automaticamente reduzirá a taxa de aprendizado efetiva, tornando o treinamento equivalente a usar uma taxa decrescente",
+      "A rede sofrerá overfitting imediato devido à inércia dos pesos, antes mesmo de minimizar o erro de treino"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Em um projeto com dados de alta dimensionalidade (10.000 atributos), um time propõe: \"Utilizar busca em grade testando 5 números de camadas × 5 números de neurônios × 3 taxas de aprendizado, avaliando cada combinação por validação cruzada 10-fold, pois isso é mais eficiente que força bruta completa.\" Avalie criticamente a viabilidade dessa proposta no contexto dos desafios computacionais discutidos.",
+    "alternatives": [
+      "É viável pois reduziu a complexidade de exponencial para polinomial, tornando-se tratável em grande porte",
+      "É inviável pois em alta dimensionalidade apenas algoritmos genéticos podem ser utilizados para busca de topologia",
+      "Embora seja uma simplificação da força bruta, permanece proibitivamente custosa pois cada treino em 10.000 dimensões consome recursos significativos, exigindo abordagem empírica incremental adaptativa",
+      "É inviável porque a validação cruzada não pode ser aplicada a redes neurais com mais de duas camadas ocultas"
+    ],
+    "correct_answer_index": 2
+  }
+]

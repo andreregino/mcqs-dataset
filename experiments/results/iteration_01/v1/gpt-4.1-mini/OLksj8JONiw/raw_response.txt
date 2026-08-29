@@ -1,0 +1,59 @@
+```json
+[
+    {
+        "stem": "Por que, apesar das ligações covalentes polares no dióxido de carbono (CO₂), a molécula é considerada apolar?",
+        "alternatives": [
+            "Porque a soma vetorial dos momentos de dipolo das ligações é zero devido à geometria linear da molécula.",
+            "Porque as ligações covalentes possuem eletronegatividade igual entre os átomos.",
+            "Porque a molécula tem uma geometria angular semelhante à água.",
+            "Porque o carbono é um átomo pequeno e não gera dipolos.",
+            "Porque a molécula forma ligações de hidrogênio que anulam os dipolos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual o fenômeno descrito quando as moléculas de água se organizam ao redor dos íons Na⁺ e Cl⁻ durante a dissolução do sal de cozinha?",
+        "alternatives": [
+            "Solvatação, envolvendo a orientação das moléculas polares da água em torno dos íons com os polos de carga oposta.",
+            "Ionização, com a quebra das ligações iônicas do sal em moléculas de água.",
+            "Ligação covalente polar, entre os íons e as moléculas de água formando novas moléculas.",
+            "Dipolos induzidos, onde a água induz cargas permanentes nos íons.",
+            "Interação apolar, pois as moléculas de água são apolares e apenas envolvem os íons."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que hidretos do segundo período, como a água, a amônia e o HF, apresentam pontos de ebulição maiores do que o esperado pela tendência geral baseada no tamanho da molécula?",
+        "alternatives": [
+            "Porque nessas moléculas ocorre a ligação de hidrogênio, decorrente de ligações altamente polares envolvendo F, O ou N com hidrogênio.",
+            "Porque possuem moléculas muito grandes que aumentam a superfície e a força das interações dispersivas.",
+            "Porque essas substâncias formam compostos iônicos ao invés de covalentes.",
+            "Porque possuem elétrons de valência em maior quantidade que aumentam as interações apolares.",
+            "Porque apresentam baixo peso molecular que diminui a volatilidade e aumenta o ponto de ebulição."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual é a principal diferença entre as forças intermoleculares que ocorrem em moléculas apolares e aquelas que ocorrem em moléculas polares?",
+        "alternatives": [
+            "Em moléculas apolares, as forças são dipolos induzidos temporários (forças dispersivas), enquanto em polares as forças envolvem dipolos permanentes entre polos de cargas parciais.",
+            "Em moléculas apolares há sempre ligação de hidrogênio, o que não ocorre nas polares.",
+            "Nas moléculas apolares existem ligações iônicas fortes, enquanto nas polares as forças são fracas e temporárias.",
+            "As moléculas apolares apresentam interações mais fortes, devido à sua geometria plana.",
+            "As forças intermoleculares são iguais em ambos os casos, pois dependem somente da massa molecular."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual fator explica o aumento do ponto de ebulição em hidrocarbonetos lineares à medida que aumenta o número de átomos de carbono, como no caso do butano, hexano e moléculas maiores?",
+        "alternatives": [
+            "O aumento da superfície molecular favorece as forças de dipolos induzidos, aumentando a intensidade da interação entre moléculas.",
+            "Aumenta a polaridade das ligações C-H conforme mais carbonos são adicionados, gerando dipolos permanentes.",
+            "A formação de ligações de hidrogênio entre os hidrocarbonetos maiores aumenta seu ponto de ebulição.",
+            "As moléculas maiores formam íons em solução que elevam o ponto de ebulição.",
+            "A geometria das moléculas deixa de ser linear e torna-se angular, aumentando os dipolos permanentes."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

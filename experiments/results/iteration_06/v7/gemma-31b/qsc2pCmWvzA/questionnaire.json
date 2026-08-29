@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação deseja validar a viabilidade comercial de um novo aplicativo de nuvem e, simultaneamente, fundamentar a base teórica de sua pesquisa. Para isso, ele decide utilizar o Google Scholar e o Google Trends. Qual análise a seguir descreve a aplicação correta e a distinção funcional entre essas duas ferramentas no contexto de um projeto integrador?",
+    "alternatives": [
+      "O Google Scholar deve ser usado para medir o volume de buscas e a popularidade do tema, enquanto o Google Trends serve para identificar as lacunas teóricas nos artigos científicos.",
+      "Ambas as ferramentas servem para a identificação do 'estado da arte', diferindo apenas no fato de que o Scholar foca em publicações recentes e o Trends em publicações clássicas.",
+      "O Google Trends fornece dados estratégicos sobre o interesse do mercado e tendências de consumo, ao passo que o Google Scholar permite a análise da base teórica e a evolução acadêmica do tema.",
+      "O Google Scholar é a ferramenta ideal para identificar a demanda de usuários em tempo real, enquanto o Google Trends é utilizado para encontrar autores com alta contagem de citações."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Durante a fase de busca de gaps, um aluno encontra um artigo extremamente influente, com centenas de citações, publicado em 2015, que aborda exatamente a tecnologia que ele pretende desenvolver. O aluno conclui que, devido ao alto número de citações e à profundidade do texto, esse trabalho define o 'estado da arte' atual e que ele deve basear seu projeto integralmente nele. Qual é o erro fundamental no raciocínio do aluno?",
+    "alternatives": [
+      "O erro está em confiar em artigos com muitas citações, pois a quantidade de referências não garante a qualidade técnica do material.",
+      "O equívoco reside em ignorar que, em áreas de evolução rápida como aplicativos em nuvem, o 'estado da arte' exige a análise de publicações muito mais recentes (geralmente dos últimos 3 a 5 anos).",
+      "A falha está em utilizar a base teórica antes de definir a questão norteadora, invertendo a ordem lógica do projeto integrador.",
+      "O erro é acreditar que um único artigo, independentemente da data, possa suprir a necessidade de realizar uma planilha com os dez trabalhos mais citados."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considere a seguinte afirmação de um estudante sobre a estrutura de seu relatório final: 'A conclusão do meu projeto integrador será um resumo detalhado de todas as etapas de desenvolvimento do software e a descrição das ferramentas de nuvem que utilizei'. Com base nos conceitos de projeto integrador apresentados, por que essa visão está incorreta?",
+    "alternatives": [
+      "Porque a conclusão deve focar exclusivamente na apresentação dos resultados numéricos, e não na descrição das ferramentas.",
+      "Porque o resumo das etapas de desenvolvimento pertence à seção de metodologia, e a conclusão deve ser a resposta direta à questão norteadora e ao objetivo inicial.",
+      "Porque a conclusão deve ser idêntica à hipótese levantada no início do projeto, sem a necessidade de analisar se a lacuna foi ou não suprida.",
+      "Porque a conclusão deve ser escrita antes da identificação do gap para que o aluno saiba exatamente onde quer chegar com o desenvolvimento."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um desenvolvedor decide utilizar a rede social ResearchGate para identificar gaps de pesquisa. Ao navegar, ele encontra diversas perguntas de usuários com a estrutura 'Como resolver o problema X no software Y?'. Ele propõe transformar essa dúvida comum em seu projeto integrador. Avalie essa proposta considerando a metodologia de busca de gaps.",
+    "alternatives": [
+      "A proposta é inviável, pois perguntas em redes sociais não possuem rigor científico e, portanto, não podem ser consideradas 'gaps' de pesquisa.",
+      "A proposta é excelente e suficiente, pois a existência de uma dúvida pública em uma rede social prova automaticamente que o gap existe e que não há solução no estado da arte.",
+      "A proposta é válida como ponto de partida para identificar uma necessidade real, mas requer a validação posterior via literatura técnica para garantir que a solução já não foi implementada.",
+      "A proposta é limitada, pois gaps de pesquisa devem ser extraídos exclusivamente das conclusões de artigos acadêmicos, e não de interações sociais."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Imagine que você está analisando a seção de 'Conclusões' de dez artigos recentes sobre bancos de dados em nuvem. Você percebe que a maioria dos autores afirma que 'embora a eficiência de processamento seja alta, a latência em regiões remotas ainda é um desafio não resolvido'. Qual a consequência lógica dessa observação para a formulação do seu projeto?",
+    "alternatives": [
+      "Isso indica que a área de latência está saturada e que qualquer nova tentativa de projeto nessa direção será redundante.",
+      "Isso prova que o estado da arte já resolveu o problema da latência, mas os autores antigos ainda não atualizaram seus textos.",
+      "Isso caracteriza a identificação de um gap concreto, permitindo que você formule uma hipótese de que seu projeto pode suprir essa lacuna específica.",
+      "Isso sugere que você deve abandonar a pesquisa sobre bancos de dados em nuvem e migrar para uma área onde as conclusões dos artigos sejam definitivas."
+    ],
+    "correct_answer_index": 2
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "No contexto da implementação de políticas de educação integral, como o projeto 'Guias de Potenciais Educativos dos Territórios', a eficácia da política pública não reside apenas na ampliação do tempo de permanência do aluno na escola, mas principalmente em:",
+    "alternatives": [
+      "na padronização dos conteúdos curriculares para que sejam aplicáveis a qualquer região do país.",
+      "na centralização dos recursos pedagógicos e tecnológicos dentro das salas de aula para evitar distrações externas.",
+      "na integração entre a escola e os equipamentos de cultura, saúde e esporte presentes no território.",
+      "na redução da participação de agentes externos para garantir a autonomia do corpo docente."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um gestor público afirma que: 'O programa Bolsa Verde, em sua fase atual, deve ser tratado como uma política de transferência de renda puramente assistencialista, visto que seu objetivo central é apenas o combate à pobreza extrema em áreas de difícil acesso'. Com base na análise do texto, qual é o equívoco conceitual dessa afirmação?",
+    "alternatives": [
+      "O erro está em ignorar que o programa foca apenas na assistência técnica e na inclusão socioprodutiva, e não no auxílio financeiro.",
+      "A afirmação é incorreta porque o programa possui um caráter socioambiental, vinculando o suporte econômico à conservação e ao uso sustentável dos recursos naturais.",
+      "O erro reside em acreditar que o programa atende apenas comunidades ribeirinhas, negligenciando as comunidades quilombolas.",
+      "A afirmação falha ao não considerar que o programa é uma estratégia de controle social e não de desenvolvimento local."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considere a seguinte proposta de política ambiental urbana: 'Para combater a crise climática, o foco deve ser exclusivamente na preservação de biomas e na redução de emissões, deixando as questões de desigualdade social e padrões de consumo para outras agendas de desenvolvimento'. Avalie essa proposta à luz dos Objetivos de Desenvolvimento Sustentável (ODS) discutidos no texto.",
+    "alternatives": [
+      "A proposta é coerente com os ODS, pois a agenda ambiental deve ser tratada de forma isolada para evitar a complexidade das questões sociais.",
+      "A proposta é limitada, pois os ODS pressupõem que a sustentabilidade ambiental é indissociável da erradicação da pobreza e da redução das desigualdades.",
+      "A proposta é eficaz, uma vez que a mudança global do clima é o único objetivo que possui impacto direto sobre a economia e a indústria.",
+      "A proposta é correta, visto que o consumo responsável é uma consequência da preservação ambiental e não uma causa necessária."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao gerenciar um programa de voluntariado, um coordenador decide aplicar a mesma estratégia de comunicação e incentivo para atrair tanto colaboradores de empresas (voluntariado corporativo) quanto cidadãos para conselhos de orçamento participativo. Considerando as dinâmicas de redes colaborativas, qual é a falha estratégica dessa abordagem?",
+    "alternatives": [
+      "A estratégia falha por não oferecer recompensas financeiras para os participantes do orçamento participativo.",
+      "A estratégia ignora que as motivações para o trabalho voluntário corporativo e para a participação cidadã são distintas e exigem gestões sensíveis a essas diferenças.",
+      "A estratégia é ineficaz porque o uso da internet para divulgação deve ser restrito apenas ao voluntariado corporativo.",
+      "A estratégia falha por não focar no crescimento profissional do voluntário, que é a única motivação possível para o setor privado."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Se um governo decidir implementar uma política de educação integral sem realizar o mapeamento dos 'potenciais educativos' do território, qual seria a consequência mais provável para a gestão dessa política?",
+    "alternatives": [
+      "O aumento da eficiência pedagógica, devido ao foco exclusivo no currículo formal e no tempo de aula.",
+      "A descentralização excessiva, o que impediria a aplicação de metas nacionais de educação.",
+      "A fragilização da política, pois ela perderia a capacidade de articular a educação com as demandas e recursos da comunidade local.",
+      "A redução dos custos públicos, uma vez que a gestão de redes exige maior investimento em infraestrutura sanitária e esportiva."
+    ],
+    "correct_answer_index": 2
+  }
+]

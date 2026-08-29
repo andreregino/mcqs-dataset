@@ -1,0 +1,31 @@
+[Música] 
+
+Na aula de hoje, nós vamos estudar um circuito novo, inserido no rol dos circuitos que contêm corrente variável. Contudo, será um novo tipo de corrente: uma corrente oscilatória. Em contraposição às correntes que vimos até agora em circuitos como RC e RL, que eram correntes transientes, este circuito apresenta correntes e cargas que oscilam no tempo, gerando campos elétricos e magnéticos também oscilatórios. Essas oscilações recebem o nome de oscilações eletromagnéticas.
+
+Portanto, o circuito que iremos analisar é o circuito LC, que é aquele que sobra da tríade entre RLC. Já estudamos RC e RL, e agora falta o LC, que é um circuito que apresenta correntes e tensões oscilatórias. 
+
+Vamos começar a introdução. Até agora, estudamos circuitos RC e RL, que eram circuitos com cargas e correntes assintóticas ou exponencialmente decrescentes. Hoje, nós vamos estudar o circuito LC. Veremos que as grandezas, como corrente e tensão, vão variar senoidal ou cossenoidalmente, com um determinado período \(T\) e uma frequência angular \(\omega_0\). Essas oscilações produzem campos variáveis, constituindo o que chamamos de oscilações eletromagnéticas. 
+
+Por enquanto, vamos nos concentrar em um circuito LC sem resistência, que é constituído apenas de um indutor e de um capacitor. Vamos supor que a condição inicial é que o capacitor esteja carregado com uma carga máxima. Essa carga, então, fluirá através do circuito constituindo uma corrente. No instante inicial, a corrente no indutor é nula. Sem perda de tempo, se estamos falando, então, de correntes e cargas que variam com um determinado período, faremos um diagrama esquemático dessas situações.
+
+O circuito é formado por um capacitor e um indutor. No instante \(t = 0\), o capacitor está totalmente carregado com carga \(Q\), com a polaridade positiva. Nesse instante, toda a energia do sistema está na forma elétrica. Lembrando que a energia magnética é \( \frac{1}{2}L I^2 \) e, se não há corrente, não há energia magnética. Assim, no instante \(t = 0\), toda a energia está no capacitor, que começa a se descarregar como uma corrente, começando a aparecer energia magnética.
+
+A carga do capacitor diminui e, após um quarto do período, ele se descarregou completamente. A corrente no indutor, então, é máxima. Nessa situação, toda a energia está na forma magnética. A corrente continua fluindo, passando a carregar o capacitor com a polaridade oposta. Então, nessa situação, as duas energias são iguais. A corrente continua nesse sentido até carregar o capacitor novamente com sua carga máxima. Com isso, a corrente é nula, mas agora com a polaridade oposta. Após meio período, a situação é igual à inicial, mas com a polaridade do capacitor invertida.
+
+O que começa a acontecer agora? O capacitor começa a se descarregar novamente, e após um quarto do período, está totalmente descarregado, restando apenas a energia magnética. As energias voltam a ser iguais, e assim voltamos à estaca zero. Vocês perceberam esse ciclo oscilante e essa troca, esse intercâmbio nas formas de energia \(U\) e \(E\).
+
+Agora, vamos simular esses estágios. A situação que temos aqui: essa chave carrega originalmente o capacitor com uma polaridade positiva. Quando a chave é mudada, o circuito começa a trocar as formas de energia. Quando a carga do capacitor diminui, a corrente começa a crescer até se anular. Quando se anula, a corrente passa a fluir no outro sentido, carregando o capacitor com a polaridade oposta. 
+
+Vamos fazer uma analogia importante, considerando que muitos de vocês podem não ter tido a oportunidade de estudar um oscilador harmônico. Aqui, existe uma analogia entre o circuito LC, que estamos estudando, e um sistema mecânico trivial, como um sistema massa-mola. Quando você estica a mola, uma força restauradora elástica surge, puxando para a posição de equilíbrio. Este sistema oscila em torno da posição inicial, atingindo valores máximos que chamamos de elongação. 
+
+Um estudo das energias em um sistema massa-mola tem dois tipos principais de energia: a energia potencial elástica, que é \( \frac{1}{2}kx^2 \), e a energia cinética, que é \( \frac{1}{2}mv^2 \). Ao soltar a massa em elongação máxima, ela só tem potencial. Quando passa pela posição de equilíbrio, tem apenas cinética. Essas duas formas de energia se transformam uma na outra, mas como a força restauradora é conservativa, a energia total do sistema é constante.
+
+No circuito LC, temos os mesmos princípios. Supondo que, como falamos na tela, a carga inicial é máxima e não há corrente. Esse sistema tem energia elétrica, que é \( \frac{1}{2}\frac{Q^2}{C} \), e a energia magnética do indutor é \( \frac{1}{2}LI^2 \), que se transformam uma na outra. Como não há elementos dissipativos, a soma das energias é uma constante.
+
+Vamos então resolver esse sistema integralmente. A energia total desse sistema é uma constante \(U\). A análise das energias no circuito LC nos mostrará que, assim como no sistema massa-mola, temos oscilações. A equação diferencial que nós estabelecemos se assemelha àquela do oscilador harmônico, e as soluções obtidas nos ajudarão a entender melhor esse comportamento oscilatório.
+
+Agora, as condições iniciais que determinam a solução física do sistema serão fundamentais. Suponha que para \(t = 0\), \(Q = Q_0\) e \(I = 0\). Daqui, podemos determinar as constantes do sistema e as energias em se alternando entre a forma elétrica e magnética. A soma das energias em todo o ciclo nos mostrará que a energia total se mantém constante, refletindo o comportamento do sistema oscilatório.
+
+Concluindo, você notará que as oscilações no circuito LC têm um comportamento similar ao do oscilador harmônico, e a energia total será sempre a mesma, independente do instante de deslocamento.
+
+[Música]

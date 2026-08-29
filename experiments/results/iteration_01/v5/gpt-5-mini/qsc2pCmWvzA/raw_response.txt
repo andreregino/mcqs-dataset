@@ -1,0 +1,131 @@
+{
+    "planning": {
+        "central_concepts": [
+            "Busca de gaps (identificação de lacunas de pesquisa)",
+            "Estado da arte e revisão bibliográfica",
+            "Ferramentas modernas de busca e análise (Google Scholar, Google Trends, ResearchGate, Mendeley, PeerJ)",
+            "Questão norteadora, hipótese e relação com objetivo/conclusão",
+            "Análise de tendências e definição de público/cliente"
+        ],
+        "concept_relations": [
+            "A identificação de gaps depende de uma revisão do estado da arte: sem conhecer o que já foi feito não se consegue delimitar a lacuna.",
+            "Ferramentas modernas (Google Scholar, ResearchGate) suportam a revisão do estado da arte; Google Trends agrega informação de interesse/mercado, complementando a análise acadêmica.",
+            "A questão norteadora deriva do objetivo do projeto e orienta hipóteses; a conclusão do trabalho deve responder a essa questão.",
+            "Analisar tendências e público/cliente (via Google Trends e redes) ajuda a validar a relevância prática do gap identificado.",
+            "Gaps muitas vezes são explicitados na seção final (conclusão/future work) dos trabalhos revisados, servindo de fonte direta para novas pesquisas."
+        ],
+        "common_misconceptions": [
+            "Confiar em Google Trends como substituto de revisão científica (achar que tendência de busca é evidência acadêmica).",
+            "Acreditar que trabalhos com muitas citações garantem que não existe gap (ou que são sempre superiores).",
+            "Pensar que qualquer aplicativo existente não pode gerar oportunidade de pesquisa; se já existe, não há gap.",
+            "Assumir que ferramentas modernas (ResearchGate, Mendeley) tornam desnecessário o uso de bases tradicionais como Scopus/SciELO.",
+            "Considerar que apenas materiais muito antigos (mais de 3 anos) são úteis — ou, inversamente, que somente o último ano é suficiente."
+        ],
+        "question_planning": [
+            {
+                "question_id": 1,
+                "concept_alvo": "Busca de gaps / Estado da arte",
+                "nivel_cognitivo": "Compreensão",
+                "tipo_de_raciocinio": "Reconhecimento/Definição",
+                "distractor_rationale": [
+                    "A: confunde lacuna de pesquisa com ausência de documentação histórica (equívoco comum)",
+                    "C: reduz gap a erro experimental isolado (impreciso para pesquisa aplicada)",
+                    "D: interpreta gap apenas como inexistência de aplicativo no mercado (muito restrito)"
+                ]
+            },
+            {
+                "question_id": 2,
+                "concept_alvo": "Ferramentas modernas (Google Scholar vs Google Trends)",
+                "nivel_cognitivo": "Aplicação / Análise",
+                "tipo_de_raciocinio": "Comparação funcional",
+                "distractor_rationale": [
+                    "A e D: invertem funções e demonstram confusão entre ferramentas (equívoco comum)",
+                    "C: sugere equivalência absoluta entre ferramentas acadêmicas e de mercado (erro conceitual)"
+                ]
+            },
+            {
+                "question_id": 3,
+                "concept_alvo": "Horizonte temporal para revisão (estado da arte)",
+                "nivel_cognitivo": "Lembrança / Aplicação",
+                "tipo_de_raciocinio": "Escolha baseada em recomendação",
+                "distractor_rationale": [
+                    "B e D: extremos que rejeitam a recomendação prática (muito antigos ou sem filtros)",
+                    "C: exagera a necessidade de recência absoluta (muito restritivo)"
+                ]
+            },
+            {
+                "question_id": 4,
+                "concept_alvo": "Onde localizar gaps em trabalhos acadêmicos",
+                "nivel_cognitivo": "Aplicação",
+                "tipo_de_raciocinio": "Localização / Inferência",
+                "distractor_rationale": [
+                    "A e B: confundem seções do artigo e suas funções (equívocos comuns)",
+                    "D: interpreta referências como fonte direta de lacunas (plausível mas incorreto)"
+                ]
+            },
+            {
+                "question_id": 5,
+                "concept_alvo": "Função das plataformas ResearchGate, Mendeley, PeerJ",
+                "nivel_cognitivo": "Análise / Avaliação",
+                "tipo_de_raciocinio": "Avaliação de utilidade",
+                "distractor_rationale": [
+                    "B: superestima substituição completa de bases tradicionais (equívoco)",
+                    "C: desqualifica ferramentas úteis como meramente experimentais (generalização indevida)",
+                    "D: assume custo/obrigatoriedade onde não existe (equívoco sobre modelo de uso)"
+                ]
+            }
+        ]
+    },
+    "questions": [
+        {
+            "stem": "No contexto da aula, o que significa 'gap' (lacuna) em pesquisa aplicada a aplicativos com banco de dados na nuvem?",
+            "alternatives": [
+                "Falta de documentação histórica sobre um aplicativo.",
+                "Necessidade ou oportunidade identificada a partir do estado da arte que exige investigação ou desenvolvimento.",
+                "Erro experimental isolado que impede a replicação de resultados.",
+                "Aplicativo inexistente no mercado, independentemente de base teórica."
+            ],
+            "correct_answer_index": 1
+        },
+        {
+            "stem": "Assinale a alternativa que apresenta corretamente a função do Google Scholar e do Google Trends conforme discutido no texto.",
+            "alternatives": [
+                "Google Scholar mede o interesse de busca ao longo do tempo; Google Trends indexa publicações científicas.",
+                "Google Scholar é usado para localizar literatura acadêmica; Google Trends mostra a evolução do interesse/volume de buscas ao longo do tempo.",
+                "Ambos são equivalentes e oferecem dados científicos e de mercado de forma idêntica.",
+                "Google Scholar é uma rede social de pesquisadores; Google Trends é uma plataforma para publicar artigos."
+            ],
+            "correct_answer_index": 1
+        },
+        {
+            "stem": "Qual é a recomendação de horizonte temporal para busca de literatura/estado da arte proposta no texto?",
+            "alternatives": [
+                "Pesquisar preferencialmente nos últimos 3 anos, no máximo 5; trabalhos com mais de 6–7 anos provavelmente já foram respondidos.",
+                "Ignorar trabalhos recentes e focar apenas em clássicos com mais de 10 anos.",
+                "Buscar apenas publicações do último ano, pois o campo muda muito rápido.",
+                "Aceitar trabalhos de qualquer época sem filtros; a idade das publicações não é relevante."
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Segundo o texto, onde é mais comum encontrar sugestões explícitas de gaps e oportunidades para pesquisa dentro de um trabalho acadêmico?",
+            "alternatives": [
+                "Na seção de introdução, onde estão descritos todos os resultados e lacunas futuras.",
+                "No resumo/abstract, onde se fazem recomendações para pesquisas futuras.",
+                "Na seção de conclusão (ou 'future work'), onde os autores indicam oportunidades não resolvidas.",
+                "Na seção de referências, pois as lacunas estão nas citações utilizadas."
+            ],
+            "correct_answer_index": 2
+        },
+        {
+            "stem": "Sobre ferramentas como ResearchGate, Mendeley e PeerJ, qual afirmação está em acordo com o texto?",
+            "alternatives": [
+                "ResearchGate é uma rede social para pesquisadores útil para identificar discussões, colaborar e detectar gaps; PeerJ acelera publicação sem necessariamente perder qualidade; Mendeley auxilia na gestão de referências.",
+                "Essas ferramentas substituem completamente bases acadêmicas tradicionais como Scopus ou SciELO.",
+                "São todas ferramentas experimentais que não devem ser usadas em pesquisa séria.",
+                "São serviços pagos obrigatórios para qualquer pesquisa acadêmica."
+            ],
+            "correct_answer_index": 0
+        }
+    ]
+}

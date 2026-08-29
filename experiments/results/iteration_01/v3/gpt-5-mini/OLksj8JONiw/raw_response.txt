@@ -1,0 +1,62 @@
+[
+    {
+        "stem": "Em uma situação em que cloreto de sódio (NaCl) é dissolvido em água, como as moléculas de água se organizam ao redor do cátion Na+ e do ânion Cl-?",
+        "alternatives": [
+            "O Na+ fica circundado pelas partes negativas das moléculas de água (oxigênios) e o Cl- pelas partes positivas (hidrogênios).",
+            "O Na+ fica circundado pelas partes positivas das moléculas de água (hidrogênios) e o Cl- pelas partes negativas (oxigênios).",
+            "Tanto o Na+ quanto o Cl- ficam circundados predominantemente pelos oxigênios das moléculas de água.",
+            "Tanto o Na+ quanto o Cl- ficam circundados predominantemente pelos hidrogênios das moléculas de água."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "APLICAR",
+        "bloom_category": "O aluno precisa aplicar o conceito de solvatação e orientação dipolar ao cenário da dissolução de um sal em água"
+    },
+    {
+        "stem": "Compare a tendência geral do ponto de ebulição dos hidretos das famílias 4A a 7A com a exceção observada para os hidretos do segundo período (NH3, H2O, HF). Qual explicação é coerente com o conteúdo apresentado?",
+        "alternatives": [
+            "Em geral, o ponto de ebulição aumenta com o tamanho atômico devido ao aumento da superfície e das interações dipolares; contudo, os hidretos do segundo período apresentam pontos de ebulição mais altos do que o esperado devido à formação de ligações de hidrogênio fortes (H ligado a F, O ou N).",
+            "O ponto de ebulição segue exclusivamente a massa molar; os hidretos do segundo período têm valores discrepantes apenas por erro experimental em medidas antigas.",
+            "A tendência é que pontos de ebulição diminuam com o aumento do tamanho atômico porque moléculas maiores têm menor polaridade; as exceções do segundo período são causadas por caráter iônico desses hidretos.",
+            "Os hidretos menores do segundo período apresentam pontos de ebulição maiores unicamente devido à maior quantidade de elétrons de valência, não tendo relação com ligações de hidrogênio."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "ANALISAR",
+        "bloom_category": "O aluno precisa analisar a relação entre tamanho atômico, interações intermoleculares e a exceção causada por ligações de hidrogênio nos hidretos do segundo período"
+    },
+    {
+        "stem": "Explique por que o ponto de ebulição de hidrocarbonetos (apolares) aumenta quando se adicionam carbonos à cadeia, mesmo na ausência de ligações de hidrogênio.",
+        "alternatives": [
+            "Porque o aumento da superfície molecular favorece dipolos induzidos (forças de dispersão), intensificando as interações intermoleculares e exigindo mais energia para vaporizar a substância.",
+            "Porque ao adicionar carbonos a moléculas apolares elas se tornam automaticamente polares, aumentando assim a atração entre dipolos permanentes.",
+            "Porque a presença de mais carbonos cria necessariamente ligações de hidrogênio entre cadeias hidrocarbonadas próximas.",
+            "Porque compostos maiores sempre contêm impurezas que elevam artificialmente o ponto de ebulição em relação aos menores."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "COMPREENDER",
+        "bloom_category": "O aluno precisa explicar como o aumento da superfície molecular eleva as forças de dispersão e, consequentemente, o ponto de ebulição dos hidrocarbonetos"
+    },
+    {
+        "stem": "Avalie a seguinte afirmação: 'A ligação de hidrogênio ocorre sempre que há grande diferença de eletronegatividade entre os átomos de uma ligação covalente HX.' Qual é a principal limitação dessa afirmação conforme a aula?",
+        "alternatives": [
+            "A afirmação é imprecisa: ligações de hidrogênio exigem que o hidrogênio esteja ligado especificamente a F, O ou N; não basta apenas uma grande diferença de eletronegatividade entre quaisquer átomos.",
+            "A afirmação está correta: qualquer grande diferença de eletronegatividade entre átomos ligados ao hidrogênio sempre gera ligação de hidrogênio.",
+            "A afirmação é errada porque ligações de hidrogênio ocorrem somente em compostos iônicos, independentemente da diferença de eletronegatividade.",
+            "A afirmação é incompleta: a ocorrência de ligação de hidrogênio depende unicamente da massa molar do composto, não da eletronegatividade."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "AVALIAR",
+        "bloom_category": "O aluno precisa avaliar a validade de uma afirmação sobre requisitos para formação de ligações de hidrogênio e identificar sua principal limitação"
+    },
+    {
+        "stem": "Quais são os átomos que, quando ligados ao hidrogênio, permitem a formação de ligações de hidrogênio conforme descrito na aula?",
+        "alternatives": [
+            "Flúor (F), Oxigênio (O) e Nitrogênio (N).",
+            "Cloro (Cl), Enxofre (S) e Fósforo (P).",
+            "Oxigênio (O), Enxofre (S) e Selênio (Se).",
+            "Flúor (F), Cloro (Cl) e Bromo (Br)."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "LEMBRAR",
+        "bloom_category": "O aluno precisa recordar quais átomos específicos possibilitam a formação de ligações de hidrogênio"
+    }
+]

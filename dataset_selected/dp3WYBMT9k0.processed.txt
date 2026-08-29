@@ -1,0 +1,27 @@
+E aí, [Música] olá pessoal! Tudo bem? Bem-vindos à aula 2 da semana 1 da disciplina de Sistemas Computacionais. Hoje, nós vamos falar sobre a breve história da Computação, abordando a evolução da arquitetura de computação.
+
+Como vimos na nossa aula passada, os computadores podem ser estudados em termos de seu desenvolvimento conforme as tecnologias de cada época. Além disso, temos que considerar as ambições desse período; por exemplo, computadores desenvolvidos durante a guerra alteraram as características da tecnologia.
+
+Começaremos discutindo os computadores mecânicos. Entre 1642 e 1945, o cientista francês Blaise Pascal construiu uma máquina de calcular, que era uma máquina mecânica de manivela. Embora não seja considerado um computador, ela já realizava operações de adição e subtração. Trinta anos depois, o matemático alemão Gottfried Wilhelm Leibniz construiu outra máquina mecânica, semelhante às calculadoras simples de bolso, que, além das operações básicas, também realizava multiplicação e divisão.
+
+No século 19, temos a contribuição de Charles Babbage, que projetou a máquina analítica, composta por quatro componentes fundamentais: a parte de armazenagem (que remete à nossa memória), a unidade de cálculo (que se relaciona ao processador) e a seção de entrada, que era uma leitora de cartões perfurados, além da saída, que também era perfurada. Essa máquina seguia instruções dessas cartões e executava operações, mostrando uma estrutura semelhante aos computadores que discutimos na aula anterior. Assim, podemos considerar Babbage o "avô" dos computadores digitais modernos.
+
+Passando dessa fase mecânica, chegamos à primeira geração de computadores, que ocorreu entre 1945 e 1955 e é caracterizada pelo uso de válvulas. Esses computadores permitiram a realização de operações em milissegundos. É importante lembrar que, nesse período, o mundo estava em plena Segunda Guerra Mundial, o que estimulou grandes desenvolvimentos tecnológicos. Os britânicos, por exemplo, queriam decodificar mensagens dos alemães enviadas por submarinos. Nesse contexto, Alan Turing, um famoso matemático britânico, foi encarregado de criar a máquina Colossus, que ajudou nesse processo.
+
+Outra máquina notável foi o ENIAC, um computador da primeira geração que utilizava 18 mil válvulas, 1500 relés e pesava cerca de 30 toneladas. Para vocês terem uma ideia, o ENIAC consumia 140 KW de energia. A IBM também entrou nesse cenário, lançando o computador 701, o primeiro de uma série de máquinas científicas. 
+
+O Colossus era interessante pois trabalhava com símbolos perfurados em uma argola de papel, inserida em uma máquina de leitura fotoelétrica, comparando mensagens cifradas a códigos conhecidos, processando 25 mil caracteres por segundo.
+
+Na segunda fase, de 1954 a 1975, surgem os transistores. Essa mudança foi necessária porque a tecnologia de válvulas na primeira geração era pouco confiável, e os sistemas frequentemente quebravam. A invenção do transistor, que rendeu o Prêmio Nobel de Física em 1956, revolucionou os computadores. No final da década de 50, os computadores a válvulas foram considerados obsoletos.
+
+Os computadores com transistores realizavam operações em microssegundos. O primeiro computador com transistores foi o TX-0, e em 1961, a Digital Equipment Corporation lançou o PDP-1. Essa máquina, além de ser inovadora, teve influência na indústria de microcomputadores. 
+
+Na década de 60, a IBM lançou versões transistorizadas do 709 e, em 1964, a CDC desenvolveu o D6600, que era a máquina mais rápida da época, utilizando paralelismo de processamento.
+
+A terceira geração de computadores, que ocorreu entre 1965 e 1980, é caracterizada pelos circuitos integrados. Essa tecnologia permitiu grandes avanços, com operações internas em nanossegundos. A IBM introduziu uma linha de produtos baseados em circuitos integrados, chamada Sistema 360, que trouxe a ideia de multiprogramação. O PDP-11, também da Digital Equipment Corporation, teve enorme sucesso nas universidades.
+
+Finalmente, chegamos à quarta geração, iniciada em 1980, com os computadores de VLSI (Very Large Scale Integration). Essa tecnologia possibilitou a inserção de milhões de transistores em um único chip, resultando em computadores mais compactos, rápidos e com preços acessíveis. O IBM PC tornou-se um grande sucesso, seguido pelo lançamento do sistema operacional Windows, que transformou a interação com os computadores pessoais, passando de comandos em linha para uma interface gráfica mais amigável.
+
+Nos próximos slides, vocês encontrarão tabelas com os nomes das máquinas, seus criadores e algumas observações importantes sobre cada uma. Isso servirá como um guia histórico na história da Computação.
+
+Com isso, encerramos a aula de hoje. Espero que tenham gostado e nos vemos na próxima aula. Um abraço a todos e até mais! [Música]

@@ -1,0 +1,4 @@
+1 validation error for MultipleChoiceQuestion
+correct_answer_index
+  Field required [type=missing, input_value={'stem': "Um pesquisador ...bilidade científica.']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/missing

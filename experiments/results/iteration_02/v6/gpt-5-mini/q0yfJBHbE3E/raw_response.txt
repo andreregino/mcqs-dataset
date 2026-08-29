@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Uma prefeitura deseja implantar um programa de educação integral em bairros com realidades distintas. Com base no estudo de caso apresentado, qual seria a ação inicial mais adequada para aumentar as chances de sucesso da política?",
+        "alternatives": [
+            "Realizar um mapeamento dos equipamentos, serviços e parcerias locais e articular a escola com saúde, cultura, esporte e terceiro setor.",
+            "Aumentar imediatamente a jornada escolar em todas as escolas do município, supondo que mais tempo garanta educação integral.",
+            "Contratar consultoria para padronizar o currículo em todas as escolas, sem consulta às comunidades locais.",
+            "Buscar apenas financiamento privado para expandir vagas, confiando que recursos financeiros resolvem os problemas de integração."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao comparar a primeira fase do Bolsa Verde (2011–2016) com a retomada a partir de 2023, qual descrição captura melhor a mudança central do programa?",
+        "alternatives": [
+            "Ampliação do caráter socioeconômico e ambiental: destino a famílias em unidades de conservação com transferência de renda combinada à assistência técnica e inclusão socioprodutiva.",
+            "Continuidade sem alterações: o programa manteve exatamente os mesmos objetivos, público e instrumentos entre as duas fases.",
+            "Restrição a ações exclusivamente ambientais, sem complementos de renda ou apoio técnico às famílias.",
+            "Foco deslocado para comunidades urbanas em situação de pobreza, deixando de atender populações em áreas de conservação."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um programa que une transferência de renda condicionada à conservação ambiental, assistência técnica e participação comunitária contribui prioritariamente para quais Objetivos de Desenvolvimento Sustentável (ODS)?",
+        "alternatives": [
+            "Erradicação da pobreza; redução das desigualdades; ação contra a mudança global do clima; e conservação da vida terrestre.",
+            "Apenas ação contra a mudança do clima e conservação da vida marinha, porque o foco principal é ambiental.",
+            "Somente erradicação da fome e educação de qualidade, já que o benefício é um complemento de renda.",
+            "Igualdade de gênero e energia limpa exclusivamente, pois programas ambientais sempre priorizam infraestrutura energética."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise a afirmação: “Elevar a porcentagem de alunos matriculados em tempo integral garante, por si só, maior equidade educacional.” Qual julgamento é mais adequado?",
+        "alternatives": [
+            "Incorreto — aumento da matrícula em tempo integral é relevante, mas não basta; é preciso articulação com serviços locais e avaliação das necessidades do território.",
+            "Correto — mais tempo na escola resulta automaticamente em equidade, independentemente do contexto local.",
+            "Incorreto — não há qualquer relação entre tempo integral e equidade, portanto expandir essa modalidade é inútil.",
+            "Correto apenas se o financiamento for exclusivamente privado; sem isso, a expansão não promove equidade."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual é o valor do pagamento por trimestre oferecido aos beneficiários do Bolsa Verde, conforme descrito no caso?",
+        "alternatives": [
+            "R$ 600 por trimestre",
+            "R$ 300 por trimestre",
+            "R$ 1.200 por trimestre",
+            "R$ 600 por mês"
+        ],
+        "correct_answer_index": 0
+    }
+]

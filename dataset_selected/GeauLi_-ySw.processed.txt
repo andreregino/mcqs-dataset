@@ -1,0 +1,37 @@
+Olá, alunos! Tudo bem? Estamos aqui novamente para mais uma aula e agora nós vamos entrar no transporte de calor. Na aula passada, focamos principalmente no escoamento de fluidos. Hoje, não vamos abordar outros tipos de fenômenos de transporte, mas sim o transporte de calor.
+
+Nesta primeira parte da aula, teremos uma visão geral sobre o transporte de calor e, em seguida, partiremos para a condução em regime permanente, ou seja, que não varia com o tempo. Vamos iniciar pelos mecanismos de transporte de calor e como esses mecanismos nos permitem determinar um coeficiente global de transporte de calor. Veremos a equação geral para a condução em regime permanente, começando pela condutividade térmica constante em relação à temperatura para uma parede simples. 
+
+Progrediremos de conceitos mais simples para mais complexos. Depois, estudaremos a condução em regime permanente para paredes compostas, ou seja, compostas por várias camadas com condutividades térmicas constantes. Em seguida, abordaremos o conceito de perfil de temperatura e como a condutividade térmica {k} influencia a condução quando variável com a temperatura. Por fim, discutiremos o conceito de resistência térmica e resistência à condução.
+
+Temos muito a explorar pela frente. Nas primeiras aulas, discutimos que os fenômenos de transporte são regidos por uma equação chamada de equação de fluxo para o transporte de calor. O fluxo de calor, representado por {j_q}, é determinado pela equação:
+
+\[ j_q = \frac{Q}{t \cdot A} \]
+
+Onde \( Q \) é o calor, \( t \) é o tempo e \( A \) é a área. Esse grupo \( \frac{Q}{t \cdot A} \) representa o fluxo, que é tudo que se transmite por uma área em um determinado tempo. É importante lembrar que essa equação é vetorial e considera as coordenadas \( x, y, z \) e a variação da temperatura nas três direções. Quando consideramos um fenômeno unidimensional, eliminamos a parte vetorial e focamos em uma derivada.
+
+Nesta condição, temos três mecanismos de transporte: condução, convecção e radiação. Cada um deles possui seu coeficiente cinético característico: o coeficiente cinético de condução, o de convecção e o de radiação. Nas próximas aulas, veremos a convecção e, em aulas futuras, a radiação.
+
+Para ilustrar, vamos considerar um forno que possui uma chama intensa e algo está sendo queimado dentro dele. As chamas irradiam energia térmica, resultando em transporte de calor por radiação. O calor das chamas atinge as paredes internas do forno por radiação, enquanto os gases de combustão transferem calor para essas paredes por convecção. Esse calor atravessa a parede do forno por condução. Aqui, a radiação não apresenta temperatura, apenas chama; a convecção envolve movimentação de fluidos; e a condução ocorre apenas pela vibração das moléculas.
+
+Assim, desde o interior do forno, onde está a chama, até o exterior, temos várias possibilidades de transporte de calor. Podemos expressar isso em uma equação global:
+
+\[ Q = h_{rad} \cdot (T_{chama} - T_{parede}) + h_{conv} \cdot (T_{gases} - T_{parede}) \]
+
+Nesse caso, \( T_{chama} \) é a temperatura da chama, \( T_{parede} \) é a temperatura da parede do forno e \( T_{gases} \) é a temperatura dos gases de combustão. O forno é, portanto, um sistema que integra todos esses modos de transporte de calor.
+
+Para um regime estacionário, o calor que sai dos gases no interior do forno se iguala ao calor que chega na parede, passando para as camadas subsequentes até o exterior, pois, conforme a lei da conservação de energia, não há perda de energia nesse processo. Ao fazer os cálculos e igualar as temperaturas, podemos determinar a temperatura final, a partir da relação de resistência térmica, que é a soma dos inversos das resistências térmicas das diferentes camadas envolvidas.
+
+Agora, vamos analisar a equação geral para a condução em regime permanente. O fluxo de calor, nesse caso, é descrito pela equação de Fourier:
+
+\[ q = -k \cdot \frac{\Delta T}{\Delta x} \]
+
+Aqui, \( k \) representa a condutividade térmica do material. Essa propriedade é passível de medição e varia entre diferentes materiais, sendo que metais possuem alta condutividade térmica, enquanto gases apresentam valores bem menores. Portanto, materiais como lã ou poliéster têm condutividade térmica baixa e funcionam como isolantes térmicos.
+
+Na condução de calor em uma parede plana, usando as simplificações do regime permanente e unidimensional, podemos integrar a equação de Fourier e obter uma fórmula simplificada para calcular a transferência de calor através da parede. Quando consideramos uma tubulação com fluido quente ou frio, precisaremos entender como o calor se propaga dentro e fora do tubo.
+
+O aquecimento ou resfriamento do fluido pode ser descrito através do fluxo de calor que depende da temperatura, considerando diferentes condições e resistências térmicas em série, que precisam ser calculadas conforme a espessura, área e condutividade térmica dos materiais.
+
+Por fim, a temperatura variará de acordo com o perfil térmico ao longo da parede ou do cilindro, e essa variação pode ser graficamente definida para melhor visualização. 
+
+Na próxima aula, abordaremos mais detalhes sobre como a temperatura pode influenciar a condutividade térmica e outros tópicos interligados com a condução. Muito obrigado pela atenção e até a próxima!

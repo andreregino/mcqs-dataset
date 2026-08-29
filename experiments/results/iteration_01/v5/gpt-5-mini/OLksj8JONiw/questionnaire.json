@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Ao dissolver cloreto de sódio (NaCl) em água, como se orientam, em geral, as moléculas de água ao redor dos íons Na+ e Cl-?",
+    "alternatives": [
+      "O oxigênio (região parcialmente negativa) aponta para o cátion Na+, enquanto os hidrogênios (regiões parcialmente positivas) apontam para o ânion Cl-.",
+      "Os hidrogênios apontam para o cátion Na+ e o oxigênio aponta para o ânion Cl-, porque cargas iguais se atraem.",
+      "Todas as moléculas de água se orientam com o oxigênio voltado para ambos os íons, independentemente do sinal da carga.",
+      "As moléculas de água não apresentam orientação específica; a solvatação é um processo aleatório sem relação com cargas parciais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Por que o dióxido de carbono (CO2) é uma molécula apolar apesar de possuir ligações C=O polares?",
+    "alternatives": [
+      "Porque a geometria linear faz com que os vetores momento de dipolo das duas ligações se cancelem, resultando em momento de dipolo resultante zero.",
+      "Porque o carbono e o oxigênio têm eletronegatividades iguais, tornando as ligações não polares.",
+      "Porque possui ressonância que distribui as cargas igualmente, transformando-a em uma molécula iônica.",
+      "Porque as ligações C=O são fracas e não geram dipolos significativos em CO2."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual dos pares a seguir é capaz de formar ligações de hidrogênio significativas entre as moléculas envolvidas?",
+    "alternatives": [
+      "NH3 (amônia) e HF (fluoreto de hidrogênio).",
+      "HCl (ácido clorídrico) e H2O (água).",
+      "CH4 (metano) e C2H6 (etano).",
+      "CO2 (dióxido de carbono) e CH4 (metano)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a explicação principal para os pontos de ebulição anormalmente altos de H2O, NH3 e HF em comparação com os outros hidretos da mesma família?",
+    "alternatives": [
+      "As moléculas formam ligações de hidrogênio fortes entre si (H ligado a O, N ou F), elevando consideravelmente as forças intermoleculares.",
+      "Essas substâncias têm massa molar muito maior que os demais hidretos da família, explicando o aumento do ponto de ebulição.",
+      "Elas existem na forma iônica sob condições ambientes, e ligações iônicas são responsáveis pelo alto ponto de ebulição.",
+      "Possuem elétrons desemparelhados que promovem interações magnéticas entre moléculas, aumentando o ponto de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Por que o hexano (C6H14) tem ponto de ebulição maior que o butano (C4H10)?",
+    "alternatives": [
+      "Porque as forças de dispersão (dipolos induzidos) aumentam com a área/superfície molecular; moléculas maiores têm interações dispersivas mais intensas.",
+      "Porque o hexano forma ligações de hidrogênio entre suas moléculas, o que o butano não faz.",
+      "Porque o butano é polar e, portanto, tem menor ponto de ebulição que o hexano, que é apolar.",
+      "Porque o hexano é iônico em fase líquida enquanto o butano é covalente."
+    ],
+    "correct_answer_index": 0
+  }
+]

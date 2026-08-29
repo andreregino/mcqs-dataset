@@ -1,0 +1,21 @@
+[Música] 
+
+Olá, pessoal! Estamos de volta na disciplina Matemática Básica. Nessa aula, vamos tratar de algumas noções de lógica. Esses são conceitos iniciais, e muitos de vocês terão uma disciplina específica para ampliar o repertório sobre as questões que envolvem a lógica. Aqui, vamos focar em alguns conceitos que podem ajudá-los a dar um suporte na trajetória na disciplina, tanto nesta quanto em outras que envolvem conteúdos relacionados à matemática.
+
+Vamos começar entendendo o que chamamos de proposição. Uma proposição, ou uma sentença, é uma oração declarativa que pode ser verdadeira ou falsa. Notem que a proposição tem três características muito importantes. A primeira é que, como oração, possui um sujeito e um predicado. Portanto, é uma frase que, digamos assim, tem sentido em si mesma; ela é declarativa, o que significa que faz uma afirmação, e não é uma pergunta. 
+
+A segunda característica é que uma proposição tem apenas um valor lógico. Essa é a principal característica que destacamos aqui: uma proposição só pode ser verdadeira ou falsa. Ela não pode ser verdadeira em alguns casos e falsa em outros. Por exemplo, ao dizer "dois é um número par", essa sentença é verdadeira. Ao negá-la, afirmamos que "dois não é um número par" ou "dois é um número ímpar", o que transforma a negação em uma sentença falsa. Assim, uma proposição e sua negação sempre têm valores opostos.
+
+Podemos ter proposições compostas quando um conectivo combina duas proposições, formando uma nova sentença. O conectivo "e" é usado para a conjunção dessas duas sentenças. Por exemplo, ao afirmar "dois é par e nove é múltiplo de três", unimos duas proposições. Outro conectivo é o "ou", que gera uma disjunção, como na afirmação "cinco é ímpar ou dez é múltiplo de quatro".
+
+Agora, vamos abordar as sentenças que costumamos chamar de sentenças abertas. Por exemplo, "x + 1 = 5". Essa sentença é afirmativa, pois diz que "x + 1 é igual a 5" e possui sujeito e predicado. No entanto, quanto ao valor lógico, dependendo do valor que atribuímos a "x", a sentença pode ser verdadeira ou falsa. Se substituímos "x" por 2, a afirmação é falsa, mas se substituímos "x" por 4, a sentença se torna verdadeira. Logo, a resposta à pergunta "essa sentença é verdadeira ou falsa?" será "depende", o que fere a condição de que uma proposição deve ter um único valor lógico.
+
+Para resolver casos como esse, utilizamos quantificadores. Um exemplo é "qualquer". Quando digo "qualquer x", a sentença pode ser verdadeira ou falsa; nesse caso, "x + 1 = 5" será sempre falsa. Outro quantificador é "existe". Podemos afirmar "existe um x tal que x + 1 = 5", o que nos dá um valor verdadeiro se considerarmos que x é igual a 4.
+
+Assim, notamos que em alguns casos a proposição é verdadeira e, em outros, falsa. A presença dos quantificadores é crucial, pois eles ajudam a esclarecer a lógica subjacente e a eliminar a ambiguidade. 
+
+Na aula de hoje, abordamos algumas noções lógicas e os conjuntos numéricos. Na próxima aula, seguiremos utilizando essas noções lógicas e o que aprendemos sobre conjuntos. 
+
+Nos vemos na próxima aula! 
+
+[Música] [Música]

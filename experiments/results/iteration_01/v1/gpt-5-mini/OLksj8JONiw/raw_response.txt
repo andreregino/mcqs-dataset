@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "O dióxido de carbono (CO2) possui ligações C=O polares, mas a molécula como um todo é apolar. Qual explicação, baseada no texto, justifica essa apolaridade?",
+        "alternatives": [
+            "A geometria linear da molécula faz com que os momentos de dipolo das duas ligações se cancelem (soma vetorial = 0).",
+            "O carbono e o oxigênio têm eletronegatividades iguais, portanto não há formação de dipolo em cada ligação.",
+            "As ligações são na verdade iônicas, e cargas inteiras simetricamente distribuídas tornam a molécula apolar.",
+            "A presença de movimentos de rotação rápida faz com que a polaridade média da molécula seja nula."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao dissolver cloreto de sódio (NaCl) em água, como se orientam as moléculas de água ao redor dos íons Na+ e Cl- (processo de solvatação), de acordo com o texto?",
+        "alternatives": [
+            "O oxigênio (parcialmente negativo) se aproxima do Na+; os hidrogênios (parcialmente positivos) se aproximam do Cl-.",
+            "Os hidrogênios (parcialmente positivos) se aproximam do Na+; o oxigênio (parcialmente negativo) se aproxima do Cl-.",
+            "Tanto oxigênio quanto hidrogênios se orientam aleatoriamente sem formar uma camada organizada ao redor dos íons.",
+            "As moléculas de água formam ligações covalentes com os íons, incorporando-os à sua estrutura."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual das seguintes substâncias NÃO forma ligações de hidrogênio entre suas próprias moléculas, conforme os critérios apresentados no texto?",
+        "alternatives": [
+            "HCl",
+            "HF",
+            "H2O",
+            "NH3"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que um isômero mais ramificado de C5H12 tende a apresentar ponto de ebulição menor que o isômero mais linear, segundo as explicações sobre forças intermoleculares no texto?",
+        "alternatives": [
+            "A ramificação reduz a superfície de contato entre moléculas, diminuindo as forças de dipolos induzidos (forças de dispersão), e assim o ponto de ebulição cai.",
+            "A ramificação aumenta a polaridade da molécula, o que reduz as interações intermoleculares e diminui o ponto de ebulição.",
+            "Isômeros ramificados têm mais átomos de hidrogênio expostos, o que provoca repulsão entre moléculas e reduz o ponto de ebulição.",
+            "A ramificação transforma as interações de London em ligações de hidrogênio, que são mais fracas e baixam o ponto de ebulição."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O texto explica que os hidretos dos elementos do segundo período (NH3, H2O, HF) apresentam pontos de ebulição significativamente maiores do que o esperado. Qual é a principal causa apontada para esse comportamento?",
+        "alternatives": [
+            "A formação de ligações de hidrogênio fortes entre as moléculas (H ligado a F, O ou N).",
+            "A maior massa molar desses hidretos em comparação com outros da mesma família.",
+            "Maior número de elétrons que aumenta fortemente as forças de dispersão de London.",
+            "Maior caráter iônico das suas ligações covalentes, resultando em interações íon-íon."
+        ],
+        "correct_answer_index": 0
+    }
+]

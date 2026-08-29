@@ -1,0 +1,47 @@
+[Música]
+
+ Hoje, vamos abordar a Conclusão de Ligação Covalente e Forças Intermoleculares. Essa é uma parte fundamental da química que vamos explorar em detalhes.
+
+ Primeiramente, é importante ressaltar que o modelo que utilizamos para descrever as ligações não é o único. O que vou apresentar é um modelo muito usado em química orgânica, que se baseia na Teoria da Ligação de Valência. Nessa teoria, discutimos a distribuição dos elétrons, em especial os elétrons do nitrogênio, que são distribuídos nos orbitais híbridos.
+
+ Nesta abordagem, os elétrons que participam da ligação não pertencem a um átomo específico, mas sim à molécula como um todo. Iremos focar em moléculas diatômicas e representar a ligação sigma utilizando orbitais moleculares, ao invés de orbitais híbridos.
+
+ Para ilustrar, consideremos o caso mais simples: o hidrogênio. Aqui, temos dois átomos de hidrogênio, cada um com um elétron, que possuem a mesma energia. Quando esses átomos se juntam, suas nuvens eletrônicas se sobrepõem. Isso significa que os núcleos estão compartilhando os elétrons, o que resulta em uma diminuição da energia do sistema.
+
+ O que acontece ao misturarmos os dois orbitais atômicos? Geramos um orbital molecular, que descreve não mais átomos individuais, mas a molécula de hidrogênio como um todo. Chamamos esse orbital de sigma, que é formado por um recobrimento frontal. É importante lembrar que, assim como na teoria dos orbitais híbridos, o número de orbitais moleculares gerados deve ser igual ao número de orbitais atômicos que foram misturados.
+
+ Na teoria dos orbitais moleculares, um orbital ligante favorece a ligação, enquanto um orbital anti-ligante a desfavorece. Portanto, ao misturarmos dois orbitais atômicos, teremos dois orbitais moleculares: um ligante e um anti-ligante. Se considerarmos os elétrons que podem preencher esses orbitais moleculares, no caso do hidrogênio, temos dois elétrons. Colocamos o primeiro elétron no orbital de menor energia e o segundo no orbital de maior energia.
+
+ Agora, uma questão interessante é como calcular a ordem de ligação. Com as ligações covalentes já discutidas, sabemos que a ordem de ligação pode ser obtida dividindo o número de ligações pelo número de átomos ligados. Na teoria dos orbitais moleculares, a ordem de ligação é dada por:
+
+\[
+\text{Ordem de Ligação} = \frac{\text{Número de Elétrons Ligantes} - \text{Número de Elétrons Anti-ligantes}}{2}
+\]
+
+Assim, no caso do hidrogênio:
+
+\[
+\text{Ordem de Ligação} = \frac{2 - 0}{2} = 1
+\]
+
+Nesse contexto, podemos considerar uma molécula, como o He₂. O átomo de hélio tem dois elétrons (configuração 1s²), formando uma ligação sigma ligante e uma anti-ligante. No total, isso resulta em:
+
+\[
+\text{Ordem de Ligação} = \frac{2 - 2}{2} = 0
+\]
+
+Portanto, a molécula de hélio não existe sob condições normais.
+
+Por outro lado, se considerarmos o ozônio, que envolve elétrons anti-ligantes, podemos encontrar que a ordem de ligação é menor que 1, mas ainda positiva. Isso indica uma ligação fraca que, em determinadas condições, ainda pode existir.
+
+Agora, vamos discutir a ligação em O₂. O átomo de oxigênio possui oito elétrons, e ao formarmos o diagrama de energia, preenchendo os orbitais, observamos as ligações sigma e pi. O oxigênio forma uma ligação sigma ao compartilhar elétrons com outro átomo de oxigênio, resultando em uma ligação dupla, composta por uma ligação sigma e uma ligação pi.
+
+Importante ressaltar: o oxigênio é atraído por campos magnéticos devido à presença de elétrons não emparelhados, demonstrando uma propriedade chamada paramagnetismo. Essa relação com os campos magnéticos é um indicativo da validade da teoria dos orbitais moleculares.
+
+Para concluir, a molécula de oxigênio apresenta uma ordem de ligação igual a 2, conforme os modelos apresentados, provando que a teoria dos orbitais moleculares é uma ferramenta eficaz para a compreensão das ligações químicas. 
+
+[Aplausos] 
+
+Espero que tenham compreendido os conceitos discutidos hoje. Aprofundem-se nos diagramas para solidificar esse entendimento. Obrigado! 
+
+[Música]

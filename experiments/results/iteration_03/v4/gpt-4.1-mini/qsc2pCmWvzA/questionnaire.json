@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Ao buscar gaps em projetos de aplicativos com acesso a banco de dados em nuvem, qual das seguintes estratégias é mais adequada para garantir que a pesquisa seja atual e relevante?",
+    "alternatives": [
+      "Focar em artigos e publicações dos últimos três a cinco anos, priorizando aqueles com citações recentes.",
+      "Priorizar publicações antigas, pois elas trazem toda a história do desenvolvimento do aplicativo.",
+      "Selecionar trabalhos apenas com muitas citações, ignorando os que têm poucas porque podem não ser relevantes.",
+      "Considerar todos os trabalhos sem filtro de tempo para ter uma visão completa, independentemente da data."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante quer usar o Google Trends para identificar oportunidades para seu projeto integrador. Qual das análises a seguir melhor representa um uso correto da ferramenta, segundo o texto?",
+    "alternatives": [
+      "Analisar as variações do interesse por palavras-chave relacionadas ao projeto e comparar seu uso por regiões.",
+      "Utilizar os dados do Google Trends para fundamentar cientificamente hipóteses sobre eficácia do aplicativo.",
+      "Exclusivamente buscar os assuntos mais populares, independentemente da conexão com o projeto, para garantir sucesso comercial.",
+      "Focar apenas em tendências de países que não falem português, pois são mercados maiores e mais promissores."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante a identificação de gaps no estado da arte, um grupo considera que pesquisas com poucas citações devem ser ignoradas porque provavelmente não são úteis. Por que essa abordagem pode estar incorreta?",
+    "alternatives": [
+      "Porque trabalhos com poucas citações podem apresentar lacunas importantes ainda não exploradas.",
+      "Porque o número de citações é diretamente proporcional à qualidade do conteúdo, então poucos indicam má qualidade.",
+      "Porque essa seleção elimina automaticamente as tendências atuais, que precisam muitos anos para serem citadas.",
+      "Porque as citações refletem apenas o impacto comercial e não contribuem para a pesquisa científica."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analise a seguinte hipótese para um projeto integrador: “Este aplicativo irá suprir a necessidade de acesso rápido e confiável a dados em nuvem para agricultores em regiões rurais”. Considerando o conteúdo, qual a melhor forma de validar essa hipótese?",
+    "alternatives": [
+      "Identificar gaps relacionados a confiabilidade e acesso em zonas rurais com as pesquisas recentes e feedback dos usuários.",
+      "Fazer um levantamento histórico dos aplicativos existentes sem considerar as demandas específicas dos agricultores.",
+      "Ignorar a questão norteadora, focando apenas no desenvolvimento técnico do aplicativo em si.",
+      "Utilizar somente dados estatísticos do Google Trends para validar o interesse, sem consultar diretamente os clientes."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Por que não é recomendável desenvolver um aplicativo idêntico ao Google Maps, segundo o conteúdo apresentado?",
+    "alternatives": [
+      "Porque o Google Maps já existe, e o foco deve ser identificar gaps e demandas não atendidas por ele.",
+      "Porque o Google Maps é o único software possível para mapas e não há espaço para concorrência.",
+      "Porque projetos integradores devem ser baseados em programas abertos e não comerciais como o Google Maps.",
+      "Porque o Google Maps não utiliza banco de dados em nuvem, então não é relevante para a pesquisa."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um aluno lista as seguintes etapas para realização de pesquisa sobre gaps: (1) descoberta, (2) análise, (3) escrita e (4) publicação. Qual a importância desta sequência para a qualidade do projeto integrador?",
+    "alternatives": [
+      "Garante que o trabalho esteja bem fundamentado e organizado, facilitando identificação de oportunidades relevantes.",
+      "É apenas uma formalidade acadêmica sem impacto real na identificação dos gaps ou no resultado do projeto.",
+      "Permite pular etapas tradicionais para acelerar a publicação, aproveitando as ferramentas modernas de pesquisa.",
+      "Foca exclusivamente na publicação, pois a divulgação é o principal objetivo do projeto integrador."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao analisar uma planilha com os últimos 10 trabalhos citados sobre um tema, um grupo identifica que vários autores apontam oportunidades de pesquisa ao final de seus artigos. Que análise adequada o grupo deve fazer a partir dessa informação?",
+    "alternatives": [
+      "Considerar essas oportunidades como gaps que podem ser explorados no projeto para inovar ou melhorar a aplicação existente.",
+      "Ignorar essas recomendações, pois a conclusão dos artigos serve apenas para encerrar o texto, não para pesquisa futura.",
+      "Assumir que esses gaps serão impossíveis de pesquisar, pois foram mencionados e não resolvidos ainda por anos.",
+      "Concluir que não há gaps, já que os autores mesmos apontam a existência, indicando que o tema está consolidado."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante a pesquisa, um aluno descobre muitos artigos publicados via PeerJ e ResearchGate. Com base no conteúdo, qual benefício essa descoberta traz em relação a um modelo tradicional de pesquisa?",
+    "alternatives": [
+      "Maior rapidez na publicação e acesso a debates atuais, facilitando a identificação de gaps e questões inovadoras.",
+      "Publicações no PeerJ e ResearchGate não são confiáveis e devem ser evitadas para garantir qualidade acadêmica.",
+      "Essas plataformas substituem a necessidade do Google Scholar e outras bases tradicionais.",
+      "Essas ferramentas são exclusivas para engenharia de produção, não relevantes para engenharia de computação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao formular a questão norteadora de seu projeto integrador, qual erro de raciocínio um estudante deve evitar, considerando o texto?",
+    "alternatives": [
+      "Criar uma pergunta vaga e genérica sem relacionar com as necessidades específicas do cliente ou do mercado.",
+      "Elaborar uma questão clara que especifique a lacuna a ser resolvida e orienta a pesquisa e o desenvolvimento.",
+      "Basear a questão em hipóteses que podem ser testadas durante o projeto, alinhadas com os gaps identificados.",
+      "Relacionar a questão norteadora com o objetivo do projeto para garantir coesão no relatório final."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma equipe pretende usar as redes sociais acadêmicas como o ResearchGate para obter insights para o projeto integrador. Qual seria a melhor prática ao utilizar essa fonte, conforme o conteúdo?",
+    "alternatives": [
+      "Observar discussões, perguntas e parcerias potenciais para identificar gaps reais e oportunidades de colaboração.",
+      "Utilizar apenas para buscar artigos prontos e evitar interações, pois a rede social não oferece informações confiáveis.",
+      "Focar em redes sociais comerciais para entender o mercado e descartar os insights acadêmicos, que são desatualizados.",
+      "Confiar exclusivamente na timeline e sugestões do site, mesmo que estejam fora da área do projeto."
+    ],
+    "correct_answer_index": 0
+  }
+]

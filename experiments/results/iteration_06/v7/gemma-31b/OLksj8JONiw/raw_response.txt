@@ -1,0 +1,64 @@
+```json
+[
+    {
+        "stem": "Considere dois gases hipotéticos: o Gás A, composto por moléculas apolares, e o Gás B, composto por moléculas polares. Ambos possuem massas molares muito semelhantes e geometrias similares. Ao resfriá-los, observa-se que o Gás B liquefaz-se a uma temperatura significativamente mais alta que o Gás A. Com base nos conceitos de interações intermoleculares, qual a explicação mais precisa para esse fenômeno?",
+        "alternatives": [
+            "As moléculas do Gás B possuem dipolos permanentes que geram atrações constantes, enquanto o Gás A depende de flutuações eletrônicas ocasionais para criar atrações temporárias.",
+            "A massa molar semelhante garante que ambos tenham a mesma energia cinética, mas o Gás B liquefaz-se antes porque suas ligações covalentes são mais fortes que as do Gás A.",
+            "O Gás B apresenta maior superfície de contato molecular, o que potencializa as forças de dipolo induzido em comparação ao Gás A.",
+            "A liquefação do Gás B ocorre em temperatura maior porque as interações íon-dipolo são predominantes em moléculas polares, superando as forças de dispersão do Gás A."
+        ],
+        "correct_answer_index": 0,
+        "difficulty": "FÁCIL",
+        "type": "COMPARAÇÃO CRÍTICA"
+    },
+    {
+        "stem": "Um estudante de química está analisando a dissolução do iodeto de potássio (KI) em água. Ele desenha um esquema onde as moléculas de água cercam os íons, mas posiciona os átomos de hidrogênio da água voltados para o íon potássio (K⁺) e o átomo de oxigênio voltado para o íon iodeto (I⁻). Qual é o equívoco conceitual no raciocínio do estudante?",
+        "alternatives": [
+            "O erro está em considerar a água como polar, pois, em solução com sais, a água comporta-se como uma substância apolar.",
+            "O erro reside na inversão da orientação dos polos da água, já que o oxigênio (negativo) deve atrair o cátion K⁺ e o hidrogênio (positivo) deve atrair o ânion I⁻.",
+            "O equívoco é ignorar que o KI, por ser um sal, não sofre solvatação, mas sim uma reação química que altera a geometria da molécula de água.",
+            "O erro está em assumir que a água interage com íons; na verdade, a dissolução de sais ocorre apenas via forças de dipolo induzido."
+        ],
+        "correct_answer_index": 1,
+        "difficulty": "MÉDIO",
+        "type": "ANÁLISE DE ERRO"
+    },
+    {
+        "stem": "Imagine que você possui dois frascos contendo isômeros do pentano (C₅H₁₂). O Frasco 1 contém o n-pentano (uma cadeia linear) e o Frasco 2 contém o neopentano (uma estrutura mais compacta e esférica). Sabendo que ambos são hidrocarbonetos apolares, qual a previsão correta sobre o comportamento térmico dessas substâncias?",
+        "alternatives": [
+            "Ambos terão o mesmo ponto de ebulição, pois a força de dipolo induzido depende exclusivamente do número de átomos de carbono e hidrogênio.",
+            "O neopentano terá um ponto de ebulição mais elevado, pois sua geometria compacta aumenta a densidade de carga da nuvem eletrônica.",
+            "O n-pentano terá um ponto de ebulição mais elevado, pois sua maior superfície molecular favorece interações de dipolo induzido mais intensas.",
+            "O neopentano evaporará mais lentamente, pois a ausência de polaridade nas moléculas lineares impede a formação de dipolos temporários."
+        ],
+        "correct_answer_index": 2,
+        "difficulty": "MÉDIO",
+        "type": "CENÁRIO APLICADO"
+    },
+    {
+        "stem": "Em uma torre de destilação fracionada de petróleo, observa-se que as substâncias saem em diferentes alturas da coluna conforme a temperatura aumenta. Se compararmos a saída de um hidrocarboneto de 4 carbonos (butano) e um de 10 carbonos (decano), qual a relação de causa e consequência que explica a ordem de saída desses compostos?",
+        "alternatives": [
+            "O decano sai primeiro porque sua maior massa molecular facilita a volatilização sob aquecimento constante.",
+            "O butano sai primeiro porque sua menor superfície molecular resulta em forças de dispersão mais fracas, exigindo menos energia térmica para entrar no estado gasoso.",
+            "O decano sai primeiro porque a maior superfície molecular induz a formação de dipolos permanentes, que são mais fáceis de separar por calor.",
+            "O butano sai por último, pois a baixa intensidade de suas interações intermoleculares exige que ele permaneça mais tempo em contato com a fonte de calor."
+        ],
+        "correct_answer_index": 1,
+        "difficulty": "DIFÍCIL",
+        "type": "CAUSA E CONSEQUÊNCIA"
+    },
+    {
+        "stem": "Ao analisar a tendência de pontos de ebulição dos hidretos do grupo 17 (Halogênios), um pesquisador nota que, embora o átomo de Bromo seja maior que o de Flúor (o que deveria aumentar a força de dispersão), o fluoreto de hidrogênio (HF) apresenta um ponto de ebulição surpreendentemente mais alto que o brometo de hidrogênio (HBr). Como se avalia essa anomalia à luz dos conceitos de eletronegatividade?",
+        "alternatives": [
+            "A anomalia ocorre porque o Flúor é extremamente eletronegativo, criando dipolos tão intensos que a ligação de hidrogênio supera a vantagem da superfície molecular do Bromo.",
+            "O HF possui um ponto de ebulição maior porque a ligação covalente entre H e F é iônica, enquanto no HBr ela é puramente apolar.",
+            "A tendência de aumento por tamanho molecular é invalidada no HF porque moléculas pequenas não sofrem a influência de dipolos induzidos, apenas dipolos permanentes.",
+            "O resultado é esperado, pois o Flúor, por ser menor, permite que as moléculas de HF se aproximem mais, anulando a necessidade de ligações de hidrogênio."
+        ],
+        "correct_answer_index": 0,
+        "difficulty": "DIFÍCIL",
+        "type": "AVALIAÇÃO DE PROPOSTA"
+    }
+]
+```

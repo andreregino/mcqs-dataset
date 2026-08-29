@@ -1,0 +1,62 @@
+[
+    {
+        "stem": "Qual das seguintes funções da educação escolar corresponde àquela que visa instrumentalizar os alunos para que percebam, questionem e transformem as estruturas sociais injustas e excludentes?",
+        "alternatives": [
+            "Função redentora",
+            "Função reprodutora",
+            "Função transformadora",
+            "Função integradora"
+        ],
+        "correct_answer_index": 2,
+        "bloom_level": "LEMBRAR",
+        "bloom_category": "O aluno deve lembrar a definição da função transformadora apresentada no texto"
+    },
+    {
+        "stem": "Explique por que, a partir do final da Idade Média, a escola passou a assumir de forma mais institucionalizada a função educativa na sociedade.",
+        "alternatives": [
+            "Porque mudanças como industrialização, urbanização e a formação de novas classes sociais exigiram uma instituição especializada para formar pessoas e integrar culturalmente a população.",
+            "Porque a Igreja Católica perdeu de imediato toda influência sobre a educação, transferindo integralmente essa função para a escola.",
+            "Porque as famílias e os clãs continuaram responsáveis pela educação, mas passaram a delegar a escolarização por motivos religiosos.",
+            "Porque a monarquia decretou que somente a escola estatal poderia educar os filhos da nobreza."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "COMPREENDER",
+        "bloom_category": "O aluno precisa compreender as causas históricas que levaram à emergência da escola como instituição moderna"
+    },
+    {
+        "stem": "Em uma situação em que uma rede escolar prioriza certificação por exames padronizados, o uso político de estatísticas e políticas que enfatizam produtividade sobre formação crítica, qual função da educação escolar está sendo aplicada predominantemente?",
+        "alternatives": [
+            "Função redentora",
+            "Função reprodutora",
+            "Função transformadora",
+            "Função técnico-desenvolvedista"
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "APLICAR",
+        "bloom_category": "O aluno precisa aplicar o conceito de função reprodutora para identificar práticas escolares que legitimam desigualdades"
+    },
+    {
+        "stem": "Compare criticamente as funções redentora e reprodutora da educação escolar: qual é a diferença central entre elas segundo a autora?",
+        "alternatives": [
+            "A função redentora considera desigualdades como distorções corrigíveis pela escola, enquanto a reprodutora naturaliza as diferenças e atribui o fracasso exclusivamente ao mérito ou à falta dele do aluno.",
+            "A função redentora culpa sempre as vítimas pelas desigualdades, ao passo que a reprodutora busca corrigi-las por meio de políticas compensatórias.",
+            "Ambas têm o mesmo objetivo de transformação social, mudando apenas o método pedagógico empregado.",
+            "A função reprodutora é uma versão extrema da redentora, com ênfase em intervenções governamentais e redistributivas."
+        ],
+        "correct_answer_index": 0,
+        "bloom_level": "ANALISAR",
+        "bloom_category": "O aluno precisa analisar e distinguir como cada função interpreta a origem das desigualdades e a responsabilidade da escola"
+    },
+    {
+        "stem": "Avalie a seguinte afirmação: 'A expansão quantitativa da escola pública durante o regime militar representou uma melhoria efetiva da qualidade do ensino e a plena democratização do acesso ao ensino superior.'",
+        "alternatives": [
+            "A afirmação é verdadeira: a expansão garantiu qualidade e democratização plena do acesso ao ensino superior.",
+            "A afirmação é falsa: a expansão aumentou o acesso quantitativo, mas o baixo investimento em qualidade e o controle político limitaram a democratização do acesso ao ensino superior.",
+            "A afirmação é falsa porque a expansão foi obra exclusiva da Igreja e não do Estado.",
+            "A afirmação é verdadeira apenas no que se refere ao ensino superior, mas falsa para a educação básica."
+        ],
+        "correct_answer_index": 1,
+        "bloom_level": "AVALIAR",
+        "bloom_category": "O aluno precisa avaliar criticamente a relação entre expansão quantitativa da escola pública e a qualidade/democratização do ensino superior no período militar"
+    }
+]

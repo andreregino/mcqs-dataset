@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Imagine que um pesquisador observa uma criança que cresceu completamente isolada do convívio social, sem acesso a linguagem ou cultura. De acordo com a perspectiva da sociologia da educação apresentada no texto, por que essa criança, apesar de biologicamente humana, não seria considerada 'humana' no sentido sociológico?",
+        "alternatives": [
+            "Porque a humanidade é um traço biológico inato que se manifesta automaticamente com o crescimento físico.",
+            "Porque a humanização exige um processo histórico e cultural de aprendizagem para que o indivíduo se torne consciente de sua realidade social.",
+            "Porque a criança não frequentou a escola, que é a única instituição capaz de conferir a característica de ser humano.",
+            "Porque a falta de estímulos cognitivos impede que o cérebro desenvolva as funções biológicas básicas da espécie."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Uma escola municipal implementa um projeto de 'reforço escolar' para alunos de periferia, sob a justificativa de que a desigualdade social é um 'erro do sistema' que pode ser corrigido se os alunos tiverem mais aulas de apoio. Com base nas funções da educação citadas por Marília Tozoni Reis, essa abordagem exemplifica qual função e qual o seu equívoco?",
+        "alternatives": [
+            "A função reprodutora, pois ignora a cultura popular do aluno para impor a cultura erudita.",
+            "A função transformadora, pois tenta dar as mesmas ferramentas para que o aluno mude sua realidade social.",
+            "A função redentora, pois trata a desigualdade social como uma distorção corrigível pela escola, ignorando sua natureza estrutural do capitalismo.",
+            "A função integradora, pois busca unificar a população sob a mesma base de conhecimento técnico."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um professor afirma em sala de aula que 'a escola é um ambiente neutro', onde o objetivo é transmitir conhecimentos técnicos e fatos científicos, sem interferência de valores políticos ou sociais. Analisando a tese da autora sobre a não neutralidade da escola, qual a crítica correta a essa afirmação?",
+        "alternatives": [
+            "A neutralidade é possível, desde que o professor utilize livros didáticos aprovados pelo Estado.",
+            "A escola nunca é neutra, pois a própria escolha do que é ensinado e de quais valores são promovidos reflete as disputas de poder da hierarquia social.",
+            "O erro do professor é acreditar que a técnica é superior à política, embora ambos possam coexistir em neutralidade.",
+            "A neutralidade só é possível em escolas privadas, onde o contrato financeiro exclui a necessidade de engajamento político."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Durante a década de 90, diversos governos brasileiros celebraram a universalização do acesso ao ensino fundamental, com quase 100% das crianças matriculadas. No entanto, paralelamente, observou-se a precarização dos salários docentes e a queda na qualidade do aprendizado. Esse cenário descreve o conceito de 'inclusão excludente'. Qual a lógica por trás desse fenômeno?",
+        "alternatives": [
+            "A inclusão ocorre no nível biológico (matrícula), mas a exclusão ocorre por falta de investimento financeiro involuntário do Estado.",
+            "A escola pública torna-se reprodutora ao culpar o aluno pelo fracasso, apesar de ter expandido as vagas.",
+            "O Estado busca transformar a educação em um serviço de mercado, onde a certificação importa mais do que a formação para a cidadania.",
+            "O acesso foi ampliado para garantir a estatística de inclusão, mas a baixa qualidade do ensino mantém as classes populares afastadas do poder real e da universidade."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Um gestor público argumenta que a solução para a baixa qualidade da escola pública é a 'privatização da gestão', sugerindo que as escolas públicas devem copiar o modelo de funcionamento das melhores escolas privadas do país. Com base na análise de Marília Tozoni Reis, por que essa proposta é problemática?",
+        "alternatives": [
+            "Porque as escolas privadas não possuem a mesma infraestrutura tecnológica que as públicas modernas.",
+            "Porque a 'qualidade' da escola privada é voltada para a competição e o individualismo, atendendo a interesses de elite que divergem da formação cidadã da escola pública.",
+            "Porque a gestão privada é inerentemente ineficiente para lidar com grandes massas de alunos pobres.",
+            "Porque a lei brasileira proíbe que modelos de gestão privada sejam aplicados em instituições mantidas pelo Estado."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

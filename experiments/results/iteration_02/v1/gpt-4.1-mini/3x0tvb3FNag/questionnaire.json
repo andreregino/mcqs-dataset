@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Segundo a sociologia da educação apresentada no texto, qual é o significado do processo educativo para os seres humanos?",
+    "alternatives": [
+      "Um processo biológico inato que desenvolve características humanas desde o nascimento.",
+      "Um processo cultural e histórico que torna humanos os seres humanos ao longo do tempo.",
+      "Um método para ensinar conteúdos escolares e adquirir conhecimentos técnicos.",
+      "Uma técnica exclusiva da escola moderna para formar cidadãos produtivos."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Por que a escola se tornou a principal instituição educadora a partir do final da Idade Média, conforme o texto?",
+    "alternatives": [
+      "Porque a família e a igreja perderam completamente o interesse pela educação.",
+      "Devido às transformações sociais da modernidade, como industrialização e formação de classes sociais, que exigiram uma instituição especializada.",
+      "Porque as tradições tribais e comunitárias foram abolidas por leis europeias.",
+      "Porque o clã e a tribo passaram a assumir mais funções sociais, liberando a escola."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Quais são as três grandes funções da educação escolar destacadas pela professora Marília Tozoni Reis e como a função reprodutora é criticada?",
+    "alternatives": [
+      "Instructor, educativo e mediador; crítica por não promover habilidades técnicas.",
+      "Redentora, reprodutora e transformadora; crítica por legitimar desigualdades e culpar a criança pelo fracasso escolar.",
+      "Socializadora, avaliadora e cultural; crítica por ser excessivamente conservadora e deixar de lado o mercado de trabalho.",
+      "Formadora, crítica e adaptadora; crítica por não considerar as diferenças naturais entre alunos."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Como o regime militar influenciou a educação pública no Brasil nas décadas de 1960 e 1970, segundo o texto?",
+    "alternatives": [
+      "Investiu fortemente na qualidade do ensino para fortalecer a resistência política.",
+      "Promoveu uma pedagogia técnica, menos política, focada em racionalidade, eficiência e produtividade, e investiu pouco na qualidade do ensino.",
+      "Implementou uma pedagogia crítica voltada para a cultura popular e a realidade social dos alunos.",
+      "Diminuiu drasticamente o acesso à escola pública para controlar a população."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "De acordo com o texto, qual é o principal desafio da escola pública atual no Brasil para cumprir seu papel de educadora?",
+    "alternatives": [
+      "Formar alunos exclusivamente para o mercado de trabalho técnico e produtivo.",
+      "Oferecer educação competitiva, individualista e voltada ao consumo, similar à escola privada.",
+      "Capacitar alunos para reproduzir passivamente as estruturas sociais existentes sem questioná-las.",
+      "Formar alunos capazes de assimilar e transformar criticamente as estruturas sociais injustas, excludentes e desiguais."
+    ],
+    "correct_answer_index": 3
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considere que você está desenvolvendo um aplicativo móvel que utiliza banco de dados em nuvem para uma nova demanda. Como você aplicaria o conceito de 'gap' para identificar oportunidades de inovação no seu projeto?",
+    "alternatives": [
+      "Focar na história dos aplicativos existentes para replicar as funcionalidades que já foram desenvolvidas.",
+      "Investigar as demandas não atendidas ou mal atendidas pelas plataformas atuais para identificar onde seu aplicativo pode suprir uma lacuna.",
+      "Ignorar as pesquisas recentes e focar apenas em estudos com mais de seis anos para garantir originalidade.",
+      "Criar um aplicativo totalmente novo sem analisar o estado da arte ou o interesse dos usuários."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Compare as ferramentas Google Scholar e Google Trends quanto à utilidade para a identificação de gaps em pesquisas de aplicativos para smartphone com banco de dados em nuvem.",
+    "alternatives": [
+      "Google Scholar é usado para análise de citações acadêmicas recentes; Google Trends é útil para medir o interesse e evolução do tema na internet em diferentes regiões.",
+      "Google Trends foca exclusivamente em artigos científicos; Google Scholar exibe tendências de busca comercial e de negócio.",
+      "Ambas as ferramentas são idênticas em função e apresentam informações redundantes sobre pesquisas acadêmicas.",
+      "Google Scholar não permite filtrar por data, enquanto Google Trends só mostra resultados de cinco anos atrás."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Explique a importância de definir uma questão norteadora durante a elaboração do projeto integrador focado na identificação de gaps em aplicativos.",
+    "alternatives": [
+      "A questão norteadora serve apenas para preencher o relatório, sem impacto prático no desenvolvimento do projeto.",
+      "Ela ajuda a direcionar o projeto para responder a uma necessidade específica, garantindo que as hipóteses e conclusões estejam alinhadas com os objetivos do cliente.",
+      "É apenas uma formalidade acadêmica que pode ser elaborada no final do projeto integrador, logo antes da conclusão.",
+      "Sua função é ampliar o escopo do projeto, incluindo todos os possíveis tópicos relacionados ao tema."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Avalie a seguinte afirmação: \"Utilizar apenas trabalhos publicados há mais de seis anos é uma boa estratégia para identificar gaps atuais em pesquisas sobre aplicativos com banco de dados em nuvem.\"",
+    "alternatives": [
+      "Verdadeiro, porque trabalhos antigos indicam áreas amplamente estudadas e ainda relevantes para pesquisa atual.",
+      "Falso, pois gaps recentes geralmente são descobertos em pesquisas dos últimos três a cinco anos devido à rápida evolução tecnológica.",
+      "Verdadeiro, porque trabalhos antigos recebem mais citações e, portanto, são mais confiáveis para identificar oportunidades.",
+      "Falso, porque é preferível usar somente ferramentas experimentais menos tradicionais para pesquisa."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considerando a relevância da participação do cliente no projeto integrador, qual é a melhor forma de utilizar as informações obtidas na pesquisa de gaps?",
+    "alternatives": [
+      "Desconsiderar as necessidades do cliente para focar apenas em avanços tecnológicos e tendências acadêmicas.",
+      "Usar as lacunas identificadas para propor soluções que atendam diretamente as demandas específicas do cliente e que possam gerar impacto real.",
+      "Priorizar a criação de funcionalidades que já existem amplamente no mercado, pois isso facilita o desenvolvimento.",
+      "Concentrar o projeto somente nas ferramentas mais modernistas, sem avaliar o perfil do cliente ou usuário final."
+    ],
+    "correct_answer_index": 1
+  }
+]

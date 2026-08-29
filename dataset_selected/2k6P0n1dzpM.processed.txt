@@ -1,0 +1,27 @@
+[Música] 
+
+Olá a todos, sejam bem-vindos de volta às aulas de Projeto Digital. Hoje, estamos iniciando o nosso curso com a Aula 01. Como discutido na aula inaugural, esta é uma aula introdutória que revisa conceitos de sistemas e lógica digital já abordados anteriormente e que servirão de apoio para todas as discussões de projeto.
+
+Nesta aula, vamos focar na diferenciação entre um sinal digital e um sinal analógico. Um sinal digital é aquele que pode assumir um conjunto finito de valores. No caso dos sistemas digitais, em geral, consideramos dois valores, que caracterizam o sistema binário: zero e um. Esses valores são conhecidos como sinais discretos em amplitude em função do tempo, e a mudança de amplitude ocorre em degraus.
+
+Em contraste, o sinal analógico é aquele que pode assumir um número infinito de valores, sendo conhecido como sinal contínuo em amplitude em função do tempo. É importante notar que muitos sistemas digitais estão voltados ao tratamento de sinais de natureza física, como sinais de temperatura, pressão ou vazão. Esses sinais físicos são, por sua natureza, sinais analógicos, mas podem ser tratados digitalmente, facilitando o armazenamento e o processamento de dados relacionados.
+
+Um exemplo prático para ilustrar a transformação de um sinal analógico em digital é a digitalização de um sinal de voz captado por um microfone. Primeiramente, o sinal de voz, que é um sinal mecânico, é transduzido eletricamente e se transforma em um sinal elétrico contínuo. Para armazenamento ou processamento, é necessário digitalizar esse sinal, tomando amostras em instantes de tempo específicos, e, em seguida, convertendo a amplitude contínua em uma amplitude discreta. Finalmente, essas amplitudes discretas são convertidas para o sistema binário, gerando uma sequência de bits de informações digitais.
+
+Um segundo exemplo que podemos considerar é a codificação em um sistema puramente digital, como um botão com diferentes cores. Nesse sistema, o operador pode pressionar um botão, que terá dois estados: pressionado ou não pressionado. Esses estados são associados a dois valores numéricos, que caracterizam o sistema digital binário.
+
+Na prática, é comum que haja a necessidade de conversão entre bases numéricas. Um exemplo de conversão da base decimal para a base binária é o método da divisão sucessiva. Se tomarmos o valor 25, realizamos divisões sucessivas por 2 e reescrevemos os restos, formando a representação binária.
+
+Outro tipo de conversão importante, especialmente em programação de processadores, é entre binário e hexadecimal. A base hexadecimal é composta por 16 valores, indo de 0 até F. Cada valor é convertido para binário conforme uma tabela específica.
+
+Agora, vamos abordar um exemplo introdutório de projeto digital: um detector de movimento que aciona uma lâmpada ou alarme na ausência de luz. O projeto pode ser realizado utilizando microcontroladores e programas que gerenciam a entrada de dados de sensores e acionam os atuadores.
+
+No diagrama de blocos desse projeto, conectamos sensores de movimento e de luz a um microprocessador. Quando o sensor de movimento detecta movimento e o sensor de luz indica ausência de luz, a saída, que pode ser uma lâmpada, deve ser acionada.
+
+Além disso, utilizaremos o software Quartus II para simular o sistema antes da implementação. Recomendo que todos façam o download desse software, que possui uma versão livre disponível na página da disciplina.
+
+Em aulas futuras, faremos simulações mais complexas, adotando diferentes abordagens, como a simulação funcional e a temporizada, onde levaremos em conta o atraso de propagação dos sinais nas portas lógicas.
+
+Por fim, discutiremos a otimização do projeto e avaliaremos se algum espúrio de sinal, resultante dessas simulações, pode prejudicar o funcionamento do sistema projetado. 
+
+Esta foi a nossa aula introdutória. Na próxima aula, abordaremos a primeira discussão sobre projetos combinacionais. Obrigado e até a próxima! [Música]

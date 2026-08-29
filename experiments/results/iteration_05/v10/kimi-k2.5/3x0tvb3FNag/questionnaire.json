@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um antropólogo descobre uma criança que, por motivos de isolamento extremo, cresceu sem qualquer contato com outros seres humanos ou produções culturais. Embora biologicamente seja um ser humano, segundo os pressupostos da sociologia da educação apresentados no texto, por que essa criança ainda não pode ser considerada plenamente 'humana' no sentido social?",
+    "alternatives": [
+      "A) Porque a humanização biológica depende de estímulos sensoriais complexos que só a cultura pode fornecer",
+      "B) Porque a condição de humano pressupõe a internalização de história e cultura por meio do processo educativo",
+      "C) Porque o isolamento impede o desenvolvimento cerebral necessário às características humanas",
+      "D) Porque a sociologia considera que apenas indivíduos integrados à economia capitalista são verdadeiramente humanos"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Em uma escola, o diretor afirma que 'o fracasso escolar de alguns alunos é resultado natural de suas limitações intelectuais inatas, não havendo o que a instituição possa fazer'. Analisando essa afirmação à luz das funções da educação escolar discutidas no texto, qual o principal equívoco conceitual presente nesse discurso?",
+    "alternatives": [
+      "A) Confundir a função redentora com a função transformadora da educação",
+      "B) Ignorar que a escola moderna surgiu especificamente para corrigir desigualdades naturais entre os indivíduos",
+      "C) Naturalizar desigualdades sociais estruturais como se fossem diferenças individuais de mérito, caracterizando uma visão reprodutora",
+      "D) Superestimar o poder da educação escolar em modificar estruturas determinadas biologicamente"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O surgimento da escola como instituição específica para a educação de crianças e jovens, no contexto descrito no texto, está diretamente vinculado a:",
+    "alternatives": [
+      "A) A necessidade de fortalecer os estados nacionais frente à fragmentação das monarquias absolutas",
+      "B) A substituição da família e da igreja como únicas instâncias educativas devido à secularização imediata da sociedade",
+      "C) As transformações nas formas de produção e a consequência complexificação dos papéis sociais na modernidade",
+      "D) O projeto democrático deliberado das burguesias urbanas para promover a igualdade de oportunidades desde o início"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Uma política educacional afirma que 'a desigualdade social é uma distorção passageira do sistema que pode ser corrigida mediante ações pontuais de inclusão escolar, sem necessidade de mudanças estruturais profundas'. Outra política defende que 'a desigualdade é constitutiva do sistema e a escola deve instrumentalizar os alunos para transformá-la criticamente'. De acordo com o texto, essas posições correspondem, respectivamente, às funções:",
+    "alternatives": [
+      "A) Redentora e transformadora",
+      "B) Reprodutora e redentora",
+      "C) Transformadora e reprodutora",
+      "D) Reprodutora e transformadora"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante o regime militar, houve uma grande expansão quantitativa da escola pública brasileira. Entretanto, conforme a análise da autora, essa expansão não representou um comprometimento democrático efetivo porque:",
+    "alternatives": [
+      "A) O acesso à escola básica foi restrito apenas às elites urbanas, mantendo o analfabetismo rural",
+      "B) A baixa qualidade do ensino funcionou como mecanismo indireto de controle do acesso ao ensino superior, foco de resistência",
+      "C) A pedagogia adotada foi explicitamente baseada em Paulo Freire, o que gerou confronto com os setores conservadores",
+      "D) A expansão escolar visava apenas preparar mão de obra para a industrialização, sem intenção de formação crítica"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "A política educacional neoliberal dos anos 1990 é caracterizada no texto como marcada pela 'inclusão excludente'. Avaliando criticamente essa aparente contradição, pode-se afirmar que esse conceito refere-se ao fato de que:",
+    "alternatives": [
+      "A) A escola pública passou a atender apenas classes populares enquanto a elite migrou para a rede privada",
+      "B) Houve uma ampliação radical do acesso combinada com a deterioração da qualidade e do projeto formativo para cidadania",
+      "C) O Estado se retirou completamente da educação, transferindo todas as responsabilidades para a iniciativa privada",
+      "D) A inclusão de conteúdos técnicos substituiu a formação política, excluindo os alunos do mercado de trabalho qualificado"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Uma escola privada de elite oferece aos seus alunos excelente infraestrutura, professores altamente qualificados e alto índice de aprovação em vestibulares. No entanto, de acordo com a crítica sociológica apresentada no texto, seu modelo educativo pode ser questionado por:",
+    "alternatives": [
+      "A) Priorizar a eficiência técnica em detrimento da racionalidade pedagógica exigida pela modernidade",
+      "B) Promover uma formação voltada para o consumo, competição e individualismo, atendendo aos interesses das elites",
+      "C) Reproduzir explicitamente as desigualdades ao impedir o acesso de alunos de classes populares por critérios seletivos",
+      "D) Manter uma pedagogia desenvolvimentista nacionalista própria do período militar, obsoleta no contexto atual"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Paulo Freire é citado como expoente de uma pedagogia voltada para a valorização da cultura popular e da realidade social da maioria. No entanto, suas propostas não se consolidaram como política pública nacional na época porque:",
+    "alternatives": [
+      "A) O Brasil vivia um momento político conturbado pelo golpe militar de 1964, seguido por uma pedagogia técnica e despolitizada",
+      "B) A Igreja Católica, detentora do monopólio educacional até 1962, impediu a disseminação de ideias consideradas comunistas",
+      "C) A Lei de Diretrizes e Bases de 1962 já havia estabelecido uma pedagogia técnica que contrariava as ideias freireanas",
+      "D) O projeto desenvolvimentista nacionalista dos militares era incompatível com a educação de qualidade para as massas"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um educador afirma que 'a escola deve se manter apartidária e neutra, transmitindo apenas conhecimentos técnicos e científicos, sem se envolver com questões ideológicas ou políticas'. Considerando a análise da sociologia da educação apresentada no texto, essa afirmação contém qual erro fundamental?",
+    "alternatives": [
+      "A) Superestima a capacidade da escola de manter-se neutra em uma sociedade dividida em classes sociais antagonicas",
+      "B) Confunde a função redentora com a função reprodutora, ignorando a possibilidade de transformação social",
+      "C) Desconhece que toda escola dissemina necessariamente concepções de mundo de grupos sociais que disputam o poder",
+      "D) Inverte a cronologia histórica ao sugerir que a neutralidade escolar é possível na modernidade"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "A Lei de Diretrizes e Bases da Educação de 1962 representa, no contexto histórico brasileiro analisado no texto:",
+    "alternatives": [
+      "A) A consolidação da agenda neoliberal na educação, com a flexibilização das responsabilidades do Estado",
+      "B) O estabelecimento de um plano nacional que garantiu a relevância da escola pública e definiu metas como o combate ao analfabetismo",
+      "C) A imposição de uma pedagogia técnica e desenvolvimentista pelos militares recém-chegados ao poder",
+      "D) A vitória definitiva do projeto educacional de Paulo Freire sobre os setores conservadores da sociedade"
+    ],
+    "correct_answer_index": 1
+  }
+]

@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Considere uma rotação pequena δφ em torno do eixo z. Para um ponto com coordenadas (x,y,z), qual é a variação dos componentes (Δx, Δy, Δz) correta até primeira ordem em δφ?",
+        "alternatives": [
+            "Δx = -δφ·y, Δy = δφ·x, Δz = 0",
+            "Δx = δφ·y, Δy = -δφ·x, Δz = 0",
+            "Δx = -δφ·x, Δy = -δφ·y, Δz = 0",
+            "Δx = 0, Δy = 0, Δz = δφ·z"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Sabendo que uma matriz de rotação R satisfaz R^T R = I, qual é a implicação física direta dessa propriedade?",
+        "alternatives": [
+            "R preserva o produto escalar entre quaisquer dois vetores (portanto preserva comprimentos e ângulos).",
+            "R necessariamente tem determinante igual a -1.",
+            "R é uma matriz simétrica (R = R^T).",
+            "R transforma escalares em vetores."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante escreveu a matriz de rotação em torno do eixo Y como\n[[cosα, 0, -sinα],[0,1,0],[sinα,0,cosα]]\n(em vez de [[cosα,0,sinα],[0,1,0],[-sinα,0,cosα]]). Qual é o equívoco do estudante?",
+        "alternatives": [
+            "A matriz escrita corresponde a uma rotação de −α em torno de Y (ou seja, é R_y(−α)).",
+            "A matriz não é ortogonal e, portanto, não pode ser uma rotação.",
+            "A matriz representa, na verdade, uma rotação em torno do eixo X.",
+            "O estudante confundiu determinante: a matriz tem determinante −1, logo não é rotação."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um corpo gira com velocidade angular ω = ω·k (k é o versor z). Um ponto do corpo tem posição r = (x, y, 0). Qual é a velocidade v desse ponto (use v = ω × r)?",
+        "alternatives": [
+            "v = (−ω·y, ω·x, 0)",
+            "v = (ω·y, −ω·x, 0)",
+            "v = (ω·x, ω·y, 0)",
+            "v = ω·(x, y, 0)"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se duas representações estão relacionadas por x' = R x (com R ortogonal de rotação), qual é a interpretação correta dessa transformação?",
+        "alternatives": [
+            "É uma rotação ativa do vetor pelos ângulos da matriz R; a rotação passiva (mudança de base) corresponderia a x' = R^T x.",
+            "É uma rotação passiva das coordenadas (mudança de referencial); a rotação ativa usaria x' = R^T x.",
+            "Significa que os vetores foram refletidos (R necessariamente tem det = −1).",
+            "É equivalente a escalar os componentes do vetor por fatores cosθ, senθ."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere duas rotações não triviais R_a e R_b em torno de eixos diferentes. Em que condição R_a R_b = R_b R_a (isto é, as rotações comutam)?",
+        "alternatives": [
+            "Quando os eixos de rotação forem paralelos (ou coincidentes) — caso contrário, em geral não comutam.",
+            "Elas sempre comutam porque a multiplicação de matrizes é associativa.",
+            "Comutam somente se os ângulos forem infinitesimais; para ângulos finitos não comutam jamais.",
+            "Comutam quando det(R_a)·det(R_b) = 1."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante propõe representar a velocidade angular de um corpo usando simplesmente ω = φ̇·i + θ̇·j + ψ̇·k (somando as derivadas dos ângulos de Euler como componentes em axes fixos i,j,k). Avalie essa proposta.",
+        "alternatives": [
+            "Inválida em geral: as parcelas φ̇, θ̇, ψ̇ multiplicam versores que mudam no tempo (por exemplo I_linha, K_linha); não se pode somá‑las como componentes em i,j,k sem expressar esses versores nesse mesmo referencial.",
+            "Válida sempre: basta somar as derivadas ao longo de i, j, k para obter ω.",
+            "Válida somente se os ângulos de Euler forem constantes no tempo.",
+            "Válida somente se det(R)=−1."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se R(t) é uma matriz de rotação dependente do tempo, defina S(t) = R^T dR/dt. Qual propriedade matricial S satisfaz sempre?",
+        "alternatives": [
+            "S é antissimétrica: S + S^T = 0.",
+            "S é simétrica: S = S^T.",
+            "S é diagonal.",
+            "S tem determinante igual a 1."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Para a sequência de Euler usada no texto (rotação φ em torno de K, depois θ em torno da linha nodal I_linha, depois ψ em torno de K_linha), a velocidade angular é ω = φ̇·K + θ̇·I_linha + ψ̇·K_linha. Qual é a componente de ω ao longo do eixo K fixo (isto é, ω·K)?",
+        "alternatives": [
+            "ω·K = φ̇ + ψ̇·cosθ",
+            "ω·K = φ̇ + θ̇·cosψ",
+            "ω·K = θ̇ + ψ̇·cosφ",
+            "ω·K = φ̇·θ̇·ψ̇"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se uma transformação linear 3×3 tem determinante det(R) = −1 e R^T R = I, o que essa transformação representa geometricamente?",
+        "alternatives": [
+            "Uma rotação impropria (inversão da orientação), isto é, uma rotação combinada com uma reflexão — não é uma rotação própria pura.",
+            "Uma rotação própria normal (apenas giro), já que det(R) = ±1 não importa.",
+            "Uma transformação que não preserva comprimentos (há escala envolvida).",
+            "Uma translação no espaço (movimento rígido sem rotação)."
+        ],
+        "correct_answer_index": 0
+    }
+]

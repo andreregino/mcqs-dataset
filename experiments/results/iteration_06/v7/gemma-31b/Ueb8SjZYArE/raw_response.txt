@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um físico está analisando a massa de um corpo rígido em dois sistemas de coordenadas diferentes: um sistema fixo (S) e um sistema rotacionado (S'). Ele observa que, independentemente da matriz de rotação R aplicada para transitar entre os sistemas, o valor numérico da massa permanece rigorosamente o mesmo. Com base nos conceitos de transformações lineares e grandezas físicas, como essa característica define a natureza da massa?",
+        "alternatives": [
+            "A massa é uma grandeza vetorial de posto 1, pois sua magnitude é invariante, embora sua direção possa mudar.",
+            "A massa é um tensor de posto 2, pois sua transformação depende do produto de duas matrizes de rotação.",
+            "A massa é uma grandeza escalar, pois é definida precisamente por sua invariância sob transformações de rotação.",
+            "A massa é uma coordenada generalizada, pois seu valor depende exclusivamente da escolha do referencial fixo."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um programador de simulações físicas deseja implementar uma função que verifique se uma matriz M (3x3) representa uma 'rotação pura' de um objeto no espaço. Ele define que, para ser uma rotação, a matriz deve satisfazer a condição MᵀM = I (onde I é a matriz identidade). No entanto, ele percebe que algumas matrizes que passam nesse teste resultam em 'espelhamentos' (reflexões) do objeto em vez de rotações. Qual critério adicional o programador deve aplicar para garantir que a matriz represente exclusivamente uma rotação?",
+        "alternatives": [
+            "Verificar se a matriz M é simétrica, ou seja, se M = Mᵀ.",
+            "Garantir que o determinante de M seja igual a +1, e não -1.",
+            "Assegurar que a matriz M seja uma matriz diagonal com elementos unitários.",
+            "Confirmar que a matriz M seja a transposta de si mesma para que a inversão seja trivial."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Durante uma aula de Mecânica Analítica, um estudante afirma o seguinte: 'Se multiplicarmos as componentes de dois vetores para formar um novo objeto matemático, esse novo objeto deve se transformar da mesma maneira que os vetores originais, utilizando apenas uma única matriz de rotação'. Qual é o equívoco conceitual no raciocínio do estudante?",
+        "alternatives": [
+            "O erro é assumir que vetores podem ser multiplicados, já que o produto de vetores resulta obrigatoriamente em um escalar invariante.",
+            "O equívoco está em ignorar que a rotação de um ponto é análoga à rotação do referencial, logo a matriz não mudaria.",
+            "O erro reside no fato de que o produto de componentes de dois vetores gera um tensor de posto 2, o qual exige o produto de duas matrizes de rotação para sua transformação.",
+            "O equívoco é afirmar que a transformação é linear, quando na verdade a rotação de tensores segue a lógica de geometria diferencial não linear."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considere a proposta de um sistema de navegação que define a orientação de um satélite utilizando os Ângulos de Euler (φ, θ, ψ). O engenheiro responsável sugere que, para simplificar os cálculos, a ordem das rotações (Z, depois X', depois Z'') pode ser alterada para qualquer outra sequência (por exemplo, Z'', depois X', depois Z) sem que isso altere a orientação final do satélite, desde que os mesmos valores de ângulos sejam mantidos. Avalie a viabilidade dessa proposta.",
+        "alternatives": [
+            "A proposta é viável, pois a rotação total é a soma dos ângulos individuais, e a soma é comutativa.",
+            "A proposta é inviável, pois as rotações são representadas por matrizes, e a multiplicação de matrizes não é comutativa; alterar a ordem altera o resultado final.",
+            "A proposta é viável, desde que o satélite esteja em rotação em torno de um único eixo fixo no espaço.",
+            "A proposta é inviável, pois os ângulos de Euler só são definidos para rotações em torno do eixo Z, impossibilitando a troca de ordem."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um corpo rígido está em movimento e sua orientação é descrita por ângulos de Euler. Em um determinado instante, observa-se que as taxas de variação dos ângulos φ (em torno de Z) e θ (em torno da linha nodal) são nulas, mas há uma variação constante no ângulo ψ (em torno do eixo Z' do corpo). Qual a consequência direta disso para o vetor velocidade angular (ω) do corpo nesse instante?",
+        "alternatives": [
+            "O vetor ω será nulo, pois a rotação em torno do eixo próprio do corpo não gera velocidade angular no referencial fixo.",
+            "O vetor ω estará orientado exclusivamente ao longo do eixo Z do referencial fixo.",
+            "O vetor ω estará orientado exclusivamente ao longo do eixo Z' (eixo de rotação do próprio corpo).",
+            "O vetor ω estará orientado ao longo da linha nodal, devido à inexistência de variação em φ e θ."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

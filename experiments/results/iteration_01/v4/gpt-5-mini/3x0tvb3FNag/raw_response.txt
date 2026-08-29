@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Uma escola adota práticas que atribuem o fracasso escolar exclusivamente à \"falta de mérito\" do aluno, ignorando fatores sociais e econômicos que afetam a aprendizagem. Segundo a análise de Tozoni Reis apresentada no texto, essa postura exemplifica qual das funções da educação escolar?",
+        "alternatives": [
+            "Função reprodutora (a educação legitima desigualdades e transfere a responsabilidade do fracasso ao indivíduo)",
+            "Função redentora (a educação corrige distorções sociais por meio da escolarização)",
+            "Função transformadora (a educação instrumentaliza os alunos para promover mudanças sociais)",
+            "Neutralidade institucional (a escola age sem promover valores ou interesses sociais)"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual é a crítica central que Tozoni Reis dirige à função 'redentora' da educação escolar quando ela é aplicada à questão da desigualdade social?",
+        "alternatives": [
+            "Afirma que a desigualdade é inerente e imutável, portanto a escola não deve intervir",
+            "Trata a desigualdade como uma mera distorção corrigível pela escola, ignorando sua dimensão estrutural no capitalismo",
+            "Atribui o fracasso escolar exclusivamente às carências individuais dos alunos, isentando a escola de responsabilidade",
+            "Defende que a escola deva focar apenas em formação técnica para responder às demandas do mercado"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Se uma política educacional atual prioriza explicitamente \"racionalidade, eficiência e produtividade\" e desencoraja a reflexão crítica, a que momento histórico e tendência do sistema educacional brasileiro, descritos por Tozoni Reis, tal política mais se assemelha?",
+        "alternatives": [
+            "Ao projeto transformador de inspiração marxista que visa formar sujeitos críticos",
+            "À defesa histórica da escola pública plural e comprometida com a cultura popular",
+            "Ao modelo educacional imposto pelo regime militar, marcado por tecnicismo e depolitização",
+            "À pedagogia de Paulo Freire, centrada na conscientização e libertação"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Quando o texto afirma que \"a escola não é neutra\", qual interpretação melhor corresponde à argumentação de Tozoni Reis?",
+        "alternatives": [
+            "Significa que a escola é controlada exclusivamente pelo Estado, razão pela qual não pode ser neutra",
+            "Implica que os professores, por natureza, não conseguem adotar métodos imparciais de ensino",
+            "Quer dizer que a escola deve eliminar avaliações para evitar manifestações de viés",
+            "Indica que a escola dissemina concepções de mundo e valores dos grupos sociais que disputam o poder, favorecendo certas ideias"
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Por que, segundo Tozoni Reis, a \"boa qualidade\" frequentemente atribuída à educação privada não constitui necessariamente o modelo que a escola pública deveria perseguir?",
+        "alternatives": [
+            "Porque a escola privada costuma formar para o consumo, a competição e o individualismo, atendendo aos interesses das elites, e não para a formação cidadã",
+            "Porque a mera diferença de recursos entre redes torna impossível qualquer política pública de melhoria",
+            "Porque a educação privada é intrinsecamente superior em todos os aspectos e, portanto, a pública deveria ser extinta",
+            "Porque a escola pública só precisa garantir acesso; a qualidade não é uma prioridade legítima"
+        ],
+        "correct_answer_index": 0
+    }
+]

@@ -1,0 +1,69 @@
+[Música] 
+
+Olá, bem-vindos à quarta semana do curso de Redes Neurais. Eu sou o professor Marcos Killes e, nesta semana, vamos aprender como configurar uma rede multilayer perceptron (MLP), ajustando seus parâmetros para que ela consiga resolver adequadamente o problema que está sendo aplicado. 
+
+Nesta vídeo-aula, nossa décima vídeo-aula, vamos explorar como configurar os hiperparâmetros dessa rede. Na aula seguinte, falaremos sobre o mecanismo de regularização e apresentaremos alguns algoritmos otimizados para o treinamento da rede. 
+
+Nesta aula, basicamente, vamos trabalhar na configuração da topologia, ou melhor, no número de camadas, no número de neurônios e em alguns parâmetros da rede, baseado no feedback do processo de desenvolvimento do treinamento, além de como acelerar esse processo. Também discutiremos algumas pequenas heurísticas que podemos adotar ao longo do treinamento para acelerar a convergência do modelo.
+
+Vamos a uma primeira ilustração: imagine um problema onde temos duas classes distintas – uma classe representada pelo X em vermelho e outra pela O em azul. Para separar essas duas classes, sabemos que um único neurônio é capaz de resolver esse problema, pois ele aprende uma reta. Assim, poderíamos criar um neurônio com esse coeficiente angular, alimentado por X1 e X2, definindo essa reta. Com isso, conseguimos separar o que está acima da reta (classe azul) e o que está abaixo da reta (classe vermelha).
+
+No entanto, se tivermos um problema em que não conseguimos mais passar uma reta, então precisamos de uma superfície não linear para resolver a situação. A MLP, conforme visto, não aprende uma superfície não linear, pois cada neurônio sempre aprende uma superfície de separação linear – seja uma reta em um espaço bidimensional, um plano em três dimensões ou um hiperplano em um espaço de alta dimensão. 
+
+Uma forma de resolver esse problema seria separar a região do meio com um polígono formado por três retas. Cada reta pode ser representada por um neurônio. Depois, precisaríamos de um segundo neurônio indicando se estamos abaixo da primeira reta, abaixo da outra reta, ou acima da terceira reta. Se estiver nessas três condições – abaixo da primeira, abaixo da segunda e acima da terceira – estamos dentro da região representando a classe X em vermelho.
+
+Portanto, uma rede que resolva isso seria uma rede com três neurônios na camada oculta, em que cada neurônio representa uma dessas retas. O neurônio de saída funcionaria como uma porta lógica, uma porta AND, em cima dos sinais gerados por esses três neurônios. Assim, se as saídas dos três neurônios forem positivas (com o valor 1), essa porta terá uma saída 1, indicando que pertencemos à classe 1 (classe representada pelo X em vermelho). 
+
+Com duas camadas, conseguimos criar essa separação entre as duas classes. Agora, vamos complicar um pouco mais. Imagine que temos não uma região que precisa ser separada, mas duas regiões: a de cima e a de baixo. Utilizando a mesma analogia do exemplo anterior, posso utilizar neurônios na primeira camada oculta para traçar retas no meu espaço de atributos. Poderia ter três neurônios representando a região de cima e três neurônios representando a região de baixo. Assim, a primeira camada oculta seria composta por seis neurônios: três para as retas de cima e três para as de baixo.
+
+Poderíamos ter uma segunda camada oculta que combina essas saídas formando polígonos. É importante perceber que esses neurônios também alimentam um neurônio adicional, que faz a decisão simples de se estamos dentro de uma das regiões formadas. 
+
+De maneira intuitiva, conseguimos definir a topologia da rede e a quantidade de neurônios e camadas necessárias para resolver um dado problema apenas olhando para os dados. Contudo, qual é o problema dessa abordagem? Consigo visualizar meus dados em um espaço de duas dimensões X1 e X2. O que ocorre se tivermos um conjunto de dados em 100 dimensões, 1000 dimensões ou até 100 mil dimensões? Nesses casos, não conseguimos visualizar para determinar onde traçar as retas ou planos, definindo, assim, a estrutura da rede manualmente. Essa abordagem utilizada nos exemplos anteriores serve apenas para casos didáticos, pois em exemplos reais é difícil aplicá-la.
+
+Então, como configurar a topologia da rede uma vez que não podemos definir manualmente as suas configurações? Existem alguns métodos. O primeiro método seria pensar em uma "força bruta". O que seria isso? Eu começaria testando todas as combinações possíveis, começando com uma rede sem camadas ocultas, depois uma com uma camada oculta com 2, 3, 5 ou 10 neurônios. Com duas camadas ocultas, eu faria o mesmo, testando todas as combinações possíveis até encontrar aquela que apresenta o melhor resultado. 
+
+Entretanto, sabemos que isso é inviável para problemas maiores, onde demoraríamos uma hora para treinar cada rede. Nesse caso, não conseguiríamos treinar muitas redes ao longo do desenvolvimento. Uma busca em grade seria uma versão simplificada da força bruta, onde eu definiria a variação do número de camadas, a variação do número de neurônios e avaliaria pontos na grade, mas isso ainda pode ser complexo devido ao alto número de parâmetros configuráveis.
+
+Podemos também utilizar métodos de otimização, como algoritmos genéticos, para tentar evoluir a topologia da rede. Um simulador de otimização é bastante utilizado também, independentemente da heurística que utilizamos, definindo uma função de custo para avaliar quão boa é uma determinada topologia. 
+
+Outra abordagem é a configuração empírica, onde podemos definir uma topologia inicial básica e fazer o treinamento desse modelo. Se o modelo não conseguiu aprender (por exemplo, não convergiu o erro de treino para um valor baixo), isso indica que a topologia precisa ser ajustada. Podemos utilizar essa informação do processo de treinamento para tentar definir os parâmetros da rede empiricamente, customizando a topologia até atingir um modelo adequado.
+
+Para isso, seguimos a divisão entre treino, validação e teste que já vimos em aulas anteriores, ou utilizamos a validação cruzada. Na validação cruzada, em vez de fazer uma única divisão entre treino e validação, fazemos múltiplas divisões do conjunto de desenvolvimento em k-folds, onde treinamos com k-1 e avaliamos com o fold que ficou de fora. Isso minimiza a chance de ter uma divisão inadequada dos dados.
+
+Basicamente, nessa ilustração, mostramos um cenário em que temos uma rede definida e testamos seus parâmetros. Ao observar o erro, vemos que ele permanece relativamente alto tanto no treino quanto na validação, indicando que utilizamos um modelo linear que não consegue aproximar adequadamente os dados. 
+
+Já em um segundo cenário, o erro de treino começa a cair e converge para quase zero, enquanto o erro de validação também diminui, mas depois começa a subir. Esse caso ilustra um cenário típico de overfitting, onde temos um erro de treino baixo e um erro de validação alto. Isso pode significar falta de dados ou uma quantidade excessiva de parâmetros, levando a uma especialização no conjunto de treino e perda da capacidade de generalização.
+
+Idealmente, buscamos uma convergência tanto do erro de treino quanto do erro de validação para um valor próximo de zero. Vale lembrar que quanto mais treinamos a rede, em algum momento o erro de treino vai estagnar ou decair de maneira leve, enquanto o erro de validação começa a subir, indicando um superajuste. Em um cenário desejável, temos uma rede com múltiplas camadas que consegue generalizar bem, apresentando erro baixo tanto no treino quanto na validação.
+
+A ideia é como podemos fazer para configurar a topologia de uma rede multilayer utilizando esse processo empírico. Podemos começar com a topologia mínima – por exemplo, uma rede linear com uma camada de neurônios sem neurônios ocultos. Se essa rede resolver bem o problema (apresentando baixo erro de treino e baixo erro de validação), está tudo certo e finalizamos. 
+
+Se o erro de treino for alto, significa que o modelo linear não está conseguindo aprender, e precisamos aumentar a flexibilidade do modelo, adicionando camadas ocultas ou mais neurônios. Quando o erro de treino atinge um patamar baixo, sabemos que o modelo inicial é adequado, a partir do qual começamos a especializá-lo.
+
+Normalmente, começamos sem nenhuma camada oculta, adicionamos uma camada oculta com um número k de neurônios e começamos a dobrar esse número, observando o erro. Se em algum momento o erro não diminuir, reduzimos novamente a k e adicionamos uma segunda camada oculta também com k neurônios. O processo continua até que a configuração apresente um erro de treino baixo.
+
+Avaliamos, então, o erro de validação. Se for baixo, também sabemos que o modelo consegue aprender e generalizar. Se o erro de validação for alto, indicamos a presença de overfitting, e precisamos reduzir a quantidade de neurônios nas camadas ou utilizar a regularização, que veremos na próxima aula.
+
+Nesse contexto, revisamos um gráfico que já apresentei. À esquerda, temos um cenário linear com alto viés e erro elevado; no centro, um modelo complexo com muitos parâmetros que interpola os dados com erro zero, mas com alta variância. À direita, um modelo quadrático suave, que apresenta um bom equilíbrio entre viés e variância – esse é o cenário ideal que buscamos.
+
+Ao longo do processo, utilizamos tanto o conjunto de treino quanto o de validação para monitorar essa configuração. Se enfrentamos problemas de viés (com erro de treino alto), podemos aumentar os parâmetros da rede ou treinar por mais tempo. Se temos erro de validação alto (indicando overfitting), podemos usar abordagens como coletar mais dados ou aplicar a regularização, que discutiremos na próxima aula.
+
+Em suma, buscamos uma rede a menor possível capaz de resolver o problema de forma eficiente. Por exemplo, poderia criar uma rede com duas entradas, uma saída e muitos neurônios no meio, mas isso não é o ideal. Sabendo que com somente dois neurônios na camada oculta consigo resolver o problema, busco essa configuração ideal. 
+
+Se a complexidade do modelo for excessiva, o custo computacional também aumentará. Agora, para acelerar o treinamento, sabendo que já temos um modelo configurado que aprende e generaliza bem, procuramos formas de tornar esse processo mais eficiente. 
+
+Algumas estratégias de treinamento incluem a configuração inicial dos pesos, modificações na taxa de aprendizado e o termo de momento, o que se mostra muito importante, pois reduz a instabilidade da rede e ajuda a convergir de modo mais eficaz. Também podemos adicionar nós intermediários. Se com dois neurônios na camada oculta resolvemos o problema, adicionar um terceiro pode facilitar a separação.
+
+Existem diferentes modos de treinamento, como o padrão e o em lote (batch). No modo padrão, se tenho um conjunto com 100 exemplos, apresento um por um à rede, calculo os erros e ajusto os pesos. No modo em lote, apresento todos os padrões e, ao final, atualizo os pesos uma única vez. 
+
+Podemos também utilizar o método de mini-batch, que é um meio-termo entre os dois. Ao invés de usar todos os exemplos separadamente ou como um único lote, se tenho mil exemplos, os divido em 10 lotes de 100. Assim, treino em cada um deles, acelerando o processo.
+
+Ao iniciar a rede com pesos pequenos e aleatórios, podemos ajustar a amplitude dos pesos de acordo com o número de sinapses que temos. A determinação do campo local induzido comporta o somatório ponderado das entradas pelos pesos. 
+
+Podemos usar uma taxa de aprendizado fixa ou decrescente. A ideia é começar com uma taxa maior para chegar a regiões promissoras e, em seguida, diminuí-la para otimizar os parâmetros. Os métodos de momento, com inércia e dependência dos passos anteriores, também são eficazes.
+
+Na aula de hoje, aprendemos a configurar a topologia de uma rede multilayer utilizando o conjunto de treino e validação, além de algumas eurísticas para acelerar o treinamento. Na próxima aula, apresentaremos alguns algoritmos mais eficientes para o treinamento da rede multilayer e métodos de regularização dos pesos para combater o overfitting.
+
+Bom, é isso por enquanto. Até a próxima aula! 
+
+[Música] [Música]

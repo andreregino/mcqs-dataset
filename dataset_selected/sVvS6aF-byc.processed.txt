@@ -1,0 +1,67 @@
+[Música]
+
+Estudar o movimento dos corpos rígidos é uma tarefa complexa. Até aqui, analisamos apenas o movimento das partículas ou pontos materiais. 
+
+Em primeiro lugar, o que é um corpo rígido? Um corpo rígido é um sistema de partículas em que não se especifica rigorosamente quantas partículas existem. Especificamos a massa do corpo rígido, o momento linear total, o momento angular e a energia do corpo. Um corpo rígido é definido como um sistema em que as distâncias entre quaisquer duas partes não variam com o tempo; ou seja, essa distância é constante. Por exemplo, se temos dois pontos, a distância entre eles permanece inalterada. 
+
+Um corpo rígido é muitas vezes caracterizado pela sua densidade de massa, que indica quanta massa existe em um elemento infinitesimal de volume. Essa grandeza é importante, assim como o fato de que, geralmente, dividimos o corpo rígido em pequenos pedaços (elementos infinitesimais), a cada um dos quais damos uma massa que denominamos de DM ou DMI. Essa massa infinitesimal é igual à densidade multiplicada pelo elemento de volume.
+
+Relativo ao movimento dos corpos rígidos, é importante entender que um corpo rígido pode executar apenas dois tipos de movimento: 
+
+1. **Movimento de translação**: O corpo rígido se movimenta como um todo, e analisamos o movimento do centro de massa. Por exemplo, quando um objeto desce uma rampa, estamos observando o movimento do objeto como um todo, caracterizado pelo movimento de translação. A equação fundamental para esse movimento é dada por:
+
+\[
+m \cdot a_{cm} = \sum F
+\]
+
+onde \(m\) é a massa do corpo rígido e \(a_{cm}\) é a aceleração do centro de massa.
+
+2. **Movimento de rotação**: Este movimento é regido pela equação:
+
+\[
+\frac{dL}{dt} = \sum \tau
+\]
+
+onde \(L\) é o momento angular total do corpo rígido e \(\tau\) representa os torques agindo sobre ele. Cada força aplicada ao corpo rígido exerce um torque, e o corpo é regido por essas duas equações.
+
+Para um corpo rígido, é necessário introduzir seis coordenadas: três para a posição do centro de massa e três para descrever o movimento de rotação. Essas coordenadas angulares são geralmente representadas pelos ângulos \(\phi\), \(\theta\) e \(\psi\).
+
+Determinar a posição do centro de massa pode ser complicado, pois requer cálculos mais avançados, incluindo integrais de muitas variáveis. A equação fundamental para a soma das forças externas é:
+
+\[
+\sum F_{ext} = m \cdot \frac{d^2 r}{dt^2}
+\]
+
+Ao aplicar um torque, por exemplo, usando duas forças opostas, o corpo executa um movimento de rotação. A velocidade angular definida para um corpo rígido num movimento de rotação é:
+
+\[
+\omega = \frac{d\phi}{dt} \cdot \hat{k}
+\]
+
+onde \(\hat{k}\) é o versor associado ao eixo de rotação. Todos os pontos no corpo rígido possuem a mesma velocidade angular, mas suas velocidades lineares diferem, dependendo da distância do eixo de rotação.
+
+Para calcular o momento angular \(L\) de um ponto, usamos:
+
+\[
+L = r \times p
+\]
+
+onde \(p\) é o momento linear. No caso de um corpo rígido, considerando pequenos pedaços, cada um com massa \(m_i\) e posição \(R_i\), temos que somar todos os momentos angulares individuais para obter o momento angular total, que é calculado com:
+
+\[
+L = \sum L_i
+\]
+
+onde \(L_i\) é o momento angular do i-ésimo pedaço. Quando tomamos o limite à medida que \(n\) tende a infinito, obtemos uma soma de Riemann, levando a integrais que podem ser complexas.
+
+Por exemplo, ao considerar um anel em rotação, o momento de inércia \(I\) depende do eixo em torno do qual ocorre a rotação. A equação básica do movimento é:
+
+\[
+I \frac{d\omega}{dt} = \sum \tau
+\]
+
+Na ausência de torques, o movimento de rotação ocorre com velocidade angular constante. O momento de inércia é uma grandeza física fundamental no estudo do movimento dos corpos rígidos, e sua determinação varia de acordo com a geometria do corpo.
+
+Para concluir essa breve introdução, enfatizo que a análise do movimento dos corpos rígidos envolve equações fundamentais tanto para a translação quanto para a rotação, fazendo uso de identidade e densidade para caracterizar o sistema físicas.
+
+[Música]

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considerando que a sociologia da educação vê a escola como uma instituição não neutra que promove valores e concepções de mundo dos grupos sociais dominantes, qual seria a implicação prática dessa visão para a elaboração de políticas educacionais?",
+    "alternatives": [
+      "É necessário reconhecer que a escola pode reproduzir desigualdades e, portanto, formular políticas que promovam a educação crítica e a conscientização social.",
+      "As políticas devem tratar a escola como um ambiente neutro, focando apenas no desenvolvimento individual do aluno sem considerar contextos sociais.",
+      "A escola deve priorizar somente a reprodução dos valores culturais dominantes para manter a ordem social e evitar conflitos.",
+      "As políticas educacionais devem eliminar o papel da escola na socialização para evitar imposição de quaisquer valores."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analisando o papel histórico da escola a partir da modernidade segundo o texto, qual fator foi decisivo para a escola assumir a função educadora em substituição a outras instituições como a família e o clã?",
+    "alternatives": [
+      "As profundas transformações econômicas e sociais decorrentes da industrialização e formação das classes sociais, que exigiram uma educação especializada.",
+      "O fortalecimento da monarquia que delegou à escola a função de educar para manter o regime absolutista.",
+      "A resistência da Igreja Católica em manter a família como único agente educativo, o que obrigou o Estado a criar escolas técnicas exclusivamente.",
+      "A neutralidade da escola que permitiu a reprodução cultural sem interferência de qualquer grupo social."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Suponha que uma escola pública adote uma pedagogia que, intencionalmente, enfatize a crítica social, a reflexão histórica e a valorização da cultura popular, visando formar alunos conscientes da realidade social. Segundo a classificação das funções da educação escolar da professora Tozoni Reis, qual função está sendo priorizada por essa escola?",
+    "alternatives": [
+      "A função transformadora, pois promove a formação crítica para construir uma sociedade mais justa.",
+      "A função redentora, pois tenta corrigir distorções sociais por meio da educação.",
+      "A função reprodutora, pois mantém as desigualdades sociais através da legitimação do sistema.",
+      "Uma função neutra que não interfere nem promove mudanças sociais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte afirmativa: \"A política educacional neoliberal que ampliou o acesso à escola pública, mas permitiu a deterioração da qualidade do ensino, reforça a função reprodutora da educação escolar.\" Essa avaliação está correta? Por quê?",
+    "alternatives": [
+      "Sim, porque essa política legitima as desigualdades sociais ao ampliar quantitativamente o acesso sem melhorar a qualidade, mantendo o status quo social.",
+      "Não, porque ampliar o acesso é sempre um indicativo da função transformadora da escola, independente da qualidade do ensino.",
+      "Sim, porque a política neoliberal elimina completamente a escola pública, impondo o ensino só à iniciativa privada.",
+      "Não, porque a deterioração da qualidade do ensino não tem relação com as funções sociais da educação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Com base no texto, qual é o principal problema identificado na função redentora da educação escolar ao lidar com problemas estruturais como a desigualdade social?",
+    "alternatives": [
+      "Ela interpreta problemas estruturais como distorções transitórias, subestimando a profundidade dos fatores que os originam, o que impede soluções efetivas.",
+      "Ela responsabiliza exclusivamente os alunos pelo sucesso ou fracasso escolar, ignorando o contexto social.",
+      "Ela busca transformar radicalmente a sociedade e, por isso, desconsidera o papel da cultura local.",
+      "Ela promove uma educação voltada para o mercado, desvinculada do projeto democrático."
+    ],
+    "correct_answer_index": 0
+  }
+]

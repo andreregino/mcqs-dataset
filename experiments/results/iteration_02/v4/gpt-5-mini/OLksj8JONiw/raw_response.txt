@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Ao dissolver cloreto de sódio (NaCl) em água, qual é o fator termodinâmico que explica, em nível microscópico, por que o sal se dispersa na solução em vez de permanecer como sólido?",
+        "alternatives": [
+            "A energia de solvatação liberada pelas interações íon–dipolo entre os íons (Na+, Cl–) e as moléculas de água supera a energia reticular do cristal, permitindo a separação dos íons (CORRETA).",
+            "O aumento de entropia da água causado pela mistura é sempre o principal responsável pela dissolução, independentemente do balanço energético entre cristal e solvente (ERRO: superestima papel da entropia sem considerar energia reticular vs. solvatação).",
+            "Formam‑se novas ligações iônicas entre os íons e as moléculas de água, como se água criasse ligações iônicas semelhantes às do cristal (ERRO: confunde interação íon–dipolo com formação de novas ligações iônicas).",
+            "A mera polaridade da água garante que qualquer sal irá se dissolver sem necessidade de compensação energética (ERRO: generalização indevida; polaridade não basta se energia reticular for muito alta)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que o dióxido de carbono (CO2) é gás à temperatura ambiente, enquanto a água (H2O) é líquida, considerando as estruturas moleculares apresentadas no texto?",
+        "alternatives": [
+            "Porque CO2 é linear e suas ligações polares se cancelam, resultando em dipolo resultante nulo e interações intermoleculares fracas (apenas dispersivas), enquanto H2O é angular, tem dipolo resultante e forma ligações de hidrogênio fortes (CORRETA).",
+            "Porque CO2 não apresenta quaisquer forças intermoleculares, ao passo que H2O apresenta muitas forças; logo, CO2 não pode condensar (ERRO: ignora que CO2 apresenta forças de dispersão, suficientes em condições apropriadas).",
+            "Porque H2O é líquida apenas por ter ligações polares nas ligações O–H; a geometria não tem papel relevante (ERRO: subestima a importância da soma vetorial dos dipolos na molécula).",
+            "Porque CO2 permanece gasoso porque suas ligações covalentes são fracas e se quebram facilmente, impedindo a formação do líquido (ERRO: confunde ligações intramoleculares com forças intermoleculares)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Segundo os critérios discutidos no texto, qual das seguintes ligações é capaz de atuar como doadora em uma ligação de hidrogênio (isto é, o hidrogênio participa como H da H‑ligação)?",
+        "alternatives": [
+            "O–H em H2O, porque H está ligado a um átomo muito eletronegativo com pares de elétrons livres capazes de aceitar a ligação (CORRETA).",
+            "Cl–H em HCl, pois cloro é eletronegativo e, portanto, H ligado a Cl sempre doa ligação de hidrogênio (ERRO: confunde eletronegatividade com capacidade prática de formar H‑ligação — Cl não forma H‑ligações intermoleculares significativas).",
+            "C–H em hidrocarbonetos simples, já que qualquer hidrogênio ligado a átomo mais eletronegativo que o hidrogênio pode doar H‑ligações (ERRO: interpreta incorretamente C–H como polar suficiente; na prática C–H não doa H‑ligações significativas).",
+            "S–H em tiol, porque enxofre é suficientemente eletronegativo para permitir H‑ligações fortes (ERRO: S é pouco eletronegativo e mais difuso; S–H raramente atua como doador de H‑ligação forte)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere os isômeros do pentano (C5H12): n‑pentano (linear), isopentano (ramificado) e neopentano (muito ramificado). Com base nas interações dispersivas descritas no texto, qual deles apresentará o maior ponto de ebulição e por quê?",
+        "alternatives": [
+            "n‑pentano terá o maior ponto de ebulição porque sua cadeia linear aumenta a superfície de contato entre moléculas, fortalecendo as forças de dipolo induzido (dispersivas) (CORRETA).",
+            "Neopentano terá o maior ponto de ebulição porque a ramificação aumenta a polaridade e, portanto, as forças intermoleculares (ERRO: confunde ramificação com aumento de polaridade; na verdade ramificação reduz superfície de contato).",
+            "Todos os três isômeros terão pontos de ebulição iguais, pois têm a mesma fórmula molecular e, portanto, as mesmas interações intermoleculares (ERRO: ignora efeito da geometria e área superficial sobre forças dispersivas).",
+            "Isopentano terá o menor ponto de ebulição porque possuir um centro quiral diminui a capacidade de empacotamento molecular (ERRO: mistura conceitos irrelevantes; quiralidade não é determinante aqui e não explica menor bp)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Na destilação fracionada do petróleo, por que as frações leves (gases) vaporizam e saem do topo da torre antes das frações pesadas (parafinas, asfalto)?",
+        "alternatives": [
+            "Porque os hidrocarbonetos leves têm menor área superficial e menor número de elétrons, resultando em forças dispersivas mais fracas e, portanto, pontos de ebulição menores (CORRETA).",
+            "Porque as frações com maiores forças intermoleculares vaporizam primeiro, levando as substâncias mais pesadas a subir e se separarem antes (ERRO: inverte a relação entre intensidade das forças e facilidade de vaporização).",
+            "Porque hidrocarbonetos com maior número de carbonos possuem mais energia interna e vaporizam mais facilmente do que os menores (ERRO: confunde energia interna molecular com volatilidade; maior massa tende a diminuir volatilidade).",
+            "Porque a presença de ligações de hidrogênio entre os hidrocarbonetos faz com que as frações leves subam primeiro em ordem aleatória (ERRO: hidrocarbonetos apolares não formam ligações de hidrogênio; afirmação irrelevante)."
+        ],
+        "correct_answer_index": 0
+    }
+]

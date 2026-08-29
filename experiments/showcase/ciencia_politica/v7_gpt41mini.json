@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Em uma situação emergencial como a pandemia do coronavírus, qual é o principal desafio para a atuação da gestão pública que difere do planejamento tradicional de políticas públicas de longo prazo?",
+    "alternatives": [
+      "Garantir a elaboração de legislações permanentes antes de qualquer ação emergencial.",
+      "Promover a urgência na tomada de decisões e articulação rápida de recursos e atores sociais.",
+      "Confiar exclusivamente em protocolos científicos aprovados sem considerar a participação social.",
+      "Focar apenas na comunicação sem a necessidade de mudanças operacionais imediatas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante afirma que, para enfrentar a crise energética causada pela ausência de chuvas, o aumento no preço da conta de luz deveria ser repassado integralmente ao consumidor para ajustar o mercado. Qual é o erro conceitual desse raciocínio?",
+    "alternatives": [
+      "Considerar o consumidor como principal responsável pela crise, ignorando a esfera pública da questão.",
+      "Acreditar que a energia elétrica pode ser substituída rapidamente por fontes renováveis como eólica e solar.",
+      "Negligenciar que o Estado não tem papel na regulação econômica de serviços públicos.",
+      "Ignorar que toda crise energética é temporária e não demanda controle dos preços."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Comparando as políticas públicas distributivas e redistributivas, qual das alternativas destaca corretamente uma diferença essencial entre elas?",
+    "alternatives": [
+      "Políticas distributivas buscam concentrar renda enquanto as redistributivas distribuem benefícios de forma igualitária.",
+      "Redistributivas procuram estruturar instituições, enquanto distributivas visam apenas controle estatal.",
+      "Distributivas distribuem recursos para todos; redistributivas promovem a redistribuição da renda para reduzir desigualdades.",
+      "Ambas tratam exclusivamente da regulação do mercado, não envolvendo transferências de recursos."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considerando o texto, avalie a seguinte proposta para aumentar a participação voluntária no Brasil: \"Aumentar a fiscalização e regulamentação das organizações voluntárias para garantir sua eficiência operacional.\" Qual é a principal limitação dessa abordagem?",
+    "alternatives": [
+      "Voluntariado perde a essência de ser uma ação espontânea e cidadã se sobrecarregado por controle estatal rígido.",
+      "A fiscalização rigorosa é o único meio para fortalecer a cultura de voluntariado.",
+      "Focar em organizações existentes impede a criação de novos modelos de voluntariado no setor privado.",
+      "O aumento da regulação não atrai mais voluntários ao reduzir incentivos financeiros."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se uma política pública não incorpora um processo contínuo de monitoramento e avaliação envolvendo diversos atores, qual seria a consequência mais provável para sua efetividade?",
+    "alternatives": [
+      "Garantir maior agilidade na implementação sem obstáculos burocráticos.",
+      "Aumentar a participação social e a transparência das ações governamentais.",
+      "Reduzir a capacidade de adaptação e correção durante sua execução, comprometendo resultados.",
+      "Fortalecer a legislação especificamente direcionada à política."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Imagine que, diante de uma situação nova de calamidade pública, um gestor público opte por aplicar apenas políticas regulatórias para controlar recursos, sem considerar políticas distributivas nem redistributivas. Quais impactos negativos essa decisão pode gerar na população afetada?",
+    "alternatives": [
+      "Concentração dos recursos nas mãos de poucos com pouca garantia de acesso a benefícios pela maioria.",
+      "Melhor distribuição de renda e ampliação do poder de compra populacional.",
+      "Aumento da participação social e fortalecimento do apoderamento político coletivo.",
+      "Criação de novas legislações constitutivas para estruturar a resposta emergencial."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O poema de Fernando Pessoa, citado no texto, simboliza um olhar crítico e renovado sobre a realidade. De que forma esse conceito se relaciona com a gestão social e as políticas públicas?",
+    "alternatives": [
+      "Incentiva a rigidez na aplicação de modelos tradicionais, evitando surpresas no processo político.",
+      "Promove a constante atualização, admiração e transformação diante dos desafios sociais complexos.",
+      "Defende que é imprescindível fixar soluções prontas para acelerar decisões governamentais.",
+      "Mostra que a análise histórica é irrelevante para uma boa gestão social."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Suponha que, durante a crise energética, as parcerias entre mercado, Estado e terceiro setor não fossem estabelecidas. Qual seria o efeito mais provável sobre as soluções apresentadas no curto, médio e longo prazo?",
+    "alternatives": [
+      "Aumentaria o acesso da população às energias renováveis e a conta de luz diminuiria rapidamente.",
+      "Haveria menor coordenação, dificultando o controle dos custos e o desenvolvimento de fontes alternativas de energia.",
+      "O consumidor seria beneficiado com a redução imediata dos preços da energia elétrica.",
+      "A regulação estatal seria dispensável porque o mercado se ajustaria sozinho."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um aluno afirma: “Para garantir a qualidade de vida da comunidade, as políticas públicas devem focar apenas no resultado final, sem se preocupar com a participação da comunidade no processo.” Qual é a falha nesse raciocínio considerando o conteúdo do texto?",
+    "alternatives": [
+      "Ignorar que o impacto de uma política pública é mais do que um resultado, envolvendo também o empoderamento e o enfrentamento democrático da coletividade.",
+      "Acreditar que a gestão pública pode ser feita exclusivamente por ONGs sem intervenção estatal.",
+      "Confundir política distributiva com regulatória no processo de entrega de serviços.",
+      "Desconsiderar a importância da pandemia como modelo para situações emergenciais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se o Estado negligenciar o processo histórico, cultural e geográfico na análise de um problema público (o “por que”), qual seria o impacto mais provável sobre a formulação de políticas públicas eficazes?",
+    "alternatives": [
+      "As políticas seriam facilmente adaptadas para todos os territórios sem necessidade de monitoramento-aprimoramento.",
+      "As políticas correriam o risco de não atender às especificidades locais, diminuindo a efetividade das soluções.",
+      "Aumentaria a participação da sociedade civil garantindo maior legitimidade às ações.",
+      "Garantiria maior rapidez no processo legislativo sem prejuízo para sua implementação."
+    ],
+    "correct_answer_index": 1
+  }
+]

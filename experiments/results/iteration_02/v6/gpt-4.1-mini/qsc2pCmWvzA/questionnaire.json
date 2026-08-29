@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Ao buscar gaps para um projeto integrador de aplicativos com acesso a banco de dados em nuvem, qual das seguintes ações é a mais adequada para identificar uma oportunidade de inovação relevante?",
+    "alternatives": [
+      "Analisar trabalhos recentes (até 3-5 anos) para encontrar limitações ou lacunas que ainda não foram totalmente exploradas.",
+      "Concentrar-se principalmente na história e evolução dos primeiros aplicativos para compreender o contexto histórico.",
+      "Selecionar apenas os trabalhos mais citados, pois estes garantem que o problema já foi totalmente solucionado.",
+      "Desconsiderar as demandas dos clientes e focar exclusivamente em tendências acadêmicas para definir o gap."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma equipe de estudantes escolhe como questão norteadora do projeto integrador: \"O aplicativo X irá resolver o problema Y plenamente\". Qual erro de raciocínio eles provavelmente estão cometendo?",
+    "alternatives": [
+      "Assumir que a hipótese é uma certeza, desconsiderando a necessidade de validar se o gap realmente existe ou será suprido.",
+      "Definir uma questão norteadora, quando na verdade não é necessário um foco para o projeto integrador.",
+      "Ignorar o uso de ferramentas modernas para levantamento de informações sobre o estado da arte.",
+      "Confiar exclusivamente em dados de menos de 3 anos, o que limita a compreensão da evolução do aplicativo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando o uso das ferramentas Google Scholar e Google Trends na busca por gaps de pesquisa, qual abordagem melhor demonstra uma aplicação correta desses recursos?",
+    "alternatives": [
+      "Utilizar o Google Scholar para buscar artigos recentes com filtros de data e o Google Trends para analisar o interesse e relevância das palavras-chave ao longo do tempo e regiões específicas.",
+      "Usar o Google Trends para localizar artigos científicos atualizados e o Google Scholar para medir a popularidade dos termos pesquisados na internet.",
+      "Priorizar apenas o Google Scholar, pois o Google Trends não possui dados confiáveis para pesquisas acadêmicas.",
+      "Desconsiderar o Google Trends por gerar dados de negócios que não influenciam na identificação de gaps científicos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao identificar gaps em artigos científicos para desenvolver um projeto, uma falha comum seria:",
+    "alternatives": [
+      "Focar somente nos resultados e conclusões dos trabalhos, sem analisar cuidadosamente as limitações informadas e propostas para futuras pesquisas.",
+      "Analisar os últimos estudos publicados nos últimos três anos para garantir relevância no projeto.",
+      "Considerar a opinião do cliente e as demandas reais do mercado para nortear o desenvolvimento do projeto.",
+      "Utilizar diferentes fontes de informação, como bases acadêmicas e redes sociais científicas, para identificar oportunidades."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é o principal motivo para se priorizar a pesquisa sobre os últimos três a cinco anos ao buscar gaps em aplicativos e tecnologias em nuvem?",
+    "alternatives": [
+      "Porque o setor tecnológico avança rapidamente, tornando gaps mais antigos provavelmente resolvidos ou ultrapassados.",
+      "Porque pesquisas mais antigas têm qualidade inferior e não devem ser consideradas para projetos novos.",
+      "Porque os clientes só se interessam por tecnologias lançadas nos últimos três anos, tornando dados anteriores irrelevantes.",
+      "Porque filtros temporais são exigência formal das bases de dados acadêmicas, independente do tema."
+    ],
+    "correct_answer_index": 0
+  }
+]

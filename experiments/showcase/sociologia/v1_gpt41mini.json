@@ -1,0 +1,112 @@
+[
+  {
+    "stem": "Qual é o principal objetivo do projeto desenvolvido na escola da Grande São Paulo em relação à educação em Direitos Humanos?",
+    "alternatives": [
+      "Ensinar os alunos a respeitar as regras da escola.",
+      "Sensibilizar os alunos para questões políticas e sociais da sua comunidade, relacionando-as aos seus direitos e ao exercício da cidadania.",
+      "Melhorar o desempenho dos alunos nas aulas de Língua Portuguesa.",
+      "Preparar os estudantes apenas para votar nas eleições futuras.",
+      "Formar artistas para expressarem suas emoções em relação aos direitos humanos."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Por que a professora decidiu solicitar que os alunos escrevessem um editorial como parte do projeto de Direitos Humanos?",
+    "alternatives": [
+      "Para melhorar a caligrafia dos alunos.",
+      "Para que pudessem expressar suas indignações e chamar a atenção das autoridades para as mudanças que desejam em seu bairro.",
+      "Para que eles decorassem mais facilmente a Declaração Universal dos Direitos Humanos.",
+      "Para trabalhar exclusivamente a habilidade de escrita formal.",
+      "Para analisar o estilo literário de cada aluno."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Como a professora de artes integrou o ensino dos Direitos Humanos nas suas aulas, segundo o texto?",
+    "alternatives": [
+      "Fazendo os alunos criarem novas obras de arte.",
+      "Utilizando uma obra de Pablo Picasso para desenvolver reflexões sobre um artigo da Declaração Universal dos Direitos Humanos que já havia sido trabalhado.",
+      "Levando os alunos para uma exposição de fotografias sobre violência.",
+      "Organizando uma palestra com um artista famoso sobre direitos humanos.",
+      "Fazendo uma comparação entre diferentes obras históricas e seus autores."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual foi o impacto da atividade de fotografia realizada no projeto de Direitos Humanos?",
+    "alternatives": [
+      "A aluna percebeu que só conseguia fotografar lugares fora da escola.",
+      "Sensibilizou alunos e professores, mudando a perspectiva deles para perceberem o sofrimento de outras pessoas, mesmo que não os afetasse diretamente.",
+      "Registraram apenas imagens artísticas para a galeria da escola.",
+      "Mostrou que a fotografia não era uma ferramenta adequada para discutir direitos humanos.",
+      "Conduziu a uma exposição internacional reconhecida pela ONU."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "De acordo com o texto, qual foi um dos efeitos da prática escolar de Direitos Humanos em Embu das Artes?",
+    "alternatives": [
+      "Reduziu a violência e fez com que a Secretaria Municipal de Educação recebesse um prêmio internacional na rede de ensino.",
+      "Aumentou o número de alunos interessados em artes.",
+      "Transformou a cidade na mais cultural do Brasil.",
+      "Diminuíram as inscrições para cursos de pós-graduação em ética.",
+      "A escola foi reconhecida por criar uma nova metodologia de ensino de matemática."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Como a escola Valdelice abordava situações de violência, abuso sexual ou negligência infantil em suas práticas pedagógicas?",
+    "alternatives": [
+      "Ignorando para preservar a imagem da escola.",
+      "Tratando esses temas como parte importante do processo educacional e integrando-os às suas práticas.",
+      "Reprimindo as crianças envolvidas com punições severas.",
+      "Deixando para que os familiares resolvessem fora do ambiente escolar.",
+      "Somente notificando as autoridades sem discussão em sala de aula."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual foi a principal estratégia utilizada para garantir o direito à educação da aluna Maria Eduarda, que é deficiente visual?",
+    "alternatives": [
+      "Ela foi dispensada das atividades de leitura.",
+      "Utilizaram o livro 'A Bota do Bode' adaptado com alfabeto em Braille e um livro interativo com alto relevo para que ela pudesse sentir os desenhos e textos.",
+      "A professora a substituiu por um aluno auxiliar.",
+      "Ofereceram apenas aulas individuais para ela.",
+      "Foi ensinada a aprender por meio de áudio apenas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual reflexão a dinâmica da bexiga, realizada com os alunos, pretende transmitir em relação à dignidade humana e solidariedade?",
+    "alternatives": [
+      "Que cada aluno deve cuidar apenas de si mesmo para garantir sua sobrevivência.",
+      "Que devemos cuidar da pessoa mais importante para nós, sem nos preocupar com os outros.",
+      "Que é necessário proteger e defender não só a si próprio, mas também aos outros, promovendo união e cuidado coletivo.",
+      "Que a fragilidade das relações humanas é inevitável e não pode ser evitada.",
+      "Que o cuidado com objetos representa o cuidado com as pessoas."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Segundo o texto, qual é um dos maiores sinais de respeito aos Direitos Humanos no contexto escolar e social apresentado?",
+    "alternatives": [
+      "Aplicar regras rígidas e punições imediatas.",
+      "Proteger e defender a dignidade humana, promovendo a emancipação e conscientização das pessoas.",
+      "Focar exclusivamente no desempenho acadêmico dos alunos.",
+      "Isolar indivíduos que apresentam dificuldades sociais para proteção da maioria.",
+      "Treinar os alunos para debates políticos avançados."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Por que é fundamental ensinar Direitos Humanos às crianças desde cedo, segundo a introdução do texto?",
+    "alternatives": [
+      "Para garantir que elas decorem todos os artigos da Declaração Universal.",
+      "Porque muitos adultos desconhecem seus direitos, e é obrigação da escola preparar as crianças para reconhecer e exercer seus direitos e cidadania.",
+      "Para que elas aprendam a ser artistas.",
+      "Para que elas respeitem professores e funcionários da escola rigorosamente.",
+      "Para que evitem falar sobre problemas sociais em casa."
+    ],
+    "correct_answer_index": 1
+  }
+]

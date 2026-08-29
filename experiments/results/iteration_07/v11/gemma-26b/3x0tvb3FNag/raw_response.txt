@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um gestor público propõe uma política educacional que visa oferecer cursos de capacitação profissional para jovens em situação de vulnerabilidade, com o objetivo de 'corrigir' as distorções causadas pela pobreza, sem, contudo, propor mudanças nas estruturas econômicas que geram essa desigualdade. De acordo com a perspectiva da autora, essa política exemplifica qual função da educação escolar?",
+        "alternatives": [
+            "A função transformadora, pois busca dar ferramentas para a mudança social.",
+            "A função redentora, pois trata como uma falha corrigível algo que é, na verdade, estrutural.",
+            "A função reprodutora, pois foca apenas na manutenção da mão de obra para o mercado.",
+            "A função de integração nacional, pois busca padronizar o comportamento da classe trabalhadora."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um professor de História defende que sua prática é totalmente neutra, pois ele se limita a transmitir os fatos e datas contidos nos livros didiláticos, sem emitir opiniões pessoais sobre os eventos narrados. Sob a ótica da sociologia da educação apresentada no texto, qual é a falha no argumento do professor?",
+        "alternatives": [
+            "O professor está correto, pois a objetividade técnica impede a transmissão de ideologias.",
+            "O professor está correto, pois a neutralidade é garantida pela escolha de conteúdos científicos.",
+            "O professor ignora que a própria seleção do que é considerado 'fato digno de ser ensinado' envolve escolhas políticas e valores sociais.",
+            "O erro é não utilizar métodos de ensino que promovam a opinião própria dos alunos em detrimento dos fatos."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao observar o baixo desempenho de um aluno em uma prova, os responsáveis afirmam: 'Ele não aprende porque não tem o dom natural para os estudos, é uma questão de genética'. Esse discurso é um exemplo de qual dinâmica escolar mencionada no texto?",
+        "alternatives": [
+            "Da função reprodutora, que naturaliza o fracasso escolar ao atribuí-lo ao indivíduo e não ao contexto.",
+            "Da função redentora, que tenta buscar causas biológicas para corrigir o processo de aprendizagem.",
+            "Da função transformadora, pois reconhece as limitações naturais de cada ser humano.",
+            "Da função de integração cultural, que aceita as diferenças biológicas como parte da sociedade."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um historiador afirma que a escola moderna surgiu apenas como uma necessidade logística para que os pais pudessem trabalhar nas fábricas durante a Revolução Industrial, funcionando apenas como um local de guarda de crianças. Analisando o texto, essa afirmação é incompleta porque:",
+        "alternatives": [
+            "A escola surgiu na Idade Média, e não com a industrialização.",
+            "A escola não tem relação com a organização do trabalho e a produção industrial.",
+            "O papel da escola vai além da guarda, envolvendo a integração cultural e a formação humana no contexto da modernidade.",
+            "A função da escola é puramente biológica, baseada no desenvolvimento das características humanas."
+        ],
+    "correct_answer_index": 2
+    },
+    {
+        "stem": "Em um debate sobre políticas públicas, um economista argumenta que o Estado deve reduzir investimentos diretos e permitir que a educação seja tratada como um 'serviço' disponível no mercado, onde a eficiência e a competição entre instituições regulem a qualidade. Essa visão está alinhada a qual perspectiva mencionada na aula?",
+        "alternatives": [
+            "Ao projeto de desenvolvimento econômico nacional e popular.",
+            "À lógica neoliberal, que flexibiliza as responsabilidades do Estado e trata a educação como mercadoria.",
+            "À função transformadora, que utiliza a competição para gerar igualdade social.",
+            "À função redentora, que busca corrigir a crise de qualidade através da privatização."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

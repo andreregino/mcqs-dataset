@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considerando as forças intermoleculares e a geometria molecular, por que a molécula de dióxido de carbono (CO₂) é apolar mesmo tendo ligações covalentes polares?",
+        "alternatives": [
+            "Porque os momentos de dipolo das ligações se cancelam devido à geometria linear da molécula, resultando em momento dipolar resultante nulo.",
+            "Porque as ligações C=O são simétricas, logo não há diferença de eletronegatividade entre átomos envolvidos.",
+            "Porque o oxigênio é eletronegativo demais e neutraliza a polaridade no centro da molécula.",
+            "Porque as moléculas de CO₂ existem isoladamente, sem interações com outras moléculas, tornando-a apolar."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que o ponto de ebulição da água é alto apenas por causa do seu peso molecular relativamente baixo. Qual é o erro nesse raciocínio considerando as interações intermoleculares discutidas no texto?",
+        "alternatives": [
+            "Ele ignora a presença das ligações de hidrogênio que são forças intermoleculares fortes e elevam significativamente o ponto de ebulição.",
+            "Ele considera a polaridade da molécula, que na verdade não influencia o ponto de ebulição.",
+            "Ele esquece que a água é apolar, então seu ponto de ebulição deveria ser baixo.",
+            "Ele acredita que o estado físico da água depende unicamente da massa molar e não da geometria molecular."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual dos seguintes cenários melhor explica o processo microscópico da dissolução do cloreto de sódio (NaCl) em água?",
+        "alternatives": [
+            "Moléculas de água orientam as suas regiões parcialmente carregadas para interagir com os íons Na⁺ e Cl⁻, estabilizando-os em solução via solvatação.",
+            "As moléculas de água fornecem ligações covalentes para substituir as ligações iônicas do NaCl, quebrando o sólido.",
+            "O NaCl se dissocia em Na²⁺ e Cl⁻, e cada íon é cercado por moléculas de água indiferentemente da polaridade.",
+            "As moléculas de água não interagem com os íons; a dissolução ocorre apenas pela movimentação térmica."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere duas substâncias: uma com ligações HF e outra com ligações covalentes polares comuns (não HX). Qual característica distingue a interação intermolecular do HF das interações na outra substância e impacta seu ponto de ebulição?",
+        "alternatives": [
+            "A existência de ligação de hidrogênio no HF, que é uma interação intermolecular muito mais forte e eleva seu ponto de ebulição.",
+            "A menor diferença de eletronegatividade do HF em comparação a outras ligações covalentes polares.",
+            "O HF tem moléculas maiores que causam maior dispersão e, por isso, maior ponto de ebulição.",
+            "No HF, as moléculas são apolares, reduzindo a intensidade das interações intermoleculares comuns."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que, ao comparar os pontos de ebulição dos hidretos das famílias 4A, 5A, 6A e 7A, observa-se uma anomalia para os elementos do segundo período, como o nitrogênio, oxigênio e flúor?",
+        "alternatives": [
+            "Porque neles ocorre a ligação de hidrogênio, que aumenta a força das interações intermoleculares além da simples influência do tamanho atômico.",
+            "Porque suas moléculas são apolares e têm menor massa, resultando em menor ponto de ebulição.",
+            "Porque a diferença de eletronegatividade é menor para esse período, diminuindo a polaridade das moléculas.",
+            "Porque esses elementos formam íons ao invés de moléculas, alterando as forças intermoleculares."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual é o principal fator que explica o aumento do ponto de ebulição em hidrocarbonetos lineares conforme o número de átomos de carbono aumenta?",
+        "alternatives": [
+            "Aumenta a superfície de contato entre as moléculas, ampliando as forças de dipolo induzido (forças dispersivas).",
+            "Aumenta a polaridade das moléculas devido às ligações C–H mais polarizadas.",
+            "Ocorre ligação de hidrogênio entre os átomos de carbono e hidrogênio adjacentes nas moléculas maiores.",
+            "A densidade do hidrocarboneto aumenta, o que eleva a energia interna e o ponto de ebulição."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise o seguinte raciocínio: “Como as moléculas apolares possuem dipolos induzidos temporários pouco intensos, suas substâncias nunca apresentam estado líquido na temperatura ambiente”. Qual é a falha nesse argumento considerando as informações do texto?",
+        "alternatives": [
+            "Ignora que as forças de dipolo induzido podem ser suficientemente fortes em moléculas maiores para manter o estado líquido a temperatura ambiente.",
+            "Confunde as forças dipolares permanentes com os dipolos induzidos temporários.",
+            "Desconsidera que as moléculas apolares são sempre gases em qualquer condição de temperatura.",
+            "Supõe que a massa molar tem papel irrelevante na forma dos estados físicos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Compare criticamente a influência da eletronegatividade e da geometria molecular na formação de forças intermoleculares em compostos polares versus apolares.",
+        "alternatives": [
+            "Em compostos polares, eletronegatividade cria dipolos permanentes cuja orientação depende da geometria, enquanto em apolares há dipolos temporários originados de distorções eletrônicas sem geometria polar definida.",
+            "Em compostos polares, a geometria é irrelevante pois só a eletronegatividade importa, enquanto em apolares a geometria determina os dipolos permanentes.",
+            "Tanto em compostos polares quanto em apolares, a eletronegatividade e geometria não influenciam nas interações intermoleculares, que dependem só da massa molar.",
+            "Em compostos apolares, as forças intermoleculares são mais fortes devido à falta de diferença de eletronegatividade, enquanto em polares são sempre fracas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a seguinte proposta para aumentar o ponto de ebulição de uma substância orgânica: “Modificar a estrutura molecular diminuindo a ramificação para aumentar a superfície molecular”. Qual é a justificativa e limitação dessa proposta?",
+        "alternatives": [
+            "Justifica-se porque a superfície molecular maior aumenta as forças de dispersão, porém a ramificação pode afetar propriedades físicas como viscosidade, limitando seu efeito prático.",
+            "É errada porque a ramificação não altera a superfície molecular e, portanto, não afeta o ponto de ebulição.",
+            "Aumentar a ramificação na estrutura é sempre melhor para elevar o ponto de ebulição, por aumentar as forças de dipolo induzido.",
+            "A proposta ignora as ligações de hidrogênio, que são as únicas forças relevantes para o ponto de ebulição."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se o átomo de hidrogênio ligado a um átomo altamente eletronegativo (F, O ou N) fosse substituído por um átomo menos eletronegativo, qual seria a consequência mais provável para as propriedades da substância?",
+        "alternatives": [
+            "Diminuição significativa da intensidade da ligação de hidrogênio, com queda no ponto de ebulição e menor coesão molecular.",
+            "Aumento da polaridade da molécula, elevando ainda mais o ponto de ebulição.",
+            "Transformação da molécula em apolar, eliminando todas as forças intermoleculares.",
+            "Nenhuma alteração relevante nas propriedades físicas, pois a polaridade depende do átomo central."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

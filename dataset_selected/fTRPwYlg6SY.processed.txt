@@ -1,0 +1,25 @@
+Olá! Nossa aula de hoje será sobre aritmética binária. Quando somamos dois números na base decimal, o resultado é baseado nos resultados parciais das casas decimais que estamos somando. 
+
+Vamos começar apresentando o primeiro operando. Imaginem que este seja o dígito menos significativo e este o mais significativo. O segundo operando, e começamos a somar os dígitos menos significativos da direita para a esquerda. Pode ocorrer um "vai um" durante a soma. Por exemplo, se somarmos 5 com 7, o total dá 12, e o "vai um" é incorporado para a próxima casa. Assim, quando somamos dois dígitos decimais no papel, podemos ter situações de "vai um" onde as magnitudes e os sinais (positivo ou negativo) são tratados de forma distinta. Eu não tenho limitação no número de casas; sempre posso gerar uma casa a mais caso o valor da soma exceda as casas que representei até agora. Por exemplo, 80 + 30 resulta em 110, onde a casa das centenas não existia antes, mas foi gerada no papel.
+
+Na aritmética binária, o processo é semelhante, mas apresenta algumas diferenças. Primeiro, temos um número limitado de casas, que varia de acordo com a arquitetura do computador. O número de bits pode ser 8, 16, 32, entre outros, o que significa que não podemos ter um resultado que faça um dígito extra surgir. Além disso, os dígitos binários representam tanto os sinais quanto a magnitude. Isso significa que os sinais e magnitudes estão expressos em zeros e uns.
+
+Quando falamos de números binários no computador, temos também a possibilidade de operar os sinais entre si. Ao fazer isso, podemos gerar incoerências, como somar dois números negativos e obter um bit de sinal zero, que representaria um número positivo, o que indica um erro ou um estouro.
+
+Subtrair números decimais também segue um processo análogo ao da soma. A única distinção é que em vez de "vai um", temos "emprestado um". Por exemplo, se temos 5 - 7, o 5 é menor que 7, e emprestamos um da casa mais significativa. Se a subtração envolver dígitos binários, o mesmo raciocínio se aplica, mas sempre lembrando da limitação de casas e que o bit de sinal pode ter um papel significativo nas operações.
+
+Vamos analisar como representar isso schematicamente. Quando somamos ou subtraímos dois dígitos binários, devemos considerar a possibilidade de "vai um" ou "emprestado um". Após essa somatória, podemos examinar os dados considerando a representação que estamos utilizando, como sinal-magnitude, complemento de um ou complemento de dois, para resolver os problemas que podem aparecer nessa operação.
+
+Vamos considerar um exemplo prático utilizando a notação sinal-magnitude: como somar -5 com -2. Representamos cada dígito e somamos as magnitudes. Ao final, sabemos que a soma de dois números negativos resultará em negativo, então o bit de sinal será 1. 
+
+Agora, se quisermos somar +3 com +6, representamos ambos em 3 bits. Contudo, ao somar, geramos um "vai um" para o bit de sinal, o que indica que estamos tentando representar um valor maior do que nossa capacidade de magnitude.
+
+Na subtração, a situação é similar. Se quisermos fazer +6 - +2, representamos e fazemos a conta, mas devemos estar cientes de que não conseguimos detectar automaticamente se houve "vai um" no bit de sinal, o que pode levar a erros.
+
+Ao utilizarmos as notações de complemento de um e complemento de dois, conseguimos automatizar esse processo. Somar e subtrair se tornará mais fácil, pois os sinais fazem parte da representação.
+
+Vamos voltar ao exemplo da subtração 27 - 19, representando 27 em complemento de um e somando com o complemento de 1 de 19. O resultado final nos dará 8, que é correto. Outro exemplo mostrará que, ao somar dois negativos, podemos obter um número positivo, o que indica um overflow.
+
+Por fim, veremos um exercício prático. Queremos somar C5 (base hexadecimal) com 7A. Representamos C5 como 11000101 e 7A como 01111010 e realizamos a soma. O resultado, em complemento de dois, será 3F. Podemos analisar o que isso significa somando e convertendo de volta para verificar a precisão.
+
+Assim finalizamos nossa aula, onde discutimos a aritmética binária, incluindo soma, subtração e a importância das representações em bit. Obrigado pela atenção! [Música]

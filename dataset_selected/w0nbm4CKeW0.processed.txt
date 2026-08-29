@@ -1,0 +1,53 @@
+[Música] 
+
+Olá, eu sou José Roberto Kassai, professor da disciplina Gestão Financeira e de Riscos. Hoje, vamos ter um módulo sobre retorno de investimento em valor. 
+
+Farei um retrospecto dos módulos anteriores. Nós avaliamos conceitos básicos e vimos noções de riscos. Vocês conheceram as demonstrações financeiras e exercitamos como fazer análises financeiras. Eu costumo separar as análises em três estágios. O primeiro estágio é o quadro clínico, que consiste em um conjunto de indicadores de liquidez, endividamento e rentabilidade. Temos modelos estruturados, como o modelo do professor Canes, que foi pioneiro no Brasil.
+
+O segundo estágio, que vamos tratar na aula de hoje, é sobre o retorno de investimento. Vocês tiveram a oportunidade de ler as demonstrações contábeis das duas empresas globais: a Petrobras e a Apple. Analisamos o balanço patrimonial e a demonstração do resultado. 
+
+Por exemplo, a cotação das ações da Petrobras estava a 4 dólares e da Apple a 156 dólares. Este será o nosso foco hoje. 
+
+Vamos refletir sobre o montante total do ativo. O total do ativo não representa necessariamente o montante correto de investimento. Vamos partir do pressuposto inicial de que abrimos uma empresa com R$ 1.000. O dinheiro entra no caixa e aqui está o capital social; portanto, o total do ativo é R$ 1.000, e o total do passivo também é R$ 1.000. 
+
+Agora, vamos imaginar que fizemos uma compra de estoque à vista. Contabilizamos R$ 200 no estoque e retiramos esse valor do caixa. O total do ativo corresponde ao total do passivo. 
+
+Agora, suponha que fizéssemos outra compra de estoque, mas a prazo. Neste caso, o estoque entraria igualmente, mas, ao invés de sair dinheiro do caixa, teríamos uma dívida no passivo de fornecedores. Assim, contabilmente, não houve diferença, mas o total do ativo modificou para R$ 1.100, e o passivo também se manteve equilibrado. 
+
+Por esse motivo e outros, que vocês verão no material indicado na bibliografia, o montante correto de investimento não é o total do ativo. Portanto, é necessário reclassificar as demonstrações financeiras antes de começarmos a análise de retorno de investimento. 
+
+Vamos partir do exemplo da companhia Alexandre. Se vocês têm esse caso escrito, temos o balanço patrimonial e a demonstração de resultado do exercício. Verificamos que o total do ativo bate com o passivo. Na demonstração de resultado, partimos do faturamento, tiramos as despesas e chegamos ao lucro líquido. Temos algumas informações como preço das ações e taxa livre de risco. 
+
+Vamos começar a fazer os ajustes no balanço patrimonial. Agora, vamos chamar o ativo de investimento, que é o montante do ativo operacional. Como financiaremos o investimento? Pode ser com capital de terceiros ou capital próprio. O capital próprio é R$ 16.200, que é o total do patrimônio líquido, e o total do passivo, ou capital de terceiros, é R$ 1.800. 
+
+Vocês poderiam imaginar que seria R$ 13.800, mas não é esse o caso. Desenvolvemos um novo conceito chamado passivos onerosos e passivos não onerosos. Os passivos onerosos são aqueles que acarretam juros, como financiamentos de curto ou longo prazo. Os outros passivos são considerados não onerosos. 
+
+A partir de agora, consideramos como capital de terceiros apenas as dívidas. Então, fazemos esses ajustes. Agora, qual é o total de investimento? Temos que somar R$ 1.800 mais R$ 6.200, chegando em R$ 8.000. 
+
+Outra forma que os livros indicam para fazer esse ajuste é subtrair o total dos passivos não onerosos do total do ativo, e chegará ao mesmo valor. 
+
+Vamos reclassificar a demonstração do resultado do exercício. Aqui começamos com o EBITDA (Lucros antes das despesas financeiras, impostos, depreciação e amortização). Neste caso, temos o valor de R$ 243. 
+
+O EBITDA, menos a depreciação, nos leva ao EBIT. O imposto de renda calculamos sobre o EBIT, 34%, resultando em um valor específico. Então temos a informação mais importante: o genuíno lucro operacional, que é o “true operating income”. 
+
+Esse lucro, ao contrário do lucro convencional, reflete a realidade da operação da empresa. Após deduzir as despesas financeiras, calculamos o benefício fiscal. O benefício fiscal refere-se ao quanto a empresa pagaria de imposto de renda se não tivesse dívidas, ou seja, R$ 742. Por outro lado, como a empresa tem investimentos de R$ 8.000 e financia parte desses recursos com capital de terceiros, paga juros ao banco. Esses juros são deduzidos 100% do cálculo do imposto de renda, enquanto os dividendos não. Portanto, é mais vantajoso para a empresa utilizar capital de terceiros.
+
+O benefício fiscal é calculado com base na diferença entre quanto ela pagaria sem dívidas e quanto efetivamente recolhe. O lucro líquido, após ajustes e deduções, resulta em R$ 1.283. 
+
+Agora que reclassificamos as demonstrações contábeis, começaremos a análise de retorno de investimento. O primeiro cálculo a ser feito é o custo do capital de terceiros, que calcula-se a partir da despesa financeira dividida pelo capital de terceiros. 
+
+No módulo 1, usamos o modelo CAPM (Capital Asset Pricing Model), que considera o risco do ativo. A taxa livre de risco e o beta (risco em comparação ao mercado) influenciam diretamente o retorno do mercado. O cálculo do custo médio ponderado de capital (WACC) considera a proporção de capital próprio e de terceiros.
+
+Consideramos que o custo médio ponderado de capital gira em torno de 14%. Para avaliar se a empresa é viável, o retorno deve ser maior que esse custo. Vamos calcular o retorno sobre o investimento (ROE). Se o lucro operacional equivale a 18%, a empresa é viável, pois o retorno supera o custo. 
+
+Fazendo os cálculos, verificamos que o valor econômico agregado (EVA) é de R$ 312, e ao trazer o EVA a valor presente, chegamos a R$ 2.213. 
+
+O lucro líquido já remunera todos os envolvidos, mas ainda falta remunerar adequadamente o capital próprio. Para isso, o capital a ser remunerado a uma taxa considerada justa entra no cálculo do EVA. Assim, o valor de 8 mil não apenas representa o custo, mas também deve valer mais em termos de viabilidade.
+
+A análise não para por aqui. Ao avaliar grandes empresas como a Microsoft e a Ford, encontramos diferenças no retorno de investimento e no valor agregado, onde Microsoft, mesmo com menos investimento, superou a Ford em termos de retorno.
+
+Hoje, as análises financeiras são vitais na avaliação das empresas. Mesmo com grandes lucros ou ativos, a adequação ao mercado é que determina a real efetividade do investimento. 
+
+Convido vocês a lerem mais sobre isso nos artigos recomendados, como o “Lucro Gasoso” e a interpretação do EVA. Ao final deste módulo, reavaliem as duas empresas globais com base nos critérios aprendidos. Muito obrigado! 
+
+[Música]

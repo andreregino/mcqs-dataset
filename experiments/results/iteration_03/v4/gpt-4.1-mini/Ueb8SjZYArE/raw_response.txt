@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considere uma matriz de rotação tridimensional R que representa uma rotação em torno de um eixo fixo. Sabendo que R é ortogonal e seu determinante é +1, qual das seguintes afirmações está correta?",
+        "alternatives": [
+            "A matriz inversa de R é igual à sua transposta.", 
+            "O determinante de R pode ser -1 se a rotação for no sentido horário.", 
+            "A matriz R altera o comprimento dos vetores após a transformação.", 
+            "R só é válida para rotações em torno do eixo Z."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Em uma aplicação prática, um engenheiro precisa modelar o movimento de abertura de uma porta que gira em torno de seu batente (eixo fixo). Considerando as matrizes de rotação apresentadas, qual matriz seria a mais adequada para representar a rotação da porta em torno do batente se este corresponde ao eixo Z?",
+        "alternatives": [
+            "A matriz com elementos \n[[cos θ, -sin θ, 0], [sin θ, cos θ, 0], [0, 0, 1]]", 
+            "A matriz com elementos \n[[1, 0, 0], [0, cos θ, -sin θ], [0, sin θ, cos θ]]", 
+            "A matriz com elementos \n[[cos θ, 0, sin θ], [0, 1, 0], [-sin θ, 0, cos θ]]", 
+            "Qualquer matriz de rotação serve para representar a rotação"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao definir um vetor deslocamento angular como \u03b4\u03c9 = \u03b4\u03c6 \u00b7 versor K, associando-o ao movimento de rota\u00e7\u00e3o infinitesimal, qual seria a correla\u00e7\u00e3o correta entre as coordenadas transformadas (X', Y') e as originais (X, Y) para \u03b4\u03c6 muito pequeno?",
+        "alternatives": [
+            "X' \u2248 X - \u03b4\u03c6 Y e Y' \u2248 Y + \u03b4\u03c6 X",
+            "X' \u2248 X + \u03b4\u03c6 Y e Y' \u2248 Y - \u03b4\u03c6 X",
+            "X' \u2248 X + cos(\u03b4\u03c6) Y e Y' \u2248 Y + sin(\u03b4\u03c6) X",
+            "X' \u2248 cos(\u03b4\u03c6) X - sin(\u03b4\u03c6) Y e Y' \u2248 sin(\u03b4\u03c6) X + cos(\u03b4\u03c6) Y"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise a seguinte afirma\u00e7\u00e3o: \"A combina\u00e7\u00e3o de tr\u00eas rota\u00e7\u00f5es sucessivas em torno dos eixos Z, X' e Z'' (eixos rotacionados) com \u00e2ngulos de Euler \u03c6, \u03b8 e \u03c8, respectivamente, gera uma matriz de rota\u00e7\u00e3o geral.\" Por que a ordem das rota\u00e7\u00f5es \u00e9 crucial para o resultado final?",
+        "alternatives": [
+            "Porque rota\u00e7\u00f5es tridimensionais n\u00e3o s\u00e3o comutativas e a ordem altera o resultado final.", 
+            "Porque as rota\u00e7\u00f5es em torno dos eixos X e Z s\u00e3o id\u00eanticas, tornando a ordem irrelevante.", 
+            "Porque o resultado final depende apenas do maior \u00e2ngulo, independentemente da ordem.", 
+            "Porque s\u00f3 a \u00faltima rota\u00e7\u00e3o \u00e9 respons\u00e1vel pela posi\u00e7\u00e3o final."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Suponha que dois vetores \u2113R1 e \u2113R2 em um sistema tridimensional sejam submetidos a uma rota\u00e7\u00e3o representada por uma matriz R. Sabendo que a rota\u00e7\u00e3o preserva normas e \u00e2ngulos, qual propriedade deve ser obrigatoriamente satisfeita para os vetores transformados R\u2113R1 e R\u2113R2?",
+        "alternatives": [
+            "O produto escalar de R\u2113R1 e R\u2113R2 \u00e9 igual ao produto escalar de \u2113R1 e \u2113R2.", 
+            "A soma dos comprimentos dos vetores aumentou ap\u00f3s a rota\u00e7\u00e3o.", 
+            "O \u00e2ngulo entre R\u2113R1 e R\u2113R2 foi invertido, pois a rota\u00e7\u00e3o altera sim o \u00e2ngulo.", 
+            "Os vetores R\u2113R1 e R\u2113R2 ficaram paralelos ap\u00f3s a rota\u00e7\u00e3o."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando um objeto rígido inicialmente alinhado com um sistema de coordenadas fixo (X, Y, Z), um referencial anexado ao objeto (X', Y', Z') passa por três rotações sucessivas definidas pelos \u00e2ngulos de Euler f\u00ee, \u03b8 e \u03c8. Se um estudante aplicar essas rota\u00e7\u00f5es em ordem inversa, quais as consequ\u00eancias para a representa\u00e7\u00e3o final da matriz de rota\u00e7\u00e3o e para a posi\u00e7\u00e3o do objeto?",
+        "alternatives": [
+            "A matriz final de rota\u00e7\u00e3o ser\u00e1 diferente e o objeto n\u00e3o ficará alinhado da mesma forma, pois rota\u00e7\u00f5es em tr\u00eas dimens\u00f5es n\u00e3o s\u00e3o comutativas.",
+            "A matriz final \u00e9 a mesma, pois basta fazer as tr\u00eas rota\u00e7\u00f5es para alinhar o objeto, indepentendentemente da ordem.",
+            "A rota\u00e7\u00e3o final ser\u00e1 invertida, alinhando o objeto de maneira oposta \u00e0 esperada.",
+            "A matriz final vai tratar os \u00e2ngulos como escalar e se cancelar, n\u00e3o havendo rota\u00e7\u00e3o efetiva."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que todo vetor velocidade angular em um corpo rígido pode ser expresso unicamente como \u03c9 = (d\u03b8/dt) * K, considerando que o eixo de rota\u00e7\u00e3o \u00e9 sempre o eixo Z. Avalie o racioc\u00ednio do estudante em rela\u00e7\u00e3o a rota\u00e7\u00f5es gerais descritas no texto.",
+        "alternatives": [
+            "O racioc\u00ednio \u00e9 simplificado e \u00e9 v\u00e1lido apenas para rota\u00e7\u00f5es uniaxiais em torno do eixo Z, n\u00e3o para rota\u00e7\u00f5es gerais com v\u00e1rios eixos.",
+            "O racioc\u00ednio est\u00e1 correto, pois todo movimento de rota\u00e7\u00e3o pode ser reduzido ao eixo Z.",
+            "O estudante ignora que o vetor velocidade \u00e9 sempre nulo em rota\u00e7\u00f5es.", 
+            "A forma geral da velocidade angular não envolve derivadas de ângulos de Euler, portanto o raciocínio está equivocado."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Seja um vetor escalar e um vetor vetorial em um sistema tridimensional. A partir do texto, como a transforma\u00e7\u00e3o por rota\u00e7\u00e3o afeta esses diferentes tipos de grandezas?",
+        "alternatives": [
+            "Um escalar permanece inalterado (invariante), enquanto um vetor se transforma pela matriz de rota\u00e7\u00e3o correspondente.", 
+            "Ambos, escalar e vetor, se transformam pela matriz de rota\u00e7\u00e3o.", 
+            "Nenhuma grandeza muda com a rota\u00e7\u00e3o.", 
+            "Escalares mudam de valor e vetores permanecem inalterados."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um corpo rígido sofre três rotações consecutivas, definidas pelos ângulos de Euler \u03c6, \u03b8 e \u03c8, resultando na matriz de rotação geral. Considere que as taxas instantâneas desses ângulos sejam dadas por d\u03c6/dt, d\u03b8/dt e d\u03c8/dt. Analise a expressão correta do vetor velocidade angular \u03c9 associada a essas rotações.",
+        "alternatives": [
+            "\u03c9 = (d\u03c6/dt)K + (d\u03b8/dt)I' + (d\u03c8/dt)K', onde I' e K' são versores relacionados à orientação do corpo após rotações anteriores.",
+            "\u03c9 = (d\u03c6/dt)I + (d\u03b8/dt)J + (d\u03c8/dt)K, pois os versores permanecem fixos no sistema original.",
+            "\u03c9 = (d\u03c6/dt)K, visto que as outras taxas sao irrelevantes.", 
+            "\u03c9 = zero, porque as rotações constantes nao geram velocidade angular."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Durante o estudo de combina\u00e7\u00e3o de rota\u00e7\u00f5es, o texto sugere que a matriz transposta da matriz de rota\u00e7\u00e3o corresponde \u00e0 matriz inversa. Explique a implica\u00e7\u00e3o pr\u00e1tica desse fato para a invers\u00e3o da rota\u00e7\u00e3o aplicada a um sistema de coordenadas.",
+        "alternatives": [
+            "Aplicar a matriz transposta \u00e9 equivalente a inverter a rota\u00e7\u00e3o, retornando \u00e0 posi\u00e7\u00e3o original do sistema.", 
+            "A matriz transposta apenas reflete a matriz, sem rela\u00e7\u00e3o com a rota\u00e7\u00e3o inversa.", 
+            "A matriz inversa n\u00e3o existe para matrizes de rota\u00e7\u00e3o, pois elas n\u00e3o s\u00e3o invert\u00edveis.", 
+            "A matriz inversa inverte apenas os componentes X e Y, mantendo Z constante."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

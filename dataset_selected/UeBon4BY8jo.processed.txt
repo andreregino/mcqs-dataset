@@ -1,0 +1,27 @@
+[Música] 
+
+Olá, aluno da Univesp. Eu sou o professor José Roberto Cassai, da Faculdade de Economia da USP, e estamos aqui hoje na segunda semana de aula do curso de Gestão Contábil. Como vocês podem ver no slide, nesta primeira videoaula, nós vamos abrir uma empresa. 
+
+Nesta semana, vocês terão três vídeoaulas. A primeira delas, que já comentamos, é sobre a abertura de uma empresa. A segunda abordará demonstrações financeiras, que são sinônimos de demonstrações contábeis. Por último, vamos começar uma introdução sobre análise dessas demonstrações financeiras. 
+
+Vamos então para a primeira videoaula. Ao abrir uma empresa, é fundamental ter um plano de negócios. Quais são os aspectos importantes a considerar? Primeiro, precisamos escolher a razão social. Qual é a diferença entre razão social e nome fantasia? A razão social é o nome oficial, enquanto o nome fantasia, em alguns casos, pode ter um valor de mercado maior do que todo o patrimônio físico da empresa. É importante lembrar que a empresa é criada para durar, idealmente mais do que as vidas dos seus fundadores e gerações futuras. 
+
+A missão de uma empresa é a razão de sua existência. Embora possa parecer um conceito abstrato, é a missão que garante a longevidade da empresa. Por exemplo, a Coca-Cola, em sua missão original, estava focada em vender prazer, e hoje, com novas demandas ambientais, sua missão está mudando.
+
+Sobre o capital da empresa, vocês têm duas opções: usar recursos próprios ou de terceiros. Recursos de terceiros podem vir de bancos ou de outros tipos de empréstimos e financiamentos. A forma jurídica da empresa pode ser uma sociedade anônima ou uma limitada, e vocês terão a oportunidade de pesquisar as diferenças entre elas. É crucial ter bem definidos os pontos fortes e fracos da empresa. Geralmente, um ponto forte pode estar relacionado à ausência de um ponto fraco ou uma oportunidade de mercado. Para descobrir o seu ponto forte, pense: se você não tem certeza, talvez seja melhor não entrar no negócio.
+
+Mostramos que a contabilidade vai muito além de aspectos financeiros, incluindo também sociais e ambientais. A base dessa nova contabilidade envolve seis capitais: financeiro, manufaturado, humano, social, intelectual e ambiental. Por exemplo, em uma plataforma de petróleo da Petrobras, há investimentos que não aparecem na contabilidade tradicional, mas são essenciais. O capital humano, mesmo que não registrado, exerce valor na empresa, e o aspecto social de relacionamento, como a localização da empresa, também agrega valor.
+
+Como podemos avaliar a viabilidade econômica do plano de negócio? Podemos montar uma planilha. Na primeira coluna, temos o investimento inicial. Vamos supor que vamos investir R$ 1.900,00. O fluxo de caixa nos próximos anos deve ser projetado, e as ferramentas mais utilizadas para análise de viabilidade econômica são a Taxa Interna de Retorno (TIR) e o Valor Presente Líquido (VPL). 
+
+Para que um projeto seja considerado viável, a TIR deve ser maior ou igual à Taxa Mínima de Atratividade (TMA), que vamos considerar como 15%. No nosso exemplo, a TIR foi de 21,84%, e o VPL, que deve ser maior ou igual a zero, foi de R$ 353.000,00. Portanto, esse projeto é viável.
+
+Por fim, ao abrir uma empresa, precisamos também pensar sobre os prazos e ciclos de renovação dos estoques. Por exemplo, se o prazo médio de estocagem for de 10 dias e temos uma previsão de vendas que requer um estoque de R$ 30.000,00, isso nos ajudará no planejamento financeiro e logístico da empresa. 
+
+Do lado esquerdo do quadro que preparei, podemos visualizar os investimentos em ativos fixos e capital de giro. Lembrando que todos esses investimentos devem corresponder ao montante que vamos buscar como financiamento, que no nosso exemplo foi de R$ 295.000,00.
+
+As duas demonstrações contábeis mais importantes são o Balanço Patrimonial (BP) e a Demonstração do Resultado do Exercício (DRE). No Balanço, temos os ativos (bens e direitos) e as origens desse investimento, que somam R$ 295.000,00. A DRE inicia com a receita, subtrai os impostos e chega ao lucro.
+
+Notas finais: O Brasil adota normas internacionais de contabilidade desde 2010. Os ativos circulantes são os bens que se realizam em curto prazo, enquanto os não circulantes são aqueles que não são vendidos rapidamente. 
+
+Esse foi o conteúdo para a primeira videoaula da segunda semana. [Música] [Música] [Música]

@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Qual é o principal objetivo do uso de cálculo matricial e geometria diferencial na disciplina 'Mecânica Geral' descrita no texto?",
+    "alternatives": [
+      "Analisar matematicamente os movimentos dos corpos rígidos e forças relacionadas à rotação, usando coordenadas generalizadas.",
+      "Calcular as trajetórias exatas de partículas em sistemas quânticos.",
+      "Desenvolver novos softwares para simulação gráfica de movimentos.",
+      "Aplicar técnicas estatísticas para prever eventos físicos aleatórios."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No contexto do texto, uma rotação é caracterizada por preservar qual(is) propriedade(s) de um vetor ou conjunto de pontos?",
+    "alternatives": [
+      "Preservar distância e ângulos entre vetores.",
+      "Alterar a magnitude dos vetores, mas preservar apenas a direção.",
+      "Modificar o vetor posição de forma arbitrária.",
+      "Somente preservar o comprimento dos vetores, mas não os ângulos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual relação entre a matriz transposta e a matriz inversa define uma matriz de rotação verdadeira, segundo o texto?",
+    "alternatives": [
+      "A matriz transposta é igual à matriz inversa, e o determinante da matriz é 1.",
+      "A matriz inversa é o dobro da matriz transposta, e o determinante é -1.",
+      "A matriz transposta é a soma da matriz inversa com a matriz identidade.",
+      "O determinante da matriz é 0, indicando uma rotação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Como o texto define uma grandeza escalar em relação a rotações do referencial?",
+    "alternatives": [
+      "Grandezas que permanecem invariantes sob rotação, como tempo e massa.",
+      "Grandezas que mudam de valor conforme o referencial gira.",
+      "Grandezas que se transformam como vetores posição.",
+      "Grandezas que dependem diretamente do vetor deslocamento angular."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No estudo das rotações, como uma grandeza vetorial de posto 1 se transforma quando submetida a uma rotação?",
+    "alternatives": [
+      "Ela se transforma de acordo com a multiplicação da matriz de rotação pela representação vetor.",
+      "Permanece constante e não sofre modificação alguma.",
+      "Se transforma em um escalar após a rotação.",
+      "Se transforma em uma grandeza tensorial de posto 3 automaticamente."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a representação matricial para uma rotação no plano XY em torno do eixo Z por um ângulo theta, conforme apresentado no texto?",
+    "alternatives": [
+      "[[cosθ, senθ, 0], [-senθ, cosθ, 0], [0, 0, 1]]",
+      "[[1, 0, 0], [0, cosθ, senθ], [0, -senθ, cosθ]]",
+      "[[cosθ, 0, senθ], [0, 1, 0], [-senθ, 0, cosθ]]",
+      "[[0, 1, 0], [-1, 0, 0], [0, 0, 1]]"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O que caracteriza o vetor deslocamento angular infinitesimal delta ômega em uma rotação em torno do eixo Z descrita no texto?",
+    "alternatives": [
+      "É um vetor orientado ao longo do eixo Z, com módulo igual ao ângulo pequeno de rotação multiplicado pelo versor K.",
+      "É um vetor paralelo ao plano XY, perpendicular ao eixo Z.",
+      "É um vetor escalar associado apenas ao tempo e não à direção.",
+      "É uma grandeza que não depende do eixo de rotação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, quais são os três ângulos de Euler e qual o papel deles na construção da matriz de rotação geral?",
+    "alternatives": [
+      "Phi, theta e psi, que representam três rotações sucessivas em eixos específicos para alinhar referenciais diferentes.",
+      "Alpha, beta e gama, que determinam a translação e escala dos corpos rígidos.",
+      "Theta, delta e sigma, que indicam o comprimento das coordenadas generalizadas.",
+      "Pi, tau e epsilon, ângulos que definem a energia rotacional do sistema."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a sequência correta das rotações para obter a matriz de rotação mais geral possível utilizando os ângulos de Euler, conforme o texto?",
+    "alternatives": [
+      "Rotação em torno do eixo Z por phi, rotação em torno do eixo X (linha nodal) por theta, e rotação em torno do eixo Z' por psi.",
+      "Rotação em torno do eixo X, depois em torno do eixo Y e por fim em torno do eixo Z.",
+      "Simultânea rotação em todos os três eixos pelo próprio valor do ângulo total.",
+      "Rotação somente em torno do eixo Z, ignorando os outros dois eixos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "De acordo com o texto, qual é a expressão geral para a velocidade angular ômega em termos das derivadas dos ângulos de Euler?",
+    "alternatives": [
+      "Ômega = dφ/dt · K + dθ/dt · I' + dψ/dt · K', onde I' e K' são versores ao longo da linha nodal e eixo Z linha, respectivamente.",
+      "Ômega = dφ/dt · I + dθ/dt · J + dψ/dt · K, com I, J e K fixos no referencial global.",
+      "Ômega = constante para toda rotação, independe dos ângulos de Euler.",
+      "Ômega é sempre perpendicular ao vetor deslocamento angular delta ômega."
+    ],
+    "correct_answer_index": 0
+  }
+]

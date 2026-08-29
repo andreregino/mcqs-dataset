@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considere duas escolas municipais. A Escola A expandiu sua carga horária de 5 para 9 horas diárias, mantendo os alunos dentro da sala de aula com reforço escolar. A Escola B, embora mantenha a carga horária padrão, implementou um mapeamento do território, integrando atividades de esporte em clubes locais e visitas a bibliotecas comunitárias. Com base nos conceitos de 'Educação Integral' discutidos, qual a principal diferença conceitual entre as duas abordagens?",
+    "alternatives": [
+      "A Escola A aplica a Educação Integral, pois a permanência prolongada no ambiente escolar é a condição básica para a formação plena do cidadão.",
+      "A Escola B aplica a Educação Integral, pois ela rompe a limitação do território da sala de aula e integra o estudante às potências do território.",
+      "A Escola A é mais eficiente, pois evita a dispersão do aluno ao concentrar as atividades educativas sob a supervisão direta da instituição.",
+      "Ambas as escolas aplicam a Educação Integral, diferenciando-se apenas pela estratégia logística de distribuição do tempo pedagógico."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Uma prefeitura deseja criar um programa de combate à evasão escolar juvenil utilizando a lógica de 'redes colaborativas' e 'parcerias estratégicas'. Qual das seguintes propostas de implementação melhor reflete a essência desse modelo de gestão pública?",
+    "alternatives": [
+      "A criação de um decreto municipal que obrigue todas as empresas da cidade a oferecerem vagas de estágio, sob pena de multa, centralizando a gestão na Secretaria de Educação.",
+      "O desenvolvimento de um software de monitoramento de frequência escolar, financiado por uma fundação privada, para que o governo possa intervir rapidamente nos casos de falta.",
+      "A articulação entre a prefeitura, ONGs locais e o setor privado para mapear as demandas reprimidas dos jovens e criar polos de interesse cultural e tecnológico nos bairros.",
+      "A contratação de uma consultoria internacional para redesenhar o currículo escolar, visando adequá-lo aos padrões globais de competitividade e mercado de trabalho."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um estudante de gestão pública afirma que o programa 'Bolsa Verde' é, essencialmente, um programa de transferência de renda para a mitigação da pobreza extrema em áreas rurais. Qual é o equívoco fundamental nesse raciocínio?",
+    "alternatives": [
+      "O equívoco é ignorar que o programa é destinado exclusivamente a populações indígenas e quilombolas, excluindo a população ribeirinha.",
+      "O equívoco é não perceber que o programa é financeiramente insustentável, pois o valor pago por trimestre é insuficiente para a sobrevivência básica.",
+      "O equívoco é reduzir o programa a um auxílio financeiro, negligenciando sua natureza socioambiental e a contrapartida de conservação e monitoramento do território.",
+      "O equívoco é acreditar que o programa possui caráter socioeconômico, quando na verdade ele é estritamente um projeto de preservação da fauna e flora."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Uma empresa de tecnologia decide implementar um programa de voluntariado corporativo, determinando que todos os seus funcionários devem dedicar 4 horas mensais a hospitais públicos, independentemente da área de atuação ou interesse do colaborador, visando a 'padronização da cultura de doação'. Avalie essa proposta com base na gestão do voluntariado apresentada.",
+    "alternatives": [
+      "A proposta é ideal, pois a padronização garante que todas as instituições receptoras recebam a mesma quantidade de apoio, eliminando desigualdades.",
+      "A proposta é falha, pois ignora que a gestão do voluntariado deve ser sensível às diferentes motivações individuais e às nuances de cada grupo etário ou perfil.",
+      "A proposta é ineficaz, pois o voluntariado corporativo só funciona se for realizado em espaços geridos por empresas privadas e não em hospitais públicos.",
+      "A proposta é adequada, pois a mobilização corporativa deve priorizar a eficiência operacional da empresa sobre a motivação subjetiva do voluntário."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Se o Estado brasileiro optasse por um modelo de política pública estritamente centralizado e padronizado para a educação, ignorando a análise de 'potenciais educativos dos territórios', qual seria a consequência mais provável sobre a equidade educacional?",
+    "alternatives": [
+      "Aumento da equidade, pois todos os alunos, independentemente do bairro, teriam acesso exatamente aos mesmos recursos e conteúdos curriculares.",
+      "Redução da burocracia, permitindo que as escolas foquem exclusivamente no conteúdo acadêmico, sem a distração de atividades externas ao território.",
+      "Agravamento da desigualdade, pois a política não consideraria as demandas reprimidas e as características específicas de cada comunidade, falhando em atender as necessidades reais.",
+      "Melhoria nos índices do Censo Escolar, já que a padronização facilita a coleta de dados e a comparação de desempenho entre diferentes redes municipais."
+    ],
+    "correct_answer_index": 2
+  }
+]

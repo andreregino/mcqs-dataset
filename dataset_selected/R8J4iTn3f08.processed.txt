@@ -1,0 +1,40 @@
+[Música] 
+
+Olá, pessoal! Tudo bem? Eu sou a Cinthia Araújo e estou de volta aqui na nossa jornada de aprendizado em gestão de projetos. Na nossa última videoaula da sexta semana, vamos falar sobre a gestão das comunicações do projeto. 
+
+Bom, é importante entender que a gestão de custos é uma parte fundamental de qualquer projeto. Afinal, estamos lidando com gastos, despesas e recursos financeiros. Estouro de orçamento é um dos principais motivos para o fracasso em projetos e, muitas vezes, leva ao cancelamento de projetos antes mesmo de serem concluídos. Já ouvimos diversos relatos de projetos que, ao final, apresentam custos que triplicam ou duplicam o valor inicial. Portanto, a gestão de custos é extremamente relevante na administração de projetos.
+
+Certamente, a gestão de custos é uma das funções primordiais do gerente de projetos. Lembre-se de que, além do cronograma, a gestão de custos está no núcleo das responsabilidades desse profissional. Você recebe um orçamento e deve cumpri-lo; estourar o orçamento não é uma opção. 
+
+Os processos de gestão de custos em projetos incluem: estimar os custos, onde partimos do planejamento para ter uma estimativa inicial dos custos que o projeto vai envolver. Após essa estimativa, passamos a determinar o orçamento. Esse processo deve ser realizado em conjunto com as partes interessadas, principalmente os stakeholders-chave, que incluem o gerente de projetos, o patrocinador e os principais usuários e clientes. Uma boa estimativa de custos é crucial, pois não podemos calcular que o projeto custará R$ 1 milhão se, ao final, ele chegar a custar R$ 10 milhões.
+
+Após determinar o orçamento de acordo com a estimativa, precisamos controlar os custos. Todas as atividades devem ser executadas de forma a cumprir o orçamento. Por exemplo, num cenário onde o projeto está atrasado e a equipe precisa trabalhar horas extras, isso pode facilmente estourar o orçamento, e esse é um exemplo comum que devemos evitar.
+
+Para fazer boas estimativas e elaborar um bom orçamento, podemos recorrer à opinião de especialistas, tanto internos quanto externos. Perguntar sobre os fatores que envolvem o projeto pode ajudar a criar estimativas mais precisas. Além disso, ter lições aprendidas de projetos anteriores é fundamental, uma vez que muitos projetos são únicos, mas compartilham semelhanças. A experiência anterior pode prevenir problemas recorrentes e permitir uma estimativa mais realista.
+
+Existem algumas técnicas para realizar as estimativas:
+
+1. **Estimativa Análoga**: Utiliza custos reais de projetos anteriores como referência.
+2. **Estimativa Paramétrica**: Utiliza relações estatísticas entre dados históricos e variáveis específicas para estimar custos.
+3. **Estimativa Bottom-Up (de baixo para cima)**: Estima os custos de cada atividade e soma esses valores para formar o total do projeto.
+4. **Estimativa de Três Pontos**: Usa três medidas — otimista, pessimista e mais provável — para considerar incertezas.
+
+Quando falamos de gestão de custos, é importante estabelecer uma linha base, que é o valor aprovado do orçamento e do cronograma. Por exemplo, se o orçamento aprovado foi de R$ 1.100.000 e o projeto está a 50% de conclusão, mas já foram gastos R$ 700.000, temos um problema. 
+
+A gestão de custos também inclui a elaboração do plano de gerenciamento de custos, que descreve como os custos serão especificados, controlados e monitorados. Esse plano define a unidade de medida (dólar, euro, real), o nível de precisão e os limites de controle para cálculos.
+
+Outra saída importante da gestão de custos é o orçamento do projeto, que deve ser aprovado pelos principais stakeholders, conforme estabelecido no plano de projeto. Lembre-se da matriz RACI, que define as responsabilidades e as aprovações necessárias para alterações na linha base.
+
+Os componentes do orçamento incluem reserva gerencial, linha de base de custos, contas de controle e reservas de contingência para riscos. Assim, cada pacote de trabalho deve ter uma estimativa de custos que inclua reservas para atividades não previstas.
+
+A gestão de custos é fundamental, pois muitas vezes projetos são cancelados devido a estourar o orçamento, e isso pode gerar uma dor de cabeça significativa. É crucial alinhas metas financeiras com os objetivos do projeto e adaptar ferramentas de acordo com o contexto do projeto.
+
+Consultar diferentes stakeholders para garantir a precisão do orçamento é extremamente necessário. Lembrem-se de que, se não considerarmos uma atividade fundamental, isso impactará diretamente no custo do projeto, levando a um orçamento furado.
+
+É essencial alinhar as metas estratégicas com os objetivos financeiros. Por fim, apesar de algumas situações onde o estouro de custo não compromete o sucesso do projeto, devemos evitar essa prática.
+
+Esses foram os pontos principais sobre gestão de custos no projeto. Os materiais e fontes utilizados para esta videoaula estão disponíveis para consulta. Sempre convido vocês a acessarem esses materiais e a estudarem os capítulos indicados lá no plano de ensino. Além disso, procurem assistir a outros vídeos disponíveis no YouTube que complementam esse conteúdo.
+
+Encerramos aqui a nossa sexta semana. Na próxima videoaula, voltaremos para a sétima e última semana, onde faremos uma revisão do conteúdo. Mantenham-se empenhados e motivados na nossa jornada juntos. Até mais! Boa sorte! Tchau, tchau! 
+
+[Música] [Música]

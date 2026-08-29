@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Durante um experimento de física, um pesquisador mede a temperatura de uma barra de metal e sua velocidade linear em um determinado instante. Se o pesquisador decidir rotacionar seu sistema de coordenadas para observar o experimento de um novo ângulo, o que se pode afirmar sobre as magnitudes dessas medidas, baseando-se nos conceitos de invariância apresentados?",
+        "alternatives": [
+            "A temperatura permanecerá a mesma, mas a velocidade linear poderá ter componentes diferentes no novo referencial.",
+            "Ambas as grandezas mudarão de valor, pois a rotação altera a magnitude física de todos os parâmetros medidos.",
+            "A velocidade linear permanecerá invariante por ser uma grandeza escalar, enquanto a temperatura será transformada como um vetor.",
+            "A temperatura e a velocidade permanecerão idênticas, pois a rotação não altera as coordenadas do ponto, apenas o referencial."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um engenheiro de software está programando um motor de física para um simulador de voo. Ele aplicou uma matriz de rotação $R$ para calcular a nova posição de uma asa, mas percebeu que o objeto não retornou à posição original após a aplicação da transposta. Qual é o erro conceitual na aplicação da matriz?",
+        "alternatives": [
+            "O engenheiro esqueceu que a matriz transposta só é a inversa se o determinante da matriz de rotação for igual a -1.",
+            "O engenheiro assumiu que a transposta é a inversa, mas esqueceu que a matriz de rotação deve ser multiplicada pelo ângulo de Euler para reverter o movimento.",
+            "O engen contrário de uma rotação é a sua matriz inversa, e para matrizes de rotação, a transposta é precisamente essa inversa.",
+            "O engenheiro aplicou a transposta, mas em rotações, a operação correta para retornar ao estado original é a soma das matrizes de rotação $X, Y$ e $Z$."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considere um objeto sólido que está girando em torno de um eixo fixo $Z$ com uma velocidade angular $\omega$ constante. Um observador nota que um ponto $P$ na extremidade do objeto se move com uma velocidade linear $v$. Se esse observador mudar seu referencial de um sistema fixo para um sistema que gira junto com o objeto, o que acontece com a percepção da velocidade desse ponto $P$?",
+        "alternatives": [
+            "A velocidade do ponto $P$ será nula no novo referencial, pois o ponto agora parece estático em relação ao sistema em rotação.",
+            "A velocidade será maior no novo referencial, pois a rotação do referencial soma energia cinética ao ponto.",
+            "A velocidade será idêntica em ambos os referenciais, pois a rotação de referencial e a rotação do objeto são tratamentos matematicamente análogos.",
+            "A velocidade de $P$ será calculada multiplicando o vetor posição pela matriz de rotação $Z$ do novo referencial."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar a construção da matriz de rotação mais geral possível através dos ângulos de Euler, um estudante afirma que basta conhecer uma única rotação em torno do eixo $Z$ para descrever qualquer movimento de um corpo rígido no espaço. Por que essa afirmação está incorreta de acordo com a análise do docente?",
+        "alternatives": [
+            "Porque uma única rotação não é capaz de preservar a distância entre os pontos do objeto.",
+            "Porque a rotação completa exige uma sequência de três rotações em eixos que dependem das rotações anteriores (como a linha nodal).",
+            "Porque o determinante de uma única matriz de rotação não é suficiente para definir o movimento de um corpo rígido.",
+            "Porque a velocidade angular só pode ser calculada se utilizarmos apenas rotações em torno do eixo $X$."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um aluno está estudando o vetor velocidade angular e observa que, para um movimento de rotação simples em torno do eixo $Z$, a velocidade de um ponto $P$ é dada por $\mathbf{v} = \boldsymbol{\omega} \times \mathbf{r}$. Ele conclui que, se o ponto $P$ for movido para uma posição mais distante do eixo de rotação, sua velocidade angular $\omega$ também aumentará. Qual o erro na conclusão do aluno?",
+        "alternatives": [
+            "O aluno confundiu velocidade angular com velocidade linear; a velocidade angular $\omega$ é uma taxa de variação do ângulo e não depende da distância radial.",
+            "O aluno esqueceu que a velocidade angular depende exclusivamente da matriz de rotação $R_{11}$ e $R_{22}$.",
+            "O aluno não considerou que o vetor velocidade angular é sempre perpendicular ao vetor posição $\mathbf{r}$, impedindo o aumento da velocidade.",
+            "O aluno ignorou que a velocidade angular só aumenta se houver uma mudança na componente $Z$ do vetor posição."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

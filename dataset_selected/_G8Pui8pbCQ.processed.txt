@@ -1,0 +1,21 @@
+Olá, tudo bem? Estamos no Cursinho da Univesp. Hoje vamos resolver a prova do Enem de Química de 2021. Vamos lá!
+
+O prêmio Nobel de Química de 2000 foi atribuído à descoberta e ao desenvolvimento de polímeros condutores. Esses materiais têm ampla aplicação em novos dispositivos eletroluminescentes, como os LEDs e células fotovoltaicas. Uma propriedade chave de um polímero condutor é a presença de ligações duplas conjugadas. Vamos grifar essa informação aqui, que vai ser super importante para a gente. Um polímero condutor é caracterizado pela presença de ligações duplas conjugadas ao longo da cadeia principal.
+
+Duas coisas importantíssimas para entendermos o que o exercício vai perguntar são as características que devemos observar nas alternativas para encontrar o polímero certo. Um exemplo desse polímero é representado em uma estrutura. Vamos tentar encontrar uma substância que possua duplas ligações ao longo da cadeia.
+
+Na letra A, eu tenho duplas ligações, que estão representadas aqui, mas elas estão em um anel aromático e não na cadeia principal. Portanto, a letra A não pode estar correta. Na letra B, também encontramos uma dupla ligação, mas ela está fora da cadeia, entre um átomo de carbono e um átomo de oxigênio. Assim, a letra B também não pode ser a correta.
+
+Agora, vamos para a letra C, que possui uma ligação dupla, e a letra D, que também possui uma ligação dupla ao longo da cadeia principal. E a letra E também possui ligação dupla. O que ele pede, então, é que, além de encontrarmos ligações duplas na cadeia principal, tentemos localizar as ligações duplas conjugadas. 
+
+Mas o que isso significa? Ligações duplas conjugadas são aquelas que se encontram alternadas com ligações simples. Vamos representar isso. Imagina que eu tenho um átomo de carbono aqui, seguido por uma ligação dupla, depois uma simples, outra dupla e assim por diante. Portanto, quando ele fala sobre um polímero que possui duplas conjugadas, ele está se referindo a uma estrutura que se assemelha a essa.
+
+No entanto, você pode não conseguir visualizar isso, pois as alternativas estão representando apenas monômeros, que são pedaços do polímero. Para saber se esse polímero terá duplas conjugadas, precisamos tentar repetir essas unidades dos monômeros.
+
+Vamos tentar fazer isso. Se tentarmos repetir as unidades do polímero da letra C, começamos a ligar as partes. Ao fazer isso, notamos que não temos duplas alternadas; uma dupla está muito distante da outra. Por isso, a letra C não é a alternativa correta.
+
+Agora vamos observar a letra D. Vamos repetir esses monômeros para verificar se esse polímero apresenta ligações duplas conjugadas. Ao tentar representar isso, logo veremos que teremos uma ligação dupla e, ao repetir, colocamos outra dupla e depois uma simples, e assim por diante. 
+
+Portanto, na estrutura do polímero da letra D, haverá várias ligações químicas duplas, ou seja, ligações conjugadas alternadas. Assim, a alternativa correta é a letra D.
+
+Isso responde a nossa questão. Espero que vocês tenham entendido e até mais!

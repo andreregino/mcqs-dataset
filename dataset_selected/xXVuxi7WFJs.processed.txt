@@ -1,0 +1,17 @@
+É a Austrália em Londres, a eleição do {prefeito} na Irlanda. Quarenta e quatro países funcionam assim. Votar é realmente uma expressão de uma preferência tolerante. Eu quero meu {candidato}, mas se não for ele, que seja este ou aquele. Isso expressa essa preferência na ordenação.
+
+Pois bem, uma função de bem-estar social supõe que haja cinco candidatos, {por exemplo}, quatro candidatos a {prefeito}. Se uma pessoa vota em {A}, outra em {B}, outra em {C} e assim por diante, reunindo todos esses votos, podemos dizer quem ganhou. É articular o interesse pessoal com o interesse coletivo e dizer coletivamente que este é o voto vencedor e o que foi eleito. 
+
+Agora, vamos facilitar a conta. É surpreendente como, se você não parte da rejeição, mas da preferência, a situação muda. O que é a preferência e a rejeição? Quem foi eleito foi {o candidato} {D}. Na preferência, parece a mesma coisa, mas é necessário contar quem teve menos votos. 
+
+Veja, o candidato que teve menos votos pode ser eliminado. Agora, apenas {A, B, C} permanecem. O {D} caiu de cara porque só teve um voto em primeiro lugar. A partir daí, reordenamos tudo novamente. O que acontece se o último lugar, por exemplo, for {B}? Ele pode ter perdido pela preferência, mas ainda assim foi o eleito.
+
+Se fizermos a última conta, que é simples, temos o seguinte: quem chega em primeiro lugar tem quatro votos, quem fica em segundo lugar tem três, quem tem dois está em terceiro, e assim por diante. A fórmula é que, se somarmos todos os votos, quem tiver mais pontos ganha. 
+
+Então, dependendo do critério, qualquer um pode ser eleito. Não é por acaso e isso segue regras. Segundo a regra, quem "jogar bem" parece justo. O que menos desagrada em média pode atuar como o "menos querido". O critério de eliminação progressivo é algo complicado, principalmente em eleições com milhões de eleitores.
+
+Agora, vamos imaginar três amigos, A, B e C, escolhendo uma pizza. Cada um expressa sua preferência. Se A prefere a pizza X, B prefere Y e C prefere Z, como eles decidem coletivamente? Se seguirmos a maioria, como fica a pizza escolhida? Essa situação contextualiza um fenômeno chamado "paradoxo de Condorcet". A intransitividade das escolhas é indesejável em um sistema de votação. O que se espera é uma transitividade que evite essa cíclica indesejável, onde um candidato pode ser preferido em uma situação e, em outra, não.
+
+Essa questão se relaciona com a independência das alternativas. Se um candidato (ou pizza) não está mais disponível, isso não deveria mudar a ordem de preferência dos outros. A prática mostra que, mesmo na ausência de uma opção, as preferências não devem mudar. Isso é problemático e revela como a votação é um campo complexo envolvendo questões de preferências individuais e coletivas.
+
+Esses conceitos nos mostram que o que podemos considerar "justo" ou "adequado" numa eleição depende de diferentes critérios e métodos de pontuação adotados.

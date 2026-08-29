@@ -1,0 +1,27 @@
+[Música] 
+
+Na semana passada, nós conversamos sobre a concepção do conhecimento de uma maneira geral. Hoje, iremos retomar esse tema, mas com um foco mais específico nas imagens do conhecimento e na forma como concebemos e pensamos que o conhecimento se constrói. É importante destacar que não há uma única maneira de entender o conhecimento; existem diversas imagens e formas de pensar. Vamos explorar essas imagens e como elas se relacionam com as ações docentes, como planejamento, avaliação e preparação de materiais para aula. As práticas que realizamos são influenciadas pela maneira como pensamos que o conhecimento se constrói, embora muitas vezes não tenhamos um discurso explícito sobre isso.
+
+Na aula passada, discutimos a diferença entre dados, informações, conhecimento e inteligência. Quero reforçar que, na base da pirâmide, encontramos os dados. O tratamento desses dados, em um contexto internacional, é conhecido como {data mining} ou mineração de dados. Trata-se de organizar os dados para facilitar a emergência de informações. Os dados brutos, sozinhos, não ajudam a informar. À medida que subimos na pirâmide, ascendemos do nível dos dados para o nível das informações, depois para o conhecimento e, por fim, à inteligência, que será o tema da nossa conversa na semana que vem.
+
+Destacamos que o nível mais baixo, que envolve o tratamento de dados, é fundamental. O que resulta dessa mineração de dados é a transformação em informações relevantes, geralmente abordando questões teóricas. No topo, a ideia de modelo — seja um modelo lógico, um modelo econômico ou outros relacionados à inteligência artificial — também foi discutida. Recentemente, temos ouvido falar sobre o deslocamento do conceito de inteligência do indivíduo para sistemas macro, resultando na ideia de inteligência coletiva. Essa expressão é um conceito que tem sido explorado amplamente, especialmente na ciência cognitiva.
+
+A ciência cognitiva, que pode parecer um pleonasmo, é a ciência que estuda como conhecemos. Esse campo aposta nas possibilidades de construção de modelos de sistemas inteligentes, o que é relevante nas discussões atuais sobre a tecnologia e o desenvolvimento humano. Muitas vezes, vemos jovens especialistas criando sistemas novos que incrementam as capacidades do que já existe.
+
+Na última aula, fizemos uma abordagem sobre quatro grandes questões que são relevantes para as ações docentes. Quero retomar as primeiras impressões acerca dessas questões e discutir a construção do conhecimento a partir delas. As posições de Piaget, defendendo a ideia de que todos são construtivistas, contrastam com as de outros teóricos que defendem a condição inata do conhecimento. Essa questão, que contrapõe os dois lados, é essencial, já que ninguém supõe que as pessoas nascem com conhecimento.
+
+A segunda questão que abordamos foi a relação entre o concreto e o abstrato na construção do conhecimento. Discutimos que essa relação não é uma viagem do concreto para o abstrato, mas envolve um processo de construção em que as abstrações devem ser entendidas como mediações. Esse processo propõe que saímos de um concreto bruto e, através de abstrações, elaboramos um conhecimento mais elaborado.
+
+Na sequência, a terceira questão discutida foi sobre o conhecimento objetivo versus subjetivo. Falamos que a percepção é fundamental na construção do conhecimento e que devemos considerar as contribuições dos dois lados. Não é uma questão simples de escolher um lado, pois a construção do conhecimento exige uma compreensão mais profunda.
+
+Finalmente, discutimos a questão do determinismo e da aleatoriedade. A visão determinista tradicional foi confrontada com a percepção de que existem fenômenos aleatórios a serem considerados. Analisamos a teoria cinética dos gases e como essa teoria integra aspectos do aleatório na construção do conhecimento.
+
+A partir dessas reflexões, vamos agora adentrar nas imagens do conhecimento e a relação delas com as ações docentes. Iremos explorar imagens como o conhecimento entendido como um balde, uma cadeia, uma rede, um iceberg e um paralelepípedo. Cada uma delas traz uma perspectiva diferente sobre como o conhecimento pode ser construído e organizado.
+
+A imagem do balde, por exemplo, é bastante comum e diz respeito à ideia de que a cabeça do aluno seria um balde vazio, que precisamos encher com conhecimento. Essa metáfora pode ser vista no discurso cotidiano, onde se diz que o professor deve "dar a matéria". Contudo, essa visão simplista pode se tornar problemática nas práticas de sala de aula, onde se busca uma construção mais ativa e significativa do conhecimento.
+
+Em contraste, a imagem da cadeia se baseia em um encadeamento lógico de ideias, onde o conhecimento é progressivamente construído a partir do simples para o complexo, conforme proposto por Descartes em seu "Discurso do Método". Essa perspectiva é importante, mas não é a única. 
+
+Agora, vamos analisar como essas diferentes imagens influenciam nossas práticas de ensino e como podemos buscar uma sintonia maior entre o que acreditamos sobre o conhecimento e as ações que realizamos na sala de aula. Essa sintonia é essencial para a construção de um aprendizado significativo e que realmente impacte nossos alunos. 
+
+[Música]

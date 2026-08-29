@@ -1,0 +1,55 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Considerando o conceito de humanização proposto pela sociologia da educação no texto, o que diferencia o ser humano biológico do ser humano social?",
+        "alternatives": [
+            "A capacidade de sobrevivência baseada apenas em instintos naturais.",
+            "O desenvolvimento de características genéticas que independem da cultura.",
+            "A dependência de processos históricos e culturais para a construção de sua identidade social.",
+            "A autonomia plena desde o nascimento, sem necessidade de processos de aprendizagem."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao comparar as funções da educação escolar apresentadas pela autora, qual a diferença fundamental entre a função redentora e a função transformadora?",
+        "alternatives": [
+            "A função redentora busca corrigir distorções sociais, enquanto a transformadora visa a transformação estrutural da sociedade.",
+            "A função redentora foca na reprodução de desigualdades, enquanto a transformadora foca na manutenção do status quo.",
+            "A função redentora baseia-se no marxismo, enquanto a transformadora baseia-se no modelo neoliberal.",
+            "A função redentora ignora a história, enquanto a transformadora valoriza apenas o mérito individual."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A política educacional neoliberal, mencionada no texto, promoveu um fenômeno descrito como 'inclusão excludente'. Qual foi o impacto direto desse modelo na estrutura escolar brasileira?",
+        "alternatives": [
+            "A redução drástica do número de matrículas para garantir o foco na qualidade do ensino.",
+            "O fortalecimento da escola pública como um espaço de resistência contra a privatização.",
+amento",
+            "A expansão do acesso à escola, acompanhada pelo agravamento da crise de qualidade do ensino.",
+            "A extinção do papel do Estado na educação, transferindo toda a responsabilidade para o mercado."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um crítico da sociologia da educação afirma: 'A escola é uma instituição neutra, pois oferece o mesmo conteúdo para todos, deixando o sucesso ou fracasso apenas a cargo do mérito de cada aluno'. Com base no texto, avalie essa afirmação.",
+        "alternatives": [
+            "A afirmação é correta, pois a modernidade garantiu a igualdade de oportunidades no acesso ao saber.",
+            "A afirmação é falha, pois a escola não é neutra e dissemina valores dos grupos que disputam o poder social.",
+            "A afirmação é correta, desde que o aluno possua as ferramentas necessárias para a aprendizagem técnica.",
+            "A afirmação é falha, pois a escola moderna tem como único objetivo a formação de mão de obra para o capitalismo."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante afirma que, se um aluno não progride na escola, a culpa é exclusivamente de sua falta de 'dom' ou 'talento natural'. Identifique o erro de raciocínio dessa afirmação à luz das funções da educação.",
+        "alternatives": [
+            "O erro está em não considerar que a educação é um serviço de mercado que deve ser adquirido.",
+            "O erro está em aplicar uma visão transformadora que ignora a importância da cultura popular.",
+            "O erro está em adotar a lógica da função reprodutora, que utiliza a ideia de diferenças naturais para eximir a escola de sua responsabilidade social.",
+            "O erro está em acreditar que a educação é um processo puramente biológico e não cultural."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

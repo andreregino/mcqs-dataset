@@ -1,0 +1,28 @@
+[Música]
+
+No estudo do movimento dos objetos na mecânica, é necessário entender o conceito de força. Este é um conceito fundamental em todas as ciências, e em particular na mecânica. Já estamos bastante familiarizados com ele. Quando colocamos um objeto que estava em repouso em movimento, dizemos que aplicamos a ele uma força. É importante entender que a força muitas vezes é identificada com um outro conceito, que é o de interação. De fato, a força é um particular tipo de interação. No entanto, o conceito de interação é mais abrangente do que o conceito de força. Por exemplo, uma interação eletromagnética pode efetuar uma transformação sobre um objeto que não identificamos como uma mudança do estado de movimento de um objeto, como no caso da aniquilação de um par onde um elétron se encontra com um pósitron e eles são aniquilados, produzindo um fóton. Essa interação eletromagnética não pode ser associada a essa interação como uma força.
+
+Dito isto, vamos iniciar falando que força é uma grandeza vetorial. Nós sabemos que, ao aplicar uma força em uma direção ou na outra, o resultado há de ser diferente. Portanto, forças são grandezas vetoriais, e podemos falar das componentes cartesianas da força. Podemos utilizar diferentes referenciais e bases de vetores. Um passo essencial no estudo da mecânica, seja na dinâmica ou na estática, é identificar todas as forças agindo sobre um corpo. Veremos que é essencial traçar um diagrama de corpo livre. O primeiro passo para fazermos um diagrama do corpo livre é identificar todas as forças agindo sobre o corpo.
+
+Agora, vamos classificar as forças para compreendê-las. Começaremos pelas forças ditas à distância. Essas forças agem sobre os corpos sem a necessidade de que eles estejam em contato. Por exemplo, no caso do Sistema Solar, estamos falando de uma força gravitacional. Aqui, o Sol e os planetas exercem forças uns sobre os outros. Essa força é conhecida como força gravitacional e surge sempre que os objetos possuem um atributo conhecido como massa. O módulo dessa força é sempre atrativo e, segundo Newton, a força em módulo é proporcional às massas e inversamente proporcional à distância entre os objetos ao quadrado. A constante aqui é a constante da gravitação universal, cujo valor no sistema internacional de medidas é 6,67 x 10^-11 N·m²/kg².
+
+Se estamos lidando ou estudando o movimento de um objeto dotado de massa, precisamos levar em conta a força gravitacional, especialmente próximo da superfície terrestre. A força gravitacional exercida pela Terra sobre um objeto qualquer de massa M é chamada de força peso. Portanto, a força peso é uma força gravitacional e, para simplificar, escrevemos P = m·g, onde g é aproximadamente 9,8 m/s².
+
+Precisamos também considerar as forças elétricas. Se a partícula que se move for dotada de carga elétrica, devemos levar em conta as forças elétricas e magnéticas atuando sobre o corpo. A base do entendimento das forças elétricas é a Lei de Coulomb, que nos diz que a força elétrica entre duas partículas dotadas de carga Q1 e Q2, localizadas a uma distância D, é dada pelo produto das cargas dividido pela distância ao quadrado, multiplicado por uma constante. A constante, no sistema MKS, é 9 x 10^9 N·m²/C².
+
+Em muitos casos, ao analisar a dinâmica de uma partícula em um campo elétrico, utilizamos a relação F = q·E, onde q é a carga da partícula e E é o campo elétrico.
+
+Agora, vamos observar um experimento que demonstra as forças de natureza eletrostática. Usaremos objetos simples como uma latinha de alumínio, canudinhos de refresco e papel toalha para eletrizar os canudinhos. Ao esfregarmos o canudinho com o papel, ele adquire carga e exerce atração sobre a lata, que é neutra. O canudinho eletrizado induz cargas de sinal oposto na superfície da lata, o que gera atração, marcando um exemplo de força à distância.
+
+Da mesma forma, examinaremos as forças sob a ação de um campo magnético e a importância de considerar a força magnética quando um objeto dotado de carga se movimenta numa região onde existe um campo magnético. A força magnética é dada pela expressão F = q·v x B.
+
+Além dessas forças, precisamos considerar a força de empuxo quando um objeto está imerso em um fluido. Essa força é percebida experimentalmente, como na descoberta de Arquimedes, quando observamos que o peso de um objeto em líquido é menor que no ar.
+
+Demonstraremos a força de empuxo usando um tubo transparente, um dinamômetro e um corpo cilíndrico de PVC. Ao mergulharmos o corpo na água, a marcação do dinamômetro diminui, indicando um peso aparente menor, evidencedo a força de empuxo.
+
+Outro aspecto que precisamos considerar são as forças resultantes de colisões, que geram a força viscosa. Essa força se opõe ao movimento e é importante na análise de um objeto em um fluido.
+
+Dessa forma, apresentamos um conjunto de forças que devemos considerar na mecânica, pois as forças são os agentes responsáveis pela mudança de estado de movimento de um corpo. Na próxima aula, falaremos sobre um outro conjunto importante de forças: as forças de contato.
+
+[Música]
+[Música]

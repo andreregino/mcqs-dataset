@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Um programa municipal concede bolsas apenas a \"alunos talentosos\" selecionados por provas padronizadas, sem considerar condições socioeconômicas nem melhorar recursos das escolas. Com base na sociologia da educação apresentada, essa prática está mais próxima de qual função da educação escolar e qual é a crítica principal a esse procedimento?",
+        "alternatives": [
+            "Função reprodutora: legitima desigualdades ao atribuir o fracasso e o sucesso ao mérito individual, sem enfrentar as condições estruturais.",
+            "Função transformadora: promove a conscientização e a ação para modificar estruturas sociais injustas.",
+            "Função redentora: corrige distorções sociais por meio de medidas compensatórias aplicadas aos alunos.",
+            "Atitude neutra/técnica: apenas mede e recompensa desempenho, sem promover valores ou atuar politicamente."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Por que a função redentora da educação escolar é considerada insuficiente para lidar com a desigualdade social, segundo a autora?",
+        "alternatives": [
+            "Porque assume que a desigualdade é uma 'distorção' corrigível pela escola, quando na realidade é um elemento estrutural do capitalismo.",
+            "Porque transforma a escola em instrumento de um partido político, em vez de priorizar práticas pedagógicas técnicas.",
+            "Porque transfere a responsabilidade do problema educacional exclusivamente aos professores, sem considerar os alunos.",
+            "Porque prejudica o crescimento econômico ao priorizar debates sobre igualdade em detrimento da produtividade."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A política educacional neoliberal descrita ampliou o acesso à escola pública, mas foi chamada de 'inclusão excludente'. Ao avaliar seus efeitos, qual consequência é a mais plausível segundo a análise da autora?",
+        "alternatives": [
+            "Aprofundamento das desigualdades: expansão quantitativa sem melhoria da qualidade fortalece um sistema dual público/privado.",
+            "Redução das desigualdades, pois a competição de mercado corrige falhas escolares e eleva a qualidade para todos.",
+            "Melhora homogênea da qualidade do sistema público por conta da responsabilização por indicadores e resultados.",
+            "Neutralização do papel formador da escola devido à superioridade de pedagogias mais ideológicas adotadas no período."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "De acordo com o texto, em que momento histórico a escola assumiu predominantemente a função de instituir a educação formal tal como a conhecemos hoje?",
+        "alternatives": [
+            "Final da Idade Média / início da modernidade.",
+            "Antiguidade clássica, com o desenvolvimento das cidades-Estado na Grécia.",
+            "Período medieval pleno, sob forte influência exclusivista da Igreja Católica.",
+            "Era contemporânea, sobretudo após a Segunda Guerra Mundial."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma política pública pretende formar alunos capazes de identificar e combater injustiças sociais. Segundo a perspectiva crítica da sociologia da educação apresentada, qual abordagem escolar é mais coerente para esse objetivo?",
+        "alternatives": [
+            "Educação transformadora: priorizar aprendizagem crítica e reflexiva que instrumentalize os alunos para a prática social transformadora.",
+            "Foco técnico em eficiência e produtividade, com a expectativa de que o desenvolvimento econômico resolverá as injustiças.",
+            "Ênfase na certificação e no uso de estatísticas para demonstrar resultados formais de aprendizado.",
+            "Medidas assistencialistas pontuais (bolsas, tutoria) que não alterem as estruturas e práticas escolares."
+        ],
+        "correct_answer_index": 0
+    }
+]

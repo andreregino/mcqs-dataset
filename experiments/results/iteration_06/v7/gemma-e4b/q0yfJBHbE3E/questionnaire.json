@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Ao analisar os dois estudos de caso apresentados – o 'Guias de Potenciais Educativos dos Territórios' e o programa Bolsa Verde – é possível inferir uma diferença fundamental na natureza da intervenção das políticas públicas. Qual é a distinção conceitual mais precisa entre o foco primário desses dois modelos?",
+    "alternatives": [
+      "O modelo educacional foca na correção de falhas estruturais de infraestrutura física, enquanto o Bolsa Verde se restringe apenas à assistência social direta.",
+      "O modelo educacional articula-se pela expansão de redes de suporte (saúde, cultura, terceiro setor) para enriquecer a experiência do aluno, enquanto o Bolsa Verde foca na sustentação econômica e ambiental das famílias em contextos de vulnerabilidade.",
+      "Ambos os projetos são essencialmente mecanismos de combate à miséria, diferindo apenas no público-alvo: um urbano e outro rural.",
+      "A principal diferença reside no financiamento, visto que o Itaú Social, no caso educacional, provê o capital, ao passo que o Bolsa Verde depende exclusivamente de doações privadas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "A análise territorial na educação, conforme o estudo de caso de São Paulo, visa transformar a demanda por educação integral em uma política pública mais equitativa. Se o conceito de 'potenciais educativos' for aplicado de forma incompleta, focando apenas nos equipamentos formais (escolas, bibliotecas), qual seria a consequência mais provável para a política pública?",
+    "alternatives": [
+      "A política se tornaria mais eficiente, pois concentraria todos os recursos estritamente no ambiente escolar, simplificando a gestão do projeto.",
+      "A política perderia seu caráter de articulação intersetorial, pois ignoraria as demandas não formalizadas e os recursos sociais existentes no entorno da comunidade.",
+      "Haveria um aumento imediato na matrícula de alunos em tempo integral, pois a demanda formal seria melhor atendida sem a necessidade de mapeamento externo.",
+      "O foco se restringiria à mera oferta curricular, comprometendo a visão de desenvolvimento integral do cidadão, que necessita de suporte cultural e de saúde fora do horário escolar."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante argumenta que o sucesso dos Objetivos de Desenvolvimento Sustentável (ODS) depende primariamente da implementação de grandes projetos globais, como os definidos pela ONU. Avalie criticamente essa afirmação, considerando o que o texto sugere sobre a relação entre agendas globais e ações locais (ex: Bolsa Verde).",
+    "alternatives": [
+      "A afirmação é correta, pois, sem a chancela internacional da ONU, as ações locais, por mais bem-intencionadas que sejam, não possuem legitimidade para influenciar o cenário climático global.",
+      "A afirmação é incompleta. Embora os ODS estabeleçam a meta, o texto demonstra que a concretização desses objetivos exige a articulação de ações locais, como o monitoramento ambiental e a redução da pobreza em territórios específicos, transformando a meta global em prática social.",
+      "O papel dos ODS é apenas simbólico; o que realmente impulsiona a mudança são os mecanismos de voluntariado corporativo, que possuem maior capacidade de investimento do que os governos locais.",
+      "Os grandes projetos globais são redundantes, pois o foco exclusivo em ações como o Bolsa Verde garante a erradicação imediata da fome e da miséria em pequena escala."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O texto diferencia claramente a participação cidadã em conselhos participativos e orçamentos democráticos da motivação de um funcionário que se engaja no voluntariado corporativo. Qual é o equívoco conceitual que ocorreria ao equiparar as motivações desses dois tipos de engajamento?",
+    "alternatives": [
+      "O erro seria ignorar que o trabalho voluntário corporativo sempre possui um grau superior de impacto social em comparação com a participação cívica local.",
+      "O equívoco seria assumir que, em ambos os casos, a motivação primária é puramente altruísta, desconsiderando que a participação cidadã é intrinsecamente um direito político, enquanto o voluntariado corporativo pode estar ligado a objetivos de responsabilidade social corporativa (RSC) ou desenvolvimento profissional.",
+      "O erro seria achar que o orçamento participativo não é um processo de decisão, pois ele é inerentemente uma ação puramente voluntária e não uma prerrogativa estatal.",
+      "A confusão ocorreria ao acreditar que as empresas não possuem fundações, visto que a gestão do voluntariado é um fenômeno exclusivamente ligado a instituições governamentais."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "A política de educação integral, ao considerar o território e os potenciais educativos, busca uma abordagem que vai além da mera transmissão de conteúdo curricular. Qual é o efeito mais profundo dessa articulação entre educação, saúde, cultura e esporte na perspectiva do desenvolvimento humano integral?",
+    "alternatives": [
+      "Garantir que o aluno tenha acesso a mais horas de estudo formal, cumprindo a meta numérica de tempo de permanência na escola.",
+      "Assegurar que o cidadão desenvolva um conhecimento técnico superior, preparando-o para competir em mercados de trabalho altamente especializados.",
+      "Promover um cidadão cuja formação não seja apenas cognitiva, mas que possua a capacidade de exercer plenamente seus direitos e participar ativamente na vida social e comunitária, através da promoção de um ciclo de bem-estar e participação.",
+      "Aumentar a dependência do Estado em relação a parcerias privadas, pois a articulação com o terceiro setor transfere a responsabilidade da gestão das políticas sociais para as entidades privadas."
+    ],
+    "correct_answer_index": 2
+  }
+]

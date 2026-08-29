@@ -1,0 +1,39 @@
+[Música] 
+
+Olá, pessoal! Bem-vindos a mais uma semana de aulas da disciplina de Matemática Financeira. Nesta semana, vamos aprender a analisar investimentos. Vou dar alguns exemplos de situações em que um engenheiro ou um gestor que lida com recursos financeiros da empresa precisa tomar decisões de investimento.
+
+O que é investimento? Você aporta um determinado valor que você ou a empresa possuem e espera um retorno, ou seja, uma rentabilidade com base nesse valor investido. Ao desembolsar esse valor, logicamente você deseja um retorno. Isso caracteriza uma alternativa de investimento. 
+
+Na videoaula de hoje e na próxima, ao longo desta semana, veremos como analisar investimentos e aplicaremos alguns métodos de análise. Por exemplo, considere um engenheiro que decide investir em um sistema de painéis de energia fotovoltaica. Atualmente, muitas pessoas estão implantando esses sistemas em suas residências. A análise se baseia nos custos do painel de energia fotovoltaica e na economia gerada na conta de luz. Perguntas a serem feitas: compensa esse investimento? Em quantos anos o retorno se dará? É economicamente viável, ou seria melhor investir em outra tecnologia?
+
+Outro exemplo seria um investimento em um curso de treinamento para os funcionários, visando aumentar as vendas. É necessário avaliar se esse investimento realmente trará um retorno rápido. Dependendo da taxa de juros, por exemplo, a SELIC ou um CDI bancário, pode ser que o retorno esperado não seja satisfatório, e nesse caso, a recomendação seria não investir nesse projeto. 
+
+Além disso, um engenheiro pode estar analisando se é o momento certo de substituir uma máquina por um equipamento mais novo ou com melhor tecnologia. Em que momento deve ser feita essa troca? Isso é um investimento que requer uma análise financeira para verificar se é atraente, do ponto de vista econômico.
+
+Lembrando que existem outros fatores além dos financeiros que devem ser avaliados, mas na nossa disciplina de Matemática Financeira, vamos focar neste tipo de problema. 
+
+O primeiro método de análise de investimentos que vamos abordar é a Taxa Interna de Retorno (TIR), uma sigla que vocês ouvirão muito ao longo da carreira. A TIR é utilizada para verificar se o retorno do investimento é viável. A taxa interna de retorno é a taxa que iguala, no momento presente, o valor presente das entradas aos das saídas previstas, normalmente no momento zero. Essa taxa serve para igualar os fluxos de caixa de entradas e saídas a qualquer instante, não se limitando apenas ao momento zero.
+
+Um ponto importante é que essa taxa interna de retorno precisa ser maior do que uma Taxa Mínima de Atratividade (TMA). A TMA depende de diversos fatores, como o mercado em que você está operando e o tipo de investimento, além dos riscos envolvidos. Um exemplo básico de TMA é a taxa básica de juros do país; agora, em início de 2023, a SELIC está em 13,75%. Portanto, espero que o investimento gere um retorno maior do que essa taxa.
+
+Para calcular a TIR, analisamos cada fluxo de caixa, ou seja, cada receita que vamos receber do investimento, e atualizamos ao momento zero. A soma dos fluxos de caixa será calculada no momento zero, onde o fluxo de caixa no momento zero já é o valor presente. O restante é atualizado, e resolvemos a equação resultante. 
+
+Vejamos um exemplo simples: fiz um empréstimo de 30 mil, que será liquidado em dois pagamentos de 15.500. A TIR desse investimento será calculada atualizando todos os valores para o momento zero. O resultado é uma TIR de 2,21% ao mês. É essencial comparar essa taxa com a sua TMA para verificar a viabilidade do financiamento.
+
+Se calcularmos a TIR em um período diferente, a lógica se mantém. A Taxa Interna de Retorno será a mesma, não importa o período em que você a calcule.
+
+Outro método de análise muito comum é o Valor Presente Líquido (VPL). O VPL é a diferença entre o valor presente dos benefícios gerados pelo investimento e o fluxo de caixa inicial. Ao contrário da TIR, antes de calcular o VPL, você deve saber qual a taxa de desconto que utilizará, que geralmente é a TMA.
+
+Para calcular o VPL, atualizamos todos os fluxos de caixa para o momento zero usando a TMA, e subtraímos o fluxo de caixa inicial. O resultado econômico de uma alternativa de investimento é expresso em moeda atual, ou seja, no valor presente. Um VPL positivo significa que o investimento é viável.
+
+Vamos considerar um exemplo prático: uma empresa está analisando um investimento de 750 mil reais. Os benefícios esperados são de 250 mil no primeiro ano, 320 mil no segundo, 380 mil no terceiro e 280 mil no quarto. Com uma TMA de 20% ao ano, atualizamos os valores e encontramos um VPL de 35.493 reais, o que indica viabilidade econômica.
+
+No entanto, se aumentarmos a TMA para 30%, teremos um VPL de -97.344,90, indicando que o projeto não é aceitável do ponto de vista econômico, visto que não atende ao retorno esperado.
+
+Isso demonstra como diferentes taxas de desconto afetam o VPL. O maior VPL possível é alcançado quando a taxa de desconto é zero, onde o VPL é igual à soma dos benefícios.
+
+No fechamento da aula, lembre-se de que todos os fluxos de caixa precisam ser precisos e objetivos. Informações incorretas podem comprometer qualquer método de análise de investimentos, seja TIR ou VPL. Quanto melhor a qualidade das informações, melhor será a tomada de decisões.
+
+Na nossa próxima aula, continuaremos aplicando esses métodos de análise de investimentos para comparar opções e avaliar quando um equipamento deve ser substituído. Nos vemos lá! 
+
+[Música]

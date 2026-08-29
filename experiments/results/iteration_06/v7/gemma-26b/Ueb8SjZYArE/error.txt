@@ -1,0 +1,55 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "Um físico está analisando as propriedades de diferentes grandezas em um sistema que sofre rotações contínuas. Ele observa que a massa do sistema e o intervalo de tempo permanecem constantes, independentemente da orientação do referencial, enquanto o vetor velocidade altera seus componentes de acordo com a orientação do observador. Com base nos conceitos de invariância discutidos, pode-se afirmar que:",
+        "alternatives": [
+            "As grandezas massa e tempo são vetoriais, pois dependem da orientação para serem medidas.",
+            "A massa e o tempo são grandezas escalares, pois são invariantes por rotação.",
+            "A velocidade é uma grandeza escalar, uma vez que seu módulo é preservado durante a transformação.",
+            "A transformação de grandezas vetoriais não segue as regras de matrizes, mas sim de geometria diferencial."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um engenheiro de software está desenvolvendo um motor de física para um simulador espacial. Ele implementou uma função de rotação que aplica uma matriz $M$ aos objetos 3D. No entanto, ele percece que, após sucessivas rotações, os objetos começam a apresentar distorções, como se estivessem 'esticando' ou 'achatando'. Para que essa distorção não ocorra, a matriz de rotação $M$ deve obrigatoriamente satisfazer qual condição?",
+        "alternatives": [
+            "O determinante da matriz $M$ deve ser igual a zero para garantir a compressão do espaço.",
+            "A matriz $M$ deve ser simétrica, garantso que $M = M^T$, para evitar o deslocamento de eixos.",
+            "A matriz $M$ deve ser ortogonal, tal que sua transposta seja igual à sua inversa e seu determinante seja 1.",
+            "A matriz $M$ deve possuir apenas componentes nulas em sua diagonal principal para evitar o crescimento de escala."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Durante uma aula de Mecânica Analítica, um estudante tenta modelar a rotação de uma peça em torno do eixo $Z$. Ele apresenta a seguinte matriz de transformação para representar essa rotação:",
+        "alternatives": [
+            "$\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & \\cos \\theta & -\\sin \\theta \\\\ 0 & \\sin \\theta & \\cos \\theta \\end{bmatrix}$",
+            "O estudante cometeu um erro, pois essa matriz descreve uma rotação em torno do eixo $X$, e não do eixo $Z$.",
+            "O estudante agiu corretamente, pois a preservação do eixo $Z$ é garantida pelo elemento $R_{33} = 1$.",
+            "O erro está no uso de funções trigonométricas, que impedem a transformação linear das coordenadas.",
+            "O erro é que a matriz apresentada é a transposta da matriz correta, o que inverteria o sentido da rotação."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "A expressão da velocidade angular $\\omega$ em termos dos ângulos de Euler ($\phi, \\theta, \\psi$) apresenta uma complexidade matemática superior à de uma rotação em torno de um único eixo fixo. Qual é a causa principal dessa complexidade?",
+        "alternatives": [
+            "A velocidade angular deixa de ser um vetor e passa a ser tratada como um escalar de posto zero.",
+            "A taxa de variação dos ângulos de Euler é constante, o que impede o uso de derivadas temporais.",
+            "Os versores dos eixos intermediários de rotação dependem dos próprios ângulos de Euler, exigindo sua expressão em termos de eixos fixos.",
+            "A rotação de um corpo rígido exige que o determinante da matriz de rotação seja variável no tempo."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considere dois modelos matemáticos para descrever o movimento de uma partícula: o **Modelo A**, onde a partícula se desloca em um referencial fixo, e o **Modelo B**, onde a partícula permanece estática e o sistema de coordenadas sofre uma rotação. Ao aplicar o formalismo de matrizes de rotação, qual análise sobre esses modelos é tecnicamente correta?",
+        "alternatives": [
+            "O Modelo A é impossível de ser executado sem o uso de tensores de posto 2, enquanto o Modelo B exige apenas escalares.",
+            "O tratamento matemático para os dois casos é análogo, pois a transformação envolve a mesma estrutura de mudança de coordenadas.",
+            "O Modelo B é inválido para representar movimentos físicos reais, pois a rotação de referencial não preserva distâncias.",
+            "O Modelo A é muito mais complexo que o Modelo B, pois exige o cálculo de transformações de matrizes transpostas."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Quais condições caracterizam matematicamente uma matriz R como matriz de rotação adequada em ℝ^3?",
+        "alternatives": [
+            "R^T R = I e det(R) = +1 (matriz ortogonal própria) — preserva distâncias e orientações.",
+            "R^T R = I e det(R) = -1 (matriz ortogonal com determinante −1).",
+            "R = R^T e det(R) = +1 (matriz simétrica com determinante +1).",
+            "R·R = I (ou seja, R^2 = I) — a matriz é sua própria inversa."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se efetuamos uma rotação passiva (isto é, rotacionamos o referencial, não o ponto), qual é a relação correta entre as coordenadas antigas x e as novas x' do mesmo ponto usando a matriz de rotação R que representa a rotação ativa equivalente?",
+        "alternatives": [
+            "x' = R^T x — numa rotação passiva usa-se a transposta (inversa) da matriz ativa.",
+            "x' = R x — a mesma multiplicação usada numa rotação ativa.",
+            "x' = x (as coordenadas não mudam porque o ponto não se move).",
+            "x' = det(R)·R x — é preciso ajustar pela determinante para preservar orientações."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere um corpo rígido que gira em torno de um eixo fixo com vetor velocidade angular ω(t). Se r é o vetor de posição de um ponto do corpo medido no referencial inercial, qual expressão vetorial dá corretamente a velocidade v desse ponto devido apenas à rotação?",
+        "alternatives": [
+            "v = ω × r (produto vetorial, velocidade depende da posição relativa ao eixo).",
+            "v = ω · r (produto escalar entre ω e r).",
+            "v = ω r (multiplicação escalar simples entre magnitude de ω e r).",
+            "v = r × ω (troca de ordem sem considerar sinal)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Para uma rotação infinitesimal δφ ≪ 1 em torno do eixo z, a variação do vetor posição δr pode ser aproximada por δr ≈ δφ k × r. Por que essa aproximação é válida a primeira ordem em δφ?",
+        "alternatives": [
+            "Porque sin(δφ) ≈ δφ e cos(δφ) ≈ 1, de modo que os termos não lineares em δφ podem ser desprezados — linearização da matriz de rotação.",
+            "Porque cos(δφ) ≈ 0 e sin(δφ) ≈ 1 para pequenos ângulos, tornando a rotação equivalente a uma troca de componentes.",
+            "Porque a transposta da matriz de rotação cancela todos os termos não lineares automaticamente.",
+            "Porque para δφ pequeno a variação é puramente escalar, isto é, δr ∝ δφ·r sem necessidade de produto vetorial."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Do ponto de vista geométrico e algébrico, qual é a conclusão correta sobre a comutatividade de rotações no espaço tridimensional?",
+        "alternatives": [
+            "Rotações em 3D, em geral, não comutam; a ordem em que se aplicam importa (erro comum: supor que são comutativas).",
+            "Rotações sempre comutam, pois são apenas multiplicações de matrizes ortogonais.",
+            "Rotações comutam se os ângulos envolvidos somam menos que 180°.",
+            "Rotações comutam se e somente se det(R) = +1."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se a matriz de rotação geral é dada por R = Rz(φ) · Rx(θ) · Rz(ψ), qual expressão representa corretamente a inversa R^{-1}?",
+        "alternatives": [
+            "R^{-1} = Rz(−ψ) · Rx(−θ) · Rz(−φ) — inversa obtida invertendo a ordem e trocando os sinais dos ângulos.",
+            "R^{-1} = Rz(−φ) · Rx(−θ) · Rz(−ψ) — basta trocar os sinais mantendo a ordem original.",
+            "R^{-1} = R^T = Rz(φ) · Rx(θ) · Rz(ψ) (a transposta é igual à própria R).",
+            "R^{-1} = Rx(θ) · Rz(φ) · Rz(ψ) — inverter a ordem arbitrariamente não altera o resultado."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um tensor de posto 2 T (componentes T_{ij}) é construído a partir de vetores e submetido a uma rotação representada por R. Qual é a regra de transformação correta para T?",
+        "alternatives": [
+            "T' = R · T · R^T (cada índice é transformado por uma cópia da matriz de rotação).",
+            "T' = R^T · T · R (inversão das posições de R e R^T sem motivo).",
+            "T' = R · T (aplicar a rotação apenas em um índice é suficiente).",
+            "T' = T (assumir que tensores de posto 2 são invariantes sob rotação)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "No contexto dos ângulos de Euler, uma expressão comum para a velocidade angular é ω = φ̇ K + θ̇ I' + ψ̇ K'. Por que é incorreto afirmar simplesmente que os componentes escalares da velocidade angular são φ̇, θ̇ e ψ̇ medidos sempre em direções fixas no referencial inercial?",
+        "alternatives": [
+            "Porque I' e K' (os versores associados às rotações intermediárias) mudam ao longo do tempo; é preciso expressá-los em uma base comum antes de somar vetores — erro típico: tratar eixos móveis como fixos.",
+            "Porque φ̇, θ̇ e ψ̇ são grandezas escalares invariantes e não podem compor um vetor.",
+            "Porque a velocidade angular não depende dos ângulos de Euler, apenas das componentes cartesianas de ω.",
+            "Porque φ̇, θ̇ e ψ̇ só valem em sistemas sem massa; em corpos reais deve-se multiplicar por inércia."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual das seguintes grandezas é necessariamente um escalar sob rotações do referencial (isto é, permanece igual após qualquer rotação)?",
+        "alternatives": [
+            "O módulo do vetor posição r = √(x² + y² + z²) — preservado por rotações que conservam distâncias.",
+            "A componente x do vetor posição — muda conforme se roda o referencial.",
+            "O próprio vetor posição r (em componentes) — é uma grandeza vetorial, transforma-se com R.",
+            "O produto vetorial de dois vetores (a × b) — resulta em um vetor, não em escalar."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Aplicando a matriz de rotação em torno do eixo Y por um ângulo α (conforme a matriz apresentada), qual é a imagem do vetor unitário (1,0,0)^T após essa rotação?",
+        "alternatives": [
+            "(cos α, 0, −sin α)^T — resultado direto da multiplicação pela matriz R_y(α).",
+            "(cos α, sin α, 0)^T — confunde posições de seno e cosseno entre coordenadas.",
+            "(1, 0, 0)^T — assumir erroneamente que rotações em Y não alteram o vetor x̂.",
+            "(−cos α, 0, sin α)^T — trocar o sinal do cosseno sem justificativa."
+        ],
+        "correct_answer_index": 0
+    }
+]

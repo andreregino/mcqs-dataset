@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um aluno está analisando as moléculas de dióxido de carbono ($\\text{CO}_2$) e água ($\\text{H}_2\\text{O}$). Ele observa que ambas contêm ligações covalentes polares. No entanto, $\\text{CO}_2$ é apolar, enquanto $\\text{H}_2\\text{O}$ é polar. Se ele tenta explicar essa diferença apenas dizendo que a eletronegatividade das ligações em $\\text{CO}_2$ é menor, qual é o erro conceitual mais grave que ele comete?",
+    "alternatives": [
+      "A geometria molecular, que força o cancelamento vetorial dos momentos de dipolo em $\\text{CO}_2$, é o fator decisivo para a polaridade da molécula, e não apenas a diferença de eletronegatividade das ligações.",
+      "A diferença de eletronegatividade em $\\text{CO}_2$ é menor, o que garante que os momentos de dipolo se anulem.",
+      "A água ($\\text{H}_2\\text{O}$) é apolar porque possui uma geometria angular que distribui uniformemente as cargas.",
+      "O $\\text{CO}_2$ possui ligações individuais mais fortes, o que impede que os momentos de dipolo se somem."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere um experimento comparativo entre o butano ($\\text{C}_4\\text{H}_{10}$, apolar) e a água ($\\text{H}_2\\text{O}$, polar). Ambas as substâncias são líquidas sob condições ambiente, mas possuem pontos de ebulição muito diferentes. Qual é a razão fundamental para a diferença observada em seus estados físicos, considerando os tipos de interações?",
+    "alternatives": [
+      "A água apresenta ligações de hidrogênio extremamente fortes, que exigem muito mais energia para serem rompidas do que as forças de London existentes no butano.",
+      "O butano, por ser uma molécula maior, possui dipolos induzidos mais intensos que os da água.",
+      "A água possui ligações iônicas significativas, enquanto o butano apenas apresenta ligações covalentes simples.",
+      "A força de atração no butano é maior devido à sua maior massa molecular, elevando seu ponto de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Para descrever a dissolução do cloreto de sódio ($\\text{NaCl}$) em água, é necessário entender a interação entre íons e moléculas polares. Se um estudante afirma que a água simplesmente 'quebra' o sal em pedaços menores, ignorando o mecanismo molecular, ele está cometendo um equívoco. Qual é a descrição correta desse processo de dissolução?",
+    "alternatives": [
+      "As moléculas de água se organizam ao redor dos íons ($\\text{Na}^+$ e $\\text{Cl}^-$), com as partes polares da água sendo atraídas pelas cargas opostas dos íons, um processo chamado solvatação.",
+      "Os íons do sal são repelidos pelas moléculas de água, forçando-os a se dispersar aleatoriamente no solvente.",
+      "A dissolução ocorre porque os íons possuem ligações covalentes mais fracas que as ligações entre as moléculas de água.",
+      "A água realiza uma reação química, quebrando as ligações iônicas do sal em moléculas neutras."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao comparar o metano ($\\text{CH}_4$) com o hexano ($\\text{C}_6\\text{H}_{14}$), ambos são hidrocarbonetos apolares. O hexano apresenta um ponto de ebulição significativamente maior que o metano. Qual é a correta inferência sobre a natureza das forças que causam esse aumento de ponto de ebulição?",
+    "alternatives": [
+      "O aumento no número de átomos no hexano resulta em uma maior área de superfície molecular, permitindo maior probabilidade e intensidade de dipolos temporários induzidos entre as moléculas.",
+      "O hexano possui um momento de dipolo permanente maior devido à maior diferença de eletronegatividade entre carbono e hidrogênio.",
+      "O metano é mais compacto, o que permite que suas forças intermoleculares sejam mais fortes que as do hexano.",
+      "A força de atração no hexano é primariamente de natureza iônica, devido à sua estrutura molecular mais complexa."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um químico está estudando substâncias que apresentam ligações de hidrogênio. Ele compara o metanol ($\\text{CH}_3\\text{OH}$) com o sulfeto de hidrogênio ($\\text{H}_2\\text{S}$). Embora ambos contenham hidrogênio, o metanol tem um ponto de ebulição muito mais alto. Qual análise explica corretamente essa diferença de comportamento?",
+    "alternatives": [
+      "O sulfeto de hidrogênio possui uma geometria molecular mais simétrica, o que cancela os momentos de dipolo, enquanto o metanol possui dipolos permanentes mais intensos.",
+      "A ligação de hidrogênio é exclusiva de substâncias onde o hidrogênio está diretamente ligado a átomos altamente eletronegativos (F, O ou N), como ocorre no metanol.",
+      "O $\\text{H}_2\\text{S}$ é uma substância iônica, enquanto o metanol é puramente covalente, e a natureza iônica é o fator determinante do ponto de ebulição.",
+      "O metanol possui um momento de dipolo induzido mais forte que o sulfeto de hidrogênio devido à maior massa atômica do oxigênio."
+    ],
+    "correct_answer_index": 1
+  }
+]

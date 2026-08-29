@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Uma escola pública tradicional oferece aulas apenas no turno matutino, seguindo estritamente o currículo nacional em sala de aula. Uma escola de educação integral, localizada no mesmo bairro, utiliza o clube esportivo local, a biblioteca comunitária e realiza oficinas de saúde com agentes comunitários. Com base no conceito de educação integral apresentado no texto, qual a diferença fundamental entre esses modelos?",
+        "alternatives": [
+            "A escola integral possui maior carga horária diária obrigatória que a tradicional",
+            "A escola integral rompe com a limitação do território escolar e integra recursos externos do território para formação além do currículo",
+            "A escola tradicional atende apenas alunos de baixa renda, enquanto a integral é universal",
+            "A escola integral substitui o currículo nacional por atividades esportivas e culturais"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O Programa Bolsa Verde passou por duas fases distintas. Na primeira (2011-2016), atendia famílias em extrema pobreza em territórios definidos pelo programa. Na segunda (2023-atual), destina-se a famílias em unidades de conservação de uso sustentável, como reservas extrativistas. Considerando essa evolução, qual alternativa compara corretamente as fases?",
+        "alternatives": [
+            "Na primeira fase, as ações de conservação eram mais contínuas e estruturadas que na segunda",
+            "Ambas as fases priorizam exclusivamente o complemento de renda, sem vínculo com conservação",
+            "A segunda fase amplia o foco socioeconômico e ambiental, incluindo assistência técnica e desenvolvimento local, enquanto a primeira focava mais no complemento de renda",
+            "A primeira fase atendia comunidades em unidades de conservação, enquanto a segunda atende famílias em extrema pobreza sem vínculo territorial específico"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Uma secretaria de educação deseja implementar a política de educação integral em uma região periférica com poucos recursos orçamentários para novas construções. Inspirando-se no estudo de caso dos \"Guias de Potenciais Educativos\", qual estratégia seria mais adequada para iniciar a implementação sem depender de grandes investimentos em infraestrutura?",
+        "alternatives": [
+            "Mapear clubes esportivos locais, bibliotecas comunitárias e espaços culturais existentes para articulá-los ao projeto pedagógico escolar",
+            "Concentrar as aulas extras apenas nas escolas que já possuem laboratórios de informática próprios",
+            "Aguardar a liberação de verbas federais para construir novos centros culturais em cada escola da região",
+            "Limitar o projeto às escolas do centro da cidade onde há maior concentração de equipamentos culturais"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O Programa Bolsa Verde atende comunidades ribeirinhas que vivem em palafitas, estruturas vulneráveis às enchentes e com necessidades específicas de infraestrutura sanitária. Considerando essa característica territorial e o objetivo do programa, qual relação de causa e efeito explica por que o Bolsa Verde inclui assistência técnica específica além do pagamento trimestral?",
+        "alternatives": [
+            "O pagamento de R$ 600 é insuficiente para cobrir as despesas básicas, tornando necessário o apoio técnico como compensação financeira indireta",
+            "As palafitas são consideradas estruturas irregulares pelo estado, exigindo regularização prévia antes do recebimento do benefício",
+            "A vulnerabilidade estrutural das palafitas aos acidentes naturais e os riscos ambientais demandam soluções técnicas específicas de infraestrutura sanitária que o pagamento isolado não resolve",
+            "O monitoramento ambiental exige que os beneficiários demolição das palafitas para construir residências padrão em áreas urbanas"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um gestor público planeja mobilizar funcionários de uma empresa parceira para participarem do orçamento democrático do município como \"voluntários corporativos\", assumindo que suas motivações e formas de engajamento serão idênticas às de cidadãos comuns que participam desse processo. Com base no texto, qual equívoco conceitual está cometendo o gestor?",
+        "alternatives": [
+            "Confundir orçamento participativo com trabalho voluntário técnico especializado",
+            "Supor que as motivações de funcionários em voluntariado corporativo são idênticas às de cidadãos em participação democrática direta",
+            "Acreditar que empresas não podem incentivar o voluntariado de seus colaboradores",
+            "Confundir conselhos participativos com espaços que acolhem voluntários"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Uma prefeitura propõe criar um programa de educação integral baseado exclusivamente na construção de novos laboratórios de ciências em escolas, contratando uma empresa privada para gerenciar o projeto sem consultar associações de pesquisa locais, e limitando as atividades ao reforço do currículo tradicional de matemática e ciências. Avaliando essa proposta segundo os critérios de sucesso dos \"Guias de Potenciais Educativos dos Territórios\", qual falha fundamental compromete o modelo?",
+        "alternatives": [
+            "A ausência de parceria com o setor privado, já que o texto defende apenas parcerias público-públicas",
+            "A priorização de matemática e ciências em detrimento de artes e esportes, criando hierarquia entre áreas do conhecimento",
+            "A falta de articulação com os equipamentos existentes do território e a não utilização de pesquisa local, contrariando a lógica de territorialidade e colaboração intersetorial",
+            "O investimento em novas construções em vez de reformar prédios antigos, desperdiçando recursos públicos"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O Programa Bolsa Verde está explicitamente alinhado aos Objetivos de Desenvolvimento Sustentável (ODS), especialmente à erradicação da pobreza, redução das desigualdades e ação contra a mudança global do clima. Considerando a estrutura atual do programa (segunda fase), qual análise demonstra a compreensão de como esses três objetivos se articulam de forma integrada e não isolada?",
+        "alternatives": [
+            "O programa reconhece que a conservação ambiental em territórios vulneráveis depende da segurança socioeconômica das comunidades locais, articulando complemento de renda, assistência técnica e preservação sustentável em um mesmo projeto",
+            "O pagamento trimestral de R$ 600 erradica a pobreza instantaneamente, enquanto a conservação é uma exigência burocrática separada que não relaciona com as desigualdades",
+            "O programa prioriza exclusivamente ações de conservação ambiental, deixando as questões socioeconômicas para outros programas governamentais",
+            "O foco exclusivo em comunidades ribeirinhas e indígenas aumenta as desigualdades regionais ao excluir áreas urbanas"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma coordenadora de voluntariado precisa recrutar participantes para um projeto de mapeamento de potenciais educativos em territórios remotos, exigindo disponibilidade em horários irregulares e habilidades de mediação comunitária. Segundo o texto, qual abordagem de recrutamento demonstra sensibilidade às diferenças entre grupos etários de voluntários?",
+        "alternatives": [
+            "Oferecer apenas certificados de horas complementares para todos os voluntários, independentemente da faixa etária, pois o reconhecimento é universal",
+            "Exigir o mesmo compromisso de tempo integral de todos os voluntários, pois a causa é igual para todos e a dedicação deve ser idêntica",
+            "Adaptar as formas de engajamento e reconhecimento, reconhecendo que jovens estudantes, adultos trabalhadores e idosos podem ter motivações, disponibilidades e expectativas distintas quanto ao voluntariado",
+            "Priorizar exclusivamente voluntários aposentados, pois são os únicos que têm tempo disponível para horários irregulares em projetos remotos"
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Em determinado município, há cinco anos os moradores de uma região periférica solicitam à prefeitura a criação de um centro cultural com biblioteca, pois não há espaços de leitura próximos. A prefeitura, após mapear, identifica que a demanda é real e cria o centro em parceria com uma fundação privada. Esse caso exemplifica qual conceito apresentado no texto sobre o surgimento de projetos em parceria?",
+        "alternatives": [
+            "Descentralização administrativa total dos serviços culturais",
+            "Demanda reprimida, pois atende uma necessidade preexistente e não contemplada até o momento",
+            "Voluntariado corporativo de grande escala",
+            "Orçamento participativo obrigatório para todas as políticas culturais"
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O texto menciona processos que incidem \"entre centralização e descentralização do modelo de política pública\". Considerando que o Programa Bolsa Verde é federal mas exige adaptações locais para comunidades ribeirinhas específicas, e que os Guias de Potenciais Educativos são municipais mas articulam parcerias com fundações de alcance nacional, qual síntese evidencia corretamente essa tensão produtiva?",
+        "alternatives": [
+            "Ambos os programas demonstram a necessidade de articulação entre diretrizes macro (federal ou municipal) e adaptações micro (territoriais/comunitárias), caracterizando governanças híbridas que não se restringem a um polo exclusivo",
+            "O Bolsa Verde exemplifica total centralização federal, enquanto os Guias exemplificam total descentralização municipal, sem sobreposição de atribuições",
+            "Ambos demonstram que políticas públicas eficazes devem ser exclusivamente descentralizadas, transferindo todas as responsabilidades para as comunidades locais",
+            "O Bolsa Verde é um programa estadual e os Guias são federais, demonstrando níveis diferentes de centralização administrativa"
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

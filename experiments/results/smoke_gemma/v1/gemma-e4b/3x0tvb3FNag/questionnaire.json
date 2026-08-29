@@ -1,0 +1,32 @@
+[
+  {
+    "stem": "Segundo a análise da sociologia da educação apresentada, a diferença fundamental entre a função reprodutora e a função redentora da educação escolar reside no seguinte aspecto:\n\nA) A função redentora foca na formação do indivíduo, enquanto a reprodutora visa a transformação social, sendo ambas essenciais para o desenvolvimento da cidadania.\nB) A função reprodutora legitima as desigualdades existentes, enquanto a redentora propõe a correção dessas distorções, embora o texto a critique por ignorar a natureza estrutural das desigualdades.\nC) A função reprodutora é inerente ao capitalismo, enquanto a redentora só surge em modelos socialistas, como forma de contestação ao sistema vigente.\nD) A reprodutora é o processo natural de humanização, e a redentora é um conceito exclusivo das teorias críticas marxistas, não sendo aplicada ao cotidiano escolar.",
+    "alternatives": [
+      "A) A função redentora foca na formação do indivíduo, enquanto a reprodutora visa a transformação social, sendo ambas essenciais para o desenvolvimento da cidadania.",
+      "B) A função reprodutora legitima as desigualdades existentes, enquanto a redentora propõe a correção dessas distorções, embora o texto a critique por ignorar a natureza estrutural das desigualdades.",
+      "C) A função reprodutora é inerente ao capitalismo, enquanto a redentora só surge em modelos socialistas, como forma de contestação ao sistema vigente.",
+      "D) A reprodutora é o processo natural de humanização, e a redentora é um conceito exclusivo das teorias críticas marxistas, não sendo aplicada ao cotidiano escolar."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O texto argumenta que a escola, ao assumir seu papel como instituição moderna, está intrinsecamente ligada a profundas transformações históricas. Qual alternativa melhor descreve a relação causal entre as mudanças sociais ocorridas no período moderno e o surgimento da escola como a conhecemos hoje?",
+    "alternatives": [
+      "A) O fortalecimento dos estados nacionais e a necessidade de integração cultural foram fatores isolados, sem conexão direta com as mudanças nos modos de produção e na organização da sociedade.",
+      "B) A transição da produção feudal para a industrial, aliada à formação de novas classes e à vida urbana, criou a demanda por uma instituição especializada para a educação, que foi reforçada pelo projeto de integração dos estados modernos.",
+      "C) A ascensão da burguesia e a defesa da democracia tornaram desnecessário o papel da escola, pois a família e o clã passaram a ser as únicas instituições capazes de prover a formação humana completa.",
+      "D) O surgimento da escola foi um fenômeno puramente cultural, desencadeado apenas pela necessidade de disseminar a cultura popular, sem relação com as alterações econômicas ou políticas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Em relação ao panorama histórico da educação pública brasileira, a autora aponta diferentes projetos de sociedade que influenciaram o sistema. Analisando o período pós-redemocratização e as tendências atuais, a principal crítica feita à adoção da agenda neoliberal é que ela:\n\n",
+    "alternatives": [
+      "A) Priorizou o desenvolvimento econômico nacional e popular em detrimento do modelo liberal, garantindo maior qualidade no ensino básico.",
+      "B) Consolidou a ideia de que a educação é um serviço de mercado, resultando em polarização entre a escola pública de má qualidade e a escola privada voltada para o consumo das elites.",
+      "C) Promoveu a valorização do trabalho docente e o combate ao analfabetismo, revertendo os efeitos negativos impostos pelo regime militar.",
+      "D) Reforçou a autonomia das instituições familiares e religiosas, diminuindo a interferência do Estado na formação dos cidadãos, como defendido pelos pioneiros do século XX."
+    ],
+    "correct_answer_index": 1
+  }
+]

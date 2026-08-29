@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Qual é a principal característica da educação integral conforme apresentada no estudo de caso da Secretaria Municipal de Educação de São Paulo e Itaú Social?",
+        "alternatives": [
+            "A educação que segue rigorosamente o currículo tradicional em horário integral.",
+            "Uma abordagem educativa que ultrapassa o horário escolar, considerando o aluno de forma integral e o contexto territorial da escola.",
+            "O ensino focado apenas nas disciplinas exatas para preparar os alunos para o mercado de trabalho.",
+            "A expansão do tempo escolar para todas as escolas sem considerar as características culturais do entorno."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "No estudo do programa Bolsa Verde, qual é uma das principais condições para que famílias sejam beneficiadas na sua segunda fase a partir de 2023?",
+        "alternatives": [
+            "Residir em áreas urbanas com alta taxa de desemprego.",
+            "Participar exclusivamente de atividades agrícolas convencionais.",
+            "Viver em unidades de conservação de uso sustentável, como reservas extrativistas e florestas nacionais.",
+            "Posse de terra garantida e formalização completa na reforma agrária."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O mapeamento dos potenciais educativos nas escolas do programa São Paulo Integral busca identificar, entre outros aspectos, a disponibilidade de recursos locais. Qual é a finalidade desse mapeamento?",
+        "alternatives": [
+            "Garantir que todas as escolas tenham uma biblioteca moderna.",
+            "Desenvolver uma política pública que considere as características do território e favoreça a articulação com saúde, cultura e esporte.",
+            "Padronizar exclusivamente o conteúdo curricular para todas as escolas da rede.",
+            "Limitar as ações culturais e esportivas apenas ao ambiente escolar sem considerar o município."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Sobre os Objetivos de Desenvolvimento Sustentável (ODS) mencionados no texto, qual dessas afirmações é verdadeira?",
+        "alternatives": [
+            "Os ODS focam apenas no combate à fome e não envolvem questões ambientais ou sociais.",
+            "A erradicação da pobreza, redução das desigualdades e ações contra a mudança global do clima estão dentre as metas dos ODS para 2030.",
+            "Os ODS não incluem metas relacionadas à educação de qualidade ou igualdade de gênero.",
+            "Foram criados exclusivamente pelo Brasil, independentemente de acordos internacionais."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Quanto à mobilização e gestão do voluntariado, qual das alternativas melhor representa um desafio destacado no texto?",
+        "alternatives": [
+            "A dificuldade em encontrar pessoas dispostas a doar seu tempo gratuitamente.",
+            "A necessidade de compreender as motivações distintas entre tipos e faixas etárias de voluntários para melhor gestão e engajamento.",
+            "A imposição exclusiva do governo para que os cidadãos participem de ações voluntárias.",
+            "O fato de que o voluntariado é sempre idêntico, independentemente da instituição ou contexto."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

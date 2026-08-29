@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Uma escola decide implementar um projeto de 'reforço escolar intensivo' voltado exclusivamente para alunos de baixa renda, com a justificativa de que a pobreza é um obstáculo temporário que a escola pode anular, permitindo que esses alunos alcancem o mesmo desempenho dos alunos ricos. Com base nas funções da educação escolar apresentadas por Marília Tozoni Reis, essa abordagem exemplifica a função:",
+        "alternatives": [
+            "Redentora, pois trata a desigualdade social como uma distorção corrigível pela escola, ignorando seu caráter estrutural.",
+            "Transformadora, pois utiliza a escola como ferramenta para promover a justiça social e a igualdade de oportunidades.",
+            "Reprodutora, pois reconhece que a desigualdade social é a base do sistema e tenta legitimá-la através do reforço.",
+            "Neutra, pois busca apenas nivelar o conhecimento técnico entre os estudantes, independentemente de sua classe social."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere a afirmação de que a educação neoliberal promoveu uma 'inclusão excludente' no sistema público brasileiro. Para analisar a validade dessa afirmação, qual seria a evidência mais coerente com a perspectiva da autora?",
+        "alternatives": [
+            "A democratização real do ensino, onde o aumento de vagas foi acompanhado por uma melhoria proporcional na qualidade pedagógica.",
+            "A expansão quantitativa do acesso às escolas, acompanhada simultaneamente por um sucateamento da qualidade e foco em certificações.",
+            "A substituição total da escola pública por instituições privadas, eliminando a possibilidade de acesso para as classes populares.",
+            "A manutenção do modelo de ensino técnico-nacionalista herdado do regime militar, focando exclusivamente na produtividade industrial."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um professor argumenta que seu aluno, embora tenha notas excelentes e siga todas as normas escolares, ainda não atingiu a 'plenitude do processo educativo' porque não questiona a estrutura social ao seu redor nem busca transformá-la. Essa perspectiva do professor está fundamentada em qual conceito de 'humanização' da sociologia da educação?",
+        "alternatives": [
+            "Na humanização como assimilação cultural, onde o sucesso escolar depende da capacidade de se adaptar às normas da sociedade.",
+            "Na humanização como processo biológico, que se completa quando o indivíduo atinge a maturidade cognitiva e a autonomia técnica.",
+            "Na humanização como consciência social, onde o ser humano torna-se humano ao conscientizar-se da realidade social e atuar em sua transformação.",
+            "Na humanização como mérito pessoal, onde a educação serve para destacar os talentos naturais do aluno acima da média social."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao comparar o projeto educacional do regime militar com a agenda neoliberal mencionada no texto, qual a principal diferença na forma de controle social exercida através da escola?",
+        "alternatives": [
+            "O regime militar focava na crítica social profunda, enquanto o neoliberalismo foca na técnica e na eficiência produtiva.",
+            "O regime militar buscava a exclusão total da população do ensino, enquanto o neoliberalismo busca a inclusão qualitativa de todos.",
+            "O regime militar utilizou o esvaziamento político e a técnica nacionalista, enquanto o neoliberalismo utiliza a precarização e a lógica de mercado (educação como serviço).",
+            "Não há diferença significativa, pois ambos os projetos priorizaram a formação para a cidadania crítica e a valorização salarial dos docentes."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um gestor público defende que a solução para a crise da escola pública brasileira seria a 'copiação' do modelo de gestão e pedagogia das melhores escolas privadas do país. Avalie essa proposta sob a ótica da análise de Marília Tozoni Reis sobre a qualidade do ensino:",
+        "alternatives": [
+            "A proposta é viável, pois a única diferença entre a escola pública e a privada é a disponibilidade de recursos financeiros e infraestrutura.",
+            "A proposta é equivocada, pois a qualidade da escola privada atende a interesses de elites (consumo e competição), diferindo da finalidade de cidadania da escola pública.",
+            "A proposta é ideal, pois a escola privada é a única instituição que realmente promove a função transformadora da educação no Brasil.",
+            "A proposta é irrelevante, pois, segundo a autora, a escola pública e a privada já convergem para o mesmo projeto de sociedade desde o século XX."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

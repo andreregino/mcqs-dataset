@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "O dióxido de carbono (CO2) possui ligações C=O polares, mas a molécula é apolar. Qual é a explicação correta para essa aparente contradição?",
+    "alternatives": [
+      "As polaridades das ligações se cancelam porque a molécula é linear, logo a soma vetorial dos momentos de dipolo é zero.",
+      "As ligações C=O não são realmente polares porque o carbono e o oxigênio têm eletronegatividades parecidas.",
+      "O CO2 é apolar porque, ao girar livremente, as polaridades médias se anulam no tempo.",
+      "O CO2 é apolar porque os elétrons compartilham-se igualmente entre todos os átomos, formando uma nuvem homogênea."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao dissolver cloreto de sódio (NaCl) em água, como se orientam preferencialmente as moléculas de água ao redor dos íons Na+ e Cl-?",
+    "alternatives": [
+      "As moléculas de água orientam-se com os hidrogênios apontando para Na+ e os oxigênios para Cl-.",
+      "As moléculas de água orientam-se com os oxigênios apontando para Na+ e os hidrogênios para Cl-.",
+      "As moléculas de água não apresentam orientação preferencial; apenas se misturam aleatoriamente com os íons.",
+      "As moléculas de água formam ligações covalentes com os íons, substituindo a ligação iônica do sal."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante afirma: \"Ligação de hidrogênio ocorre sempre que um átomo de hidrogênio está ligado a um átomo eletronegativo\". Qual é o equívoco nessa afirmação?",
+    "alternatives": [
+      "Faltou especificar que apenas hidrogênios ligados a F, O ou N formam ligações de hidrogênio significativas, devido à alta eletronegatividade e pequeno raio desses átomos.",
+      "A afirmação está correta: qualquer ligação H–X com X eletronegativo sempre gera ligação de hidrogênio forte.",
+      "O erro é pensar que o hidrogênio precisa estar ligado a um eletronegativo; na verdade, basta o átomo vizinho ser grande.",
+      "Ligação de hidrogênio não existe; o que ocorre são apenas forças de dispersão entre moléculas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao aumentar a área de superfície molecular de hidrocarbonetos lineares (por exemplo, ir de butano a hexano), observa-se aumento do ponto de ebulição. Qual é a explicação principal para esse comportamento?",
+    "alternatives": [
+      "O aumento da superfície aumenta a polarizabilidade e a área de contato entre moléculas, fortalecendo as forças de dispersão (dipolos induzidos).",
+      "O aumento do número de átomos sempre cria ligações de hidrogênio entre as moléculas, elevando o ponto de ebulição.",
+      "O aumento do tamanho molecular automaticamente transforma a substância em polar, o que aumenta a atração intermolecular.",
+      "Maior massa molar por si só é a única razão; a superfície molecular não influencia as interações."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere duas substâncias à temperatura ambiente: água (H2O) e hexano (C6H14). Qual afirmação descreve corretamente por que a água tem ponto de ebulição muito maior que o hexano?",
+    "alternatives": [
+      "A água forma ligações de hidrogênio muito fortes entre moléculas, enquanto o hexano interage apenas por forças de dispersão mais fracas, mesmo sendo maior.",
+      "O hexano tem maior ponto de ebulição porque sua superfície é maior, portanto suas forças intermoleculares são mais fortes que as da água.",
+      "Ambas têm pontos de ebulição similares; a diferença observada se deve apenas à pressão atmosférica.",
+      "A água é iônica em solução pura, o que explica o ponto de ebulição alto, enquanto o hexano é covalente."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Os hidretos do segundo período (HF, H2O, NH3) apresentam pontos de ebulição muito maiores do que se esperaria pela simples tendência de aumento com o tamanho atômico. Qual é a razão mais adequada para essa anomalia?",
+    "alternatives": [
+      "Eles formam ligações de hidrogênio intermoleculares fortes (H ligado a F, O ou N), que aumentam muito as forças atrativas além do efeito de superfície.",
+      "Eles são mais densos que os hidretos de elementos mais pesados, e essa maior densidade eleva o ponto de ebulição.",
+      "Apenas a diferença de massa explica o aumento do ponto de ebulição; eletronegatividade não tem papel relevante.",
+      "Porque esses compostos são parcialmente iônicos na fase líquida, ao contrário dos hidretos mais pesados."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma: \"Interações dipolo–dipolo são sempre mais fortes que forças de dispersão (London), portanto sempre determinam o ponto de ebulição quando moléculas são polares\". Qual é o problema nessa afirmação?",
+    "alternatives": [
+      "Forças de dispersão podem superar dipolo–dipolo em moléculas apolares grandes ou muito polarizáveis; assim o tamanho e polarizabilidade importam.",
+      "A afirmação está correta; dispersão é sempre negligenciável frente a dipolos permanentes.",
+      "Dipolo–dipolo só existe em gases; em líquidos só existem dispersões.",
+      "Dipolo–dipolo é um nome antiquado para ligação iônica, então a comparação faz pouco sentido."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma empresa pretende usar um solvente não polar, formado por longas cadeias de hidrocarbonetos altamente ramificadas, para dissolver grandes quantidades de NaCl. Avalie a viabilidade dessa proposta.",
+    "alternatives": [
+      "Não é viável: sais iônicos são melhor dissolvidos por solventes polares capazes de solvar íons (como a água); solventes apolares não fazem solvatação eficiente de íons.",
+      "É uma boa escolha: as grandes cadeias apolares induzem dipolos suficientes para solvar os íons por dispersão.",
+      "A proposta funcionaria somente se o solvente for aquecido acima de 200 °C, pois a temperatura permite romper o retículo iônico do sal.",
+      "Seria viável se o solvente fosse extremamente viscoso, pois a viscosidade favorece a dissolução de sólidos iônicos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere os isômeros de C5H12: n‑pentano, isopentano (metilbutano) e neopentano (dimetilpropano). Qual é a ordem correta dos pontos de ebulição, do maior para o menor, e por quê?",
+    "alternatives": [
+      "n‑Pentano > isopentano > neopentano, porque cadeias mais lineares têm maior área de contato e, portanto, forças de dispersão mais intensas.",
+      "Neopentano > isopentano > n‑pentano, porque maior ramificação sempre aumenta as interações intermoleculares.",
+      "isopentano > neopentano > n‑pentano, pois a simetria molecular aumenta o ponto de ebulição.",
+      "Todos têm o mesmo ponto de ebulição porque têm a mesma fórmula molecular e a mesma massa molar."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Classifique em ordem decrescente de solubilidade em água (mais solúvel primeiro): etanol (CH3CH2OH), acetona (CH3COCH3) e hexano (C6H14). Considere as interações intermoleculares com água.",
+    "alternatives": [
+      "Etanol > Acetona > Hexano, porque o etanol pode doar e aceitar ligações de hidrogênio e a acetona apenas aceita; hexano interage quase só por dispersão e é praticamente insolúvel.",
+      "Hexano > Acetona > Etanol, pois hidrocarbonetos são mais solúveis em água quando têm maior superfície.",
+      "Acetona > Etanol > Hexano, porque a acetona é mais polar que o etanol e, portanto, se dissolve melhor em água.",
+      "Etanol = Acetona = Hexano, porque solubilidade depende apenas da massa molar, que é semelhante entre eles."
+    ],
+    "correct_answer_index": 0
+  }
+]

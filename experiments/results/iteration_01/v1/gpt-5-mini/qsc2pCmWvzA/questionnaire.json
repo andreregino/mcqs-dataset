@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "No contexto do texto, o que significa identificar um 'gap' em um projeto integrador?",
+    "alternatives": [
+      "Encontrar um aplicativo popular que já possui muitas funcionalidades documentadas.",
+      "Detectar uma lacuna ou necessidade não atendida na literatura e nas soluções existentes que o projeto pode suprir.",
+      "Listar todas as ferramentas e plataformas na nuvem utilizadas atualmente no mercado.",
+      "Reproduzir fielmente um produto já consolidado (por exemplo, recriar o Google Maps) para fins de estudo."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual é a recomendação do texto sobre o período de tempo das publicações a serem priorizadas na busca do estado da arte?",
+    "alternatives": [
+      "Priorizar pesquisas dos últimos 3 anos (máximo 5 anos); temas com mais de 6–7 anos provavelmente já foram respondidos.",
+      "Considerar somente publicações do ano corrente para garantir total atualização.",
+      "Focar em trabalhos clássicos de mais de dez anos, pois são a base teórica mais confiável.",
+      "Pesquisar apenas entre 2014 e 2017, independentemente do tema, por serem anos de grande produção."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, qual das ferramentas abaixo é descrita como uma pesquisa de negócios/estratégica, útil para medir interesse ao longo do tempo, mas não como uma pesquisa científica?",
+    "alternatives": [
+      "Google Scholar",
+      "Scopus",
+      "Google Trends",
+      "SciELO"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Em que parte de um artigo científico o texto sugere que é comum encontrar a indicação de gaps para pesquisas futuras?",
+    "alternatives": [
+      "No resumo (abstract), pois sintetiza todas as lacunas descobertas.",
+      "Na revisão de literatura, porque lá estão todas as contradições entre trabalhos.",
+      "No final do trabalho, frequentemente na seção de conclusões ou recomendações para pesquisas futuras.",
+      "Nas referências bibliográficas, onde aparecem as citações que apontam para lacunas."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Como o texto recomenda interpretar um artigo que possui muitas citações?",
+    "alternatives": [
+      "Que o trabalho é influente e suas recomendações provavelmente foram adotadas por outros, indicando que o gap apontado pode já ter sido atendido.",
+      "Que o trabalho é automaticamente incorreto, pois muita citação significa controvérsia.",
+      "Que o artigo é irrelevante para identificar gaps, pois citações não têm relação com qualidade.",
+      "Que o trabalho é recente e, por isso, ainda não pode indicar oportunidades de pesquisa."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Qual é a diferença fundamental entre uma grandeza escalar e uma grandeza vetorial no contexto de transformações de rotação?",
+    "alternatives": [
+      "A grandeza escalar é invariante (mantém seu valor numérico) sob rotação, enquanto a vetorial transforma suas componentes segundo a matriz de rotação",
+      "A grandeza escalar possui apenas magnitude, enquanto a vetorial possui magnitude, direção e sentido fixos no espaço",
+      "A grandeza escalar é sempre constante no tempo, enquanto a vetorial pode variar temporalmente",
+      "A grandeza escalar não possui unidades de medida, diferentemente da vetorial"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em uma inspeção de qualidade, um técnico verifica que uma matriz de transformação ortogonal possui determinante igual a -1. Considerando as propriedades das rotações discutidas, o que essa característica indica fisicamente?",
+    "alternatives": [
+      "A transformação representa uma rotação imprópria, contendo uma reflexão espacial além da rotação",
+      "A rotação foi realizada no sentido horário em vez do anti-horário",
+      "A matriz é singular e não admite inversa, impossibilitando a transformação inversa",
+      "As coordenadas sofreram um escalonamento (dilatação ou contração) durante a transformação"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um ponto material está fixo no espaço inercial enquanto um observador utiliza um referencial que gira em torno do eixo Z com velocidade angular ω. Qual é a velocidade desse ponto medida no referencial em rotação?",
+    "alternatives": [
+      "−ω × r, onde r é o vetor posição do ponto",
+      "ω × r, resultante da regra de transporte para referenciais móveis",
+      "Zero, pois o ponto está estacionário em relação ao espaço absoluto",
+      "ω × r + (dr/dt), combinando o movimento do referencial e a variação intrínseca"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante, ao rotacionar o sistema de coordenadas em torno do eixo Z por um ângulo θ, afirma que as novas coordenadas de um ponto fixo são x' = x cosθ + y senθ e y' = −x senθ + y cosθ. Qual é o equívoco nesse raciocínio?",
+    "alternatives": [
+      "O estudante utilizou a transposta da matriz de rotação correta, invertendo o sinal dos termos fora da diagonal principal",
+      "O estudante confundiu as funções trigonométricas, trocando cosseno por seno nas posições principais da matriz",
+      "O estudante calculou as coordenadas do vetor fisicamente rotacionado, e não da transformação do referencial",
+      "As expressões estão corretas para uma rotação anti-horária do sistema de coordenadas"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma porta de largura L está inicialmente no plano XZ (fechada), com seu batente fixo ao longo do eixo Z. Ao ser aberta através de uma rotação de 90° no sentido anti-horário em torno do eixo Z, quais serão as coordenadas (x, y) da extremidade livre da porta no sistema de coordenadas original?",
+    "alternatives": [
+      "(0, L)",
+      "(−L, 0)",
+      "(L, L)",
+      "(0, −L)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se realizarmos uma rotação de 90° em torno do eixo X seguida de uma rotação de 90° em torno do eixo Y, comparado com a ordem inversa (primeiro Y depois X), a orientação final do corpo rígido será:",
+    "alternatives": [
+      "Diferente, pois rotações em torno de eixos distintos não comutam entre si",
+      "Idêntica, pois o resultado final corresponde à soma vetorial dos ângulos de rotação",
+      "Dependente apenas da escolha do referencial inercial ou não-inercial",
+      "Equivalente a uma única rotação de 180° em torno da bissetriz entre X e Y"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere um tensor de posto 2 construído a partir do produto direto de dois vetores (T_ij = u_i v_j). Comparando sua transformação sob rotação com a de um vetor simples, é correto afirmar que:",
+    "alternatives": [
+      "O tensor requer o produto de duas matrizes de rotação (uma para cada índice), enquanto o vetor requer apenas uma",
+      "Ambos transformam da mesma forma, mas o tensor possui o dobro de componentes",
+      "O tensor é invariante, comportando-se como um escalar sob transformações de coordenadas",
+      "O tensor requer a derivada da matriz de rotação, ao contrário do vetor"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um engenheiro propõe descrever qualquer orientação espacial de um corpo rígido utilizando apenas dois parâmetros angulares: um para definir a direção do novo eixo Z' e outro para a rotação em torno desse eixo. Avalie criticamente essa proposta:",
+    "alternatives": [
+      "É insuficiente, pois a orientação de um corpo rígido possui três graus de liberdade rotacionais, exigindo três ângulos independentes",
+      "É suficiente apenas para corpos com simetria axial, mas não para corpos assimétricos",
+      "É suficiente se utilizarmos coordenadas esféricas para definir a direção do eixo Z'",
+      "É válida para rotações infinitesimais, mas não para rotações finitas de grande magnitude"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao calcular a velocidade angular de um corpo usando ângulos de Euler (φ, θ, ψ), um estudante escreve ω = (dφ/dt)K + (dθ/dt)I' + (dψ/dt)K' e deriva apenas os ângulos, tratando os versores K, I' e K' como constantes. Qual o erro fundamental nesse procedimento?",
+    "alternatives": [
+      "Os versores I' e K' não são fixos no espaço inercial, variando com o tempo conforme o corpo gira, o que introduz termos adicionais na derivada temporal",
+      "A ordem das rotações de Euler impede a simples soma algébrica das taxas angulares",
+      "O estudante deveria utilizar obrigatoriamente os versores do referencial inercial em vez dos do corpo",
+      "A expressão está correta para o referencial solidário ao corpo rígido"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Dada a matriz de rotação completa dos ângulos de Euler R = R_z(ψ) · R_x(θ) · R_z(φ), que transforma do referencial fixo para o corpo, como se obtém corretamente a matriz inversa R^−1?",
+    "alternatives": [
+      "Calculando R_z(−φ) · R_x(−θ) · R_z(−ψ), invertendo a ordem das operações e o sinal dos ângulos",
+      "Calculando R_z(−ψ) · R_x(−θ) · R_z(−φ), mantendo a mesma ordem das operações",
+      "Transpondo individualmente cada matriz componente na ordem original: R_z(ψ)^T · R_x(θ)^T · R_z(φ)^T",
+      "Invertendo apenas a ordem das matrizes, mantendo os ângulos originais: R_z(φ) · R_x(θ) · R_z(ψ)"
+    ],
+    "correct_answer_index": 0
+  }
+]

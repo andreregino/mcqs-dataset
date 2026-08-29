@@ -1,0 +1,44 @@
+[Música]
+
+Olá, bem-vindos à primeira aula do curso de Redes Neurais. Eu sou Marcos Killes e serei o professor responsável por esta disciplina ao longo do próximo bimestre. As redes neurais artificiais representam uma subárea da vasta área de Inteligência Artificial, e também constituem o coração de uma nova área denominada Aprendizado Profundo.
+
+Sempre que pensamos em inteligência artificial, é comum associá-la a conceitos apresentados em filmes, como robôs inteligentes ou inteligências virtuais que apresentam comportamentos iguais ou até superiores aos dos seres humanos. Podemos nos lembrar da Skynet, do filme "Exterminador do Futuro", onde a Skynet era uma rede de inteligência artificial que queria dominar a humanidade. Porém, temos diversos sistemas mais próximos da nossa realidade, como robôs em indústrias e dispositivos domésticos, como a Alexa e relógios inteligentes, que também fazem uso de sistemas de inteligência artificial e redes neurais artificiais.
+
+Aqui estão os tópicos que apresentarei nesta primeira aula: 
+
+1. Revisar o que é inteligência artificial.
+2. Introduzir as redes neurais artificiais.
+3. Conhecer o histórico da área e entender onde estamos hoje, o estado da arte.
+4. Apresentar algumas ilustrações de problemas nos quais as redes neurais podem fazer parte da solução.
+
+Uma definição de um dicionário sobre inteligência artificial diz que é o ramo de pesquisa da Ciência da Computação que desenvolve tecnologias que simulam a inteligência humana, como raciocínio, aprendizagem, linguagem, inferência e criatividade. É importante perceber que existem diversas definições na literatura sobre o que é inteligência artificial, mas todas têm em comum conceitos relacionados à cognição, aprendizagem, inferência e raciocínio. Portanto, independentemente da definição que adotemos, essas palavras sempre estarão conectadas.
+
+Um teste bastante importante, do ponto de vista histórico, é o Teste de Turing, que avalia se uma dada máquina possui inteligência artificial ou não. Nesse teste, temos um entrevistador humano (representado pela letra C) que entrevista uma máquina (representada por A) e um ser humano (representado por B). Se em algum momento o entrevistador não conseguir distinguir qual é a máquina e qual é o humano, afirmamos que a máquina possui algum comportamento inteligente, porque ela consegue enganar o entrevistador.
+
+Dentre os aspectos relacionados à área de Inteligência Artificial, temos sistemas capazes de perceber o ambiente em que estão inseridos, sistemas que raciocinam sobre uma base de conhecimento previamente armazenada e sistemas que atuam no ambiente. Além disso, temos a capacidade de aprendizado, que é uma das mais importantes dentro da área. É comum na mídia associar o termo “aprendizado” como sinônimo de inteligência artificial, mas, na verdade, aprendizado de máquina é um subconjunto da grande área de inteligência artificial, sendo responsável pelos métodos que ensinam modelos de aprendizado.
+
+Uma definição de aprendizado de máquina, proposta por Arthur Samuel em 1997, diz que um programa é considerado um sistema de aprendizado de máquina se ele é capaz de aprender com a experiência em relação a uma classe de tarefas T, se sua performance medida por P melhora com a experiência. Aqui, podemos pensar em um sistema de classificação de imagens, onde recebemos uma imagem e queremos classificar essa imagem como um gato ou um cachorro. A experiência poderia ser um conjunto de dados já rotulados por um especialista, dizendo qual imagem é um gato e qual é um cachorro. A performance pode ser medida pela acurácia do sistema nessa classificação. Se, ao longo do contato com os dados, o sistema consegue melhorar sua performance na tarefa, dizemos que temos um sistema de aprendizado de máquina.
+
+Existem diversas abordagens na literatura relacionadas à área de aprendizado de máquina, como árvores de decisão, sistemas baseados em regras, métodos probabilísticos, métodos simbólicos e, claro, as redes neurais artificiais, que é o escopo deste curso.
+
+Agora, sobre a história das redes neurais: primeiramente, devemos considerar descobertas importantes como o microscópio, que nos permitiu visualizar as células ao redor de 1590, e a descoberta da célula como a unidade constitutiva dos seres vivos, em 1665. Em 1894, o neurocientista espanhol Santiago Ramón y Cajal descobriu a estrutura do neurônio presente no cérebro de diversos animais e é considerado um dos pais da neurociência.
+
+A partir da compreensão da estrutura do neurônio, a primeira ideia de criar um modelo artificial surgiu em 1943 com o trabalho de McCulloch e Pitts, que propuseram o primeiro neurônio artificial, representando uma porta lógica. Em 1949, Donald Hebb propôs um trabalho sobre aprendizagem, que embora fosse referente ao modelo biológico, influenciou posteriormente a criação de modelos de aprendizado artificial.
+
+Em 1952, Rosenblatt apresentou o perceptron, que era uma rede formada por neurônios MCP e possuía um algoritmo de aprendizagem capaz de classificar padrões de dados. Em 1960, a regra de aprendizagem baseada no Gradiente Descendente, conhecida como regra Delta, foi apresentada e é a base do algoritmo de retropropagação, um dos mais importantes na área de redes neurais.
+
+Na década de 70, enfrentamos um "inverno" da inteligência artificial, onde houve uma escassez de trabalhos na área, mas alguns pesquisadores continuaram a desenvolver, como Alexander Kohn e outros, que contribuíram para as bases das redes convolucionais.
+
+Na década de 80, houve um renascimento na pesquisa. O Rockfield demonstrou a relação entre redes recorrentes e sistemas físicos. Em 1986, a proposta do algoritmo de retropropagação nos permitiu utilizar redes com múltiplas camadas para resolver problemas não lineares.
+
+Nos anos 90, as redes neurais foram aplicadas em várias áreas, incluindo o primeiro veículo autônomo, o ALVINN, em 1995, e sistemas de reconhecimento de dígitos, como o LINNETE. Contudo, no final da década de 90 e início do século XXI, houve outra estagnação, devido à limitação de recursos computacionais.
+
+A partir de 2010, com os avanços em GPUs e o aumento na disponibilidade de dados, novas redes neurais emergiram, como a AlexNet, que em 2012 superou diversos modelos tradicionais de visão computacional. Hoje, temos aplicações de redes neurais em quase todas as áreas do conhecimento, com uma característica importante: quanto mais dados fornecemos, maior a chance de criar modelos com melhor performance.
+
+As redes neurais podem ser utilizadas para associar padrões, reconhecer padrões, classificar dados e até aproximar funções complexas. Além disso, temos aplicações em áreas como filtragem adaptativa, detecção de fraudes, tradução, geração de moléculas e visão computacional, entre outras.
+
+Hoje, revisamos o conceito de inteligência artificial e aprendizado de máquina, introduzimos as redes neurais artificiais e comentamos brevemente sobre o histórico da área, desde os primeiros modelos até o estado da arte das redes profundas. Na próxima aula, revisitaremos o neurônio biológico e como ele é modelado para formar um neurônio artificial, especificamente o neurônio MCP.
+
+Agradeço a atenção de todos e até a próxima aula!
+
+[Música]

@@ -1,0 +1,54 @@
+```json
+[
+  {
+    "stem": "Um técnico de gestão pública, ao analisar os dados do Censo Escolar de 2023, afirma que a meta de 'Educação Integral' em São Paulo está próxima de ser atingida, visto que 21,9% dos alunos do ensino fundamental já estão matriculados em escolas de tempo integral. Com base no texto, qual é o equívoco fundamental no raciocínio desse técnico?",
+    "alternatives": [
+      "O erro reside na interpretação estatística, pois a média nacional de 17,5% indica que São Paulo ainda está abaixo do esperado para a meta.",
+      "O erro consiste em confundir a ampliação da jornada escolar (tempo integral) com a concepção de educação integral, que pressupõe a ruptura com a limitação da sala de aula e a integração com o território.",
+      "O equívoco está em ignorar que a educação integral deve ser pautada exclusivamente em pesquisas com os responsáveis, e não em dados do Censo Escolar.",
+      "A falha está em considerar a educação integral como um avanço, quando, na verdade, ela deveria ser tratada apenas como uma demanda reprimida da população."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao comparar as duas fases do programa Bolsa Verde, é possível identificar uma mudança qualitativa na natureza da política pública. Qual a diferença fundamental entre a primeira fase (2011-2016) e a segunda fase (iniciada em 2023)?",
+    "alternatives": [
+      "A primeira fase era focada no desenvolvimento local, enquanto a segunda fase restringiu-se apenas ao complemento de renda para famílias em extrema pobreza.",
+      "A primeira fase era destinada exclusivamente a comunidades ribeirinhas da Amazônia, enquanto a segunda fase expandiu-se para quilombolas e indígenas.",
+      "A primeira fase caracterizava-se por ações de conservação ambiental pouco contínuas, enquanto a segunda fase assumiu um caráter socioeconômico e ambiental, integrando inclusão socioprodutiva e assistência técnica.",
+      "A primeira fase baseava-se em acordos com o G20 e a COP 30, enquanto a segunda fase passou a ser gerida exclusivamente por organizações do terceiro setor."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considere que a prefeitura de uma cidade média deseja replicar a estratégia dos 'Guias de Potenciais Educativos dos Territórios'. Para que a iniciativa seja coerente com o modelo de rede colaborativa apresentado no texto, a gestão municipal deve:",
+    "alternatives": [
+      "Priorizar a contratação de empresas de consultoria para a elaboração de currículos acadêmicos que sejam independentes da localização da escola.",
+      "Focar a expansão do tempo integral exclusivamente no aumento da carga horária dentro da sala de aula para garantir o cumprimento do currículo.",
+      "Limitar as parcerias ao setor público, evitando a participação de fundações privadas para garantir a neutralidade da política educacional.",
+      "Mapear recursos do entorno escolar, como clubes esportivos e bibliotecas, articulando a educação com equipamentos de saúde, cultura e o terceiro setor."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "O programa Bolsa Verde é citado como uma política alinhada aos Objetivos de Desenvolvimento Sustentável (ODS) da ONU. Qual a relação de causa e efeito entre a atuação dos beneficiários no território e as metas globais de sustentabilidade?",
+    "alternatives": [
+      "O compromisso dos beneficiários em monitorar e proteger áreas de difícil acesso combate a mudança global do clima e a perda de biodiversidade.",
+      "O pagamento trimestral de R$ 600 gera, por si só, a erradicação total da pobreza nas reservas extrativistas, atingindo a meta principal da ONU.",
+      "A fixação de populações em palafitas resolve a questão do saneamento básico, impactando diretamente a meta de cidades sustentáveis.",
+      "A assistência técnica rural elimina a necessidade de reforma agrária, promovendo a igualdade de gênero nas comunidades quilombolas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um gestor de RH de uma grande empresa decide implementar um programa de voluntariado corporativo. Para otimizar a gestão, ele propõe a utilização da mesma estratégia de engajamento e motivação empregada pelos conselhos participativos do governo municipal. Avalie a viabilidade dessa proposta com base nos conceitos de gestão de voluntariado do texto.",
+    "alternatives": [
+      "A proposta é viável, pois as motivações para o voluntariado são universais e idênticas, independentemente de quem promove a ação.",
+      "A proposta é equivocada, pois as motivações de um funcionário em um programa corporativo diferem das motivações de um cidadão em um orçamento participativo.",
+      "A proposta é viável, desde que a empresa utilize a internet para divulgar as vagas, já que o acesso digital anula as diferenças de motivação entre os grupos.",
+      "A proposta é equivocada, pois o voluntariado corporativo deve ser gerido exclusivamente pelo Estado, e não pelas empresas, para evitar conflitos de interesse."
+    ],
+    "correct_answer_index": 1
+  }
+]
+```

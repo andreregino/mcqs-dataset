@@ -1,0 +1,132 @@
+{
+    "planning": {
+        "central_concepts": [
+            "Educação como processo histórico e cultural de humanização",
+            "Funções da educação escolar: redentora, reprodutora e transformadora",
+            "A escola como instituição moderna e não neutra",
+            "Impacto das políticas públicas (LDB, regime militar, agenda neoliberal) na escola pública e na desigualdade educacional"
+        ],
+        "concept_relations": [
+            "A modernidade (industrialização, urbanização, formação de novas classes) propiciou o surgimento da escola como instituição especializada para a educação",
+            "A escola, enquanto instituição moderna, participa da construção da democracia, mas não é neutra — ela difunde concepções de mundo dos grupos socialmente hegemônicos",
+            "As três funções da educação (redentora, reprodutora, transformadora) são formas distintas de compreender o papel social da escola e explicam como a escola pode corrigir, legitimar ou transformar desigualdades sociais",
+            "As políticas públicas e os contextos históricos (Lei de 1962, regime militar, LDB de 1996 e agenda neoliberal) moldaram a expansão, a qualidade e o caráter público vs. privado da educação, influenciando a reprodução ou transformação das desigualdades"
+        ],
+        "common_misconceptions": [
+            "A escola é uma instituição neutra que simplesmente transmite conhecimento sem influência ideológica",
+            "As desigualdades sociais são apenas distorções corrigíveis pela ação escolar isolada (visão redentora simplista)",
+            "O desempenho escolar depende exclusivamente do mérito individual do aluno, sem relação com condições sociais (culpar a vítima)",
+            "Educação privada de boa qualidade automaticamente tem o mesmo papel social da escola pública",
+            "A expansão do acesso escolar basta para garantir qualidade e justiça educativa"
+        ],
+        "question_planning": [
+            {
+                "question_number": 1,
+                "concept_alvo": "Educação como processo de humanização",
+                "nivel_cognitivo": "Compreensão",
+                "tipo_de_raciocinio": "Interpretação conceitual",
+                "distractors_planned": [
+                    "Confundir humanização com mera aquisição de habilidades técnicas",
+                    "Afirmar que apenas a escola, e não outros agentes, humaniza",
+                    "Tratar humanização como processo biológico inato"
+                ]
+            },
+            {
+                "question_number": 2,
+                "concept_alvo": "Escola não neutra / reprodução de concepções de mundo",
+                "nivel_cognitivo": "Compreensão / Aplicação",
+                "tipo_de_raciocinio": "Identificação de implicação sociológica",
+                "distractors_planned": [
+                    "Apresentar a escola como representante igualitário de todos os valores",
+                    "Reduzir neutralidade a mero comportamento individual de professores",
+                    "Dizer que a escola só transmite conteúdo técnico"
+                ]
+            },
+            {
+                "question_number": 3,
+                "concept_alvo": "Função redentora — crítica principal",
+                "nivel_cognitivo": "Análise",
+                "tipo_de_raciocinio": "Avaliação crítica",
+                "distractors_planned": [
+                    "Confundir crítica da redentora com crítica à reprodutora (culpar o indivíduo)",
+                    "Atribuir à função redentora a defesa de neutralidade",
+                    "Associar redentora à priorização da família/clã"
+                ]
+            },
+            {
+                "question_number": 4,
+                "concept_alvo": "Surgimento histórico da escola moderna",
+                "nivel_cognitivo": "Conhecimento / Compreensão",
+                "tipo_de_raciocinio": "Causalidade histórica",
+                "distractors_planned": [
+                    "Achar que a família retomou papel central em modernidade",
+                    "Atribuir surgimento da escola a decisões monárquicas únicas",
+                    "Confundir com redução do papel do Estado"
+                ]
+            },
+            {
+                "question_number": 5,
+                "concept_alvo": "Impacto da agenda neoliberal e políticas recentes na educação",
+                "nivel_cognitivo": "Compreensão / Análise",
+                "tipo_de_raciocinio": "Causalidade política e consequências",
+                "distractors_planned": [
+                    "Afirmar que a agenda neoliberal reduziu privatização",
+                    "Dizer que a agenda neoliberal solucionou desigualdades",
+                    "Confundir expansão de acesso com garantia de qualidade"
+                ]
+            }
+        ]
+    },
+    "questions": [
+        {
+            "stem": "Segundo o texto lido, por que a sociologia da educação considera a educação um processo de humanização?",
+            "alternatives": [
+                "Porque, embora sejamos biologicamente humanos ao nascer, a vida em sociedade exige aprendizagens históricas e culturais que formam comportamentos e consciência social.",
+                "Porque a educação é essencialmente a transmissão de conhecimentos técnicos necessários ao trabalho na modernidade.",
+                "Porque somente a escola é capaz de humanizar; outras instâncias como família e clã perderam essa função na modernidade.",
+                "Porque a humanização ocorre automaticamente com o desenvolvimento biológico das crianças, sem necessidade de práticas culturais sistemáticas."
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "O texto afirma que \"a escola não é neutra\". Essa afirmação significa, principalmente, que:",
+            "alternatives": [
+                "A escola dissemina concepções de mundo e valores dos grupos sociais que disputam o poder, promovendo algumas ideias e não outras.",
+                "A escola, por definição, trata igualmente todas as culturas e visões de mundo, sendo neutra em suas ações.",
+                "A escola só transmite conhecimentos técnicos e científicos, sem qualquer influência de valores sociais.",
+                "A neutralidade da escola depende exclusivamente da postura individual dos professores, não da instituição."
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Qual é a principal crítica que a autora faz à função 'redentora' da educação escolar?",
+            "alternatives": [
+                "Que ela atribui à família e à igreja a responsabilidade exclusiva pela educação das crianças.",
+                "Que ela reduz os problemas educacionais a falhas individuais, culpando os alunos pelo fracasso escolar.",
+                "Que ela trata desigualdades estruturais do capitalismo como meras distorções que poderiam ser corrigidas apenas pela ação da escola.",
+                "Que ela preconiza a neutralidade política da escola como solução para conflitos sociais."
+            ],
+            "correct_answer_index": 2
+        },
+        {
+            "stem": "De acordo com o texto, quais transformações históricas contribuíram para a escola assumir a função educadora na modernidade?",
+            "alternatives": [
+                "A industrialização, a urbanização e a formação de novas classes sociais, que exigiram uma instituição especializada para formar crianças e jovens.",
+                "A volta do poder monárquico e a centralização do ensino nas cortes reais.",
+                "A intensificação das funções do clã e da tribo, que transferiram a responsabilidade educacional para instituições locais.",
+                "A redução do papel do Estado e a privatização imediata de toda a educação."
+            ],
+            "correct_answer_index": 0
+        },
+        {
+            "stem": "Segundo a análise da professora Marília Tozoni Reis, qual foi um efeito central da agenda neoliberal sobre a educação pública brasileira desde os anos 1990?",
+            "alternatives": [
+                "Ampliou radicalmente o acesso à escola pública, mas aprofundou a crise de qualidade, estimulou privatizações e consolidou a visão da educação como serviço no mercado.",
+                "Reduziu a privatização do ensino e fortaleceu de modo universal a qualidade da escola pública.",
+                "Eliminou a desigualdade educacional ao priorizar certificação e uso de estatísticas para distribuir recursos.",
+                "Transformou a escola pública no principal agente de redistribuição econômica e de redução imediata das desigualdades."
+            ],
+            "correct_answer_index": 0
+        }
+    ]
+}

@@ -1,0 +1,35 @@
+[Música]
+
+Olá, bem-vindos à primeira aula de Inteligência Artificial. Hoje, faremos uma introdução ao curso, abordando um pouco sobre a área de Inteligência Artificial em geral, sua história e o que veremos nas próximas aulas.
+
+Para iniciar, vamos pensar em um problema de um quebra-cabeça. Por exemplo, se tiver uma imagem dividida em um quebra-cabeça 2 por 2, com quatro peças, conseguiremos colocar essas quatro peças de 24 maneiras diferentes. Se aumentarmos para um quebra-cabeça de nove peças (3 por 3), o número de combinações possíveis sobe para 362. Agora, para um quebra-cabeça 8 por 8, o número de combinações se torna mais de 10 elevado a 89, que é um número absurdo. Para termos uma ideia, se testássemos um bilhão de combinações por segundo, levaríamos mais de 10 à 69 milênios para testar todas as combinações.
+
+É claro que, ao montar um quebra-cabeça, não testamos todas as combinações possíveis. Fazemos isso utilizando nosso conhecimento sobre a imagem e as maneiras como as peças podem ser combinadas. A ideia principal é que conseguimos usar conhecimento sobre o problema de forma inteligente. Sem esse conhecimento, a única coisa que podemos fazer é testar combinações possíveis. A inteligência artificial busca programar um computador para utilizar esse conhecimento de forma inteligente. Portanto, precisamos nos perguntar: será que conseguimos programar máquinas que se comportem de forma inteligente?
+
+Ao pensarmos no que é a inteligência artificial, encontraremos diferentes definições em vários livros. Algumas abordagens dizem que a inteligência artificial é a ciência de pensar como um ser humano, enquanto outras defendem que é pensar de maneira racional. No entanto, pensar de forma racional não significa necessariamente pensar como um ser humano, uma vez que nem sempre os humanos agem de maneira racional. Por exemplo, todos sabem que fumar faz mal, mas muitas pessoas continuam fumando; esse é um comportamento humano, mas não racional.
+
+Podemos classificar os estudos iniciais da inteligência artificial em duas vertentes: a inteligência artificial forte e a fraca. A ideia da inteligência artificial forte é imitar o funcionamento do pensamento humano, criando máquinas que operem como um cérebro. Por outro lado, a inteligência artificial fraca foca mais no resultado final, preocupando-se com a forma como um sistema age e toma decisões, independente de como funciona internamente.
+
+Uma grande contribuição para a inteligência artificial foi feita por Alan Turing, considerado um dos pais da área. Em um artigo de 1950, ele questionou se uma máquina pode pensar e, em vez disso, propôs que se perguntássemos se ela poderia passar por um teste de comportamento. O importante, então, não é se uma máquina realmente pensa, mas sim se é capaz de agir de maneira racional. O teste famoso que surgiu desse conceito é o teste de Turing, onde um examinador humano interage com um examinado, que pode ser um humano ou uma máquina. Um sistema passa no teste de Turing se conseguir enganar o interrogador, fazendo-o acreditar que está dialogando com um ser humano.
+
+Para que um sistema consiga passar no teste de Turing, ele precisa de algumas habilidades. Primeiro, o processamento de linguagem natural, que é a capacidade de se comunicar em uma linguagem que os humanos usam, como o português ou o inglês, diferente das linguagens de programação. Segundo, o sistema deve ter uma forma de representar conhecimento sobre o mundo. Se o examinador fizer perguntas, o sistema deve ser capaz de responder com base em algum conhecimento prévio. Em terceiro lugar, o raciocínio automático é necessário para que o sistema entenda a pergunta e formule uma resposta. Muitas vezes, a resposta não está explicitamente armazenada, mas sim inferida com base nas informações disponíveis. Por fim, sistemas que tentam passar no teste de Turing geralmente utilizam aprendizado de máquina, aprendendo com as interações para melhorar suas respostas.
+
+Neste curso, vamos focar principalmente em duas habilidades: a representação do conhecimento e o raciocínio automático. Como o curso dura sete semanas, não conseguiremos cobrir todos os aspectos da inteligência artificial. O foco será principalmente na lógica, que é a base da racionalidade, e em como agir de forma racional ao resolver problemas.
+
+Agora, sobre a história da inteligência artificial, podemos afirmar que suas raízes não surgiram do nada. O termo "inteligência artificial" apareceu na década de 1950, mas muitas ideias estavam presentes na filosofia e em várias disciplinas, como matemática, psicologia e neurociência, muito antes disso. Um dos primeiros trabalhos na área foi a criação de neurônios artificiais na década de 1940, que buscava simular o funcionamento dos neurônios humanos.
+
+No entanto, o termo "inteligência artificial" foi formalmente introduzido em 1956, quando John McCarthy organizou uma conferência nos Estados Unidos, reunindo pesquisadores de várias áreas. Esse encontro durou entre um mês e meio a dois, e muitos dos participantes contribuíram significativamente para a evolução da inteligência artificial.
+
+Um dos primeiros sistemas especialistas mencionados na história da inteligência artificial é o DENDRAL, que analisava moléculas de química orgânica. Outro sistema famoso, o MYCIN, recomendado antibióticos para infecções bacterianas, foi desenvolvido na década de 1970 e se destacou por suas recomendações precisas.
+
+Atualmente, ouvimos muito sobre inteligência artificial em vários contextos, como veículos autônomos, sistemas de recomendação e aplicações em jogos, como o Deep Blue, que venceu campeões de xadrez, e o AlphaGo, que desafiou e ganhou de campeões de Go.
+
+Nas próximas aulas, vamos nos concentrar em resoluções de problemas. A primeira coisa que precisamos resolver é como representar um problema e, a partir dessa representação, buscar soluções. Vamos começar a explorar essas ideias, começando com a busca em situações em que temos pouca informação sobre o problema. Por exemplo, se estamos diante de um quebra-cabeça sem muitas informações sobre a imagem, qual será nossa abordagem de solução?
+
+Em resumo, o que é um problema? Ele se define pelo estado inicial, pelas ações possíveis e pelo custo de cada uma. Uma solução é um conjunto de ações que leva a um objetivo, enquanto a solução ótima é aquela de menor custo possível.
+
+Um exemplo simples sobre problemas seria o trajeto de casa ao trabalho, onde podemos definir o estado inicial, as ações possíveis (como andar, pegar um ônibus, pedalar ou dirigir) e os custos envolvidos (financeiro ou de tempo).
+
+Na próxima aula, abordaremos esses conceitos com mais profundidade. Espero que tenham gostado e até a próxima!
+
+[Música]

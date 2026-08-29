@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "De acordo com o texto, o que significa a expressão \"busca de gaps\" no contexto do projeto integrador para Engenharia de Computação?",
+    "alternatives": [
+      "Identificar os espaços em branco no código do aplicativo.",
+      "Encontrar oportunidades de melhorias ou lacunas que ainda não foram atendidas pela teoria ou pela prática atual.",
+      "Pesquisar por aplicativos populares em lojas virtuais para escolha do projeto.",
+      "Analisar criticamente as falhas dos aplicativos já existentes no mercado."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Por que o texto recomenda que a busca por referências para o projeto focar nos últimos três a cinco anos?",
+    "alternatives": [
+      "Porque materiais mais antigos são difíceis de acessar online.",
+      "Para garantir que a pesquisa esteja atualizada e reflita as tendências recentes dos aplicativos e tecnologias em rápida evolução.",
+      "Porque somente trabalhos recentes possuem qualidade acadêmica reconhecida.",
+      "Para evitar duplicar pesquisas que já foram realizadas há muito tempo."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual é a finalidade da utilização do Google Trends no processo de identificação de gaps para o projeto integrador, conforme o texto?",
+    "alternatives": [
+      "Medir o nível de citações acadêmicas que um artigo possui.",
+      "Obter dados de vendas de aplicativos por região.",
+      "Avaliar a evolução do interesse do público na internet sobre determinados temas e identificar oportunidades de negócio por região.",
+      "Encontrar os melhores laboratórios de pesquisa relacionados ao tema."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "No contexto apresentado, qual o papel do ResearchGate e plataformas semelhantes para a busca de gaps em projetos acadêmicos?",
+    "alternatives": [
+      "Publicar exclusivamente artigos já aprovados por periódicos oficiais.",
+      "Servir como rede social que facilita a identificação de questões atuais, discussão entre pesquisadores e oportunidades de pesquisa em tempo real.",
+      "Distribuir softwares gratuitos para desenvolvimento de aplicativos.",
+      "Fornecer análises estatísticas automáticas para trabalhos acadêmicos."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O texto destaca a importância de uma \"questão norteadora\" no projeto integrador. Qual é a principal função dessa questão?",
+    "alternatives": [
+      "Definir exatamente qual será o aplicativo a ser desenvolvido.",
+      "Determinar os procedimentos técnicos para programação do sistema.",
+      "Guiar o desenvolvimento do projeto respondendo a uma necessidade ou demanda identificada, garantindo foco durante a pesquisa e relatório final.",
+      "Servir apenas como um título para o relatório final."
+    ],
+    "correct_answer_index": 2
+  }
+]

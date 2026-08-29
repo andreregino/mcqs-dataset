@@ -1,0 +1,27 @@
+[Música] 
+
+Olá, pessoal! Sejam bem-vindos novamente à nossa disciplina de Processamento de Linguagem Natural. O tópico que vamos abordar na vídeo aula de hoje é a representação vetorial de textos. Vamos falar um pouco sobre a representação vetorial em geral, abordando a representação One Hot e, em seguida, as matrizes de frequência. Vamos ver como podemos fazer essas representações utilizando as frequências de ocorrência, como veremos mais adiante.
+
+Começando pela definição de linguagens, o contexto em que nos inserimos aqui é a representação de nossos textos. Precisamos buscar maneiras melhores de passar uma informação, utilizando representações que tragam mais significado aos textos, em contraste com a forma não estruturada em que eles normalmente se apresentam. Portanto, nosso objetivo é dar estrutura a essas representações e, ao mesmo tempo, incorporar uma semântica que revele algo sobre o conteúdo do texto.
+
+Um primeiro ponto importante é a diferença entre representação discreta e representação contínua. A representação discreta se refere a palavras e tokens, o que temos nesta representação não estruturada dos textos. Essa forma é difícil de manter e calcular a similaridade entre palavras apenas pela ocorrência desses termos. Por outro lado, a representação contínua nos permite representar os textos com valores numéricos, facilitando operações matemáticas e o cálculo de similaridade, oferecendo uma ampla gama de possibilidades, como aproximações.
+
+Nessa aula, vamos aprender sobre a representação vetorial. O que seriam nossos vetores? São estruturas compostas por várias dimensões, onde cada dimensão representa parte do conteúdo do texto. Um exemplo simples seria a representação de um texto por características como a letra inicial (maiúscula ou minúscula), a quantidade de caracteres, a quantidade de vogais, entre outras. 
+
+Por exemplo, a palavra "cachorro" pode ser representada assim: 0 (começa com letra minúscula), 8 (quantidade de caracteres), 3 (quantidade de vogais: a, o, o) e 5 (quantidade de consoantes: c, h, r, r). Para a frase "lua de mel", a representação seria: 1 (começa com letra maiúscula), 10 (quantidade de caracteres), 4 (quantidade de vogais: u, a, e, e) e 4 (quantidade de consoantes: l, d, m).
+
+Agora, vamos falar sobre a representação One Hot, que é uma forma utilizada para criar vetores da mesma dimensão. Este conceito é estudado em álgebra linear e é aplicado usando, por exemplo, o pacote NumPy do Python, que facilita a realização de cálculos de similaridade, como a similaridade cosseno. A representação One Hot atribui um 1 quando uma palavra aparece em um documento e 0 caso contrário.
+
+Por exemplo, considerando duas palavras: "maçã" e "banana". Um vetor para "maçã" estaria representado como 1, 0 e, para "banana", como 0, 1. Se ambas aparecessem, teríamos 1, 1. Essa representação mostra a presença ou ausência de palavras de forma simples.
+
+Em seguida, falaremos sobre matrizes de frequência, que mudam nosso enfoque para, em vez de apenas indicar presença ou ausência das palavras, contar quantas vezes elas aparecem. Um exemplo é a matriz termo-documento, onde as linhas representam documentos e as colunas, os termos. Cada célula da matriz indicaria quantas vezes o termo aparece no documento correspondente.
+
+Além disso, introduzimos o método TF-IDF, que ajusta a frequência de palavras levando em consideração tanto a quantidade de vezes que aparecem, quanto a proporção do tamanho do texto. Essa abordagem permite identificar palavras que são significativas em um documento, mesmo que apareçam com frequência em outros.
+
+Por fim, discutimos alguns problemas da representação vetorial, como a esparsidade, que ocorre quando muitas células de uma matriz têm valor zero, aumentando a dimensionalidade de forma que se torna difícil trabalhar com eles. Na próxima aula, iremos explorar alternativas para lidar com a alta dimensionalidade, minimizando a esparsidade.
+
+Assim, nesta aula falamos sobre representação vetorial, abordamos a representação One Hot e as matrizes de frequência para a representação de textos. Na próxima vídeo aula, teremos uma aula prática sobre modelos de linguagem e essas representações. 
+
+Muito obrigado, pessoal! Até mais! 
+
+[Música] [Música]

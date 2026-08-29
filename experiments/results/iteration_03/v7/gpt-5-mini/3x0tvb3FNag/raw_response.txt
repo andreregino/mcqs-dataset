@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Segundo a sociologia da educação apresentada no texto, qual critério distingue um ser humano \"tornando-se humano\" no sentido educacional?",
+    "alternatives": [
+      "Atingir a maturidade biológica suficiente para exercer funções sociais.",
+      "Alcançar consciência da realidade social em que vive e capacidade de atuar para transformá‑la.",
+      "Obter um certificado escolar que valide competências básicas.",
+      "Ter condições econômicas para se integrar ao mercado de trabalho."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Uma escola enfatiza meritocracia: destaca esforço individual, atribui fracasso exclusivamente à falta de mérito do aluno e não investiga desigualdades sociais. Qual das três funções da educação, segundo Tozoni Reis, está sendo predominantemente exercida?",
+    "alternatives": [
+      "Função redentora, porque busca corrigir distorções individuais.",
+      "Função reprodutora, porque legitima desigualdades e responsabiliza o indivíduo.",
+      "Função transformadora, porque estimula a autonomia do aluno.",
+      "Função neutra, pois se limita à transmissão de conteúdo técnico."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante afirma: “A massificação da matrícula pública nas décadas de 1960–70 provou que ampliar acesso basta para reduzir as desigualdades educacionais.” Qual é a falha principal nesse raciocínio, segundo a análise presente no texto?",
+    "alternatives": [
+      "Ignora que a expansão sem investimentos em qualidade pode ampliar a inclusão excludente e não resolve desigualdades estruturais.",
+      "Confunde o papel da família com o da escola, atribuindo excessiva responsabilidade ao Estado.",
+      "Supõe que a educação técnica seja a única forma de resistência política, desconhecendo a pedagogia crítica.",
+      "Presume que privatização é sempre a solução para elevar a qualidade do ensino."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se uma política educacional considera a educação essencialmente como um bem de mercado a ser comprado e vendido, qual impacto sistêmico é mais provável, segundo as discussões do texto?",
+    "alternatives": [
+      "Redução das desigualdades, pois o mercado otimiza a qualidade para todos.",
+      "Profundamento da segregação social, com privatização e foco em certificação em vez de formação cidadã.",
+      "Neutralidade nos conteúdos, já que o mercado respeita a diversidade cultural.",
+      "Imediata elevação do salário docente e melhora da formação inicial dos professores."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Compare, criticamente, as funções redentora e transformadora no tratamento da desigualdade social. Qual afirmação expressa corretamente a distinção feita no texto?",
+    "alternatives": [
+      "A função redentora tenta corrigir aspectos que interpreta como desvios, enquanto a transformadora busca alterar estruturas sociais profundas que geram desigualdade.",
+      "A função redentora é mais radical que a transformadora porque usa medidas de reparação imediata; a transformadora prefere ações graduais.",
+      "Ambas as funções partem do mesmo pressuposto: que a escola sozinha tem capacidade para eliminar a desigualdade estrutural.",
+      "A função transformadora defende que desigualdades são apenas resultantes de falhas individuais, enquanto a redentora as vê como estruturais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a proposta: “Resolver as desigualdades educacionais priorizando apenas exames nacionais padronizados e certificação generalizada”. À luz do texto, qual avaliação é mais coerente?",
+    "alternatives": [
+      "É uma solução eficaz, pois uniformiza padrões e garante mobilidade social por mérito.",
+      "Provavelmente agrava a exclusão, porque enfatiza certificação sem enfrentar qualidade, formação docente e desigualdades estruturais.",
+      "É neutra em termos de desigualdade, pois exames não influenciam políticas públicas.",
+      "Só funcionaria se todas as escolas privadas fossem fechadas imediatamente."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Historicamente, por que a escola institucionalizada passou a assumir a educação das crianças a partir da modernidade, segundo o texto?",
+    "alternatives": [
+      "Porque a família e o clã deixaram de existir com a urbanização.",
+      "Porque as transformações econômicas e sociais (industrialização, novas classes, fortalecimento do Estado) demandaram uma instituição especializada para formar trabalhadores e integrar culturalmente a população.",
+      "Porque a Igreja cedeu totalmente sua autoridade às escolas estatais por convicção democrática.",
+      "Porque o advento da imprensa eliminou a necessidade de ensino informal."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um aluno defende que as políticas do governo Lula reverteram integralmente a agenda neoliberal na educação porque houve ampliação de programas sociais. Segundo a autora citada no texto, qual é o erro desse argumento?",
+    "alternatives": [
+      "Confunde ampliação de acesso com reversão das estruturas neoliberais; as políticas mantiveram privatizações e flexibilização de responsabilidades estatais.",
+      "Acredita que qualquer governo de esquerda implementa automaticamente a pedagogia de Paulo Freire.",
+      "Supõe que a redemocratização ocorreu apenas na década de 1990, ignorando os anos 80.",
+      "Afirma que a LDB de 1962 já continha elementos neoliberais que só foram aplicados no governo Lula."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se aceitarmos que a escola não é neutra e transmite concepções de mundo dos grupos dominantes, qual mecanismo, descrito ou inferido no texto, legitima as desigualdades sociais?",
+    "alternatives": [
+      "A promoção de discursos meritocráticos e naturalização das diferenças, que culpabilizam os indivíduos pelas suas falhas.",
+      "A adoção generalizada de pedagogias críticas em todas as escolas públicas.",
+      "A distribuição equitativa de recursos e salários entre professores de todas as redes.",
+      "A substituição do ensino público pelo ensino rural comunitário."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Por que, segundo Tozoni Reis no texto, a qualidade percebida da escola privada não corresponde necessariamente ao interesse da escola pública democrática?",
+    "alternatives": [
+      "Porque a escola privada forma para o consumo, a competição e o individualismo, atendendo interesses das elites, enquanto a escola pública deveria formar para cidadania e igualdade.",
+      "Porque a escola privada é sempre pior didaticamente que a pública, apenas aparentando qualidade por causa das instalações.",
+      "Porque a escola privada é neutra e não transmite valores, ao contrário da pública.",
+      "Porque a escola pública nunca teve um papel histórico relevante na educação nacional."
+    ],
+    "correct_answer_index": 0
+  }
+]

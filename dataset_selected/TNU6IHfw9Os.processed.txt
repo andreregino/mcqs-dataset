@@ -1,0 +1,23 @@
+E aí, [Música]. Olá, eu sou o professor Marcelo Fantinato. Esta é a disciplina de Engenharia de Software e, nesta aula, nós vamos falar sobre modelos de processo de software.
+
+Como comentei em aula anterior, a Engenharia de Software pressupõe que o desenvolvimento de software siga técnicas e métodos, que consistem em um conjunto de atividades de forma sistemática e padronizada. Em vez de cada pessoa ou grupo desenvolver software seguindo sua própria intuição, estas podem seguir técnicas, métodos e processos bem definidos, de acordo com ideias propostas por especialistas. Dessa forma, tudo indica que será possível desenvolver um software de maneira mais organizada e com maior qualidade, seguindo as características que definem um bom software. Isso é o que chamamos de modelos de processo de software.
+
+O processo de software abrange as atividades que você deve seguir para realizar o desenvolvimento. Existem diversas propostas de modelos desses processos, e, neste vídeo, nós vamos explorar alguns dos modelos que podem ser seguidos durante o desenvolvimento de software. Em geral, esses modelos passam por atividades que mencionei anteriormente: especificação do software, desenvolvimento, validação e evolução.
+
+Essas atividades podem ser realizadas de forma sequencial, em paralelo ou com a possibilidade de retornar a etapas anteriores. Vamos discutir três modelos principais.
+
+O primeiro modelo que foi proposto, há mais ou menos 50 anos, é o modelo em Cascata. Ele é chamado assim porque a representação gráfica lembra uma cachoeira. Nesse modelo, você deve começar com a definição completa dos requisitos. A partir da definição dos requisitos, você faz o projeto do sistema, seguido da implementação do código propriamente dito, e, em seguida, os testes de unidade. Depois, integra-se essas unidades e realiza o teste de sistema. Por fim, chega-se à fase de operação e manutenção.
+
+A característica principal desse modelo é que todas as etapas deben ser completadas antes de passar para a próxima fase. Assim, você finaliza a definição de requisitos do sistema inteiro antes de iniciar o projeto. O modelo em Cascata não é um ciclo, embora seja possível voltar a algumas atividades para ajustes, isso não é comum.
+
+Um modelo específico que segue a ideia do Cascata, mas com uma abordagem diferente, é o Modelo em Espiral. Embora não tenha a mesma forma de uma cascata, ele também sugere que você avance pelas atividades sem voltar. A proposta é que você passe por quadrantes: determinar objetivos, avaliar alternativas, desenvolver e planejar a próxima etapa. À medida que se afasta do centro da espiral, mais atividades são realizadas em cada quadrante, que mudam ao longo do tempo.
+
+Um terceiro modelo que exploramos é o denominado de Modelo Incremental ou Iterativo. Ao invés de realizar todas as atividades de maneira sequencial, este modelo sugere que especificação, desenvolvimento e validação são realizadas em pequenos pedaços, em paralelo. Você inicia com uma descrição geral, trabalha em um primeiro pedaço do software e, em seguida, repete o processo até finalizar todos os componentes do software, resultando em versões intermediárias até a versão final.
+
+Um exemplo desse tipo de modelo é o IBM Rational Unified Process (RUP), que foi criado para que o software seja desenvolvido de forma incremental, com várias iterações em que diversas atividades são realizadas. Essas atividades incluem requisitos, análise, design, implementação, teste, implantação e gerenciamento.
+
+Por fim, também há modelos orientados a reuso, que permitem aproveitar partes de software já existentes. A principal ideia aqui é decidir se você vai desenvolver algo do zero ou reutilizar algo que já existe, promovendo assim a reusabilidade.
+
+Esse é um breve panorama sobre os principais modelos de processo de software. Para um estudo mais aprofundado, recomendo a leitura do livro "Engenharia de Software", de Ian Sommerville, que é a referência principal utilizada nesta disciplina. O material está disponível no ambiente de aprendizado que vocês usam na disciplina.
+
+Muito obrigado! [Música]

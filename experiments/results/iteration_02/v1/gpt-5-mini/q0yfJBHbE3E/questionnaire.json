@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Qual é a característica central dos \"Guias de Potenciais Educativos dos Territórios\" mencionada no texto?",
+    "alternatives": [
+      "Promover a educação integral considerando a cultura e as características do território onde a escola está inserida.",
+      "Oferecer financiamento direto às escolas para expansão do tempo integral.",
+      "Padronizar um currículo nacional único para todas as escolas municipais.",
+      "Substituir as diretorias regionais por órgãos privados de gestão escolar."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "De acordo com o Censo Escolar de 2023 citado no texto, qual é a relação entre o percentual de alunos em tempo integral na rede pública de São Paulo e a média nacional, e o que isso significa?",
+    "alternatives": [
+      "São Paulo tem 17,5% e a média nacional 21,9% — São Paulo está abaixo da média.",
+      "Ambos têm 21,9% — não há diferença entre São Paulo e a média nacional.",
+      "São Paulo tem 21,9% e a média nacional 17,5% — São Paulo está acima da média, indicando avanço no atendimento à demanda por educação integral.",
+      "São Paulo tem 22% e a média nacional 30% — demonstra retrocesso no atendimento."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "No mapeamento dos \"potenciais educativos\" utilizado pelo programa São Paulo Integral, quais elementos são considerados para articular a escola com o território?",
+    "alternatives": [
+      "Apenas os recursos financeiros disponíveis e o número de salas de aula da escola.",
+      "A existência de clubes esportivos, equipamentos de biblioteca, acesso à internet próximo e eventos culturais promovidos no território.",
+      "Somente o desempenho dos alunos em avaliações padronizadas.",
+      "Exclusivamente a presença de instituições privadas dispostas a financiar atividades extracurriculares."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual afirmativa resume corretamente a segunda fase do programa Bolsa Verde, iniciada em 2023, conforme descrito no texto?",
+    "alternatives": [
+      "Pagamento mensal elevado e restrito a grandes propriedades rurais que adotem monocultura.",
+      "Programa urbano voltado apenas à construção de moradias sem relação com conservação ambiental.",
+      "Oferta exclusiva de assistência técnica, sem transferência de renda direta aos beneficiários.",
+      "Caráter socioeconômico e ambiental; voltado a famílias em unidades de conservação de uso sustentável, com pagamento de R$ 600 por trimestre e acesso a assistência técnica e ações socioambientais."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Segundo o texto, qual distinção importante gestores de voluntariado devem considerar ao organizar ações voluntárias?",
+    "alternatives": [
+      "As motivações diferem entre voluntariado corporativo e participação cidadã e também variam por faixa etária, exigindo gestão sensível a essas diferenças.",
+      "Todos os voluntários atuam por interesse em benefícios financeiros oferecidos pelas organizações.",
+      "O papel do governo é irrelevante para a promoção e organização do voluntariado.",
+      "O voluntariado deve ser centralizado exclusivamente em universidades para garantir qualidade."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considerando o programa \"Guias de Potenciais Educativos dos Territórios\" em São Paulo, qual é a contribuição principal da análise dos territórios para a implementação da educação integral?",
+        "alternatives": [
+            "Identificar demandas localizadas e promover ações equitativas ao articular recursos culturais, esportivos e de saúde.",
+            "Garantir que todos os alunos tenham o mesmo conteúdo curricular em tempo integral independentemente do contexto local.",
+            "Substituir o currículo escolar por atividades culturais e esportivas baseadas nos equipamentos próximos à escola.",
+            "Priorizar a expansão de escolas em tempo integral em áreas com maiores índices de violência, sem considerar outros fatores."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma: \"O programa Bolsa Verde visa apenas o complemento de renda para famílias em extrema pobreza, sem relacionar a conservação ambiental.\" Qual é o equívoco desse estudante?",
+        "alternatives": [
+            "Ignora que a segunda fase do programa incorpora aspectos socioeconômicos e ambientais, promovendo o desenvolvimento sustentável.",
+            "Confunde o programa Bolsa Verde com outras políticas exclusivamente econômicas sem vínculo ambiental.",
+            "Assume que o programa atende apenas populações urbanas e não comunidades ribeirinhas em territórios naturais.",
+            "Não reconhece que o programa oferece benefícios exclusivamente para famílias com posse garantida de terras."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Compare a atuação dos governos e das empresas na mobilização para o trabalho voluntário conforme apresentado no texto. Qual característica distingue esses dois agentes?",
+        "alternatives": [
+            "Os governos possuem canais como conselhos participativos, enquanto empresas promovem voluntariado corporativo com motivações diferentes dos cidadãos.",
+            "As empresas organizam orçamentos democráticos, enquanto os governos atuam apenas em ações pontuais voluntárias.",
+            "Governos mobilizam voluntários por incentivos financeiros, e empresas dependem exclusivamente de ações culturais para engajamento.",
+            "Governos e empresas funcionam de maneira idêntica na organização do voluntariado, compartilhando os mesmos objetivos e motivações."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a seguinte afirmação: \"A expansão da educação integral no ensino fundamental em São Paulo, com cerca de 22% de matrículas, indica que a meta principal da educação integral já foi plenamente atendida.\"",
+        "alternatives": [
+            "A afirmação é incorreta porque, apesar do avanço, a educação integral ainda é prioridade para 30% dos responsáveis, indicando necessidade de ampliação.",
+            "A afirmação é correta pois superar a média nacional já significa que a educação integral foi plenamente atendida.",
+            "A afirmação é incorreta porque a educação integral deve focar apenas no currículo e não em tempo integral escolar.",
+            "A afirmação é correta porque qualquer percentual acima de 20% caracteriza meta totalmente alcançada."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se o programa Bolsa Verde não incorporasse ações de assistência técnica e extensão rural socioambiental, qual seria a provável consequência para as comunidades beneficiadas?",
+        "alternatives": [
+            "Dificuldade em desenvolver práticas sustentáveis e em melhorar a qualificação técnica, reduzindo o impacto do programa no desenvolvimento local.",
+            "Redução imediata do pagamento trimestral, impactando diretamente a renda das famílias sem relação com sustentabilidade.",
+            "Maior autonomia das comunidades para gerir os recursos naturais sem interferência do Estado ou de especialistas.",
+            "Fortalecimento da posse das terras devido à ausência de intervenções externas nas práticas agrícolas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere que uma escola de São Paulo deseja aderir integralmente ao modelo de educação integral discutido. Qual estratégia é potencialmente mais eficaz, conforme as parcerias bem sucedidas descritas?",
+        "alternatives": [
+            "Mapear e articular recursos locais de saúde, cultura, esporte e terceiro setor para além do conteúdo curricular tradicional.",
+            "Focar exclusivamente na ampliação do horário escolar sem integrar outras áreas do município ou regiões próximas.",
+            "Implementar somente atividades culturais e suspender o ensino das disciplinas regulares para estimular o aluno integralmente.",
+            "Centralizar todas as decisões na direção escolar, sem envolvimento das comunidades ou associações locais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise o seguinte erro: \"Como 30% dos responsáveis acreditam que a educação integral é prioridade, basta que essa porcentagem seja mantida para não ampliar o programa.\" Qual problema essa visão apresenta?",
+        "alternatives": [
+            "Ignora que a política pública deve buscar atender a todas as necessidades da comunidade e que 70% podem demandar outras prioridades.",
+            "Confunde a importância de 30% com a aprovação unânime da população, o que impede uma gestão eficiente do programa.",
+            "Considera que o percentual é irrelevante para a formulação de políticas públicas, desconsiderando a participação dos responsáveis.",
+            "Supõe que a opinião dos responsáveis não influencia nas decisões da política educacional e que a idade dos alunos é o único fator."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Compare o papel das comunidades quilombolas e indígenas na preservação ambiental subsidiada pelo programa Bolsa Verde. Qual ponto é comum a ambas conforme o texto?",
+        "alternatives": [
+            "Ambas apresentam compromissos com a sustentabilidade e enfrentam desafios ligados à posse da terra e infraestrutura adequada.",
+            "Tem exclusividade na posse legal das terras, por isso não necessitam do apoio estatal em questões ambientais.",
+            "Atuam principalmente em áreas urbanas para a promoção de educação ambiental em escolas e hospitais.",
+            "São isentas de qualquer responsabilidade na conservação, apenas recebendo o benefício financeiro sem contrapartidas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere as seguintes ações para promover o voluntariado em escolas e empresas: (1) organizar eventos para incentivar o voluntariado, (2) incentivar crescimento dos voluntários dentro das organizações, (3) homogeneizar motivações dos voluntários, (4) divulgar oportunidades via internet. Quais dessas ações estão adequadamente alinhadas com os aspectos do vídeo?",
+        "alternatives": [
+            "As ações (1), (2) e (4); a ação (3) é incorreta pois motivações variam e a gestão precisa respeitá-las.",
+            "Apenas a ação (3) está correta porque as motivações devem ser iguais para facilitar a administração.",
+            "Somente as ações (1) e (3) são relevantes, pois divulgar pela internet não tem impacto comprovado.",
+            "Todas as quatro ações estão corretas e devem ser aplicadas para garantir o sucesso do voluntariado."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Na perspectiva dos Objetivos de Desenvolvimento Sustentável (ODS), qual tema do programa Bolsa Verde está mais diretamente alinhado, considerando a preservação ambiental e apoio socioeconômico?",
+        "alternatives": [
+            "Erradicação da pobreza, redução das desigualdades e ação contra a mudança global do clima.",
+            "Educação de qualidade e igualdade de gênero, pois são o foco central das ações ambientais do programa.",
+            "Combate à criminalidade e consumo responsável, priorizando segurança dos territórios rurais.",
+            "Energia sustentável e infraestrutura inovadora, porque o programa promove tecnologia nas áreas conservadas."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

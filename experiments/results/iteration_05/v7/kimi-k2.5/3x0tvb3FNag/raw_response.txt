@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "A partir da tipologia apresentada no texto, é possível distinguir duas funções da educação escolar pela forma como tratam as desigualdades sociais. Enquanto a função reprodutora atribui o fracasso escolar às diferenças naturais entre os indivíduos, a função redentora se caracteriza por:",
+        "alternatives": [
+            "Considerar as desigualdades como distorções passageiras do sistema, passíveis de correção mediante a ação pedagógica compensatória",
+            "Promover a conscientização crítica dos alunos para a transformação estrutural da sociedade capitalista",
+            "Legitimar as hierarquias sociais existentes como resultado natural do mérito individual",
+            "Esvaziar o currículo escolar de conteúdos políticos em favor da racionalidade técnica produtivista"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Segundo a perspectiva sociológica apresentada no texto, um ser humano é considerado \"realmente humano\" quando:",
+        "alternatives": [
+            "Desenvolve a consciência da realidade social em que vive e a capacidade de atuar em sua transformação histórica",
+            "Completa seu desenvolvimento biológico e neural nas fases iniciais da infância",
+            "Internaliza os valores tradicionais transmitidos prioritariamente pela família e pela Igreja",
+            "Adquire habilidades técnicas produtivas que garantem sua inserção eficiente no mercado de trabalho"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar uma política escolar que amplia o acesso à educação básica, mas simultaneamente precariza a formação docente e burocratiza o trabalho pedagógico, um estudante conclui que houve avanço na democratização do ensino. O equívoco desse raciocínio reside em:",
+        "alternatives": [
+            "Desconsiderar que a inclusão quantitativa sem qualidade efetiva configura uma \"inclusão excludente\" que compromete a formação para a cidadania",
+            "Confundir a função redentora da educação com a função transformadora do período democrático",
+            "Atribuir à burocratização docente a característica de neutralidade política necessária à escola pública",
+            "Superestimar o papel da LDB de 1996 na superação das desigualdades estruturais do país"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Em uma escola pública, a coordenação implementa um programa de reforço escolar voluntário aos sábados para alunos de baixa renda com dificuldades de aprendizagem, justificando que a iniciativa visa \"compensar as deficiências da família e da comunidade\", sem promover qualquer discussão sobre as condições estruturais de vida desses estudantes. Segundo a tipologia apresentada, essa iniciativa configura predominantemente a função:",
+        "alternatives": [
+            "Redentora, por entender a dificuldade como distorção corrigível sem alteração das estruturas sociais",
+            "Transformadora, por oferecer oportunidades extras de aprendizagem a grupos historicamente excluídos",
+            "Reprodutora, por culpar explicitamente o aluno pela falta de capacidade natural de aprendizagem",
+            "Neutra, por reconhecer as diferenças socioeconômicas sem discriminar os estudantes mais pobres"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se um sistema educacional adota rigorosamente a premissa de que as desigualdades sociais são distorções passageiras do sistema capitalista e não componentes estruturais deste, qual consecuência lógica para a prática pedagógica, segundo a crítica apresentada no texto?",
+        "alternatives": [
+            "A escola limitar-se-á a ações compensatórias pontuais, mantendo intactas as estruturas que geram as desigualdades",
+            "A escola promoverá necessariamente a conscientização crítica para a superação do capitalismo",
+            "A escola legitimará as desigualdades como decorrentes de diferenças naturais de inteligência entre os indivíduos",
+            "A escola abdicará de sua função educadora em favor das instituições tradicionais de socialização"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar o período da ditadura militar (1964-1985), um estudante conclui que a educação brasileira era predominantemente reprodutora das desigualdades porque investiu pouco na qualidade do ensino básico para conter o acesso da população ao ensino superior. Segundo o texto, essa análise:",
+        "alternatives": [
+            "Confunde a lógica desenvolvimentista-técnica do período com a função reprodutora, ignorando que o foco era a produtividade nacional e a eficiência técnica",
+            "Corretamente identifica a função reprodutora na estratégia de manutenção das elites no poder",
+            "Erra ao associar o baixo investimento à ditadura, quando a política neoliberal dos anos 90 foi a responsável pela crise de qualidade",
+            "Acerta no diagnóstico, mas erra ao não perceber que essa característica se manteve inalterada durante toda a redemocratização"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O texto distingue a \"qualidade\" oferecida pela escola privada de elite daquela necessária à escola pública em uma sociedade democrática. Enquanto a primeira forma para o consumo, a competição e o individualismo, a segunda, quando efetiva, deve formar para:",
+        "alternatives": [
+            "A transformação das estruturas sociais injustas e o exercício da cidadania crítica",
+            "A inserção produtiva eficiente no mercado de trabalho industrial e tecnológico",
+            "A correção das distorções sociais mediante a meritocracia e o mérito individual",
+            "A manutenção da ordem social através da homogeneização cultural da população"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Diante da crise de qualidade da escola pública, um gestor público propõe importar integralmente o modelo curricular e pedagógico das escolas privadas de elite, argumentando que \"o que é bom para os ricos será bom para todos\". Avaliando essa proposta à luz da análise sociológica apresentada:",
+        "alternatives": [
+            "A proposta ignora que a escola privada elite atende a interesses de classe específicos, incompatíveis com a função transformadora social da escola pública",
+            "A proposta é válida, pois a LDB de 1996 prevê a unificação obrigatória dos currículos público e privado no Brasil",
+            "A proposta acertaria ao priorizar a eficiência técnica e a racionalidade produtiva, características inerentes às escolas privadas",
+            "A proposta seria aceitável se combinada com a pedagogia tradicional da Igreja Católica, histórica defensora da escola pública"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando a análise do texto sobre a agenda neoliberal educacional (anos 1990 em diante), se o Estado flexibiliza suas responsabilidades na provisão da educação pública e a concebe como serviço de mercado, qual o impacto mais provável sobre a função social da escola pública?",
+        "alternatives": [
+            "Aprofundamento da crise de qualidade e distanciamento da formação para cidadania, priorizando a certificação sobre a aprendizagem efetiva",
+            "Fortalecimento da função transformadora pela competição e pela busca de eficiência entre as unidades escolares",
+            "Retorno à função redentora mediante ações compensatórias estatais voltadas às camadas mais pobres",
+            "Superação da dicotomia entre escola pública e privada pela universalização do acesso de qualidade"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O texto caracteriza a política educacional neoliberal dos anos 1990 como marcada pela \"inclusão excludente\". Sobre essa aparente contradição conceitual, é correto afirmar que:",
+        "alternatives": [
+            "Houve expansão quantitativa do acesso, mas simultaneamente degradação qualitativa que manteve a seleção social por meio da precarização do ensino público",
+            "A inclusão se deu apenas no setor privado, excluindo deliberadamente os pobres do sistema público",
+            "O governo incluiu novos conteúdos progressistas no currículo ao mesmo tempo que excluiu a formação técnica especializada",
+            "A inclusão referia-se apenas às estatísticas oficiais, enquanto a exclusão era prática herdada exclusivamente da ditadura militar anterior"
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

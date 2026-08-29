@@ -1,0 +1,37 @@
+[Música] 
+
+Na última aula, nós tratamos da superposição de movimentos harmônicos simples na mesma direção e com a mesma frequência. O que faremos hoje é estender esse tratamento, focando em movimentos harmônicos simples de frequências diferentes. Em seguida, abordaremos os movimentos harmônicos simples em direções ortogonais, continuando com a superposição.
+
+Agora, trataremos de movimentos harmônicos simples na mesma direção, mas com frequências diferentes. Eu já mencionei para vocês a diferença entre {suspense e surpresa}. Vou completar essa explicação com uma abordagem recomendada por um físico célebre, {Arkhibaldo W. Willer}. Quem já ouviu falar de {Feynman}? 
+
+Menos pessoas do que eu esperava. Para quem não conhece, eu recomendo fortemente que busquem saber mais sobre Feynman. Ele possui uma coleção de livros de física básica, muito interessantes para serem lidos. Eu não os recomendo como uma primeira abordagem, pois eles tendem a faltar método nesse estágio inicial. Nessa fase, vocês querem aprender o método e desenvolver suas capacidades de resolução de problemas. O método de Feynman, sendo um tanto {complicado}, pode ser difícil de transmitir. No entanto, ele oferece insights valiosos, especialmente em seus livros autobiográficos, que contêm histórias deliciosas. O primeiro deles se chama "Quem é Richard Feynman?" e o segundo é "O que os outros pensam de você". Este último é uma reflexão importante sobre a autoconfiança. 
+
+Na segunda parte da aula, depois de resolveremos algumas questões de base, trataremos dos exercícios da lista de vocês. Vocês me trarão as dúvidas, e eu não apresentarei exercícios. A atitude que vocês devem ter ao resolver as listas é de conferir e investigar. Ao olhar as respostas, vocês devem verificar se quem colocou aquela resposta estava correto, o que, consequentemente, validaria a sua própria resposta.
+
+Voltando à questão que estava discutindo, Feynman também foi orientador de doutorado de {León} {C. Illan}, e uma frase famosa dele é: "Você nunca deve fazer um cálculo sem antes saber a resposta". Essa postura implica que a análise física do problema pode permitir que a gente adivinhe a resposta esperada. Resolver o problema é de fato prever e confirmar rigorosamente a solução.
+
+Vamos agora exercitar essa abordagem e pensar sobre o que acontece com a superposição de movimentos harmônicos simples de frequências diferentes. Por exemplo, se temos \(x_1(t) = A_1 \cos(\omega_1 t + \phi_1)\) e \(x_2(t) = A_2 \cos(\omega_2 t + \phi_2)\), precisamos analisar se a superposição desses dois movimentos harmônicos simples ainda resultará em um movimento harmônico simples. Essa pergunta não é tão simples quanto parece. 
+
+A soma desses movimentos harmônicos simples deve satisfazer a equação diferencial do nosso movimento harmônico simples, mas a solução deve ser necessariamente periódica. Aqui, a periodicidade depende da relação entre \( \omega_1 \) e \( \omega_2 \). Quando \( \omega_1 \) é diferente de \( \omega_2 \), não posso expressá-los como uma única nova equação com uma variável \(x\). Assim, a soma não será automaticamente um único movimento harmônico simples.
+
+Indo adiante, a periodicidade da soma ocorrerá se os períodos \(T_1\) e \(T_2\) se repetirem simultaneamente, ou seja, se \(nT_1 = mT_2\) para \(n\) e \(m\) inteiros. Caso contrário, a solução não será periódica. De forma geral, para que a soma seja periódica, a razão \( \frac{T_1}{T_2}\) deve ser um número racional. Se essa razão for irracional, a periodicidade não se estabelecerá.
+
+Agora, vamos considerar um caso específico em que as frequências \( \omega_1 \) e \( \omega_2 \) são proximamente equivalentes. Vamos dizer que a diferença \( \Delta \omega \) entre as frequências é muito pequena em comparação à média delas, ou seja, \( |\Delta \omega| \ll \omega_{med} \). Nesse caso, podemos desprezar a variação da diferença de fase ao longo do tempo.
+
+Precisamos lembrar que, em situações de frequências ao redor da mesma faixa, a oscilação resultante pode ser muito complicada, mas estamos focados na superposição e, quando tratamos de casos de interesse, obtemos resultados relevantes.
+
+Para a soma \(x(t) = x_1(t) + x_2(t)\), podemos reescrevê-los em função de \(\omega_{med} = \frac{\omega_1 + \omega_2}{2}\) e \(\Delta \omega = \omega_2 - \omega_1\).
+
+Vamos ver como isso se desdobra. Se \(x_1 = A_1 \cos(\omega_1 t)\) e \(x_2 = A_2 \cos(\omega_2 t)\), podemos aplicar a fórmula do cosseno da soma:
+
+\[ 
+x(t) = A_1 \cos(\omega_1 t) + A_2 \cos(\omega_2 t) 
+\]
+
+Que pode ser manipulado através da identidade trigonométrica, levando a um resultado da forma de uma onda modulada, com batimentos. Ou seja, isso resulta em uma amplitude que muda lentamente em relação à oscilação rápida das funções cosseno. Este fenômeno tem aplicações práticas, como na transmissão de sinais modulados.
+
+Além disso, percebam que ao fazer essa superposição com ondas de diferentes frequências, os batimentos precisam ser examinados em relação a menor ou maior diferença de frequência. Então, podemos observar as propriedades da combinação dessas frequências.
+
+Em resumo, o que acabamos de discutir mostra a relevância da análise das frequências em superposição de movimentos harmônicos, que resulta em fenômenos como batimentos e modulação de amplitude em várias aplicações sonoras e históricas.
+
+Vamos agora ilustrar essa teoria com exemplos práticos. [Aplausos]

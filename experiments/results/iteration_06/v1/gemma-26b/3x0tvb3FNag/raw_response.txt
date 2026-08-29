@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "De acordo com a perspectiva da sociologia da educação apresentada no texto, o processo educativo é compreendido como:",
+        "alternatives": [
+            "Um processo puramente biológico que garante o desenvolvimento das capacidades físicas do ser humano.",
+            "Um processo histórico e cultural que transforma seres humanos biologicamente 'inacabados' em seres capazes de viver em sociedade.",
+            "Um mecanismo de treinamento técnico destinado exclusivamente à preparação para o mercado de trabalho industrial.",
+            "Uma ferramenta neutra que visa apenas a transmissão de conhecimentos técnicos, sem influência de valores sociais."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "A autora descreve três grandes funções da educação escolar: redentora, reprodutora e transformadora. Sobre a função 'reprodutora', é correto afirmar que:",
+        "alternatives": [
+            "Ela busca corrigir as distorções da sociedade moderna, tratando a desigualdade como um erro do sistema.",
+            "Ela foca na aprendizagem crítica e reflexiva para que o aluno questione a realidade social.",
+            "Ela legitima as desigualdades sociais ao atribuir o fracasso escolar ao próprio aluno, tratando a aprendizagem como uma questão de mérito ou dom natural.",
+            "Ela promove a integração cultural necessária para a manutenção dos Estados Nacionais modernos."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Durante o período do regime militar no Brasil, a política educacional foi marcada por uma mudança de diretriz. Qual foi a principal característica dessa educação nesse período?",
+        "alternatives": [
+            "O fortalecimento da pedagogia de Paulo Freire e da crítica social profunda.",
+            "A expansão do ensino voltada para a formação política e para a democracia participativa.",
+            "O foco na racionalidade, eficiência e produtividade, com uma pedagogia técnica e menos voltada para a crítica social.",
+            "A redução drástica do número de escolas públicas para evitar o acesso da população ao ensino superior."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto utiliza o termo 'inclusão excludente' para se referir à política educacional neoliberal que prevaleceu na LDB de 1996. O que esse conceito significa no contexto do texto?",
+        "alternatives": [
+            "O processo de ampliar o acesso à escola pública, mas ao mesmo tempo permitir o aprofundamento de uma crise de qualidade.",
+            "A política de privatização total do ensino, eliminando completamente a necessidade de investimento estatal.",
+            "A democratização do acesso ao ensino superior, garantindo que a qualidade fosse igual para todas as classes sociais.",
+            "A exclusão de alunos de baixa renda das escolas privadas em favor de um sistema de vouchers estatais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar a atual dualidade do sistema educacional brasileiro, o texto aponta uma divisão entre a escola pública e a privada. Essa divisão é caracterizada por:",
+        "alternatives": [
+            "Uma escola pública de alta qualidade para as massas e uma escola privada focada na cidadania para as elites.",
+            "Uma escola pública que atende à maioria da população com baixa qualidade e uma escola privada que atende às elites, promovendo valores de consumo e individualismo.",
+            "Um sistema onde ambas as escolas, pública e privada, possuem o mesmo compromisso com a transformação social e a justiça.",
+            "A extinção da diferença entre o ensino público e privado devido à completa privatização do setor estatal."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

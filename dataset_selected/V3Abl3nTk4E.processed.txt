@@ -1,0 +1,39 @@
+[Música] 
+
+Na aula passada, vimos o que é uma função diferenciável em um ponto e discutimos um teorema que nos ajuda a entender isso. Esse teorema afirma que uma função \( f \) é diferenciável em um ponto \( (x_0, y_0) \) se e somente se duas condições forem atendidas. Vocês se lembram quais são? A primeira condição é garantir que existem as derivadas parciais \( \frac{\partial f}{\partial x} \) e \( \frac{\partial f}{\partial y} \) calculadas em \( (x_0, y_0) \). A segunda condição é que um certo limite dê zero.
+
+Esse limite é definido como:
+
+\[
+\lim_{(h,k) \to (0,0)} \frac{f(x_0 + h, y_0 + k) - f(x_0, y_0) - \frac{\partial f}{\partial x}(x_0, y_0) \cdot h - \frac{\partial f}{\partial y}(x_0, y_0) \cdot k}{\sqrt{h^2 + k^2}} = 0
+\]
+
+Portanto, para que a função seja diferenciável, as duas condições devem ser satisfeitas: as derivadas parciais precisam existir e o limite deve resultar em zero.
+
+Agora, gostaria de comentar sobre as derivadas parciais. Por exemplo, quando olhamos para uma função em três dimensões, temos \( x \), \( y \) e \( z \). Se fixamos \( y \) e variamos \( x \), a derivada parcial \( \frac{\partial f}{\partial x} \) representa a inclinação da reta que conecta o ponto \( (x_0, y_0) \) no gráfico da função.
+
+Se fizermos o mesmo para \( y \), ao fixar \( x \) e variar \( y \), a derivada parcial \( \frac{\partial f}{\partial y} \) nos dará a inclinação da reta tangente nesse ponto.
+
+Contudo, o fato de existirem essas duas derivadas parciais não garante que a função se comporte bem em todas as direções. É aqui que o limite mencionado anteriormente se torna importante, pois ele inspeciona o comportamento da função em todas as direções.
+
+Na aula passada, vimos que, se uma função é diferenciável, então também é contínua no ponto em questão. No entanto, a recíproca não é verdadeira. Hoje, vou demonstrar que existe uma condição mais forte que garante a diferenciação sem a necessidade de calcular limites laboriosos.
+
+Vamos considerar um conjunto aberto \( A \) no plano e um ponto \( (x_0, y_0) \in A \) onde \( f \) é definida. Se as duas derivadas parciais existem em todos os pontos de \( A \), e são contínuas em um entorno \( (x_0, y_0) \), então podemos garantir que a função \( f \) é diferenciável.
+
+Esse resultado é importante e vale a pena ver a demonstração, apesar de ser um pouco trabalhosa. Vamos a ela.
+
+Primeiro, precisamos mostrar que as duas derivadas parciais existem no ponto \( (x_0, y_0) \) e que o limite mencionado tem que ser zero. Como as derivadas parciais já existem por hipótese, nossa tarefa se restringe a calcular o limite.
+
+Vou definir uma nova função \( g \) que se relaciona com \( f \). Para \( g(x) = f(x, y_0) \), onde mantemos \( y_0 \) fixo, podemos aplicar o Teorema do Valor Médio. Isso nos permitirá afirmar que existe um ponto \( x_{\bar} \) tal que:
+
+\[
+g'(x_{\bar}) = \frac{f(x_0 + h, y_0) - f(x_0, y_0)}{h}
+\]
+
+Esse resultado nos permitirá relacionar as derivadas parciais com a derivada da função \( g \). Assim, à medida que realizamos os cálculos, conseguimos mostrar que o comportamento da função \( f \) nas proximidades de \( (x_0, y_0) \) está de acordo com as definições de diferenciabilidade.
+
+Finalmente, provamos que se as condições estabelecidas são atendidas, a função \( f \) é diferenciável em \( (x_0, y_0) \).
+
+Essa demonstração pode ser trabalhosa, mas é fundamental para entendermos melhor a diferenciação de funções de várias variáveis. Através dela, utilizamos conceitos chave como a continuidade das derivadas e o Teorema do Valor Médio, que são essenciais em Cálculo.
+
+[Música]

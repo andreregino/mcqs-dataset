@@ -1,0 +1,7 @@
+prompt,model,n_questions,n_errors,creativity_level,difficulty_level,cognitive_level,distractor_quality_level,content_dependency_level,relevance_level
+v11,gemma-e4b,20,0,1.95,1.95,2.1,2.1,3.0,3.0
+v11,gemma-26b,15,0,1.87,1.73,1.87,2.0,3.0,3.0
+v11,gemma-31b,25,0,2.0,1.84,2.08,2.12,3.0,3.0
+v12,gemma-e4b,20,0,1.95,1.95,2.25,2.3,3.0,3.0
+v12,gemma-26b,15,0,1.73,1.53,1.8,2.07,3.0,3.0
+v12,gemma-31b,20,0,1.85,1.9,2.0,2.1,3.0,3.0

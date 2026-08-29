@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um estudante está comparando as forças intermoleculares entre diferentes substâncias. Ele afirma que a força de atração entre moléculas polares é sempre superior à força de atração em moléculas apolares, exceto quando a molécula apolar apresenta um tamanho muito grande. Considerando essa afirmação e os conceitos apresentados no texto, qual análise crítica melhor avalia a relação entre as forças de London (dipolo induzido) e as forças dipolo-dipolo?",
+        "alternatives": [
+            "A. As forças dipolo-dipolo são sempre mais fortes que as de London, pois envolvem cargas permanentes, enquanto as de London são meros efeitos temporários.",
+            "B. A afirmação do estudante está correta; as forças dipolo-dipolo superam as de London em todas as condições, pois a polaridade é uma propriedade intrínseca da molécula.",
+            "C. Embora as forças dipolo-dipolo sejam intensas devido a dipolos permanentes, o aumento significativo da superfície molecular em substâncias apolares grandes pode elevar a intensidade das forças de London a níveis comparáveis, ou até superiores, aos dipolos permanentes.",
+            "D. As forças de London só ocorrem em moléculas apolares, enquanto as forças dipolo-dipolo só ocorrem em moléculas que possuem ligações iônicas, o que invalida a comparação proposta pelo estudante."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um aluno está tentando diferenciar a polaridade de duas moléculas: o dióxido de carbono ($\text{CO}_2$) e a água ($\text{H}_2\text{O}$). Ele conclui que, como ambas possuem ligações covalentes polares, ambas devem ser moléculas polares. Qual é o erro conceitual fundamental no raciocínio deste estudante e qual o princípio químico que justifica a diferença de polaridade entre elas?",
+        "alternatives": [
+            "A. O erro reside em não considerar a eletronegatividade, pois o $\text{CO}_2$ possui ligações mais fortes do que a água, o que anula o efeito polar.",
+            "B. A água é apolar porque suas ligações são curtas, enquanto o $\text{CO}_2$ é polar devido à alta diferença de eletronegatividade.",
+            "C. O erro é ignorar o conceito de soma vetorial dos momentos de dipolo. Embora as ligações sejam polares, a geometria linear do $\text{CO}_2$ faz com que os vetores se cancelem, resultando em apolaridade, ao passo que a geometria angular da água impede esse cancelamento.",
+            "D. Ambas são moléculas apolares, mas o $\text{CO}_2$ é mais apolar porque é mais pesado, enquanto a água é apolar por ser um líquido."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Em um processo de destilação fracionada do petróleo, são separadas diversas frações de hidrocarbonetos. Observando-se que o hexano ($\text{C}_6\text{H}_{14}$) possui um ponto de ebulição significativamente maior que o butano ($\text{C}_4\text{H}_{10}$), é correto inferir que essa diferença de temperatura é primariamente causada por:",
+        "alternatives": [
+            "A. A maior diferença de eletronegatividade nas ligações do hexano em comparação com o butano, gerando dipolos permanentes mais intensos.",
+            "B. A maior presença de ligações iônicas no hexano, que exigem mais energia para serem rompidas, diferentemente das ligações fracas do butano.",
+            "C. O maior número de átomos e, consequentemente, a maior área de superfície eletrostática do hexano, o que intensifica as forças de dispersão de London entre suas moléculas.",
+            "D. O hexano apresenta uma estrutura molecular mais simétrica, permitindo um cancelamento vetorial dos momentos de dipolo, enquanto o butano é angular e polar."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "A dissolução do cloreto de sódio ($\text{NaCl}$) em água é um processo que depende de uma interação específica entre íons e moléculas polares. Se, em vez de água, fosse utilizada uma substância solvente apolar (como hexano), o que se esperaria que acontecesse com o $\text{NaCl}$ e qual o princípio químico que fundamenta essa previsão?",
+        "alternatives": [
+            "A. O sal se dissolveria facilmente, pois a força iônica do $\text{NaCl}$ é tão forte que ela domina qualquer tipo de interação com solventes polares.",
+            "B. O sal permaneceria insolúvel, pois o princípio 'semelhante dissolve semelhante' exige que os íons, carregados integralmente, interajam com um meio carregado (polar), o que não ocorre em solventes apolares.",
+            "C. Haveria uma solvatação incompleta, pois a energia de solvatação é menor do que a energia de rede cristalina do sal, mas a dissolução seria possível.",
+            "D. O sal se dissolveria, mas a água seria deslocada, pois os íons do sal possuem um momento de dipolo induzido que interage com qualquer solvente."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O texto descreve três tipos principais de interações intermoleculares: ion-dipolo, dipolo-dipolo e forças de London (dipolo induzido). Considere um cenário hipotético onde um composto orgânico, apolar, possui uma estrutura molecular extremamente alongada e reticulada (macromolecular), como um polietileno. Ao compará-lo com um hidrocarboneto de cadeia curta, como o butano, qual das seguintes afirmações melhor descreve a consequência dessa diferença estrutural nas suas propriedades físicas?",
+        "alternatives": [
+            "A. O polietileno apresentaria um ponto de ebulição muito mais baixo que o butano, devido à sua apolaridade intrínseca e menor superfície de contato.",
+            "B. Ambas as substâncias seriam apolares, mas o butano teria um ponto de ebulição maior porque sua estrutura mais compacta permite um empacotamento molecular mais eficiente.",
+            "C. O polietileno teria um ponto de ebulição substancialmente mais alto que o butano, pois sua grande superfície molecular aumenta drasticamente a intensidade das forças de London, apesar da apolaridade.",
+            "D. Como o polietileno possui uma natureza mais complexa, ele desenvolveria dipolos permanentes devido à sua natureza polimérica, elevando seu ponto de ebulição por vias dipolo-dipolo."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

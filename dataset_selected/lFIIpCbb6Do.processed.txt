@@ -1,0 +1,13 @@
+[Música] 
+
+Olá, meu nome é Renata Wasserman. Sou professora de Computação no Instituto de Matemática e Estatística da Universidade de São Paulo. Sou formada lá mesmo em Bacharelado em Ciência da Computação, fiz mestrado na mesma instituição e meu doutorado na área de Lógica e Inteligência Artificial na Universidade de Amsterdã, na Holanda. 
+
+Sou professora do Departamento de Computação desde 2001, onde leciono várias disciplinas, mas principalmente as disciplinas ligadas à área de Lógica e Inteligência Artificial. Estarei com vocês aqui nessas sete aulas que teremos, e vou falar um pouquinho agora sobre o que vamos ver neste curso.
+
+Ouvimos muito falar sobre Inteligência Artificial e vemos muitas aplicações, mas também surgem preocupações éticas relacionadas a ela. Contudo, muitas vezes não fica claro o que realmente é a Inteligência Artificial. O foco deste curso não será nessa Inteligência Artificial que está na mídia, que basicamente é o aprendizado de máquina. O aprendizado de máquina precisaria de um curso só para isso. Vamos examinar o lado mais simbólico da Inteligência Artificial.
+
+Vamos explorar o significado da Inteligência Artificial, como representamos problemas e como resolvemos esses problemas de forma inteligente. Importante ressaltar que não iremos abordar no curso questões relacionadas a problemas de visão computacional, aprendizado em geral ou processamento de linguagem natural. Todas essas são áreas importantes da Inteligência Artificial, mas não cabem neste curso.
+
+Nosso objetivo inicial será fazer uma introdução à área, para que, a partir disso, vocês possam estudar e se aprofundar em casos mais específicos, se desejarem. Espero que gostem do curso e nos vemos na próxima aula. 
+
+[Música]

@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considerando a proposta do projeto 'Guias de Potenciais Educativos dos Territórios', qual a principal vantagem de analisar os territórios onde a escola está inserida para a implementação da educação integral?",
+        "alternatives": [
+            "Permitir uma abordagem mais equitativa e contextualizada às demandas locais, ampliando o alcance da educação além da sala de aula.",
+            "Garantir que o currículo escolar seja homogêneo em todas as regiões, uniformizando os conteúdos ensinados.",
+            "Controlar o uso dos equipamentos culturais e esportivos para que sejam usados exclusivamente pela escola.",
+            "Impulsionar a expansão de escolas de tempo integral obedecendo a metas nacionais pré-estabelecidas sem considerar características locais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante argumenta que, para ampliar a educação integral, basta aumentar o número de horas/aula do ensino fundamental. Qual é o equívoco mais relevante nesse raciocínio à luz do estudo de caso apresentado?",
+        "alternatives": [
+            "Desconsiderar a necessidade da articulação com equipamentos de saúde, cultura e esporte para o desenvolvimento integral do aluno.",
+            "Subestimar a importância da infraestrutura das escolas na qualidade da educação.",
+            "Ignorar que o tempo integral oferecido nas escolas estaduais é inferior ao da rede municipal.",
+            "Confundir a ampliação do número de horas com o aumento de recursos financeiros para o setor."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Compare as fases do programa Bolsa Verde em relação às suas estratégias de atendimento às famílias: qual análise está mais alinhada com as informações do texto?",
+        "alternatives": [
+            "A primeira fase focava no apoio à conservação ambiental em ações pouco contínuas, enquanto a segunda fase integra aspectos socioeconômicos e ambientais com apoio técnico e profissionalização.",
+            "Ambas as fases do programa priorizam exclusivamente o pagamento financeiro sem fornecer acompanhamento técnico às famílias beneficiárias.",
+            "Na segunda fase, o programa elimina o componente ambiental para focar apenas na erradicação da pobreza das comunidades atendidas.",
+            "A primeira fase concentrou-se em áreas urbanas, enquanto a segunda em ambientes rurais, sem alterações na metodologia."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se o programa Bolsa Verde desconsiderasse o monitoramento das áreas de conservação por parte dos beneficiários, qual seria a consequência mais provável para os objetivos do programa?",
+        "alternatives": [
+            "Aumento da degradação ambiental nas áreas protegidas, comprometendo a sustentabilidade do território e a preservação para futuras gerações.",
+            "Maior autonomia para as comunidades na gestão dos recursos naturais, tornando o programa mais eficiente.",
+            "Redução da dependência do pagamento financeiro trimestral como principal incentivo para a conservação.",
+            "Diminuição dos custos administrativos, o que potencialmente aumentaria o número de beneficiários atendidos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise a seguinte afirmação: 'O voluntariado corporativo tem a mesma motivação que o trabalho voluntário da sociedade civil, pois ambos buscam exclusivamente a solidariedade social'. Qual é o erro dessa visão?",
+        "alternatives": [
+            "Ignorar que as motivações para o voluntariado corporativo e o voluntariado da sociedade civil são distintas, envolvendo objetivos institucionais e individuais diferentes.",
+            "Confundir o voluntariado corporativo com programas governamentais de assistência social.",
+            "Presumir que o voluntariado na sociedade civil é sempre remunerado, o que não ocorre.",
+            "Assumir que o voluntariado é unicamente uma estratégia de marketing das empresas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um gestor público pretende expandir o programa São Paulo Integral para todas as escolas da rede municipal sem pesquisar as características dos territórios escolares. Por que essa estratégia pode ser inadequada?",
+        "alternatives": [
+            "Porque desconsidera os potenciais educativos locais e as necessidades específicas dos territórios, prejudicando a efetividade da política pública.",
+            "Porque o aumento da carga horária necessariamente reduz o desempenho escolar, independentemente do território.",
+            "Porque somente escolas da rede estadual podem participar de programas de tempo integral.",
+            "Porque a universalização do programa demanda reduzir os recursos para atividades culturais e esportivas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando os Objetivos de Desenvolvimento Sustentável, qual o impacto mais direto do programa Bolsa Verde na redução das desigualdades sociais e econômicas?",
+        "alternatives": [
+            "Complementar a renda de famílias em situação de pobreza extrema, promovendo o desenvolvimento local sustentável e inclusão social.",
+            "Garantir a posse definitiva da terra para todas as comunidades ribeirinhas sem necessidade de políticas públicas adicionais.",
+            "Isolar as comunidades atendidas para preservar o meio ambiente, restringindo seu acesso a serviços públicos.",
+            "Focar exclusivamente na erradicação da fome, sem considerar aspectos ambientais e educacionais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao promover parcerias estratégicas entre governos, universidades, empresas e sociedade civil com foco em causas sociais, qual é o principal desafio quando se considera a gestão do voluntariado?",
+        "alternatives": [
+            "Integrar motivações e perfis diversos dos voluntários para manter o engajamento e fortalecer a cultura de doação nas organizações.",
+            "Garantir que todos os voluntários tenham formação acadêmica para atuar com qualidade técnica.",
+            "Padronizar as ações voluntárias para que sejam iguais em todos os contextos, independentemente das especificidades locais.",
+            "Reduzir o uso da internet na divulgação das oportunidades para valorizar a interação presencial."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudo de caso mostra que 30% dos responsáveis pelos estudantes enxergam a expansão da educação integral como prioridade. Se esse percentual fosse consideravelmente menor, qual seria a consequência mais significativa para as políticas públicas de educação integral?",
+        "alternatives": [
+            "Dificuldade em justificar a alocação de recursos para a expansão do tempo integral, reduzindo sua priorização no planejamento público.",
+            "Aumento imediato do número de escolas de tempo integral, pois a demanda não influencia a política pública.",
+            "Crescimento da participação do setor privado nas escolas públicas para suprir a demanda.",
+            "Mudança completa no currículo escolar, eliminando conteúdos extracurriculares."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a seguinte proposta: 'Para acelerar a erradicação da miséria conforme os Objetivos de Desenvolvimento Sustentável, o governo deve focar exclusivamente no pagamento de transferências financeiras, como o Bolsa Verde, sem integrar ações de educação, saúde e cultura.' Qual é a principal limitação dessa proposta?",
+        "alternatives": [
+            "Ignorar a abordagem integral necessária para o desenvolvimento sustentável, deixando de promover a capacitação, saúde e participação cidadã essenciais para a superação da pobreza.",
+            "Subestimar a importância do pagamento financeiro para a satisfação imediata das necessidades básicas.",
+            "Confundir políticas de proteção ambiental com políticas públicas voltadas ao combate à fome.",
+            "Desconsiderar que o investimento em infraestrutura não influencia o combate à miséria."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

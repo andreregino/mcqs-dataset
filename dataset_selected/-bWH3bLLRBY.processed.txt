@@ -1,0 +1,21 @@
+[Música]
+
+Olá, pessoal! Hoje, vamos falar sobre {a temperatura crítica} e sua importância em diferentes áreas, como a física e a engenharia de alimentos. Embora possa parecer um tema acadêmico, o conceito de {fluido supercrítico} é bastante prático e utilizado em diversas aplicações, como a extração de cafeína de grãos de café. O fluido supercrítico possui características tanto de líquido quanto de gás, permitindo que permeie a matéria de maneira eficaz.
+
+Começando nossa história, vamos revisitar {o século 19}, onde um importante físico se preocupou em descrever o comportamento dos gases reais. Ele percebeu que a {equação de estado dos gases ideais} não era suficiente para descrever essas situações. Desde o primeiro dia de aula, temos discutido que, quando um modelo não funciona, o mais comum é tentar corrigir as falhas. 
+
+Essa é a proposta de Van der Waals, que ajustou a equação dos gases ideais para que fosse capaz de descrever gases reais. A primeira correção que devemos considerar é o volume, já que ao aumentar a pressão, o volume tende ao volume molar do líquido correspondente. Por exemplo, quando analisamos gases como a amônia – que foi utilizada em geladeiras – é fundamental entender que a temperatura e o volume são determinantes em seu comportamento.
+
+Nesse sentido, ao falar sobre a amônia, precisamos lembrar que ela é um gás que, ao ser submetido a compressão, se transforma em líquido e depois se expande, absorvendo calor durante o processo de conversão. Vale ressaltar que a amônia é considerada tóxica, e os vazamentos em frigoríficos podem ter consequências graves.
+
+Quando falamos sobre o volume dos gases reais em comparação aos ideais, podemos afirmar que o volume molar do gás real é influenciado pela pressão e pela temperatura. A interação entre as partículas gasosas e a resistência ao colapso devido ao seu tamanho são elementos-chave nessa análise.
+
+Num experimento hipotético, imaginemos um ambiente onde as partículas interagem. Quando introduzimos forças de repulsão, a pressão tende a aumentar, enquanto forças de atração causariam uma diminuição na pressão do gás.
+
+As propriedades termodinâmicas, como temperatura, pressão e volume, são fundamentais em química. Precisamos distinguir entre propriedades intensivas, que não dependem da quantidade de matéria, e extensivas, que dependem da extensão do sistema.
+
+Por exemplo, ao dividir uma sala em duas metades, enquanto a temperatura e a pressão podem permanecer constantes, o volume de cada metade dependerá da extensão do sistema. Isso é crucial para entender como o comportamento de um sistema pode mudar com variações dessas propriedades.
+
+Em resumo, ao explorarmos a caracterização dos gases o modelo ideal nos oferece uma base, mas as correções necessárias, como volume e pressão, são essenciais para lidar com os gases reais. Vamos continuar a aprofundar nossa compreensão sobre esses assuntos nas próximas aulas.
+
+[Música]

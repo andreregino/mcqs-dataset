@@ -1,0 +1,27 @@
+Olá, alunos do curso de Engenharia de Produção! Eu sou o Professor João Cândido e sou o responsável pela disciplina de Trabalho de Conclusão de Curso (TCC). Nós vamos desenvolver a disciplina aqui na Univesp durante sete módulos quinzenais, e ao final desses sete módulos, vocês estarão com o TCC pronto para defesa. Vou orientar e trabalhar com vocês, ensinando em sete etapas como elaborar esse TCC. Vamos iniciar então a primeira etapa, que é o primeiro módulo do curso.
+
+Neste módulo, vocês, alunos, vão escolher qual é o tema da pesquisa que irão realizar. Vamos começar conversando um pouco sobre o que é pesquisa. Vocês já devem ter ouvido falar dos pesquisadores das universidades. O que esse pessoal faz? Eles fazem um trabalho semelhante ao que vocês irão realizar. Eles fixam um tema e buscam, com determinação, fazer perguntas e investigar em cima desse tema. Isso é o que chamamos de pesquisar.
+
+Para facilitar o entendimento sobre pesquisa, usamos o seguinte esquema: elegemos um problema a ser pesquisado e trabalhamos para resolver esse problema, buscando uma solução. O que é esse problema? É uma questão não resolvida, uma dúvida dentro de uma área, como uma informação faltando ou dados incompletos. Portanto, a primeira etapa do trabalho de vocês é identificar esse problema e transformá-lo no tema da pesquisa. O primeiro ponto a ser trabalhado é pegar um problema dentro da área de Engenharia de Produção – a área que vocês mais gostaram – e identificar esse problema a ser solucionado.
+
+Toda pesquisa segue um esquema: eleger um problema e aplicar um método para obter a resposta. Os caminhos para fazer isso são bem definidos. A primeira parte da pesquisa é identificar um problema, uma questão ou uma dúvida. Depois, aplicamos uma metodologia científica para garantir resultados precisos. Aplicando essa metodologia, obtemos os resultados e a solução para o problema.
+
+Vou dar alguns exemplos: se eu quiser resolver a dúvida sobre qual é o melhor jogador de futebol do século 20, não sei qual é, então poderia usar a internet para realizar uma votação. Levantaria a opinião das pessoas sobre quem é o melhor jogador e, ao fim de um ano, faria a tabulação dos dados para descobrir quem foi o escolhido.
+
+Outro exemplo: se quero saber qual a porcentagem de alunos da Unesp que usam drogas, posso aplicar um questionário em uma amostra de alunos. Com esse questionário, consigo levantar a porcentagem de alunos por curso, tipo de droga, sexo e idade.
+
+Um terceiro exemplo: como deficientes visuais podem reconhecer cédulas de dinheiro? Um método seria desenvolver um aplicativo para celular que leia a cédula e emita um sinal sonoro informando o valor.
+
+Neste primeiro módulo, o foco será levantar o tema da pesquisa, identificando o assunto a ser pesquisado. O primeiro estágio consiste em escolher o problema, a questão para o trabalho de vocês. Algumas ideias para escolher o tema da pesquisa: primeiro, escolham uma área ou subárea dentro da Engenharia de Produção e identifiquem um problema dentro desse tema. Façam uma pequena revisão bibliográfica para entender as soluções já existentes sobre o assunto e, após isso, apliquem uma metodologia de trabalho para resolver o problema identificado. Isso é o que chamamos de projeto de pesquisa.
+
+Nos primeiros três módulos, identificaremos todos esses dados e desenvolveremos nosso projeto de pesquisa. Enquanto isso, ainda não começaremos a aplicar a pesquisa. Estaremos apenas planejando, como se estivéssemos projetando uma casa.
+
+Então, vamos começar a escolha do tema, analisando as áreas existentes de Engenharia de Produção. Segundo a Associação Brasileira de Engenharia de Produção, existem dez áreas nesse campo. O primeiro ponto a ser pesquisado é qual área de Engenharia de Produção mais se identificam. Lembrem-se de que há um arquivo neste módulo com todas as áreas e subáreas, disponível para vocês acessarem.
+
+Após escolherem uma área, é importante identificar um assunto dentro dela. Feito isso, é interessante realizar uma revisão bibliográfica para entender como outros pesquisadores resolveram problemas semelhantes. O Google Acadêmico é uma excelente fonte de pesquisa, onde vocês podem procurar trabalhos na área de Engenharia de Produção que abordem problemas semelhantes.
+
+Outra fonte relevante é o banco de dados da ABEPRO, onde estão disponíveis publicações de congressos. Além disso, o simpósio de Engenharia de Produção (SIMPEP) possui mais de 20 anos de trabalhos publicados, acessíveis a qualquer pessoa. Também sugiro consultar as publicações da Universidade Federal do Ceará e da Universidade Federal de Viçosa, que possuem diversos TCCs na área de Engenharia de Produção.
+
+Encerramos assim nosso módulo 1. A partir de agora, vocês deverão identificar um ou dois problemas que usarão como tema para a pesquisa do TCC. Essa identificação é fundamental, pois marca o início do nosso trabalho.
+
+Obrigado, pessoal! [Música]

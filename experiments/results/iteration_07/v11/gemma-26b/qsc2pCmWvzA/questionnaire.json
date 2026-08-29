@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação está desenvolvendo um aplicativo de monitoramento de nuvem. Ao pesquisar o mercado, ele percebe que o Google Maps e o Waze já dominam a área de navegação e localização. Com base no conceito de 'busca de gaps' apresentado na aula, qual deve ser a postura do estudante para encontrar uma oportunidade de projeto?",
+    "alternatives": [
+      "Tentar criar uma versão idêntistca aos aplicativos existentes, mas com uma interface mais moderna.",
+      "Focar na história da evolução do GPS para encontrar tecnologias que foram descontinuadas.",
+      "Identificar uma demanda específica ou uma falha de funcionalidade nos aplicativos atuais que ainda não foi atendida.",
+      "Utilizar apenas bases teóricas de 10 anos atrás para garantir que o problema não tenha sido resolvido."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um pesquisador deseja saber se o interesse por 'Segurança em Nuvem' está crescendo especificamente na região Nordeste do Brasil e se há uma tendência de aumento de buscas por esse termo nos últimos meses. Qual ferramenta seria a mais adequada para essa análise estratégica de mercado?",
+    "alternatives": [
+      "Google Scholar, pois permite filtrar publicações acadêmicas por região e período.",
+      "Google Trends, pois permite medir a evolução do interesse de busca por região e tempo.",
+      "ResearchGate, pois é uma rede social que mostra discussões sobre o tema em tempo real.",
+      "Mendeley, pois organiza as referências bibliográficas sobre segurança de dados."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Durante uma pesquisa de 'Estado da Arte' para um projeto de software, um aluno encontra um artigo extremamente relevante e com muitas citações, porém publicado em 2015. Ao analisar esse achado para definir o seu 'gap' de pesquisa, qual o erro conceitual que o aluno estaria cometendo se utilizasse esse artigo como a base principal do seu estado da arte?",
+    "alternatives": [
+      "Ignorar o artigo, pois qualquer trabalho com muitas citações já teve seu problema resolvido.",
+      "Achar que o artigo é muito recente para representar o estado da arte atual.",
+      "Utilizar o artigo como base principal, ignorando que, para tecnologias de rápida evolução, o estado da arte deve focar nos últimos 3 a 5 anos.",
+      "Acreditar que o artigo não serve para o projeto porque ele foca em pesquisa de negócios e não científica."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao final de um relatório de Projeto Integrador, um aluno apresenta uma conclusão que resume todos os procedimentos realizados e as ferramentas utilizadas, mas não responde se o problema inicial foi solucionado. Analisando a estrutura de pesquisa apresentada na aula, o que falta nesse relatório?",
+    "alternatives": [
+      "A apresentação de uma nova hipótese para substituir o objetivo inicial.",
+      "A resposta direta à questão norteadora formulada no início do projeto.",
+      "A inclusão de referências bibliográficas de autores de mais de 10 anos atrás.",
+      "A transformação da conclusão em uma pesquisa de mercado via Google Trends."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um aluno está analisando um artigo científico e nota que o autor, na seção de 'Conclusão', menciona que 'a aplicação do algoritmo em dispositivos com pouca memória ainda apresenta limitações de desempenho'. Como esse aluno deve interpretar essa informação para o seu projeto?",
+    "alternatives": [
+      "Como uma prova de que a hipótese do seu projeto está errada e não deve prosseguir.",
+      "Como um registro histórico de que o problema já foi totalmente resolvido.",
+      "Como uma oportunidade de gap, pois o autor identificou uma lacuna que pode ser explorada.",
+      "Como uma informação irrelevante, pois conclusões de artigos não servem para identificar novas pesquisas."
+    ],
+    "correct_answer_index": 2
+  }
+]

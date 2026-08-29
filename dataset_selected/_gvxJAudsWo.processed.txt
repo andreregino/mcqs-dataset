@@ -1,0 +1,47 @@
+[Música] 
+
+Então, essa função aqui é a função \( f \) que aproxima \( f(x, y) \) para \( (x, y) \) próximo de \( (x_0, y_0) \). Isso aqui foi o que eu tinha explicado antes, né? E agora vamos dar um exemplo importante com uma função já bem conhecida por nós, que é \( f(x, y) = \frac{xy}{x^2 + y^2} \), em que \( x \) e \( y \) não são iguais a zero e a origem é \( (0, 0) \).
+
+Essa função é conhecida para nós e já falamos bastante dela, então não vou repetir tudo o que já sabemos, mas vou apenas resumir. Sabemos que a derivada de \( f \) em relação a \( x \), calculada na origem, fazemos por limite: \(\lim_{(x,y) \to (0,0)} f(x,y)\) e também a derivada em relação a \( y \) na origem.
+
+Outra coisa que já vimos aqui é que \( f \) não é diferenciável na origem. Agora, tendo essas duas derivadas, consegui montar essa função \( l(x, y) \) que é igual à função \( f \) avaliada em \( (x_0, y_0) \). Então, considere essa função:
+
+\[
+l(x,y) = \lim_{(x,y) \to (0,0)} f(x,y)
+\]
+
+Esse pedaço todo elimina as variáveis ao redor da origem. O que podemos perceber aqui? Essa função está se aproximando de \( \frac{1}{2} \) a medida que nos aproximamos da origem. Mas, será que \( l(x, y) \) é uma boa aproximação de \( f \) quando a função não é diferenciável? Se a função fosse diferenciável, eu não precisaria verificar isso, pois o limite já indicaria que sim, seria uma boa aproximação.
+
+No caso aqui, preciso pensar em como as coisas podem dar errado. Vou pegar o caminho em que \( x \) e \( y \) são iguais, por exemplo, \( \gamma(t) = (t, t) \). Substituindo, temos \( f(\gamma(t)) \) que resulta no limite de \( \frac{1}{2} t^2 \) quando \( t \) é diferente de zero. Isso significa que embora eu me aproxime da origem por essa reta, a função \( f \) permanece próxima de \( \frac{1}{2} \), enquanto \( l(x,y) \) converge a zero, mostrando que não é uma boa aproximação.
+
+Assim, para qualquer \( t \) diferente de zero, essa função \( f(t,t) \) está longe de zero, e, portanto, \( l(x,y) \) não é uma boa aproximação para \( f \) perto da origem. 
+
+Então, garantimos que essa função, cujo gráfico é um plano, é uma boa aproximação se \( f \) for diferenciável; se não for, não podemos afirmar nada. Essa parte sobre o plano tangente era o que eu queria discutir por enquanto. Vamos ver mais propriedades mais para frente, mas agora eu gostaria de falar sobre a regra da cadeia.
+
+A regra da cadeia é uma parte importante do cálculo. Quando vocês aprenderam em Cálculo I, estudaram a derivada da soma, da multiplicação, e eventualmente chegaram à regra da cadeia, que trata da derivada da composta. Essa regra é poderosa, pois permite ver como mudanças em uma variável impactam outras. Por causa dela, vocês aprenderam a fazer a elevação implícita, que ainda é uma técnica relevante, e entenderam taxas relacionadas.
+
+Vamos começar agora a aplicar a regra da cadeia. Para isso, vou introduzir uma notação e um novo conceito. Considere \( f \) uma função que admite derivadas parciais em um ponto \( (x_0, y_0) \). Chamamos o vetor \( \nabla f \) de gradiente, que é definido como:
+
+\[
+\nabla f = \left( \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y} \right) \Bigg|_{(x_0, y_0)}
+\]
+
+Isso é uma simplificação na notação. O vetor \( \nabla f \) é formado pelas duas derivadas parciais de \( f \) no ponto.
+
+Por exemplo, se tivermos \( f(x, y) = x^2 + 4y^3 \), então, o gradiente em \( (1,1) \) é:
+
+\[
+\nabla f = \left( \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y} \right) = (2, 12)
+\]
+
+Esse vetor representa a direção e a taxa de variação de \( f \) na vizinhança do ponto \( (1,1) \).
+
+A aplicação do vetor gradiente simplifica expressões. Por exemplo, ao escrever \( \nabla f \cdot (x - x_0, y - y_0) \), estamos representando como essa variação afeta \( f \). 
+
+Agora, vamos considerar que \( A \) é um subconjunto aberto do \( \mathbb{R}^2 \) e que \( f \) é diferenciável nesse conjunto. Assim, podemos definir uma função \( E(x, y) \) que capture as diferenças na derivação, com a propriedade de que quando nos aproximamos do ponto \( (x_0, y_0) \), essa função se comporta como uma taxa de variação.
+
+Essa função, que chamamos de \( E \), pode ser reescrita de uma forma mais clara, e aqui começamos a ver as applications da regra da cadeia no cálculo.
+
+Essa primeira introdução ao gradiente e à regra da cadeia estabelecerá a fundação para as técnicas de derivação que abordaremos adiante. 
+
+[Música]

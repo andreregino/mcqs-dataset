@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Segundo o texto, o conceito de \"educação integral\" enfatiza principalmente:",
+        "alternatives": [
+            "A formação do estudante além do tempo e do espaço escolar, promovendo um desenvolvimento integral que ultrapassa apenas o conteúdo curricular.",
+            "Aumento exclusivo da jornada escolar para abarcar mais conteúdos do currículo formal.",
+            "Separação entre atividades culturais e educativas visando maior foco acadêmico.",
+            "Substituição do currículo formal por atividades esportivas e culturais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O texto informa que 21,9% dos alunos do ensino fundamental nas redes públicas de São Paulo estão em tempo integral, contra 17,5% na média nacional. Qual é a inferência mais plausível a partir desses números?",
+        "alternatives": [
+            "A diferença indica que no resto do país não existe oferta de educação em tempo integral.",
+            "São Paulo apresenta um avanço relativo no atendimento em tempo integral em comparação com a média nacional.",
+            "Isso prova que São Paulo já atende a todas as demandas por educação integral e não precisa de expansão.",
+            "A média nacional é irrelevante para a formulação de políticas locais."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Você foi encarregado de mapear os \"potenciais educativos\" ao redor de uma escola, conforme a metodologia descrita no texto. Quais elementos devem ser priorizados nesse mapeamento?",
+        "alternatives": [
+            "Identificação de equipamentos e oportunidades culturais, esportivas e de acesso à internet no entorno da escola, além de espaços de participação promovidos pelo município.",
+            "Avaliação exclusiva da infraestrutura interna da escola e do estoque de material didático.",
+            "Levantamento apenas das opiniões dos professores sobre mudanças curriculares.",
+            "Contagem do número de alunos matriculados em tempo integral sem considerar o entorno."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante conclui: \"Como as entrevistas cobriram 30% dos responsáveis, isso prova que apenas 30% da população considera a expansão da educação integral uma prioridade.\" Qual é o equívoco desse raciocínio?",
+        "alternatives": [
+            "Assumir que uma amostra de 30% é necessariamente pequena e, por isso, sem validade estatística.",
+        "Achar que entrevistas não podem revelar prioridades por serem respostas subjetivas.",
+        "Acreditar que a prioridade da educação integral depende exclusivamente da opinião dos responsáveis e não das políticas públicas.",
+        "Confundir a proporção da amostra entrevistada (30% dos responsáveis) com a proporção de apoio na população; não se pode inferir diretamente que só 30% apoiam."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Compare a primeira fase (2011–2016) e a segunda fase (a partir de 2023) do programa Bolsa Verde. Qual descrição captura melhor a mudança de foco identificada no texto?",
+        "alternatives": [
+            "Passou-se de um programa voltado principalmente ao complemento de renda por ações pontuais de conservação para famílias em extrema pobreza, para um programa com caráter socioeconômico e ambiental mais integrado, destinado a unidades de conservação e inclusão socioprodutiva.",
+            "O programa deixou de ser regional e passou a ser exclusivamente urbano e industrial.",
+            "Houve apenas uma mudança na frequência do pagamento (trimestral para mensal), mantendo as mesmas ações.",
+            "O programa mudou de uma política de proteção ambiental para uma política de entrega de terras e reforma agrária."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se a frequência de enchentes aumentar nas comunidades ribeirinhas atendidas pelo Bolsa Verde, qual medida de política pública, coerente com os problemas destacados no texto, seria mais imediata e eficaz para reduzir vulnerabilidades?",
+        "alternatives": [
+            "Aumentar exclusivamente o valor do pagamento trimestral, sem alterar as ações de assistência técnica e infraestrutura.",
+            "Reforçar somente a fiscalização ambiental, ampliando penalidades para práticas degradantes.",
+            "Investir em infraestrutura sanitária adaptada (por exemplo, soluções compatíveis com palafitas) e em sistemas de notificação e resposta rápida a acidentes naturais.",
+            "Transferir em massa as comunidades para áreas urbanas sem considerar posse de terra, modos de vida ou apoio técnico."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considere a proposta de expandir o Bolsa Verde apenas dobrando o pagamento trimestral e eliminando as ações de assistência técnica e inclusão socioprodutiva para reduzir custos administrativos. Qual é a principal limitação dessa proposta, segundo os princípios expostos no texto?",
+        "alternatives": [
+            "A proposta conflitaria diretamente com os Objetivos de Desenvolvimento Sustentável, tornando-a ilegal em nível internacional.",
+            "Ao suprimir assistência técnica e apoio à qualificação, a proposta compromete a sustentabilidade ambiental e o desenvolvimento local, pois o incentivo em renda sozinho pode ser insuficiente para práticas sustentáveis.",
+            "Dobrar o pagamento resolveria todos os problemas de vulnerabilidade, portanto a crítica é apenas ideológica.",
+            "Eliminar custos administrativos aumentaria a eficiência sem impacto nas metas do programa."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Na gestão do voluntariado, o texto ressalta diferenças de motivação entre voluntariado corporativo e participação cidadã (ex.: orçamento participativo). Qual afirmação é mais útil para orientar a gestão desses grupos?",
+        "alternatives": [
+            "Não há diferenças relevantes; todos os voluntários têm as mesmas motivações e devem ser geridos da mesma forma.",
+            "Só a faixa etária dos voluntários importa para definir as estratégias de gestão.",
+            "O voluntariado corporativo tende a ser influenciado por incentivos da empresa e por objetivos de desenvolvimento profissional, enquanto a participação cidadã costuma derivar de compromisso cívico e interesses locais; portanto, exigem estratégias de gestão distintas.",
+            "Voluntariado corporativo é sempre menos comprometido que o voluntariado cidadão, e por isso merece menor investimento."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um aluno afirma: \"Como o texto descreve articulação entre governos, ONGs, universidades e empresas, isso significa que a expansão dessas parcerias conduz necessariamente a maior centralização do poder na gestão pública.\" Qual é o equívoco nessa conclusão?",
+        "alternatives": [
+            "Confundir coordenação em rede com centralização; parcerias podem distribuir responsabilidades e fortalecer arranjos descentralizados.",
+            "Negar que o Estado tenha um papel relevante na mobilização e articulação dessas parcerias.",
+            "Achar que parcerias sempre substituem o setor privado nas políticas públicas.",
+            "Assumir que ONGs e universidades nunca participam voluntariamente de políticas públicas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Você deve propor indicadores para avaliar a implementação da educação integral conforme a abordagem de \"potenciais educativos\" do texto. Qual conjunto de indicadores está mais alinhado com essa abordagem?",
+        "alternatives": [
+            "Somente resultados em testes padronizados e indicadores de desempenho curricular.",
+            "Somente o número de voluntários mobilizados e o valor do investimento privado no entorno escolar.",
+            "Indicadores exclusivamente macro, como PIB regional e dados censitários sem relação com mapeamento local.",
+            "Conjunto que combine cobertura de tempo integral, existência e uso de equipamentos culturais/esportivos e acesso à internet no entorno, participação comunitária e medidas de bem-estar e aprendizado dos estudantes."
+        ],
+        "correct_answer_index": 3
+    }
+]

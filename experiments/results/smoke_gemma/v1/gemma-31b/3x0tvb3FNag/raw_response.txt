@@ -1,0 +1,34 @@
+```json
+[
+    {
+        "stem": "De acordo com o texto, a 'função redentora' da educação escolar é criticada por qual motivo principal?",
+        "alternatives": [
+            "Por acreditar que o fracasso escolar é fruto exclusivo da falta de mérito ou dom natural do aluno.",
+            "Por propor que a educação seja um instrumento de luta de classes baseado em teorias marxistas.",
+            "Por tratar problemas estruturais da sociedade capitalista, como a desigualdade, como se fossem meras distorções corrigíveis apenas pela escola.",
+            "Por priorizar a formação técnica e a produtividade em detrimento da formação política do cidadão."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto menciona que a política educacional neoliberal no Brasil promoveu uma 'inclusão excludente'. O que caracteriza esse processo?",
+        "alternatives": [
+            "A total exclusão das classes populares do sistema de ensino para favorecer a elite político-econômica.",
+            "A ampliação do acesso à escola pública acompanhada por uma queda na qualidade do ensino, priorizando a certificação em vez da cidadania.",
+            "A substituição completa da escola pública por instituições privadas de ensino durante a década de 90.",
+            "A implementação de uma pedagogia centrada no desenvolvimentismo nacionalista para excluir a influência estrangeira."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considerando a perspectiva da sociologia da educação apresentada, por que a escola é definida como uma 'instituição moderna'?",
+        "alternatives": [
+            "Porque ela é a primeira instituição a surgir na história humana para garantir a humanização do indivíduo.",
+            "Porque ela mantém a neutralidade ideológica, permitindo que qualquer aluno construa seus próprios valores independente de sua classe social.",
+            "Porque ela surgiu para substituir definitivamente a família e a igreja como as únicas fontes de saber humano.",
+            "Porque sua criação está vinculada a mudanças profundas da modernidade, como a industrialização, o capitalismo e o fortalecimento dos estados nacionais."
+        ],
+        "correct_answer_index": 3
+    }
+]
+```

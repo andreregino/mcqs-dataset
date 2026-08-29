@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Considere uma matriz de rotação tridimensional R que representa uma rotação em torno de um eixo fixo. Sabendo que R é ortogonal e seu determinante é +1, qual das seguintes afirmações está correta?",
+    "alternatives": [
+      "A matriz inversa de R é igual à sua transposta.",
+      "O determinante de R pode ser -1 se a rotação for no sentido horário.",
+      "A matriz R altera o comprimento dos vetores após a transformação.",
+      "R só é válida para rotações em torno do eixo Z."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em uma aplicação prática, um engenheiro precisa modelar o movimento de abertura de uma porta que gira em torno de seu batente (eixo fixo). Considerando as matrizes de rotação apresentadas, qual matriz seria a mais adequada para representar a rotação da porta em torno do batente se este corresponde ao eixo Z?",
+    "alternatives": [
+      "A matriz com elementos \n[[cos θ, -sin θ, 0], [sin θ, cos θ, 0], [0, 0, 1]]",
+      "A matriz com elementos \n[[1, 0, 0], [0, cos θ, -sin θ], [0, sin θ, cos θ]]",
+      "A matriz com elementos \n[[cos θ, 0, sin θ], [0, 1, 0], [-sin θ, 0, cos θ]]",
+      "Qualquer matriz de rotação serve para representar a rotação"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao definir um vetor deslocamento angular como δω = δφ · versor K, associando-o ao movimento de rotação infinitesimal, qual seria a correlação correta entre as coordenadas transformadas (X', Y') e as originais (X, Y) para δφ muito pequeno?",
+    "alternatives": [
+      "X' ≈ X - δφ Y e Y' ≈ Y + δφ X",
+      "X' ≈ X + δφ Y e Y' ≈ Y - δφ X",
+      "X' ≈ X + cos(δφ) Y e Y' ≈ Y + sin(δφ) X",
+      "X' ≈ cos(δφ) X - sin(δφ) Y e Y' ≈ sin(δφ) X + cos(δφ) Y"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analise a seguinte afirmação: \"A combinação de três rotações sucessivas em torno dos eixos Z, X' e Z'' (eixos rotacionados) com ângulos de Euler φ, θ e ψ, respectivamente, gera uma matriz de rotação geral.\" Por que a ordem das rotações é crucial para o resultado final?",
+    "alternatives": [
+      "Porque rotações tridimensionais não são comutativas e a ordem altera o resultado final.",
+      "Porque as rotações em torno dos eixos X e Z são idênticas, tornando a ordem irrelevante.",
+      "Porque o resultado final depende apenas do maior ângulo, independentemente da ordem.",
+      "Porque só a última rotação é responsável pela posição final."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Suponha que dois vetores ℓR1 e ℓR2 em um sistema tridimensional sejam submetidos a uma rotação representada por uma matriz R. Sabendo que a rotação preserva normas e ângulos, qual propriedade deve ser obrigatoriamente satisfeita para os vetores transformados RℓR1 e RℓR2?",
+    "alternatives": [
+      "O produto escalar de RℓR1 e RℓR2 é igual ao produto escalar de ℓR1 e ℓR2.",
+      "A soma dos comprimentos dos vetores aumentou após a rotação.",
+      "O ângulo entre RℓR1 e RℓR2 foi invertido, pois a rotação altera sim o ângulo.",
+      "Os vetores RℓR1 e RℓR2 ficaram paralelos após a rotação."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando um objeto rígido inicialmente alinhado com um sistema de coordenadas fixo (X, Y, Z), um referencial anexado ao objeto (X', Y', Z') passa por três rotações sucessivas definidas pelos ângulos de Euler fî, θ e ψ. Se um estudante aplicar essas rotações em ordem inversa, quais as consequências para a representação final da matriz de rotação e para a posição do objeto?",
+    "alternatives": [
+      "A matriz final de rotação será diferente e o objeto não ficará alinhado da mesma forma, pois rotações em três dimensões não são comutativas.",
+      "A matriz final é a mesma, pois basta fazer as três rotações para alinhar o objeto, indepentendentemente da ordem.",
+      "A rotação final será invertida, alinhando o objeto de maneira oposta à esperada.",
+      "A matriz final vai tratar os ângulos como escalar e se cancelar, não havendo rotação efetiva."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma que todo vetor velocidade angular em um corpo rígido pode ser expresso unicamente como ω = (dθ/dt) * K, considerando que o eixo de rotação é sempre o eixo Z. Avalie o raciocínio do estudante em relação a rotações gerais descritas no texto.",
+    "alternatives": [
+      "O raciocínio é simplificado e é válido apenas para rotações uniaxiais em torno do eixo Z, não para rotações gerais com vários eixos.",
+      "O raciocínio está correto, pois todo movimento de rotação pode ser reduzido ao eixo Z.",
+      "O estudante ignora que o vetor velocidade é sempre nulo em rotações.",
+      "A forma geral da velocidade angular não envolve derivadas de ângulos de Euler, portanto o raciocínio está equivocado."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Seja um vetor escalar e um vetor vetorial em um sistema tridimensional. A partir do texto, como a transformação por rotação afeta esses diferentes tipos de grandezas?",
+    "alternatives": [
+      "Um escalar permanece inalterado (invariante), enquanto um vetor se transforma pela matriz de rotação correspondente.",
+      "Ambos, escalar e vetor, se transformam pela matriz de rotação.",
+      "Nenhuma grandeza muda com a rotação.",
+      "Escalares mudam de valor e vetores permanecem inalterados."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um corpo rígido sofre três rotações consecutivas, definidas pelos ângulos de Euler φ, θ e ψ, resultando na matriz de rotação geral. Considere que as taxas instantâneas desses ângulos sejam dadas por dφ/dt, dθ/dt e dψ/dt. Analise a expressão correta do vetor velocidade angular ω associada a essas rotações.",
+    "alternatives": [
+      "ω = (dφ/dt)K + (dθ/dt)I' + (dψ/dt)K', onde I' e K' são versores relacionados à orientação do corpo após rotações anteriores.",
+      "ω = (dφ/dt)I + (dθ/dt)J + (dψ/dt)K, pois os versores permanecem fixos no sistema original.",
+      "ω = (dφ/dt)K, visto que as outras taxas sao irrelevantes.",
+      "ω = zero, porque as rotações constantes nao geram velocidade angular."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante o estudo de combinação de rotações, o texto sugere que a matriz transposta da matriz de rotação corresponde à matriz inversa. Explique a implicação prática desse fato para a inversão da rotação aplicada a um sistema de coordenadas.",
+    "alternatives": [
+      "Aplicar a matriz transposta é equivalente a inverter a rotação, retornando à posição original do sistema.",
+      "A matriz transposta apenas reflete a matriz, sem relação com a rotação inversa.",
+      "A matriz inversa não existe para matrizes de rotação, pois elas não são invertíveis.",
+      "A matriz inversa inverte apenas os componentes X e Y, mantendo Z constante."
+    ],
+    "correct_answer_index": 0
+  }
+]

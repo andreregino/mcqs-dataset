@@ -1,0 +1,57 @@
+[
+  {
+    "stem": "Considerando as interações intermoleculares descritas no texto, por que a molécula de dióxido de carbono (CO₂) é considerada apolar, apesar de apresentar ligações covalentes polares?",
+    "alternatives": [
+      "Porque a soma vetorial dos momentos de dipolo das ligações é igual a zero devido à sua geometria linear simétrica.",
+      "Porque o oxigênio e o carbono possuem eletronegatividades iguais, tornando as ligações não polares.",
+      "Porque as cargas parciais nas ligações são iguais em magnitude e sinal, cancelando-se mutuamente.",
+      "Porque as ligações covalentes do CO₂ são todas apolares, sem diferença de eletronegatividade.",
+      "Porque a molécula possui ligações iônicas que anulam as polaridades internas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No processo de dissolução do cloreto de sódio (NaCl) em água, como ocorre a interação entre os íons e as moléculas de água segundo o texto?",
+    "alternatives": [
+      "Os íons Na⁺ são circundados pelas partes negativas das moléculas de água (oxigênio), enquanto os íons Cl⁻ são cercados pelas partes positivas (hidrogênios).",
+      "Os íons Na⁺ e Cl⁻ se dissolvem independentemente, sem interagir diretamente com as moléculas de água.",
+      "As moléculas de água atraem tanto os íons Na⁺ quanto os Cl⁻ com suas partes positivas, formando complexos neutros.",
+      "Os íons Na⁺ são circundados pelas partes positivas da água (hidrogênios), e os Cl⁻ pelas partes negativas (oxigênio).",
+      "Os íons se unem entre si formando partículas maiores dentro da água, pois não interagem com ela."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Entre as seguintes afirmações sobre as interações entre moléculas polares, qual melhor explica a relação entre o tamanho dos átomos participantes e o ponto de ebulição apresentado no texto?",
+    "alternatives": [
+      "Quanto maior o tamanho dos átomos nas moléculas polares, maior a superfície carregada e maior a intensidade das interações intermoleculares, elevando o ponto de ebulição.",
+      "Quanto maior o tamanho dos átomos, menor é a polaridade da molécula, reduzindo o ponto de ebulição.",
+      "O tamanho dos átomos não influencia nas forças intermoleculares, que dependem apenas da eletronegatividade relativa.",
+      "Moléculas com átomos maiores sempre possuem ligações de hidrogênio, o que aumenta o ponto de ebulição independentemente da polaridade.",
+      "Moléculas com átomos pequenos têm pontos de ebulição maiores devido à maior mobilidade dos dipolos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "A ligação de hidrogênio foi destacada como uma interação especial no texto. Em quais situações ela ocorre, e qual é sua consequência principal para propriedades físicas da substância?",
+    "alternatives": [
+      "Ocorre quando o hidrogênio está ligado a flúor, oxigênio ou nitrogênio, aumentando significativamente a força atrativa entre moléculas e elevando o ponto de ebulição.",
+      "Acontece em todas as moléculas que possuem ligações covalentes polares, tornando as substâncias apolares e baixando o ponto de ebulição.",
+      "Surge apenas em moléculas apolares com dipolos temporários, gerando interações muito fracas e baixos pontos de ebulição.",
+      "A ligação de hidrogênio ocorre só em moléculas iônicas dissolvidas em água, facilitando a dissolução de sais.",
+      "É uma interação exclusiva de moléculas apolares grandes e resulta na diminuição da temperatura de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Quanto às forças intermoleculares entre moléculas apolares, qual das afirmativas a seguir representa corretamente o mecanismo principal dessas interações e sua relação com o ponto de ebulição, conforme o texto?",
+    "alternatives": [
+      "São forças de dipolo induzido causadas por distorções temporárias da nuvem eletrônica, que aumentam com o tamanho da superfície molecular, elevando o ponto de ebulição.",
+      "São interações fortes causadas por dipolos permanentes fixos, presentes em todas as moléculas apolares.",
+      "Não existem interações significativas entre moléculas apolares, sendo todas gasosas em condições ambientais.",
+      "Essas forças dependem exclusivamente da diferença de eletronegatividade entre os átomos, similar às ligações covalentes polares.",
+      "São interações que ocorrem apenas quando moléculas apolares se ionizam temporariamente, gerando íons livres na solução."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,19 @@
+[Música]
+
+Olá! Dando continuidade às nossas aulas da disciplina de Química Inorgânica, hoje vamos falar sobre os elementos do grupo 13 e 14, abordando suas propriedades e formas de obtenção.
+
+Nas aulas passadas, discutimos os elementos da metade da tabela periódica, ou seja, os metais alcalinos e os metais alcalinoterrosos. Hoje, daremos um salto em direção aos grupos 13 e 14. Nesse contexto, lembramos que os elementos que discutimos antes pertencem aos grupos s, sendo que os elementos do grupo 1 têm um elétron na camada de valência (s1) e os do grupo 2 têm dois elétrons (s2). Já os elementos dos grupos 13 e 14 têm a configuração eletrônica do tipo ns2 np1 e ns2 np2, respectivamente, apresentando uma grande diferença em relação aos grupos discutidos anteriormente. 
+
+Um aspecto interessante é que todos os elementos do grupo 13, exceto o boro, são metálicos, e o boro é considerado um semimetal. Esses elementos podem apresentar uma carga de +3 e possuem raios atômicos pequenos, formando ligações covalentes. Retomamos a regra do tamanho dos cátions: elementos com raios menores se ligam a ânions maiores, resultando em compostos com caráter covalente acentuado.
+
+O gálio, por exemplo, pode apresentar o estado de oxidação +1, devido ao que chamamos de efeito "parcialmente inerte". Essa configuração resulta na dificuldade em perder um elétron do orbital p1, mantendo intactos os elétrons da camada s2. O raio do gálio é semelhante ao do alumínio, resultando em semelhanças na química desses dois elementos.
+
+Passando para o grupo 14, onde encontramos carbono, silício, germânio, estanho e chumbo, notamos que a diversidade de propriedades é ainda maior. Aqui, o carbono e o silício são semimetais, enquanto o germânio, estanho e chumbo são metais. O estado de oxidação mais comum para esses elementos é +4. O carbono, por exemplo, pode formar o CO2 e outros compostos.
+
+O carbono pode ser obtido como negro de fumo, através da combustão incompleta de hidrocarbonetos, ou como coque, um carvão mineral obtido a alta temperatura na ausência de ar. O silício, por sua vez, pode ser obtido a partir do óxido de silício, liberando oxigênio e resultando em silício metálico.
+
+Chegando ao germânio, este pode ser purificado pelo método de zone refining, onde impurezas se deslocam para as extremidades de uma barra metálica aquecida, permitindo a remoção das partes impuras. O chumbo, obtido principalmente de seu minério, a galena, pode ser isolado reagindo com carbono ou hidrogênio.
+
+Em termos de propriedades químicas, é importante sempre referir-se à tabela periódica para visualizarmos a posição dos elementos. Isso facilita a compreensão de reações químicas e propriedades dos elementos.
+
+[Música]

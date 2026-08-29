@@ -1,0 +1,39 @@
+**Aula 4 - Difração - Partes 1 a 4**
+
+Agora, considerando que eu tenho um número muito grande de fendas, a dimensão total da minha grade corresponderá a {n} fendas, distantes {d}. Assim, meu {a} corresponde ao número de fendas, e o espaçamento é {d} vezes {e} no do ângulo do primeiro mínimo. Como o ângulo é muito pequeno, posso aproximar {e} no do ângulo pequeno pelo próprio ângulo, lembrando que isso só vale para o ângulo expresso em radianos. Com isso, eu obtenho a largura da minha linha. Na realidade, a largura é {l} e, obviamente, você vê que quanto maior o número de fendas, menor será a largura. Isso faz com que a linha fique mais estreita. Essa é exatamente a propriedade que se explora ao medir um comprimento de onda.
+
+Especificamente aqui, eu calculei a geometria para uma determinada situação e há uma relação geral que é válida para o cosseno. Temos uma visão de cima de um observador olhando uma montagem de uma fonte luminosa emitindo luz e passando por uma grade. No centro do círculo, o observador pode variar o ângulo de observação em relação à posição da grade. Ao observar no telescópio, ele verá ou não verá a franja de difração. Assim, ele poderá determinar o comprimento de onda correspondente a essa linha aqui.
+
+A representação do que ele verá está ilustrada nas quatro linhas da faixa visível do espectro do átomo de hidrogênio. As linhas máximas estão representadas de forma central e branca para vocês, seguidas dos máximos de primeira ordem do violeta até o vermelho. As mesmas quatro linhas estão repetidas na segunda ordem. As três primeiras linhas estão na ordem 4, mas a terceira não foi desenhada porque ficou encavalada, uma parte em cima da segunda e outra em cima da quarta. 
+
+Por que não temos a linha vermelha na ordem 4? Para essa grade em específico, a linha vermelha daria um ângulo acima de 90 graus. Portanto, ao colocar na relação, o comprimento de onda vermelho acabaria gerando um ângulo impossível, acima de um, o que não existe. Essa linha vermelha não aparece aqui. O mesmo exemplo se aplica às linhas observadas em uma montagem semelhante para as linhas de emissão do átomo de cádmio.
+
+Para melhor entender, tenho um esquema que mostra o que estudamos para a dupla fenda na aula passada. Aqui, há interferência e os vários máximos e mínimos das franjas de interferência no caso da dupla fenda. À direita, temos uma única fenda, e exatamente o perfil da difração. Por último, observamos os vários picos quando a luz incide em uma grade de difração. Essa figura permite rever cada um dos casos específicos e notar semelhanças e diferenças. 
+
+Ainda sobre redes de difração, gostaria de mencionar duas propriedades. Uma delas é a dispersão, que é definida como a razão entre a distância angular de desvio e a diferença angular para comprimentos de onda próximos. Assim, é definida como a separação angular dividida pela diferença dos comprimentos de onda de duas linhas. Quanto maior a separação angular, maior a dispersão para esse intervalo de comprimentos de onda.
+
+Como dissemos, a relação obtida para cada ordem entre o comprimento de onda e a distância entre as fendas é {λ} = {d} sen(θ). Posso derivar essa expressão, obtendo {λ} em função de {θ} e também como varia a cada intervalo infinitesimal de {λ}. Na realidade, se invertermos e considerarmos diferenças finitas, podemos inverter essa expressão e obter {dθ} sobre {dλ}, em função da ordem dada sua difração e do espaçamento entre as fendas da rede.
+
+Isso caracteriza a dispersão. Quanto maior a ordem, maior é a dispersão. Quanto menor o espaçamento entre as fendas, maior é a dispersão. Notamos isso ao observar os mesmos comprimentos de onda na faixa visível. Para a primeira ordem, o desvio angular aqui é menor do que na segunda ordem, e menor do que na quarta ordem. O desvio angular se abre mais para o mesmo {Δλ}.
+
+Podemos também definir a resolução de uma rede, caracterizada pela capacidade de resolver dois comprimentos de onda próximos, no sentido de distinguir as linhas de dois comprimentos de onda. A resolução é definida como {ε} = {Δλ}/ {λ}.
+
+Lembre-se que o ângulo de largura de cada linha proveniente de uma fenda é calculado através da relação que citamos. Substituindo o valor dessa largura angular na definição da dispersão, usando a mesma relação de {Δλ} na definição da resolução, obtemos uma relação simples para resolução, que depende apenas do número de fendas e da ordem considerada.
+
+Para entender melhor a dispersão e a resolução, mostro aqui gráficos com duas linhas para três redes diferentes. Elas diferem pelo espaçamento ou pelo número de ranhuras ou fendas. Vamos olhar primeiro a rede A e a rede B. As duas linhas estão separadas pela mesma distância angular, correspondendo aos mesmos ângulos. A diferença é que para a rede B, eu tenho uma resolução melhor, pois as linhas são mais estreitas do que no caso da rede A. Ambas têm a mesma dispersão porque possuem a mesma abertura angular, porém a rede B apresenta uma resolução superior.
+
+Agora, para a rede C, observo que tenho uma maior dispersão, conseguindo separar essas linhas mais do que nas redes A e B. Resumindo, a rede C tem as linhas mais estreitas, oferecendo maior resolução, e essa rede é a que apresenta maior dispersão.
+
+Por fim, gostaria de abordar um fenômeno de difração, mas agora em raios na faixa do visível, fazendo considerações sobre a possibilidade de difração de ondas eletromagnéticas na faixa dos raios-x. Os raios-x têm um comprimento de onda da ordem de {10^{-10}} metros, ou seja, na ordem de grandeza de dimensões atômicas. Para observar um fenômeno de difração de raios-x, eu precisaria fazer fendas com essa ordem de grandeza, o que é impossível.
+
+No entanto, no início do século 20, os físicos estudaram as características do raios-x. Um físico alemão chamado Max von Laue sugeriu o uso de cristais para observar a difração dos raios-x. A ideia é que, ao fazer incidir raios-x nos cristais, você poderá observar o fenômeno de difração, pois o espaçamento entre os átomos em uma rede cristalina é da ordem do comprimento de onda dos raios-x.
+
+Assim, os experimentos foram realizados. Quando a onda eletromagnética na faixa dos raios-x chega a um cristal, os átomos vibram e emitem luz em todas as direções. Cada átomo do cristal funciona como uma fonte secundária. As ondas espalhadas pelos átomos sofrerão interferência construtiva quando satisfizerem relações bem definidas em relação aos planos cristalinos, que são planos imaginários passando pelos átomos da rede.
+
+A condição de interferência construtiva foi deduzida pelos Bragg, pai e filho, considerando uma construção geométrica simples, exemplificada na figura. Tendo um plano cristalino e outro plano em relação a ele, a diferença de caminho entre a onda refletida pelo plano superior e a do plano inferior precisa ser um múltiplo inteiro de comprimentos de onda para observar a interferência construtiva. A diferença de caminho é dada por {d} sen(θ) para a condição da interferência construtiva.
+
+Por último, ressalto que o ângulo {θ} na cristalografia é determinado em relação ao plano dos átomos, e não pela normal, como é comum. O prêmio Nobel de Física foi concedido a esses físicos pelo uso da difração de raios-x para estudar estruturas cristalinas, um feito notável.
+
+Agora, um resumo: começamos a estudar o fenômeno de difração por uma única fenda e depois exploramos a dupla fenda. Passamos a analisar a difração em muitas fendas, especificamente em relação às redes de difração e suas propriedades. Abordamos como medir comprimentos de onda, a resolução, a dispersão das redes e, finalmente, a importância da difração de raios-x, explorando o espaçamento atômico em cristais.
+
+Muito obrigado e até a próxima!

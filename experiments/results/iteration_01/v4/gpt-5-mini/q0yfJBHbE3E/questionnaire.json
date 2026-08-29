@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um município com recursos limitados pretende implementar a educação integral nas escolas públicas. Com base no estudo de caso dos 'Guias de Potenciais Educativos', qual estratégia está mais alinhada com as recomendações apresentadas?",
+    "alternatives": [
+      "Realizar mapeamento dos potenciais locais (equipamentos culturais, clubes, bibliotecas, serviços de saúde) e articular parcerias com saúde, cultura, esporte e terceiro setor para complementar a oferta escolar.",
+      "Expandir uniformemente a jornada escolar em todas as escolas sem diagnóstico local, priorizando velocidade de implementação.",
+      "Transferir a execução do ensino integral para instituições privadas via contratos, esperando que o mercado resolva as demandas locais.",
+      "Concentrar-se exclusivamente no reforço do conteúdo curricular dentro da sala de aula, sem articular com serviços do território."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao analisar a mudança da primeira para a segunda fase do programa Bolsa Verde, qual interpretação melhor explica o novo foco declarado do programa?",
+    "alternatives": [
+      "O programa passou a priorizar pagamentos diretos sem vínculos a outras ações de apoio socioambiental.",
+      "A segunda fase integra objetivos socioeconômicos e ambientais, apoiando famílias em unidades de conservação com renda, assistência técnica e inclusão socioprodutiva.",
+      "O objetivo principal da segunda fase é abrir áreas de conservação à exploração comercial para gerar emprego.",
+      "A nova fase restringe o atendimento exclusivamente a populações urbanas em situação de vulnerabilidade."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Pesquisas indicaram que uma parcela dos responsáveis classificou a ampliação do tempo integral como prioridade. Como essa evidência deve ser usada na formulação de políticas públicas educacionais?",
+    "alternatives": [
+      "Como indicação relevante que deve orientar o debate público e as metas, mas complementada por outros dados, consultas e análises de viabilidade.",
+      "Como um mandato definitivo para implementar imediatamente a expansão em toda a rede sem estudos adicionais.",
+      "Ignorando-a por não representar a maioria absoluta, pois apenas a maioria plena justificaria mudanças.",
+      "Realocando imediatamente todo o orçamento educacional para ampliar o tempo integral, deixando de lado outras políticas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando os Objetivos de Desenvolvimento Sustentável e o desenho do Bolsa Verde, qual ação integrada promoveria melhor os objetivos do programa?",
+    "alternatives": [
+      "Focar exclusivamente em projetos de mitigação de carbono e mercados de carbono, sem ações de transferência de renda ou formação local.",
+      "Priorizar indiscriminadamente o crescimento econômico local por meio de exploração de recursos, sem critérios ambientais.",
+      "Combinar transferência de renda com assistência técnica, extensão socioambiental, conservação e inclusão socioprodutiva para fortalecer desenvolvimento local sustentável.",
+      "Implementar apenas campanhas de reciclagem urbana como principal solução para reduzir desigualdades e proteger biomas distantes."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Para gerir voluntariado em parcerias entre governo, empresas e sociedade civil, qual abordagem gerencial é mais coerente com as observações do texto sobre motivações distintas dos voluntários?",
+    "alternatives": [
+      "Tratar todos os voluntários da mesma forma independentemente de motivação ou origem, para simplificar processos.",
+      "Apostar exclusivamente em divulgação online e redes sociais, presumindo que visibilidade gera engajamento efetivo e compromisso.",
+      "Delegar completamente a mobilização ao setor privado, já que o voluntariado corporativo dispensaria a ação estatal.",
+      "Diferenciar estratégias por perfil (voluntariado corporativo vs. cidadão, faixas etárias), oferecer formação, caminhos de participação e gestão sensível às motivações."
+    ],
+    "correct_answer_index": 3
+  }
+]

@@ -1,0 +1,25 @@
+E aí, [Música]! Hoje vamos falar sobre sistemas embarcados, focando na introdução do desenvolvimento de sistemas como o Arduino e na relação com sistemas ciberfísicos.
+
+Um sistema ciberfísico, ou CPS (do inglês Cyber-Physical System), é uma integração que envolve computação, redes de comunicação e processos físicos. Essa computação é utilizada para resolver nossas demandas físicas. Os sistemas ciberfísicos são muito semelhantes à Internet das Coisas (IoT). Eles são constituídos por elementos básicos, como sensores e atuadores. Os sensores atuam como os "olhos" do sistema, indicando o que está acontecendo, enquanto os atuadores executam ações, como ligar ou desligar um dispositivo.
+
+Os sistemas ciberfísicos estão presentes em muitos ambientes, desde esteiras até caldeiras, onde realizam processos automaticamente. O grande diferencial, hoje em dia, é a presença da internet, que permite que esses sistemas se comuniquem entre si.
+
+O sistema embarcado, também denominado sistema embutido ou microprocessador dedicado, é essencial para o funcionamento de vários dispositivos. Exemplos comuns incluem controles remotos, que contêm processadores e memória dedicados a funções específicas, como ligar a TV ou mudar de canal. 
+
+Um termo relevante que mencionamos é "firmware", que é o software dedicado que é carregado em um sistema embarcado. O firmware é mais restrito em comparação ao software convencional, pois é projetado especificamente para realizar determinadas funções.
+
+Os sistemas embarcados estão revolucionando nosso cotidiano. Por exemplo, eletrodomésticos modernos não se limitam mais a botões simples de liga/desliga; eles possuem funcionalidades programáveis que monitoram e executam tarefas, como desligar automaticamente um forno se ele estiver em funcionamento por muito tempo.
+
+Além disso, computadores modernos também dependem de sistemas embarcados. Cada um deles desempenha sua função para permitir que o usuário desenvolva projetos e ideias.
+
+Falando em desenvolvimento, o Arduino é uma plataforma open-source para prototipagem eletrônica que facilita a criação de projetos. Surgiu em 2005, com o objetivo de permitir que iniciantes programassem microcontroladores com facilidade, sem a necessidade de um longo período de estudos para realizar tarefas simples, como acender um LED.
+
+A popularidade do Arduino se deve também à sua vasta comunidade, que contribui com tutoriais e códigos já prontos, facilitando ainda mais a aprendizagem. Essa plataforma é expansiva e permite não apenas que os usuários interajam com diferentes microcontroladores, mas também que realizem modificações e avancem em seus conhecimentos.
+
+Um exemplo prático de código que muitos iniciantes utilizam é o exemplo de "Blink", que faz um LED piscar. O código básico é simples e permite que, ao modificá-lo, os usuários aprendam mais sobre programação com microcontroladores e o controle de saídas digitais.
+
+Em uma aplicação simples, o código inicial define um pino de saída e, em um loop, acende e apaga o LED em intervalos de um segundo.
+
+Com o tempo, você pode expandir esses códigos, adicionar botões para interação e fazer com que o LED responda ao estado do botão, ampliando as funcionalidades dos projetos.
+
+Obrigado pela atenção e até a próxima aula! Tchau, tchau! [Música]

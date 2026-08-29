@@ -1,0 +1,15 @@
+{
+  "prompt": "v9",
+  "model": "kimi-k2.5",
+  "video_id": "3x0tvb3FNag",
+  "n_questions_requested": 10,
+  "n_questions_generated": 10,
+  "generation_time_ms": 133893,
+  "warnings": [],
+  "token_usage": {
+    "prompt_tokens": 4324,
+    "completion_tokens": 4844,
+    "total_tokens": 0
+  },
+  "timestamp": "2026-03-16T12:24:52.126050"
+}

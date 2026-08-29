@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "O texto estabelece que o processo educativo é fundamentalmente um processo de humanização. Sob essa perspectiva sociológica, qual é o elemento essencial que diferencia o simples fato biológico de um ser humano do estado de 'ser humano' plenamente desenvolvido socialmente, conforme a autora?\n\nA capacidade de reproduzir instintivamente os comportamentos necessários à sobrevivência biológica, independente do ambiente social.\nB. A aquisição de consciência crítica sobre a realidade social e a capacidade de atuar na sua transformação ao longo da história.\nC. O cumprimento dos papéis sociais predefinidos pela família e pelo clã desde o nascimento, garantindo a ordem social.\nD. O desenvolvimento completo das estruturas cognitivas, o que é inerente à maturidade física, independentemente da interação cultural.",
+    "alternatives": [
+      "A capacidade de reproduzir instintivamente os comportamentos necessários à sobrevivência biológica, independente do ambiente social.",
+      "A aquisição de consciência crítica sobre a realidade social e a capacidade de atuar na sua transformação ao longo da história.",
+      "O cumprimento dos papéis sociais predefinidos pela família e pelo clã desde o nascimento, garantindo a ordem social.",
+      "O desenvolvimento completo das estruturas cognitivas, o que é inerente à maturidade física, independentemente da interação cultural."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante, ao analisar o texto, argumenta que, mesmo que a escola tenha a função de 'corrigir distorções' sociais (função redentora), ela não pode ser plenamente eficaz, pois, para a sociologia da educação, as desigualdades sociais são inerentes e estruturais ao sistema capitalista. Qual conceito sociológico sustenta essa crítica da autora à função redentora?\n\nA ideia de que a educação deve ser um mero espelho das estruturas sociais, refletindo-as sem interferir nelas.\nB. O princípio de que a escola deve focar apenas na homogeneização cultural, ignorando as especificidades históricas de cada grupo.\nC. A visão de que a correção das distorções sociais é um processo puramente moral, independente das determinações econômicas.\nD. O reconhecimento de que certas desigualdades não são falhas pontuais do sistema, mas sim componentes estruturais e constitutivos de sua lógica.",
+    "alternatives": [
+      "A ideia de que a educação deve ser um mero espelho das estruturas sociais, refletindo-as sem interferir nelas.",
+      "O princípio de que a escola deve focar apenas na homogeneização cultural, ignorando as especificidades históricas de cada grupo.",
+      "A visão de que a correção das distorções sociais é um processo puramente moral, independente das determinações econômicas.",
+      "O reconhecimento de que certas desigualdades não são falhas pontuais do sistema, mas sim componentes estruturais e constitutivos de sua lógica."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "A transição da sociedade feudal para a modernidade, marcada pela industrialização e pela ascensão do capitalismo, gerou profundas mudanças nos modos de vida e de produção. Em relação à função social da escola nesse período, qual é a correta relação de causa e efeito apresentada no texto?\n\nA. A necessidade de uma instituição especializada para a educação de jovens e crianças surgiu em resposta direta à complexificação das relações sociais e à demanda por novos papéis na sociedade industrializada.\nB. O fortalecimento dos estados nacionais ocorreu antes da industrialização, e a escola foi meramente reforçada por esse aparato político, sem necessidade de adaptação educacional.\nC. A burguesia exigiu a escola como um mecanismo de controle ideológico, e não como um meio de integração cultural, sendo este o único papel aceito na modernidade.\nD. O surgimento da escola como instituição moderna foi um fenômeno cultural isolado, não estando intrinsecamente ligado à alteração dos modos de produção.",
+    "alternatives": [
+      "A necessidade de uma instituição especializada para a educação de jovens e crianças surgiu em resposta direta à complexificação das relações sociais e à demanda por novos papéis na sociedade industrializada.",
+      "O fortalecimento dos estados nacionais ocorreu antes da industrialização, e a escola foi meramente reforçada por esse aparato político, sem necessidade de adaptação educacional.",
+      "A burguesia exigiu a escola como um mecanismo de controle ideológico, e não como um meio de integração cultural, sendo este o único papel aceito na modernidade.",
+      "O surgimento da escola como instituição moderna foi um fenômeno cultural isolado, não estando intrinsecamente ligado à alteração dos modos de produção."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O texto descreve a trajetória da educação brasileira em diferentes projetos de sociedade: o liberal/neoliberal, o desenvolvimentista/conservador e o de desenvolvimento econômico nacional e popular. Ao comparar o projeto liberal/neoliberal com o projeto de desenvolvimento econômico nacional e popular, qual é a principal divergência em termos de foco na esfera educacional?\n\nA. O projeto neoliberal foca na formação coletiva e na justiça social, enquanto o projeto nacional e popular prioriza a eficiência técnica e a certificação de mercado.\nB. O projeto desenvolvimentista/conservador visa estritamente a autonomia do Estado, enquanto o projeto neoliberal aceita a primazia das instituições privadas.\nC. O projeto nacional e popular busca a instrumentalização crítica para a transformação social, contrastando com o neoliberal, que tende a reduzir a educação a um serviço de mercado e à lógica do consumo individual.\nD. Ambos os projetos concordam em que a escola deve ser neutra, mas divergem apenas no grau de investimento público necessário para sua manutenção.",
+    "alternatives": [
+      "O projeto neoliberal foca na formação coletiva e na justiça social, enquanto o projeto nacional e popular prioriza a eficiência técnica e a certificação de mercado.",
+      "O projeto desenvolvimentista/conservador visa estritamente a autonomia do Estado, enquanto o projeto neoliberal aceita a primazia das instituições privadas.",
+      "O projeto nacional e popular busca a instrumentalização crítica para a transformação social, contrastando com o neoliberal, que tende a reduzir a educação a um serviço de mercado e à lógica do consumo individual.",
+      "Ambos os projetos concordam em que a escola deve ser neutra, mas divergem apenas no grau de investimento público necessário para sua manutenção."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considerando a análise da autora sobre o atual cenário educacional brasileiro, onde coexistem uma escola pública de qualidade questionável e uma educação privada, frequentemente de maior qualidade, é correto afirmar que a crítica sociológica apontada pelo texto reside primariamente em qual fenômeno?\n\nA. Na falência completa do sistema público, que não consegue mais promover o desenvolvimento econômico nacional em função da concorrência do mercado privado.\nB. Na consolidação de um modelo onde o acesso ao saber de qualidade se torna um fator de estratificação social, reforçando a ideia de que a educação é um bem mercantilizado e não um direito universalmente transformador.\nC. Na incapacidade das instituições privadas de cumprir seu papel de integração cultural, pois elas só atendem a um nicho de elite sem potencial de alteração estrutural.\nD. Na burocratização excessiva do sistema público, que, por si só, anula qualquer potencial de crítica social, independentemente do nível de investimento ou privatização.",
+    "alternatives": [
+      "Na falência completa do sistema público, que não consegue mais promover o desenvolvimento econômico nacional em função da concorrência do mercado privado.",
+      "Na consolidação de um modelo onde o acesso ao saber de qualidade se torna um fator de estratificação social, reforçando a ideia de que a educação é um bem mercantilizado e não um direito universalmente transformador.",
+      "Na incapacidade das instituições privadas de cumprir seu papel de integração cultural, pois elas só atendem a um nicho de elite sem potencial de alteração estrutural.",
+      "Na burocratização excessiva do sistema público, que, por si só, anula qualquer potencial de crítica social, independentemente do nível de investimento ou privatização."
+    ],
+    "correct_answer_index": 1
+  }
+]

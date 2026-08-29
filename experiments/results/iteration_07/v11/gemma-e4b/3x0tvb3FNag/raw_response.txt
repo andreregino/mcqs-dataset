@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um educador observa que, em uma comunidade carente, a escola implementa um projeto que visa, primariamente, dar acesso a programas de qualificação profissional para que os jovens consigam competir melhor no mercado de trabalho estabelecido. Ao mesmo tempo em que reconhece as injustiças sociais, este projeto não questiona a estrutura do sistema capitalista que gerou a desigualdade inicial. Qual função da educação escolar, conforme a análise sociológica do texto, está sendo predominantemente evidenciada neste cenário?",
+        "alternatives": [
+            "A função redentora, pois busca corrigir uma distorção pontual (a falta de qualificação) dentro do sistema existente. ✓",
+            "A função reprodutora, visto que, ao focar apenas na adaptação ao mercado, legitima as hierarquias sociais sem questionar sua base estrutural.",
+            "A função transformadora, pois o foco na qualificação profissional é o caminho direto para a construção de uma sociedade igualitária, conforme preconiza a teoria crítica.",
+            "A função neutra, pois o ato de oferecer treinamento profissional é um serviço técnico que não implica em endosso ou contestação das relações sociais."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considere a transição da sociedade feudal para a moderna. O texto aponta que a escola assume um papel mais institucionalizado nesse período. Se compararmos a formação educativa das classes em uma sociedade pré-moderna (como uma tribo) com a formação escolar na modernidade, qual é o principal salto conceitual que a sociologia da educação identifica? ",
+        "alternatives": [
+            "A mudança da transmissão de saberes baseada na tradição oral para a transmissão formalizada por meio de currículos escritos e padronizados. ✓",
+            "O fim da necessidade de formação social, uma vez que, na modernidade, o ser humano alcança a completude de suas características ao nascer.",
+            "A simples substituição de instituições de ensino, não havendo alteração no princípio de que o ser humano é um ser biologicamente completo em sua essência.",
+            "A primazia do poder religioso sobre o poder econômico, um fenômeno que desapareceu completamente com a consolidação do Estado nacional moderno."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante argumenta que, se a escola é uma instituição moderna, ela deve ser inerentemente um agente de progresso social e, portanto, deve ser um espaço de pura e simples transformação. Contudo, ao analisar o debate sobre a função da escola, qual erro conceitual ele comete ao ignorar as perspectivas sociológicas apresentadas no texto? ",
+        "alternatives": [
+            "Assumir que a função transformadora é automática, ignorando a necessidade de que ela seja resultado de uma teoria crítica que questione as bases estruturais da sociedade.",
+            "Confundir a ideia de 'progresso social' com a 'neutralidade ideológica', acreditando que o avanço é inerente à estrutura institucional.",
+            "Subestimar a importância da burguesia, ao focar apenas no papel da classe trabalhadora na evolução da escola.",
+            "Acreditar que o capitalismo, como sistema produtivo, é o único motor histórico capaz de gerar mudanças sociais significativas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Imagine que um país adote uma política educacional que, como no período militar, prioriza a 'racionalidade, a eficiência e a produtividade' de seus alunos, visando o desenvolvimento econômico imediato. Se essa política fosse aplicada hoje, em contraste com um projeto que se baseia na perspectiva freiriana de 'opressão e libertação', qual seria o principal risco sociológico que essa priorização de eficiência representa?",
+        "alternatives": [
+            "A aceleração do processo de humanização, pois o foco na produtividade garante o desenvolvimento completo do indivíduo no curto prazo.",
+            "A consolidação da função reprodutora, ao tratar o aluno como um mero instrumento de desenvolvimento econômico, sem desenvolver sua capacidade de questionar as estruturas que geram a opressão.",
+            "O incentivo à formação cidadã, pois a eficiência no mercado de trabalho é o principal fator de mobilidade social na contemporaneidade.",
+            "O enfraquecimento do Estado nacional, já que o foco na produtividade descentraliza o poder educacional para o mercado privado."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um crítico da educação afirma que, embora a escola pública tenha avançado em termos de acesso (ampliando o número de matrículas), ela falha em promover a cidadania plena. Ele sugere que, em vez de lutar por mais investimento estatal, o foco deveria ser adotar a qualidade oferecida pelas escolas privadas de elite, que são mais eficientes em seu modelo pedagógico. Com base na análise sociológica apresentada, qual é a crítica central à essa visão? ",
+        "alternatives": [
+            "A crítica reside no fato de que o Estado, ao se ausentar, permite que a educação se torne um serviço exclusivo para as elites, reforçando a polarização social do país.",
+            "A crítica é que a educação privada, por sua natureza de servir apenas aos interesses de consumo e competição das elites, não possui a mesma finalidade social que a educação pública.",
+            "O risco de que, ao adotar o modelo privado, o sistema público perca a sua função de ser um agente de desenvolvimento econômico nacional, conforme visto nos anos 60/70.",
+            "A dificuldade em mensurar a 'qualidade' do ensino, já que os indicadores estatísticos utilizados pela escola pública são sempre enviesados em relação aos privados."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

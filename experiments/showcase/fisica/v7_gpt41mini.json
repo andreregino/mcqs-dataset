@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Considere um vetor de posição “R” em um sistema de coordenadas e uma rotação feita pelo referencial sobre esse vetor. Qual característica não se altera após a rotação?",
+    "alternatives": [
+      "O ângulo entre o vetor R e o eixo de rotação",
+      "A magnitude (norma) do vetor R",
+      "A direção do vetor R relativa ao referencial original",
+      "A matriz representação da transformação"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante afirma que, para determinar a matriz inversa de uma matriz de rotação R, basta calcular sua matriz transposta, exceto quando o determinante for -1. Qual o equívoco nesse raciocínio?",
+    "alternatives": [
+      "Nem toda matriz transposta é inversa, só no caso de matrizes ortogonais com determinante 1 isso ocorre",
+      "A matriz inversa de uma matriz de rotação depende apenas do cálculo do determinante, não da transposta",
+      "O determinante da matriz de rotação nunca pode ser diferente de zero, mas pode ser -1, que ainda é válida",
+      "Uma matriz de rotação sempre tem determinante 0, o que impede o cálculo da inversa"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare as rotações em torno dos eixos X, Y e Z isoladamente para um mesmo ângulo θ. Qual afirmativa descreve corretamente uma diferença fundamental entre essas rotações?",
+    "alternatives": [
+      "Todas as rotações alteram a coordenada Z, pois ela é modificada em planos ortogonais ao eixo de rotação",
+      "A rotação em torno do eixo Z deixa a coordenada Z inalterada, enquanto as rotações em torno de X e Y modificam seus respectivos componentes",
+      "A rotação em torno do eixo X é semelhante a do eixo Z, ambas são apenas transposições da matriz de rotação do eixo Y",
+      "As rotações em torno dos três eixos são idênticas e independem do eixo escolhido"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Imagine que um corpo rígido sofre uma rotação mais geral descrita pelos ângulos de Euler ζ, θ e ψ. O que acontece com a velocidade angular do corpo se apenas o ângulo θ é função do tempo, e ζ e ψ permanecem constantes?",
+    "alternatives": [
+      "A velocidade angular estará completamente orientada ao longo do versor da linha nodal associada a θ",
+      "A velocidade angular será nula porque apenas um ângulo varia no tempo",
+      "A velocidade angular terá componentes nos versores associados a ζ e ψ simultaneamente",
+      "A velocidade angular dependerá apenas da derivada de ζ e ψ, pois θ não influencia"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante deseja construir um tensor de posto 2 a partir das componentes de uma grandeza vetorial. Qual procedimento está conceitualmente correto, considerando as regras de transformação sob rotações?",
+    "alternatives": [
+      "Multiplicar as componentes do vetor por um escalar invariante sob rotação",
+      "Somar as componentes do vetor com as de outro vetor para obter o tensor",
+      "Fazer o produto dos componentes de duas grandezas vetoriais formando uma matriz 3x3 que se transforma com duas matrizes de rotação",
+      "Transpor as componentes do vetor para formar uma matriz coluna que representa o tensor"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Qual das seguintes alternativas é um erro comum ao interpretar a transformação de coordenadas em uma rotação do referencial?",
+    "alternatives": [
+      "A transformação é linear e pode ser representada por uma matriz 3x3",
+      "Cada nova coordenada é uma combinação linear das coordenadas originais multiplicadas por seno e cosseno do ângulo de rotação",
+      "A coordenada no eixo de rotação muda seu valor, diferente das outras coordenadas",
+      "Rotação do referencial e rotação do vetor posição são tratados de forma análoga"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Avalie a seguinte proposição: \"O vetor velocidade angular ω de um ponto sobre um objeto em rotação é dado pela derivada do ângulo θ em relação ao tempo vezes um versor no eixo de rotação.\" Quais limitações devem ser consideradas para que essa equação seja válida?",
+    "alternatives": [
+      "Ela é válida apenas para rotações com eixos móveis e ângulos arbitrários",
+      "Ela considera somente a rotação em torno de um único eixo fixo e pequeno deslocamento angular infinitesimal",
+      "A equação só funciona se o ponto não estiver em movimento relativo ao referencial",
+      "A equação ignora o vetor posição e por isso é inválida para corpos rígidos"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considere dois vetores R1 e R2 no espaço. Após uma rotação apresentada com matriz R, o produto escalar destes vetores permanece inalterado. Qual propriedade da matriz R garante essa invariância?",
+    "alternatives": [
+      "R é uma matriz simétrica",
+      "R é uma matriz ortogonal cujo determinante é 1",
+      "R possui autovalores reais e positivos",
+      "R é uma matriz diagonalizável qualquer"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um aluno afirma que a matriz de rotação mais geral obtida via ângulos de Euler pode ser aplicada em qualquer ordem das rotações (phi, theta, psi) sem alterar o resultado final. Identifique o erro neste raciocínio.",
+    "alternatives": [
+      "As matrizes de rotação são comutativas, então a ordem das rotações não importa",
+      "A ordem das rotações altera a matriz final porque matrizes de rotação de diferentes eixos não comutam",
+      "Os ângulos de Euler são independentes, assim a ordem não afeta",
+      "A matriz resultante sempre será a identidade, independente da ordem"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Suponha que o determinante da matriz de rotação R fosse -1 em vez de 1. Qual seria a consequência física dessa situação para o sistema de coordenadas?",
+    "alternatives": [
+      "A rotação preservaria distâncias e ângulos mas não orientações, indicando reflexão ao invés de rotação pura",
+      "A transformação ainda seria uma rotação válida, pois o determinante não interfere na transformação",
+      "O sistema de coordenadas não teria transformação alguma, pois matriz com determinante negativo é impossível",
+      "A rotação invertiria o sentido do eixo Z, gerando uma nova rotação válida"
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,33 @@
+Olá, pessoal! Tudo bem? Hoje vamos ver um pouquinho sobre coordenadas e vetores no R³, que são ferramentas importantes. Afinal, já estamos trabalhando com funções de várias variáveis e o lugar onde conseguimos fazer sempre os desenhos acaba sendo no espaço cúbico R³. Assim, conseguimos ter uma noção do que está acontecendo, afinal, vivemos em um mundo de três dimensões.
+
+Vamos começar recordando que o R³ é, na verdade, um conjunto de {ternas ordenadas} de números reais, ou seja, um conjunto que contém três números reais nessa ordem estabelecida: 1º, 2º e 3º. Isso quer dizer que, além de serem ordenados, os números são reais. Denotamos esse conjunto como R³, onde os elementos são {x, y, z}, sendo que os três números que aparecem são números reais. Por exemplo, (2, 1, 3) é um elemento de R³, assim como (1, 2, 3). A ordem é importante para nós.
+
+No R³, podemos definir duas operações. A primeira operação é a soma dos elementos de R³, em que simplesmente somamos coordenada por coordenada. Então, para obter a primeira coordenada do novo elemento de R³, fazemos x₁ + x₂; a segunda coordenada é y₁ + y₂; e a terceira coordenada, z₁ + z₂.
+
+A segunda operação é multiplicar um elemento de R³ por um número real. Como fazemos isso? Explico: se temos um elemento (x, y, z) multiplicamos por um número real k, resultando em (kx, ky, kz). Essas duas operações serão importantes mais pra frente, pois dão uma estrutura ao R³ que chamamos de espaço vetorial.
+
+Podemos fazer uma representação geométrica do R³ pela sua visão através de três eixos e coordenadas. Esses três eixos são retas que se encontram em um mesmo ponto, que chamamos de origem do sistema de coordenadas. Ao marcar um ponto, ou elemento de R³, o endereço dele nos eixos é dado da seguinte maneira: o primeiro número do elemento de R³ é marcado no primeiro eixo, que chamamos de eixo x; o segundo número, no eixo y; e o terceiro número, no eixo z. Essa ordem deve ser sempre preservada, pois são ternas ordenadas.
+
+Vamos ver um exemplo em que marcamos dois pontos em R³ e entendemos como são esses eixos. Aqui estão os eixos x, y e z. A parte cheia é a parte visível. Imagine isso como a esquina de uma parede, onde uma parede está aqui e outra na horizontal, formando um chão. Assim, o que está do lado de trás seria a parte negativa dos eixos: a parte pontilhada corresponde à parte negativa do eixo x e do eixo y, e aqui é a parte negativa do eixo z, mostrando que não conseguimos vê-la por causa da parede.
+
+Agora, vamos marcar o ponto (1, 2, 3) nesse sistema de coordenadas. O x vale 1, o y vale 2 e o z vale 3. Para marcar esse ponto, desenhamos uma linha de distância 1 partindo da origem ao longo do eixo x, outra linha de distância 2 ao longo do eixo y e, finalmente, marcamos o ponto 3 no eixo z. Esse ponto se localiza na frente do sistema, na base 1 no x, 2 no y e 3 na altura z.
+
+Outro exemplo: o ponto (2, 0, 1). Aqui, x = 2, y = 0 e z = 1. Então, 2 no eixo x, 0 no eixo y (ficando na parede), e a altura no eixo z é 1. Portanto, esse ponto está na parede.
+
+Todos os pontos que marcamos sempre têm suas coordenadas definidas: a primeira coordenada é x, a segunda é y e a terceira é z. Vamos calcular a distância, por exemplo, entre o ponto A e o ponto B. Suponha que A tem coordenadas (x₁, y₁, z₁) e B tem coordenadas (x₂, y₂, z₂). Para calcular a distância entre os dois pontos, desenhamos um triângulo retângulo, onde a hipotenusa representa a distância.
+
+A fórmula que usamos para calcular essa distância, ao elevar ao quadrado, é: 
+d² = (x₂ - x₁)² + (y₂ - y₁)² + (z₂ - z₁)². 
+Ao final, para obter a distância, devemos tirar a raiz quadrada desse número.
+
+Por exemplo, se temos os pontos A(1, 2, 3) e B(3, 1, -2), a distância será:
+d = √[(3 - 1)² + (1 - 2)² + (-2 - 3)²], que resulta em d = √21 unidades de medida.
+
+Definimos também um vetor a partir desses pontos. O vetor AB tem a origem no ponto A e a extremidade no ponto B. A representação do vetor em R³ é dada por (x₂ - x₁, y₂ - y₁, z₂ - z₁). Portanto, o vetor AB é definido como (x₂ - x₁, y₂ - y₁, z₂ - z₁).
+
+Além disso, a norma de um vetor, que é o seu comprimento, pode ser calculada como: 
+||v|| = √(x² + y² + z²).
+
+Usamos esse conceito para resolver diferentes operações e manipulações com vetores, como a combinação linear, onde multiplicamos vetores por números e somamos resultados.
+
+Por hoje é só! Na próxima aula, vamos explorar mais sobre vetores e alguns produtos, com aplicações, por exemplo, para calcular a área de um triângulo. Obrigado!

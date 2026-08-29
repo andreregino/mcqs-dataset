@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Considere uma escola que acredita que o fracasso escolar dos alunos é exclusivamente resultado da falta de esforço individual e não reconhece as desigualdades sociais como fator influente. Essa visão se aproxima de qual das funções da educação escolar discutidas pela professora Marília Tozoni Reis?",
+    "alternatives": [
+      "Função reprodutora",
+      "Função redentora",
+      "Função transformadora",
+      "Função instrumental"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma: \"A escola é uma instituição neutra que apenas transmite conhecimento sem influenciar valores sociais.\" Qual é o equívoco nessa afirmação segundo a sociologia da educação apresentada no texto?",
+    "alternatives": [
+      "A escola não é neutra; promove certas ideias e valores conforme grupos sociais dominantes",
+      "A escola é neutra, mas os alunos interpretam diferentes valores de acordo com sua cultura",
+      "A escola apenas reproduz conhecimentos técnicos, sem influência social",
+      "A escola influencia apenas a cultura popular, não valores sociais"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare a função redentora e a função transformadora da educação escolar. Qual das alternativas descreve corretamente uma diferença fundamental entre elas?",
+    "alternatives": [
+      "A função redentora considera problemas sociais como distorções corrigíveis, enquanto a transformadora entende-os como estruturais e exige mudança social",
+      "A função redentora enfoca a crítica social profunda, a transformadora foca apenas na memorização de conteúdos",
+      "A função redentora rejeita a escola como agente de mudança, a transformadora rejeita a escola como agente de reprodução social",
+      "A função redentora promove apenas valores da elite, a transformadora ignora os valores sociais"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se a expansão quantitativa da escola pública ocorre sem investimentos adequados na qualidade do ensino, como ocorreu no período militar segundo o texto, qual é a consequência mais provável para o sistema educacional?",
+    "alternatives": [
+      "Aumento do acesso com queda na qualidade e controle indireto do acesso superior",
+      "Melhoria geral da qualidade do ensino e aumento da resistência política",
+      "Redução da evasão escolar e fortalecimento da pedagogia crítica",
+      "Maior autonomia dos professores e menor desigualdade social"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma proposta educacional alega que o papel principal da escola deve ser formar cidadãos críticos e conscientes, capazes de transformar a sociedade. Esta proposta está mais alinhada a qual função da educação escolar detalhada no texto?",
+    "alternatives": [
+      "Função transformadora",
+      "Função redentora",
+      "Função reprodutora",
+      "Função tradicional"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O texto destaca que a desigualdade social não pode ser considerada uma 'distorção' corrigida apenas pela escola. Isso evidencia um problema na função redentora porque:",
+    "alternatives": [
+      "A desigualdade é estrutural no capitalismo e não pode ser eliminada somente pela educação",
+      "A desigualdade é apenas resultado da ausência de valores na escola",
+      "A desigualdade desaparece com a expansão da educação pública",
+      "A escola deve focar exclusivamente em conteúdos técnicos, não em questões sociais"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Após o golpe militar de 1964, o texto aponta que a educação pública teve uma mudança significativa. Analise e escolha a alternativa que melhor descreve essa mudança.",
+    "alternatives": [
+      "Passou a priorizar eficiência e produtividade, esvaziando o ensino de crítica social",
+      "Fortaleceu pedagógicas libertárias e críticas ao regime militar",
+      "Reduziu o acesso para aumentar a qualidade da educação pública",
+      "Enfatizou a privatização para expandir o ensino superior"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere o seguinte cenário: um grupo político defende que a escola pública deve permanecer neutra e sem 'ideologia', enquanto outro argumenta que a escola sempre reflete valores e interesses sociais. De acordo com o texto, qual visão é mais compatível com a sociologia da educação?",
+    "alternatives": [
+      "A escola não é neutra; sempre promove concepções de mundo de grupos sociais dominantes",
+      "A escola é um espaço exclusivamente técnico, isento de conflitos sociais",
+      "A escola serve apenas para repassar conhecimento científico sem valores",
+      "A neutralidade da escola é possível e desejável para o progresso social"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Observe que na atual conjuntura a educação pública brasileira convive com uma educação privada elitizada e voltada para o consumo e competição. O que essa situação indica sobre os desafios da escola pública para formar cidadãos segundo o texto?",
+    "alternatives": [
+      "A escola pública precisa superar a simples reprodução das estruturas sociais existentes e estimular a capacidade crítica e transformadora dos alunos",
+      "A escola pública deve se espelhar na educação privada para garantir qualidade igual",
+      "A escola pública deve focar exclusivamente na certificação para melhorar eficiência",
+      "A escola pública deve reduzir o ensino e terceirizar para setores privados para melhorar"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte proposição: “A adoção de uma pedagogia crítica e reflexiva, como proposta por Paulo Freire, poderia efetivamente minimizar a função reprodutora da escola na sociedade.” Essa avaliação é:",
+    "alternatives": [
+      "Correta, pois estimula a conscientização e questionamento das desigualdades sociais",
+      "Incorreta, porque pedagogias críticas reforçam a reprodução das desigualdades",
+      "Incorreta, pois a educação nunca pode influenciar a consciência social",
+      "Correta, mas apenas se aplicada em escolas privadas"
+    ],
+    "correct_answer_index": 0
+  }
+]

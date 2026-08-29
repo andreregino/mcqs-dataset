@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Você pesquisou a bibliografia para um projeto integrador sobre aplicativos móveis com banco de dados em nuvem e encontrou: (1) vários artigos de 2012–2015 com alto número de citações; (2) trabalhos de 2019–2023 com poucas citações; (3) um artigo de 2022 relevante mas pouco citado. Segundo as recomendações do conteúdo, qual é a abordagem mais adequada para identificar gaps de pesquisa?",
+    "alternatives": [
+      "Priorizar os artigos mais antigos e mais citados, pois muitas citações indicam que o tema ainda é relevante e contém lacunas a explorar.",
+      "Focar nos trabalhos recentes (últimos 3–5 anos), incluindo aqueles com poucas citações, porque a recência pode revelar lacunas ainda não consolidadas — analisando também os resultados e conclusões para identificar oportunidades.",
+      "Excluir trabalhos com poucas citações porque baixa citação significa baixa qualidade e, portanto, inexistência de gap relevante.",
+      "Usar apenas ferramentas como Google Trends para decidir qual tópico explorar, já que o interesse do público na web define o que é gap de mercado."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Sobre o uso do Google Trends na etapa de busca de gaps, qual afirmação reflete corretamente seu papel conforme explicado no conteúdo transcrito?",
+    "alternatives": [
+      "Google Trends é uma ferramenta estratégica de negócios que mede o interesse de buscas ao longo do tempo e ajuda a identificar oportunidades regionais; entretanto, não substitui uma revisão acadêmica ou evidência científica.",
+      "Google Trends é uma fonte científica equivalente ao Google Scholar e pode substituir a revisão de literatura em pesquisas acadêmicas.",
+      "Como o Google Trends mostra volume de busca, seus resultados garantem que um gap exista do ponto de vista científico e podem ser usados sozinhos para validar a hipótese.",
+      "O Google Trends só serve para temas muito populares e não é útil para identificar demandas de nicho ou oportunidades regionais."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No desenvolvimento do relatório final, o professor enfatiza a importância de ter uma 'questão norteadora'. Qual das alternativas expressa corretamente o papel dessa questão no projeto?",
+    "alternatives": [
+      "A questão norteadora é a mesma coisa que o objetivo geral do projeto; basta reformular o objetivo como pergunta para cumprir o requisito.",
+      "A questão norteadora é o produto final a ser entregue (por exemplo, o aplicativo em si), ou seja, descreve o que será entregue ao cliente.",
+      "A questão norteadora é a pergunta central que orienta a pesquisa e cuja resposta a conclusão deve oferecer; ela orienta a formulação de hipóteses e a escolha de procedimentos, sendo distinta da hipótese em si.",
+      "A questão norteadora funciona como uma hipótese: basta afirmar o que se espera provar e tratá-la como verdade durante todo o projeto."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considerando ferramentas citadas no conteúdo (ResearchGate, Mendeley, PeerJ, Google Scholar, Scopus), qual avaliação equilibrada sobre seu uso na busca de gaps acadêmicos?",
+    "alternatives": [
+      "Essas plataformas facilitam acesso rápido a trabalhos, networking e disseminação; porém, é preciso checar o nível de revisão por pares e complementar com bases indexadas (Scopus) e leitura crítica para validar a credibilidade das fontes.",
+      "Todas as plataformas citadas possuem o mesmo nível de revisão por pares e credibilidade, logo podem ser usadas intercambiavelmente sem verificação adicional.",
+      "Deve-se evitar plataformas modernas como ResearchGate ou PeerJ e usar apenas métodos tradicionais, pois as plataformas novas não têm utilidade prática na busca de gaps.",
+      "Substitua totalmente bases indexadas como Scopus por ferramentas gratuitas (ex.: ResearchGate, Mendeley) para acelerar o processo de revisão, pois rapidez é mais importante que rigidez metodológica."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O professor afirmou “não vamos desenvolver um Google Maps, pois ele já existe; talvez possamos criar algo que ajude em alguma demanda que o Google Maps ainda tenha, assim como o Waze fez.” Qual é a interpretação mais adequada dessa orientação ao escolher o tema do projeto?",
+    "alternatives": [
+      "Desenvolver um clone funcional e completo do Google Maps é uma boa opção, já que reproduzir produtos consolidados comprova capacidade técnica.",
+      "Evitar por completo qualquer projeto relacionado a mapas ou navegação, pois esses domínios já estão saturados e não têm espaço para inovações.",
+      "Buscar apenas ideias totalmente inéditas, sem qualquer precedente, pois qualquer ideia relacionada a sistemas de mapa já foi respondida.",
+      "Procurar uma necessidade específica não atendida pelos grandes serviços (um subproblema ou melhoria) e projetar uma solução focada para essa lacuna, em vez de reproduzir a solução completa existente."
+    ],
+    "correct_answer_index": 3
+  }
+]

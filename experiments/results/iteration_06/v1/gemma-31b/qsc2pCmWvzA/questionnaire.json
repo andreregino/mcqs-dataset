@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "No contexto de um Projeto Integrador, a busca por 'gaps' está intrinsecamente ligada ao conceito de 'estado da arte'. O que isso significa na prática para o estudante/desenvolvedor do projeto?",
+    "alternatives": [
+      "A necessidade de documentar toda a evolução histórica dos aplicativos para smartphone desde a sua criação.",
+      "A identificação de lacunas entre a teoria atual e as necessidades reais para propor melhorias ou inovações.",
+      "O foco exclusivo na replicação de funcionalidades de aplicativos que já fazem sucesso no mercado.",
+      "A priorização de bases teóricas antigas para garantir que a fundação do projeto seja sólida."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "O texto discute a estrutura lógica de um relatório de projeto, mencionando a 'questão norteadora'. Qual é a relação fundamental entre essa questão, o objetivo e a conclusão do trabalho?",
+    "alternatives": [
+      "A questão norteadora é um elemento opcional que não interfere na conclusão final do relatório.",
+      "O objetivo do projeto deve ser alterado ao final do relatório para se adequar à resposta encontrada.",
+      "A conclusão do projeto deve ser, essencialmente, a resposta à questão norteadora e ao objetivo proposto.",
+      "A hipótese do projeto substitui a necessidade de uma questão norteadora, simplificando a conclusão."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao realizar a pesquisa para identificar gaps em tecnologia de aplicativos e nuvem, o autor recomenda focar em fontes dos últimos três a cinco anos. Qual a justificativa para esse recorte temporal?",
+    "alternatives": [
+      "Porque publicações com mais de cinco anos são consideradas tecnicamente erradas.",
+      "Para evitar o uso de ferramentas gratuitas, que geralmente possuem dados obsoletos.",
+      "Devido à rapidez com que as tecnologias evoluem, tornando provável que lacunas mais antigas já tenham sido resolvidas.",
+      "Para cumprir rigorosamente as normas de publicação de redes sociais como o ResearchGate."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O texto diferencia a utilização do Google Scholar da utilização do Google Trends. De acordo com a explicação, qual a principal diferença de propósito entre essas duas ferramentas?",
+    "alternatives": [
+      "O Google Scholar é usado para medir interesses geográficos, enquanto o Google Trends busca artigos científicos.",
+      "O Google Scholar é uma ferramenta de pesquisa acadêmica, ao passo que o Google Trends é uma ferramenta de pesquisa estratégica e de negócios.",
+      "O Google Scholar serve para identificar redes sociais de pesquisadores, enquanto o Google Trends serve para encontrar bancos de dados em nuvem.",
+      "Não há diferença de propósito, pois ambos rastreiam cliques de usuários para identificar tendências de mercado."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Sobre a utilização de ferramentas inovadoras como o ResearchGate, qual vantagem específica é destacada para quem busca identificar oportunidades de pesquisa (gaps)?",
+    "alternatives": [
+      "A possibilidade de automatizar a escrita do relatório final através de inteligência artificial.",
+      "A substituição completa da necessidade de utilizar filtros de data em buscas acadêmicas.",
+      "O acesso exclusivo a bancos de dados governamentais de Engenharia de Computação.",
+      "A observação de discussões e perguntas de outros pesquisadores, o que pode sinalizar necessidades não atendidas."
+    ],
+    "correct_answer_index": 3
+  }
+]

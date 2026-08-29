@@ -1,0 +1,35 @@
+[Música] 
+
+Olá, pessoal! Sejam bem-vindos à nossa quinta aula. Hoje, vamos falar um pouco mais sobre as técnicas de desenvolvimento de novos produtos. Vamos lá! 
+
+Nessa aula, vamos tratar de dois pontos principais. A primeira técnica é a metodologia "Lean Startup" e, em seguida, vamos abordar o "Design Thinking". Essas técnicas nos ajudam a integrar ideias e transformar essas ideias em atributos e características de produtos. Mais importante ainda, essas metodologias são essenciais para que possamos testar o produto em sua versão mais inicial, antes de sua versão final. Isso é muito útil, pois nos permite identificar melhorias necessárias, conectar-nos com os clientes e trazer suas percepções para o desenvolvimento de produtos de uma forma mais estruturada e sistemática, ajudando a economizar tempo e dinheiro.
+
+A pergunta que vai nos guiar durante a aula é: como desenvolver um produto que atenda às necessidades dos clientes? Alguns sugerem que podemos fazer entrevistas com os clientes, mas em que momento devemos trazê-los para o desenvolvimento? Primeiro, construímos o produto e mostramos para os clientes ou primeiro conversamos com eles e, então, desenvolvemos o produto? Podemos estruturar isso em etapas para conseguirmos uma maior assertividade ao desenvolver nosso produto, economizando tempo e dinheiro.
+
+A segunda pergunta que nos guiará é: como desenvolver um produto que atenda às necessidades dos clientes e, ao mesmo tempo, nos permita economizar recursos? O "Lean Startup" e o "Design Thinking" são técnicas que nos ajudarão a responder a essas perguntas. Elas são modernas e podem ser incorporadas ao processo de gestão da inovação nas empresas, substituindo modelos de desenvolvimento lineares de produtos. Ou, pelo menos, conseguem integrar melhor a participação dos clientes no desenvolvimento desses produtos. 
+
+O ciclo convencional de desenvolvimento de produto funciona assim: definimos requisitos, desenvolvemos, checamos as especificações de qualidade e, finalmente, lançamos o produto. Mas onde aprendemos nesse processo? A maior parte da aprendizagem ocorre após o lançamento do produto. Na metodologia "Lean Startup", trazemos o cliente para participar do processo, evitando que a maior aprendizagem aconteça apenas no final.
+
+A primeira coisa na "Lean Startup" é construir um mínimo produto viável (MPV). O MPV não é a versão final do produto, mas a versão 1.0, que reúne o conceito principal do que o produto resolve. Conversamos com os clientes para entender suas dificuldades e como elas impactam na solução que oferecemos. É fundamental identificar a "dor" do cliente, isto é, quais problemas ele enfrenta e quais necessidades têm em busca de uma solução melhor.
+
+Após lançarmos o MPV, devemos observar as reações dos clientes. As métricas para o sucesso do MPV incluem a disposição dos usuários em pagar pelo produto e a satisfação deles com o que foi desenvolvido. Se 40% ou mais dos usuários indicarem que ficariam muito insatisfeitos se deixassem de usar o produto, isso é um sinal de que a atração inicial foi alcançada. Caso contrário, precisamos melhorar o produto antes do lançamento definitivo.
+
+Vamos agora ouvir o depoimento do Henrique, que criou uma empresa chamada "Leader" e usou a metodologia "Lean Startup". 
+
+"Olá, meu nome é Henrique Campos, tenho 19 anos e estou no terceiro ano de Administração na USP de Ribeirão Preto. Sou aluno do Professor Alexandre Dias e, a convite dele, venho compartilhar como apliquei o conceito de "Lean Startup" na minha startup. A Leader foi criada com mais três amigos e atualmente estamos incubados no SuperPark, uma incubadora de startups vinculada à USP. 
+
+Na Leader, desenvolvemos competências socioemocionais em nossos alunos, como resolução de conflitos e comunicação assertiva, através de jogos. Com isso, buscamos alocá-los com maior facilidade no mercado de trabalho, já que as empresas estão contratando por competências técnicas, mas demitindo pela falta de soft skills.
+
+A ideia inicial da Leader era que as escolas particulares precisavam se adaptar à Base Nacional Comum Curricular (BNCC). Ao entrevistarmos diretores de escolas, percebemos que essa adaptação não era uma preocupação para as escolas particulares, mas sim para as públicas. Assim, aprendemos que precisávamos pivotar nossa operação, mudando nosso foco para desenvolver competências socioemocionais visando a empregabilidade dos alunos.
+
+Assim, construímos um novo produto e iniciamos um novo ciclo. O ciclo do "Lean Startup" é contínuo: você constrói, mensura e aprende. E isso deve ser aplicado em todos os processos da startup.
+
+Nós estamos no processo de desenvolvimento de um MPV para aplicar com faculdades e desenvolver competências nos alunos. O MPV deve entregar a mesma proposta de valor do produto final com o mínimo de recursos. 
+
+Para encerrar, ao falarmos de "Design Thinking", o objetivo é o mesmo: desenvolver o produto com a participação dos consumidores. As etapas incluem empatia, definição do problema, ideação e prototipagem. A empatia nos ajuda a entender realmente quem são nossos clientes e quais são suas características. 
+
+Após a ideação, construímos o protótipo do produto, que não deve ser a versão final. Depois, realizamos testes e refazemos o ciclo até encontrarmos a versão ideal. Essa abordagem economiza recursos e tempo.
+
+A frase que gostaria de deixar para vocês é: "Não cabe a você pedir aos seus clientes que elaboram uma lista de funcionalidades". Você deve conhecer o problema deles e solucioná-lo com uma boa proposta. 
+
+Com isso, encerramos a nossa quinta aula. [Música]

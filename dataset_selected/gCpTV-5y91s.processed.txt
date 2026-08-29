@@ -1,0 +1,37 @@
+[MÚSICA]
+
+Olá, bem-vindos à disciplina de Química do curso de Engenharia da UNIVESP. Neste momento do curso, estamos na última semana, semana em que vocês se preparam para realizar as provas finais. O objetivo dessa aula número 8 é fazer uma revisão. Além de rever o conteúdo que foi desenvolvido ao longo da semana, também tentaremos resolver algumas dúvidas que vocês apresentaram nos diferentes canais de comunicação, tudo bem?
+
+Vamos começar pela primeira dúvida, que foi em relação à distribuição eletrônica, por quê? De fato, pode ocorrer alguma complicação ou dificuldade. Em geral, as pessoas que estão nas camadas "K, L, M" de energia tendem a preencher cada uma delas. Porém, conforme os níveis de energia vão aumentando, vamos desdobrar em subníveis, e esses subníveis se misturarão. 
+
+Pegaremos o exemplo do bário, que possui o número atômico 56. Seguindo a distribuição eletrônica, usaremos o diagrama de Pauling para estabelecer a ordem. Notem que teremos "1s² 2s² 2p⁶", o nível 2 preenchido, e o nível 1 também preenchido. A sequência é "3s² 3p⁶", depois vem o "4s²" e em seguida o "3d¹⁰". Assim, não necessariamente preencherei todo o nível 3 antes de abrir o nível 4 e assim sucessivamente: "4p⁶ 5s²", abri o 5, mas ainda não havia fechado o "4d". Portanto, o que me ajudará a ter um melhor entendimento é seguir o diagrama de Pauling. 
+
+Assim, a configuração do bário termina em "6s²", indicando que ele está no nível 6, família S², alcalino-terroso. Essa informação da última configuração conseguimos localizar e posicionar na tabela periódica, o que nos ajuda a entender quais propriedades eles apresentam. Lembrem-se de que primeiro vou seguir a ordem de energia antes de completar cada uma das camadas.
+
+As dúvidas 2 e 3 foram agrupadas, pois estão bem relacionadas. O que foi apresentado era uma tentativa de diferenciar as interações intermoleculares: dipolo-dipolo, dipolo-induzido e ligações de hidrogênio, assim como forças de Van der Waals. Temos ligações interatômicas entre os átomos e ligações intermoleculares entre as moléculas. Entre as moléculas, teremos dois grandes grupos: um sendo as forças de Van der Waals, das quais fazem parte as interações dipolo-dipolo e dipolo induzido, e as ligações de hidrogênio. 
+
+As forças intermoleculares são muito importantes para explicar diferentes propriedades que os materiais apresentam, principalmente em relação ao ponto de fusão, ponto de ebulição, densidade e solubilidade. No caso da interação de Van der Waals, a primeira categoria seria dipolo-dipolo. Isso ocorre, por exemplo, se eu tiver HCl, onde um átomo é extremamente eletronegativo e o outro não. Esse arranjo gera polos permanentes, positivos e negativos, que se alinham atraidamente devido a diferenças eletrostáticas.
+
+Diferentemente, no dipolo induzido, as moléculas são apolares. Quando se aproxima um polo positivo ou negativo, uma molécula apolar pode ser induzida a gerar um dipolo momentâneo. 
+
+Lembrando que o que caracterizará a ligação de hidrogênio é a interação entre o hidrogênio e átomos altamente eletronegativos, como flúor, oxigênio ou nitrogênio, que são elementos das famílias 5, 6 e 7 da tabela periódica. As ligações de hidrogênio são mais fortes do que as interações dipolo-dipolo e dipolo induzido, no entanto, têm uma energia bem menor do que as ligações iônicas, covalentes ou metálicas. 
+
+Com isso, conseguimos diferenciar bem o que são ligações interatômicas e intermoleculares. Dentro da intermolecular, temos as forças de Van der Waals, que incluem as ligações de hidrogênio. 
+
+Na sequência, vamos revisar os principais conteúdos que foram abordados nas semanas passadas. Na primeira semana, falamos sobre estrutura molecular, isso é muito importante para que vocês consigam diferenciar e caracterizar os modelos. Lembrando que as principais características de cada modelo, permita-nos compreender como eles se diferenciaram e as contribuições dos cientistas para aperfeiçoar nosso entendimento.
+
+Depois de estudarmos a estrutura atômica, começamos a trabalhar as ligações e a entender a tabela periódica, fazer a distribuição eletrônica para cada um dos átomos fornece uma quantidade significativa de informação. Dependendo do nível em que terminamos, nós identificamos o que queremos saber sobre seus grupos e propriedades. 
+
+Dentro do capítulo de ligações químicas, temos dois grupos principais: interatômicas, que podem ser iônicas, covalentes ou metálicas; e as intermoleculares. Vamos entender como essas interações influenciam as propriedades e comportamentos dos materiais.
+
+Como atividade de revisão, abordamos também a cinética química, para entender como os processos ocorrem e em que tempo. Identificamos as principais variáveis que podem manipular a velocidade das reações e como a variação da concentração dos reagentes ou produtos em função do tempo pode ser utilizada. 
+
+Por exemplo, se eu corto um alimento e quero que ele não se degrade rapidamente, o que faria? Colocaria na geladeira para diminuir a temperatura e, dessa maneira, alterar as reações em andamento.
+
+Finalizando nossa revisão, o último assunto estudado é uma introdução à eletroquímica, que abrange reações redox. É fundamental identificar as espécies que estão sofrendo redução ou oxidação. Lembrando que o agente oxidante causa redução, enquanto o agente redutor causa oxidação. 
+
+Identificar os pares envolvidos nas reações redox nos ajudará a montar uma forma de expressar essas reações, conhecida como célula unitária. A recomendação é que vocês revisitem as videoaulas e materiais indicados para aprofundar ainda mais os conhecimentos.
+
+Qualquer dúvida, sintam-se à vontade para entrar em contato com os tutores antes da prova. Com isso, finalizamos a disciplina de Química com essa aula número 8, uma aula de revisão. Desejamos bons estudos a todos nessa reta final, para que tenham bons resultados e entrem em férias no próximo bimestre. Até lá e boa sorte!
+
+[MÚSICA]

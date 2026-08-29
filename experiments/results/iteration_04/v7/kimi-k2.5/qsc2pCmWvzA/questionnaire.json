@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "No contexto de pesquisa e desenvolvimento de projetos integradores, a identificação de um 'gap' refere-se primordialmente à:",
+    "alternatives": [
+      "Descoberta de uma oportunidade de avanço ou necessidade ainda não plenamente atendida pelo estado da arte atual",
+      "Realização de uma revisão bibliográfica completa sobre toda a história de desenvolvimento de aplicativos",
+      "Identificação do espaço temporal decorrido entre duas publicações científicas consecutivas",
+      "Análise da diferença quantitativa entre o número de citações de artigos recentes e antigos"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, qual a função estrutural da 'questão norteadora' dentro da metodologia de um projeto integrador?",
+    "alternatives": [
+      "Estabelecer uma demanda ou necessidade específica que deverá ser respondida na conclusão do trabalho",
+      "Definir o cronograma físico de entregas e avaliações ao longo do semestre letivo",
+      "Selecionar o orientador mais adequado com base em suas publicações prévias",
+      "Determinar o número mínimo de páginas exigido para o relatório final da disciplina"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Quanto ao recorte temporal recomendado para a pesquisa do estado da arte em desenvolvimento de aplicativos para smartphone, o texto sugere:",
+    "alternatives": [
+      "Priorizar fontes dos últimos 3 anos, podendo se estender até no máximo 5 anos",
+      "Buscar exclusivamente publicações com mais de 6 ou 7 anos para garantir validação científica consolidada",
+      "Focar obrigatoriamente em trabalhos do ano de 2019, citado como exemplo de recorte válido",
+      "Considerar qualquer período temporal desde que o artigo apresente um número elevado de citações"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma equipe de desenvolvimento precisa verificar se o interesse da população brasileira por 'aplicativos de meditação guiada' tem crescido ou decrescido nos últimos meses. Considerando as ferramentas apresentadas no texto, qual abordagem metodológica é mais adequada para este fim específico?",
+    "alternatives": [
+      "Utilizar o Google Trends para mensurar a evolução temporal do interesse pelo tema em diferentes regiões",
+      "Realizar busca exclusiva no Scopus com filtro para artigos publicados há mais de 10 anos",
+      "Pesquisar no ResearchGate por oportunidades de emprego na área de desenvolvimento de saúde mental",
+      "Analisar apenas o número de citações de artigos do Google Scholar datados de 2014"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma: 'Encontrei um artigo de 2013 sobre meu tema de pesquisa que possui apenas 3 citações. Como tem poucas citações, certamente este representa um gap não explorado e devo usá-lo como principal base para meu projeto integrador.' Qual é o equívoco fundamental nesse raciocínio?",
+    "alternatives": [
+      "Artigos com mais de 6 ou 7 anos provavelmente já tiveram seus gaps respondidos por pesquisas subsequentes, independentemente do número de citações",
+      "Poucas citações necessariamente indicam que o tema é recente e ainda não foi descoberto pela comunidade acadêmica",
+      "O ano de 2013 é considerado recente demais para ser considerado um gap válido na área de computação",
+      "O erro está em utilizar artigos acadêmicos ao invés de redes sociais como única fonte de pesquisa"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare as ferramentas Google Scholar e ResearchGate quanto à sua natureza e propósito no processo de busca de gaps. Qual análise é mais precisa segundo o texto?",
+    "alternatives": [
+      "O Google Scholar funciona como um indexador acadêmico tradicional, enquanto o ResearchGate opera como uma rede social para identificação de demandas e oportunidades de colaboração",
+      "Ambas são redes sociais voltadas exclusivamente para a publicação rápida de artigos científicos sem revisão por pares",
+      "O Google Scholar é utilizado para medir tendências de negócio, enquanto o ResearchGate armazena publicações tradicionais",
+      "Ambas são plataformas de publicação tradicionais equivalentes ao Scopus e SciELO no formato de acesso"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se um pesquisador, ao buscar o estado da arte, utilizar exclusivamente filtros para artigos publicados antes de 2015, ignorando a recomendação temporal do texto, qual seria o impacto mais provável na qualidade da identificação de gaps?",
+    "alternatives": [
+      "Alto risco de trabalhar em lacunas de pesquisa já supridas ou respondidas por investigações mais recentes",
+      "Garantia de encontrar gaps mais confiáveis por terem sido testados pelo tempo",
+      "Impossibilidade técnica de acessar posteriormente ferramentas como o Google Trends",
+      "Obrigatoriedade de utilizar apenas ferramentas tradicionais como Scopus e SciELO"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte proposta para um projeto integrador: 'Desenvolveremos um aplicativo de mapas com navegação GPS que seja exatamente igual ao Google Maps, pois identificamos que este é um gap no mercado de bancos de dados em nuvem.' Qual é a principal limitação conceitual desta proposta?",
+    "alternatives": [
+      "A proposta não identifica uma demanda específica não atendida (gap real), pois o Google Maps já existe e opera em nuvem",
+      "É tecnicamente impossível implementar banco de dados em nuvem para aplicativos de geolocalização",
+      "O projeto não poderá utilizar o Google Scholar por incompatibilidade técnica com mapas digitais",
+      "A proposta não inclui uma questão norteadora específica sobre Engenharia de Produção"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um aluno identifica no ResearchGate a seguinte discussão: 'Como otimizar algoritmos de machine learning em dispositivos móveis com memória limitada?' Ele formula imediatamente a hipótese de que seu aplicativo resolverá esta lacuna. Considerando o fluxo metodológico apresentado no texto, qual elemento crucial falta validar antes de confirmar este como um gap válido para o projeto?",
+    "alternatives": [
+      "Se existe estado da arte recente (últimos 3-5 anos) demonstrando que esta lacuna já foi suprida ou não",
+      "Se o autor da pergunta possui um perfil ativo no Mendeley",
+      "Se o tema 'machine learning' está entre os assuntos mais pesquisados no Google Trends na última semana",
+      "Se o aluno dispõe de escriturário para documentação no método de pesquisa tradicional"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando o processo completo de identificação de gaps descrito no texto, qual sequência lógica corretamente relaciona: (1) análise do estado da arte, (2) formulação da questão norteadora, (3) proposição de hipóteses e (4) validação da oportunidade?",
+    "alternatives": [
+      "(1) Análise do estado da arte recente → (2) Formulação da questão norteadora baseada na necessidade identificada → (3) Proposição de hipóteses sobre como suprir a lacuna → (4) Verificação se o gap ainda não foi respondido por trabalhos recentes",
+      "(3) Proposição de hipóteses → (1) Análise do estado da arte → (4) Validação da oportunidade → (2) Formulação da questão norteadora",
+      "(4) Validação da oportunidade → (2) Formulação da questão → (1) Análise do estado da arte → (3) Proposição de hipóteses",
+      "(2) Formulação da questão → (4) Validação da oportunidade → (3) Proposição de hipóteses → (1) Análise do estado da arte"
+    ],
+    "correct_answer_index": 0
+  }
+]

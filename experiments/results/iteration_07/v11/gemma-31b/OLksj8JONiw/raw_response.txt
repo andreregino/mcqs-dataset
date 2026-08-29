@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um estudante observa que, ao dissolver cloreto de sódio (NaCl) em água, o sal 'desaparece' visualmente. Para explicar isso microscopicamente usando o conceito de solvatação, qual seria a organização correta das moléculas de água ao redor dos íons?",
+        "alternatives": [
+            "As moléculas de água cercam os íons de forma aleatória, pois a água é um solvente universal e não possui polaridade específica.",
+            "O oxigênio da água é atraído pelos íons Na⁺, enquanto os hidrogênios são atraídos pelos íons Cl⁻. ✓",
+            "Os hidrogênios da água são atraídos pelos íons Na⁺ devido à semelhança de cargas positivas.",
+            "A água quebra a ligação iônica transformando o NaCl em átomos neutros de sódio e cloro."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao comparar a água (H₂O) com outros hidretos de sua mesma família na tabela periódica (como o H₂S), nota-se que a água possui um ponto de ebulição anormalmente elevado para o seu tamanho. Qual a razão conceitual para esse fenômeno?",
+        "alternatives": [
+            "A água é uma molécula menor, o que facilita a compactação das moléculas e eleva a temperatura de ebulição.",
+            "A geometria angular da água a torna apolar, permitindo que ela interaja mais fortemente com outras moléculas de água.",
+            "A alta diferença de eletronegatividade entre O e H cria dipolos intensos, resultando em ligações de hidrogênio. ✓",
+            "A água possui mais átomos de hidrogênio por molécula do que os hidretos mais pesados da família."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considere a diferença entre o butano (4 carbonos) e o hexano (6 carbonos). Ambos são hidrocarbonetos apolares, mas o hexano tem um ponto de ebulição significativamente maior. Como a teoria dos dipolos induzidos explica isso?",
+        "alternatives": [
+            "O hexano, por ser maior, torna-se automaticamente uma molécula polar, atraindo-se com mais força.",
+            "O aumento da cadeia de carbono permite a formação de ligações de hidrogênio entre as moléculas de hexano.",
+            "A maior quantidade de carbonos aumenta a eletronegatividade da molécula como um todo.",
+            "A maior superfície molecular do hexano aumenta a probabilidade e a intensidade de distorções na nuvem eletrônica. ✓"
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Um aluno afirma que o dióxido de carbono (CO₂) deveria ser líquido à temperatura ambiente, assim como a água, pois possui ligações covalentes polares entre o carbono e o oxigênio. Qual é o erro no raciocínio do aluno?",
+        "alternatives": [
+            "Ele ignora que a geometria linear do CO₂ faz com que os momentos de dipolo se anulem, tornando a molécula apolar. ✓",
+            "Ele acredita erroneamente que as ligações C=O são polares, quando na verdade são apolares.",
+            "Ele confunde ligações polares com a formação de ligações de hidrogênio, que o CO₂ não consegue fazer.",
+            "Ele esquece que a água é, na verdade, uma molécula apolar e por isso é líquida."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Duas substâncias possuem a mesma fórmula molecular (C₅H₁₂), mas estruturas diferentes: uma é uma cadeia linear (pentano) e a outra é uma estrutura mais compacta/ramificada. Qual a previsão correta sobre o ponto de ebulição delas?",
+        "alternatives": [
+            "A estrutura compacta terá maior ponto de ebulição, pois a ramificação aumenta a polaridade da molécula.",
+            "A estrutura compacta terá menor ponto de ebulição, pois a redução da superfície diminui a intensidade dos dipolos induzidos. ✓",
+            "Ambas terão o mesmo ponto de ebulição, já que possuem a mesma massa molar e a mesma fórmula química.",
+            "A estrutura linear terá menor ponto de ebulição por ser mais 'leve' ao se movimentar no espaço."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

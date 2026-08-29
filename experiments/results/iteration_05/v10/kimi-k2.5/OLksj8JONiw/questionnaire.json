@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Ao comparar as moléculas de gás carbônico (CO₂) e água (H₂O), observa-se que ambas apresentam ligações covalentes polares entre seus átomos. No entanto, apenas a água é uma molécula polar. Qual explicação fundamenta essa diferença?",
+    "alternatives": [
+      "A eletronegatividade do carbono é igual à do oxigênio, anulando a polaridade das ligações no CO₂.",
+      "A geometria linear do CO₂ faz com que os momentos de dipolo se cancelem vetorialmente, resultando em molécula apolar.",
+      "A geometria angular da água é causada pela ligação de hidrogênio entre suas moléculas.",
+      "O CO₂ é um composto gasoso à temperatura ambiente e, por isso, não apresenta polos de carga permanente."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao preparar uma salada, um cozinheiro observa que o sal de cozinha (NaCl) dissolve-se facilmente na água, mas não no óleo de cozinha (composto formado por moléculas apolares de hidrocarbonetos). Considerando as interações intermoleculares descritas, qual a melhor explicação para essa diferença?",
+    "alternatives": [
+      "O óleo é menos denso que a água, impedindo a mistura física com o sólido iônico.",
+      "O sal forma ligações de hidrogênio exclusivamente com as moléculas de água.",
+      "As moléculas apolares do óleo repelem os íons Na⁺ e Cl⁻ devido à carga negativa dos hidrocarbonetos.",
+      "A água, sendo polar, interage eletrostaticamente com os íons através de suas regiões parcialmente carregadas, enquanto o óleo não possui essa capacidade de solvatação."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um estudante afirma que o metano (CH₄) apresenta ponto de ebulição anômalamente alto entre os hidretos da família 4A porque suas moléculas formam ligações de hidrogênio, já que contêm átomos de hidrogênio ligados ao carbono. O erro conceitual dessa afirmação está em:",
+    "alternatives": [
+      "Confundir a presença de hidrogênio na molécula com a condição específica de ligação de hidrogênio, que requer F, O ou N altamente eletronegativos.",
+      "Desconsiderar que o metano é apolar devido à sua geometria tetraédrica, o que reduziria o ponto de ebulição.",
+      "Ignorar que o carbono é mais eletronegativo que o flúor, invertendo a direção dos dipolos.",
+      "Atribuir ao metano um ponto de ebulição alto, quando na realidade ele apresenta baixo ponto de ebulição."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Embora o ácido clorídrico (HCl) possua moléculas maiores que o ácido fluorídrico (HF), apresenta ponto de ebulição inferior (-85°C contra +20°C). Considerando as informações sobre hidretos da família 7A, como explicar essa aparente contradição à tendência geral de aumento do ponto de ebulição com o tamanho atômico?",
+    "alternatives": [
+      "O HCl não forma dipolos permanentes devido à diferença de eletronegatividade reduzida entre H e Cl.",
+      "O HF é uma molécula apolar devido à sua geometria linear simétrica.",
+      "No HF ocorre ligação de hidrogênio, interação especial mais forte que as forças dipolo-dipolo presentes no HCl.",
+      "O cloro é menos eletronegativo que o hidrogênio, invertendo os polos da molécula de HCl."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O texto menciona que a fórmula molecular C₅H₁₂ pode representar diferentes estruturas (isômeros). Comparando o pentano (cadeia carbonada linear) com o isopentano (cadeia ramificada), ambos apolares, um químico deve prever corretamente que:",
+    "alternatives": [
+      "O isopentano apresenta ponto de ebulição maior por ter maior volume molecular efetivo.",
+      "O pentano linear apresenta ponto de ebulição maior devido à maior superfície de contato molecular, intensificando as forças de dispersão de London.",
+      "Ambos apresentam necessariamente o mesmo ponto de ebulição, pois possuem a mesma fórmula molecular e interações idênticas.",
+      "O isopentano forma ligações de hidrogênio intramoleculares que reduzem suas interações intermoleculares."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Sobre a explicação para o aumento progressivo dos pontos de ebulição nas frações do petróleo (do metano ao decano), qual argumento é cientificamente consistente com o texto?",
+    "alternatives": [
+      "O aumento do tamanho da molécula amplia a superfície disponível para dipolos induzidos, fortalecendo as forças de dispersão de London.",
+      "A adição de carbonos aumenta a polaridade das ligações C-H, criando dipolos permanentes mais intensos.",
+      "Moléculas maiores formam ligações de hidrogênio intermoleculares mais eficientes devido à presença de mais átomos de hidrogênio.",
+      "A densidade crescente das frações pesadas explica diretamente o maior ponto de ebulição observado experimentalmente."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando as três situações de interação intermolecular discutidas no texto — (1) entre íons e moléculas polares, (2) entre moléculas polares (dipolo-dipolo), e (3) entre moléculas apolares (dipolo induzido) —, a ordem crescente correta de intensidade típica dessas interações é:",
+    "alternatives": [
+      "Dipolo induzido < dipolo-dipolo < íon-dipolo",
+      "Dipolo-dipolo < dipolo induzido < íon-dipolo",
+      "Íon-dipolo < dipolo-dipolo < dipolo induzido",
+      "Dipolo induzido = dipolo-dipolo < íon-dipolo"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em um experimento hipotético, um líquido X (molécula polar pequena, sem ligação de hidrogênio) e um líquido Y (molécula apolar de grande massa e extensa superfície molecular) apresentam pontos de ebulição muito próximos. Qual explicação válida fundamenta essa observação aparentemente paradoxal?",
+    "alternatives": [
+      "A polaridade sempre prevalece sobre o tamanho molecular em determinar o ponto de ebulição.",
+      "Moléculas apolares nunca podem ter pontos de ebulição comparáveis aos de substâncias polares.",
+      "As forças de dispersão de London em moléculas apolares extensas podem se tornar tão intensas quanto as forças dipolo-dipolo em moléculas polares pequenas.",
+      "O líquido X forma ligações de hidrogênio fracas que reduzem anormalmente seu ponto de ebulição."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "A água (H₂O) apresenta ponto de ebulição de 100°C, enquanto o sulfeto de hidrogênio (H₂S), da mesma família 6A, é gasoso à temperatura ambiente (PE = -60°C). Essa diferença se deve principalmente ao fato de que:",
+    "alternatives": [
+      "O átomo de enxofre é maior que o de oxigênio, facilitando a volatilidade da molécula de H₂S.",
+      "Na água ocorrem ligações de hidrogênio, interações especiais e intensas ausentes no H₂S.",
+      "O H₂S é uma molécula apolar, enquanto a água é polar devido à sua geometria angular.",
+      "A diferença de eletronegatividade entre H e O é menor que entre H e S."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Analisando o comportamento dos hidretos das famílias 4A a 7A discutido no texto, um estudante conclui que a 'anomalia' observada para NH₃, H₂O e HF (pontos de ebulição superiores aos esperados pela tendência geral) ocorre porque:",
+    "alternatives": [
+      "Nessas moléculas pequenas, a diferença de eletronegatividade extremamente alta entre H e N/O/F permite a formação de ligações de hidrogênio, superando o efeito do tamanho atômico.",
+      "Elementos do período 2 são naturalmente menos voláteis devido à sua configuração eletrônica estável.",
+      "A geometria molecular dessas substâncias é linear, maximizando o contato superficial entre as moléculas no estado líquido.",
+      "Ocorre decomposição térmica dessas substâncias antes da ebulição, elevando a temperatura de transição de fase."
+    ],
+    "correct_answer_index": 0
+  }
+]

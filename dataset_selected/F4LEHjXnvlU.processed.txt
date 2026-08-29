@@ -1,0 +1,37 @@
+Alunos do curso de Licenciatura em Matemática da UNIVESP, vamos continuar nosso estudo. Nas aulas anteriores, analisamos a posição relativa de retas e de planos no espaço, mas agora vamos retomar o conceito de distância entre objetos geométricos e completar esse estudo nas próximas duas aulas. Este tema é muito rico em aplicações. Faremos cálculos de distâncias usando o instrumental da Geometria Analítica, sem depender de desenhos interpretativos. 
+
+Uma série de fórmulas que conseguimos aplicar nos permitirá entender tudo de forma clara e concisa. Uma coisa importante que devemos recordar é que a distância entre dois objetos (pontos, retas e planos) é sempre medida na direção perpendicular. Essa estratégia é fundamental para encontrar a menor distância possível entre esses elementos.
+
+Caso dois objetos se encontrem, como retas concorrentes ou uma reta secante a um plano, a distância entre eles será zero. Se tratarmos de retas que não se encontram, como retas reversas, precisamos entender que a distância é a menor distância possível entre elas. Essa distância é sempre medida na perpendicular. Existe uma posição particular em que conseguimos determinar uma terceira reta, perpendicular a ambas, facilitando esse cálculo.
+
+Para começar, a distância entre dois pontos no espaço possui uma fórmula que é uma extensão da fórmula para dois pontos no plano. A distância é dada pela raiz quadrada da soma das diferenças das coordenadas ao quadrado. Assim, se tivermos as coordenadas dos pontos A (x₁, y₁, z₁) e B (x₂, y₂, z₂), a fórmula da distância é:
+
+\[
+d = \sqrt{(x₂ - x₁)² + (y₂ - y₁)² + (z₂ - z₁)²}
+\]
+
+Por exemplo, para os pontos A(5, 10, -1) e B(3, -2, 1) calculamos:
+
+\[
+d = \sqrt{(3 - 5)² + (-2 - 10)² + (1 - (-1))²} = \sqrt{(-2)² + (-12)² + (2)²} = \sqrt{4 + 144 + 4} = \sqrt{152}
+\]
+
+Agora, para a distância entre um ponto e uma reta, se a reta está na forma geral \(Ax + By + Cz + D = 0\), utilizaremos a equação vetorial da reta. Se temos um ponto A(x₀, y₀, z₀) e a reta definida por um ponto P(x₁, y₁, z₁) e um vetor diretor \( \mathbf{v} = (v₁, v₂, v₃) \), a distância é dada pelo módulo do produto vetorial entre o vetor AB (que vai de A até P) e o vetor diretor da reta, dividido pela norma do vetor diretor:
+
+\[
+d = \frac{| \mathbf{AB} \times \mathbf{v} |}{|\mathbf{v}|}
+\]
+
+Agora, se quisermos calcular a distância entre um ponto e um plano representado pela equação \(Ax + By + Cz + D = 0\), o procedimento é similar. A distância é dada pelo módulo do produto escalar entre o vetor normal do plano (que é \((A, B, C)\)) e o vetor que vai de um ponto qualquer do plano até o ponto fora do plano, dividido pela norma do vetor normal:
+
+\[
+d = \frac{| A(x-x₁) + B(y-y₁) + C(z-z₁) |}{\sqrt{A² + B² + C²}}
+\]
+
+Sobre a distância entre duas retas, se as retas se encontram, a distância é zero. Se forem paralelas, devemos escolher um ponto de uma delas e calcular a distância até a outra reta, na perpendicular. Para retas reversas, aplicamos o produto misto dos vetores diretores e o vetor que liga os pontos das retas para calcular a distância entre elas.
+
+No próximo exemplo, considere duas retas \(\mathbf{r_1}\) e \(\mathbf{r_2}\) descritas por vetores. Se os vetores diretores não são lineares e não se encontram, determinamos a distância utilizando o produto misto mencionado.
+
+Essa compreensão não apenas envolve fórmulas, mas também uma interpretação geométrica que ajuda a visualizar e entender melhor os conceitos aplicados. Agora, vamos praticar alguns exemplos para ilustrar esses conceitos na prática.
+
+[Aplausos]

@@ -1,0 +1,33 @@
+[Música] 
+
+Olá, eu sou o professor Marcelo Fantinato. Esta é a disciplina de Engenharia de Software e, nesta aula, nós vamos falar sobre tipos de requisitos de software. 
+
+Nas aulas anteriores, tivemos uma visão geral sobre a engenharia de software e os diferentes modelos de processo de software, incluindo uma visão geral sobre os métodos ágeis, que são os modelos de processo de software mais modernos. Vimos que, independentemente de estarmos tratando de modelos de software mais tradicionais ou os mais modernos e ágeis, precisamos tratar de requisitos de software de qualquer forma, seja de uma maneira mais bem especificada e detalhada ou não. O processo de desenvolvimento de software sempre começa com a definição dos requisitos que devem ser implementados.
+
+Agora, vamos falar de forma mais específica sobre os tipos de requisitos de software. Antes de definir os tipos de requisitos, vamos discutir o que são os requisitos de software ou os requisitos de sistema. Quando falamos sobre definição, levantamento e validação de requisitos do software, o que significa um requisito? Um requisito é uma descrição do que o sistema ou o software deve fazer, ou seja, os serviços que ele oferece ou mesmo restrições sobre o seu funcionamento. A palavra "requisito" é relativamente genérica, utilizada em diferentes contextos, não apenas na engenharia de software. Um requisito representa o que o software deve ter ou até mesmo o que ele não deve ter. Os requisitos refletem as necessidades dos clientes que servem a uma finalidade determinada.
+
+Dentro da engenharia de software, existe uma subárea chamada engenharia de requisitos (em inglês, requirements engineering). O que é a engenharia de requisitos? É o processo de descobrir, analisar, documentar, verificar e validar os serviços e restrições que são os requisitos. Nós vamos dedicar algumas aulas a essa engenharia de requisitos, começando com os tipos.
+
+O primeiro tipo que vamos abordar é chamado de níveis de requisitos. O nível de requisito se refere a um requisito de alto nível ou a um requisito de baixo nível. Um requisito pode ser definido de maneira mais abstrata ou ser mais detalhado. Por exemplo, um requisito pode ser descrito de uma forma simples ou com muitos detalhes. Um requisito de alto nível é normalmente uma declaração abstrata, enquanto um requisito de baixo nível é uma descrição detalhada. O requisito de usuário está tipicamente no alto nível, enquanto o requisito de sistema está no baixo nível.
+
+Um requisito de usuário geralmente é redigido em língua natural, como português ou inglês, e pode ser apoiado por diagramas ou desenhos para facilitar a explicação do que o software deve fazer. Eles são usados para explicar quais serviços o sistema deverá fornecer aos seus usuários e as restrições que o sistema deverá operar, ou seja, algumas características que o sistema não pode ter. Por outro lado, os requisitos de sistema são geralmente a especificação de requisitos propriamente dita, onde nós definimos exatamente o que o software deve implementar e como deve ser implementado. O requisito do usuário funciona como uma visão geral que será refinada em requisitos de sistema.
+
+Os requisitos de sistema devem definir claramente o que o software deve fazer, enquanto os requisitos de usuário podem ser apresentados de forma mais geral. É importante notar que os requisitos de sistema se tornam uma parte essencial de um contrato entre o comprador e os desenvolvedores. Contudo, os métodos ágeis geralmente não se concentram tanto nessa parte contratual.
+
+Vamos dar um exemplo de requisitos de usuário e de requisitos de sistema. Para um sistema de gestão de saúde chamado MenteCare, um requisito de usuário poderia ser: "O sistema deve gerar relatórios de gestão mensais mostrando o custo dos medicamentos prescritos por cada clínica naquele mês." Agora, o mesmo requisito de usuário poderia ser detalhado em cinco itens para estabelecer exatamente como o sistema deve implementar esse requisito, proporcionando uma especificação de requisitos mais clara. 
+
+Os requisitos de usuário são utilizados por gerentes de cliente, usuários finais do sistema, engenheiros do cliente, gerentes do contratado e arquitetos do sistema. Já os requisitos de sistema são principalmente utilizados pelos desenvolvedores de software, embora os arquitetos do sistema possam usar ambos para realizar essa transformação.
+
+Outra classificação de requisitos divide-os em requisitos funcionais e não funcionais. Tanto os requisitos de usuário quanto os de sistema podem ser assim classificados. Os requisitos funcionais dizem respeito aos serviços que o sistema deve fornecer. Por exemplo, um requisito funcional seria: "O sistema deve calcular a raiz quadrada de um número, retornando dois quando o número fornecido for quatro." Os requisitos funcionais explicam como o sistema deve se comportar em determinadas situações e também o que o sistema não deve fazer.
+
+Para o sistema MenteCare, um exemplo de requisito funcional seria: "Um usuário deve ser capaz de pesquisar as listas de agendamentos para todas as clínicas." Outro exemplo seria: "O sistema deve gerar, a cada dia, uma lista dos pacientes com consultas agendadas." 
+
+Os requisitos não funcionais, por sua vez, são restrições aos requisitos funcionais. Eles podem incluir restrições de tempo, como um serviço que deve ser executado em no máximo um segundo, e restrições de desenvolvimento. Exemplos de requisitos não funcionais incluem a necessidade de um sistema ser disponível durante o horário comercial ou a implementação de providências para a privacidade dos pacientes conforme determinado por normas específicas.
+
+Em conclusão, existem vários tipos de requisitos não funcionais que podem ser relevantes, incluindo segurança, usabilidade e desempenho. Cada um deles pode impactar diretamente a maneira como os requisitos funcionais são elaborados e implementados. 
+
+Esta aula foi baseada no livro de engenharia de software do autor Sommerville, que é o material base utilizado nesta disciplina. Eu convido vocês a lerem com cuidado, pois os exemplos e definições completas estão todas lá. 
+
+Obrigado! 
+
+[Música]

@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "De acordo com a sociologia da educação apresentada, qual critério define que um ser humano se tornou humano na dimensão social?",
+        "alternatives": [
+            "Quando aprende a ler e escrever fluentemente.",
+            "Quando conhece os valores morais universais de sua cultura.",
+            "Quando se torna consciente da realidade social e capaz de atuar na sua transformação.",
+            "Quando adquire habilidades técnicas para o mercado de trabalho."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considerando o panorama histórico apresentado, qual foi o principal fator para que a escola assumisse a função educadora ao final da Idade Média?",
+        "alternatives": [
+            "O aumento da importância da monarquia na vida social.",
+            "A formação da classe trabalhadora rural.",
+            "A emergência das novas práticas sociais e a organização da sociedade industrial e capitalista.",
+            "O fortalecimento das tribos e clãs locais."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um estudante afirma: “Se a escola promove valores, então ela é uma instituição neutra, pois apenas transmite o que existe socialmente.” Qual é o equívoco desse raciocínio segundo a sociologia da educação discutida?",
+        "alternatives": [
+            "A escola é neutra porque não tem poder para influenciar valores.",
+            "A escola precisa ser neutra para cumprir sua função reprodutora.",
+            "A escola não é neutra porque promove determinados valores em disputa social, não transmitindo todos igualmente.",
+            "A neutralidade da escola depende da ideologia do professor, e não da instituição."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Analisando a função redentora da educação escolar, qual é a principal limitação apontada pela professora Marília Tozoni Reis?",
+        "alternatives": [
+            "Considerar os problemas sociais como falhas individuais dos alunos.",
+            "Ver as desigualdades sociais como distorções corrigíveis, ignorando sua natureza estrutural.",
+            "Criticar o sistema capitalista abertamente nas práticas pedagógicas.",
+            "Valorizar excessivamente a cultura popular em detrimento do conhecimento formal."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Num cenário em que um aluno com baixo desempenho é responsabilizado exclusivamente por sua suposta falta de esforço, qual função da educação escolar está em ação?",
+        "alternatives": [
+            "Função transformadora, pois estimula a crítica social.",
+            "Função redentora, pois corrige as distorções sociais pelo esforço pessoal.",
+            "Função reprodutora, pois legitima as desigualdades atribuindo culpa individual.",
+            "Função neutra, pois não intervém na formação social do aluno."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Compare as consequências da política educacional protegida pelo regime militar nos anos 60-70 com a agenda neoliberal da década de 90 para a qualidade da escola pública no Brasil:",
+        "alternatives": [
+            "Ambas ampliaram o acesso e priorizaram a qualidade do ensino público.",
+            "O regime militar investiu pouco na qualidade para controlar o acesso, enquanto a agenda neoliberal ampliou o acesso, mas aprofundou a crise de qualidade.",
+            "O regime militar promoveu ensino crítico, e a agenda neoliberal buscou apenas a certificação.",
+            "A agenda neoliberal reduziu o acesso à escola pública, e o regime militar desvalorizou a formação docente."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Avalie esta proposta para reduzir a desigualdade educacional no Brasil: “Investir exclusivamente no aprimoramento das habilidades individuais dos alunos para garantir o sucesso escolar.” Qual é o principal problema dessa proposta segundo o texto?",
+        "alternatives": [
+            "Foca apenas no mérito individual, ignorando fatores estruturais da desigualdade social.",
+            "Incorpora uma pedagogia crítica e transformadora, tornando-a inviável para todos os alunos.",
+            "Supervaloriza o papel da escola pública e ignora o setor privado.",
+            "Desconsidera o papel da família e da comunidade no processo educativo."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Na análise da professora Marília Tozoni Reis, como a consolidação do projeto neoliberal afetou a função pública da educação no Brasil nas últimas décadas?",
+        "alternatives": [
+            "A educação pública passou a ser vista como um direito universal garantido sem restrições.",
+            "Houve maior investimento estatal e expansão da qualidade do ensino nas áreas rurais.",
+            "Flexibilizou-se a responsabilidade do Estado, reforçando a visão da educação como um serviço a ser comprado e vendido no mercado.",
+            "Propôs a privatização de apenas a educação superior, mantendo a básica pública."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Se a educação transformadora é considerada um processo de instrumentalização para a prática social crítica, qual efeito ela busca evitar em relação às estruturas sociais existentes?",
+        "alternatives": [
+            "A assimilação acrítica e a legitimação das desigualdades sociais.",
+            "A expansão do ensino técnico com foco no mercado de trabalho.",
+            "O protagonismo dos alunos nas decisões pedagógicas.",
+            "A valorização da cultura popular em detrimento da cultura dominante."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando o atual cenário brasileiro, qual é a principal consequência da coexistência entre uma escola pública precarizada e uma escola privada de alta qualidade para a sociedade?",
+        "alternatives": [
+            "A democratização completa do acesso à educação de qualidade para todas as camadas sociais.",
+            "A perpetuação da desigualdade, pois a educação privada forma elites para a competição e consumo, enquanto a pública atende a maioria sem qualidade adequada.",
+            "A superação das diferenças sociais por meio da escolha do ensino público por todas as famílias.",
+            "A exclusão das classes populares do mercado de trabalho formal."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

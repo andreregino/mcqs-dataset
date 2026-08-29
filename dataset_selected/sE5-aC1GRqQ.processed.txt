@@ -1,0 +1,33 @@
+[Música]
+
+Olá, alunos do curso de Engenharia de Computação! Eu sou o professor João Cândido e vamos iniciar agora a nossa disciplina de TCC (Trabalho de Conclusão de Curso). Essa disciplina irá orientar vocês em todo o processo de elaboração do seu TCC. Vocês escreverão um trabalho de pesquisa e o concluirão apresentando-o a uma banca. Estou aqui para ajudar vocês. Vamos lá!
+
+No nosso curso, temos sete módulos, e vamos iniciar agora o nosso primeiro módulo. O tema do primeiro módulo é a escolha do que vocês vão pesquisar. Para começar a nossa pesquisa, precisamos escolher um tema, que é o nosso primeiro assunto. Então, o que é pesquisar?
+
+A primeira coisa é que, pela primeira vez, vocês irão fazer uma pesquisa acadêmica de acordo com os moldes científicos. O que significa fazer uma pesquisa? Significa buscar um assunto, determinar um problema com bastante foco e determinação. Isso é fazer uma pesquisa e é isso que vocês começarão a fazer agora.
+
+Normalmente, o que usamos para buscar essa pesquisa é eleger um problema. Qual problema eu quero resolver? Existe uma questão, uma dúvida, uma informação que não está completa e nós faremos uma pesquisa para obter a resposta a esse problema. Isso é pesquisar. Começamos elegendo o problema que queremos investigar.
+
+O conceito de pesquisa é sempre esse: eu tenho uma dúvida, um problema. Vou aplicar um método científico que realmente me forneça informações precisas sobre a solução do problema e obter uma resposta para isso. Isso é o método científico. Tenho aqui um esquema simples para entendermos o que é uma pesquisa: eu elego uma dúvida, um problema, aplico um método e obtenho soluções para isso.
+
+Estamos gravando esta aula no mês de julho de 2019 e enfrentamos um problema sério: a pandemia do vírus. Percebemos claramente as dúvidas e a falta de informação sobre esse novo vírus. Para resolver esse problema, existem diversas metodologias, como a criação de medicamentos e vacinas, cada um utilizando uma metodologia diferente, mas todos buscando a mesma solução: neutralizar o vírus.
+
+Vou dar alguns exemplos para ilustrar. Se eu fizer uma pesquisa sobre quem foi o melhor jogador de futebol do século XX, a primeira coisa que preciso fazer é eleger um método para realizar essa pesquisa. Existem várias maneiras de resolver esse problema. Um método seria promover uma votação pela internet durante um ano. Assim, eu conseguiria verificar a opinião das pessoas sobre quem é o melhor jogador de futebol. A FIFA fez uma votação e Maradona foi eleito como o melhor jogador do século XX. Vale mencionar que a FIFA, anos depois, alterou o método e outros resultados apareceram.
+
+Outro exemplo é uma pesquisa sobre a porcentagem de alunos da UNESP que usam drogas. Aqui, foi adotada a metodologia de aplicar um questionário a uma amostra significativa de alunos, resultando em dados estatísticos sobre o uso de drogas entre eles.
+
+Um exemplo interessante de pesquisa já realizado é o trabalho sobre como deficientes visuais podem reconhecer cédulas de dinheiro. Um aplicativo foi desenvolvido para que o celular emitisse um sinal sonoro correspondente a cada nota reconhecida. Esse é um trabalho interessante que foi realizado.
+
+Assim, a primeira parte do nosso módulo de hoje é como eleger a dúvida, o problema e a solução. A ideia é que vocês escolham o que vão investigar. O tema a ser escolhido precisa estar alinhado com uma área da Engenharia de Computação ou uma subárea. É importante que vocês identifiquem um problema claro.
+
+Após identificar o problema, realizaremos uma pequena revisão bibliográfica para ver o que já foi estudado sobre o assunto e quais soluções foram utilizadas anteriormente. Em seguida, será elaborado um método de pesquisa para resolver o problema, formando assim o nosso projeto de pesquisa.
+
+Vamos, então, falar sobre a escolha do tema. Vocês têm liberdade para escolher o tema que desejam pesquisar; não há imposições na faculdade. O primeiro passo é que vocês escolham a área que mais lhes atraiu durante o curso, levando em consideração as subáreas disponíveis.
+
+Após escolher a área e a subárea, façam uma pesquisa bibliográfica para identificar melhor o problema que desejam resolver. Utilizem o Google para obter informações sobre o tema e examinar como outros pesquisadores abordaram problemas semelhantes.
+
+Um recurso útil é o Google Acadêmico, onde vocês encontrarão uma variedade de trabalhos publicados por universidades e instituições sobre pesquisas na área de computação. Outro recurso valioso é a biblioteca da Universidade Federal de Santa Catarina, que possui uma seção dedicada a trabalhos de TCC em computação. A lista de links com essas informações está disponível no módulo para vocês acessarem.
+
+Finalizando, neste primeiro módulo, vocês aprenderam a identificar a área de interesse e o problema a ser pesquisado. Esse problema será utilizado como tema do TCC de vocês. Caso identifiquem mais de um problema, é importante considerar qual é o mais viável de ser pesquisado. Conversar com o orientador sobre o tema escolhido é fundamental para obter orientações adicionais.
+
+Concluímos assim o nosso primeiro módulo. Obrigado pela atenção e até a próxima!

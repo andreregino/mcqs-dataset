@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Um físico analisa duas grandezas em um sistema mecânico: o tempo de oscilação de um pêndulo e o vetor posição de sua massa. Ao realizar uma rotação do sistema de coordenadas em torno do eixo vertical, ele observa que as componentes (x, y, z) do vetor posição assumem novos valores numéricos, enquanto o valor numérico do período de oscilação permanece inalterado. Com base na caracterização de grandezas físicas apresentada no texto, qual conclusão correta o físico pode tirar sobre a natureza dessas grandezas?",
+        "alternatives": [
+            "Ambas são grandezas escalares, pois o tempo é sempre invariante em qualquer transformação.",
+            "A permanência do valor do período indica que ele é uma grandeza vetorial de módulo constante, enquanto a posição é escalar.",
+            "O vetor posição é uma grandeza vetorial porque mantém suas componentes invariantes durante a rotação.",
+            "O período é uma grandeza escalar (invariante por rotação), enquanto o vetor posição é uma grandeza vetorial (transforma como as coordenadas)."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Um engeniro propõe utilizar a matriz M = [[0, 1, 0], [-1, 0, 0], [0, 0, -1]] para descrever a rotação de um corpo rígido em torno de um eixo fixo. Ao verificar as propriedades matemáticas exigidas para uma matriz de rotação genuína, conforme discutido no texto, qual falha fundamental essa matriz apresenta?",
+        "alternatives": [
+            "Ela não é uma matriz quadrada 3×3, impedindo a aplicação das leis de transformação.",
+            "Ela preserva as distâncias, mas altera os ângulos entre vetores, violando a condição de ortogonalidade.",
+            "Seu determinante é igual a -1, o que caracteriza uma reflexão ou rotação imprópria, não uma rotação pura que exige determinante +1.",
+            "Ela não pode ser invertida, impedindo o cálculo do movimento inverso do corpo."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um estudante afirma: \"Uma rotação é apenas uma transformação linear qualquer aplicada às coordenadas de um ponto, desde que representada por uma matriz 3×3.\" Considerando as definições formais de rotação apresentadas na aula, qual é o principal equívoco dessa afirmação?",
+        "alternatives": [
+            "A rotação não é uma transformação linear, mas sim uma transformação afim que inclui translação.",
+            "A definição omite a condição essencial de que a transformação deve preservar a distância (norma ao quadrado) entre pontos e ângulos entre vetores.",
+            "A matriz deve ser necessariamente diagonal para representar uma rotação pura.",
+            "A transformação altera o módulo dos vetores posição, mas preserva apenas a direção."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Em um experimento de dinâmica dos fluidos, um pesquisador utiliza o tensor de tensões σ, que relaciona vetores de força e área. Sabendo que σ é um tensor de posto 2 construído a partir do produto de componentes de vetores, e que o sistema de coordenadas é rotacionado por uma matriz R, como o pesquisador deve transformar corretamente as componentes desse tensor para o novo referencial?",
+        "alternatives": [
+            "Basta multiplicar o tensor pelo vetor de rotação, como se fosse uma grandeza vetorial comum.",
+            "As componentes do tensor devem ser somadas diretamente com os elementos da matriz de rotação.",
+            "Deve-se aplicar a regra de transformação utilizando o produto de duas matrizes de rotação (uma para cada índice do tensor).",
+            "O tensor não se transforma, permanecendo invariante como uma grandeza escalar."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um projetista mecânico modela o movimento de uma porta giratória (rotação em torno do eixo Z) e o compara com o movimento de uma comporta que gira em torno de um eixo horizontal fixo (eixo X). Se ele utilizar as matrizes de rotação canônicas para descrever esses movimentos por ângulos θ iguais, qual diferença fundamental ele encontrará nas estruturas das matrizes Rz(θ) e Rx(θ)?",
+        "alternatives": [
+            "A matriz Rx(θ) terá termos trigonométricos trocados (seno no lugar de cosseno) em relação a Rz(θ).",
+            "A posição do elemento '1' na diagonal principal será diferente, indicando qual eixo permanece invariante durante a rotação específica.",
+            "A matriz Rx(θ) será a transposta de Rz(θ) para o mesmo ângulo θ.",
+            "A matriz para o eixo X exigirá ângulos duplos (2θ) em suas funções trigonométricas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao analisar o movimento de precessão de um giroscópio, um estudante de física precisa determinar o vetor velocidade angular total ω. Ele observa que o corpo executa simultaneamente três movimentos angulares descritos pelas taxas de variação dos ângulos de Euler: dφ/dt (precessão), dθ/dt (nutação) e dψ/dt (rotação própria). Segundo o formalismo apresentado no texto, qual expressão correta representa ω nessa situação geral?",
+        "alternatives": [
+            "ω é simplesmente a soma escalar (dφ/dt + dθ/dt + dψ/dt) na direção do eixo Z fixo.",
+            "ω = (dφ/dt)K + (dθ/dt)J + (dψ/dt)I, utilizando apenas os versores do referencial inercial.",
+            "ω depende apenas da derivada do ângulo ψ, pois os outros ângulos descrevem apenas orientação, não rotação dinâmica.",
+            "ω = (dφ/dt)K + (dθ/dt)I_linha + (dψ/dt)K_linha, combinando versores do referencial inercial e do corpo."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Diante da necessidade de calcular a matriz inversa R⁻¹ de uma rotação conhecida para resolver um problema de cinemática inversa, um estudante começa a aplicar o método padrão de cofatores e determinantes. Considerando as propriedades específicas das matrizes de rotação ortogonais discutidas no texto, qual equívoco esse estudante está cometendo em seu procedimento?",
+        "alternatives": [
+            "Ele desconhece que para matrizes de rotação a transposta coincide com a inversa (Rᵀ = R⁻¹), tornando o cálculo por cofatores desnecessário.",
+            "Ele confunde a matriz de rotação com sua transposta, o que só é válido para ângulos múltiplos de 90 graus.",
+            "Esquece que a inversa de uma rotação é sempre a matriz identidade, pois rotações são transformações idempotentes.",
+            "Não percebe que deveria calcular a transposta da matriz de cofatores, e não apenas a inversa direta."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um pesquisador propõe construir um invariante escalar a partir de um tensor de posto 2 T_ij (obtido do produto de componentes de vetores) para analisar propriedades de um material sob rotações. Ele sugere realizar a operação de contração (soma sobre índices repetidos) mantendo i = j. Avaliando essa proposta à luz da teoria tensorial apresentada, qual seria o resultado dessa operação?",
+        "alternatives": [
+            "Seria obtida uma grandeza escalar (posto 0), invariante por rotações, pois a contração reduz o posto do tensor em duas unidades.",
+            "Seria obtido um vetor resultante da 'diagonalização' do tensor.",
+            "O resultado seria um novo tensor de posto 4, mais complexo que o original.",
+            "A operação destruiria a informação física, pois tensores não podem ser reduzidos a escalares."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um programador de simulações gráficas tenta simplificar o algoritmo de orientação de corpos rígidos, propondo substituir a sequência de três rotações dos ângulos de Euler (Z, X', Z') por uma sequência simples de rotações consecutivas em torno dos eixos fixos X, Y e Z do laboratório, usando os mesmos ângulos. Qual erro conceitual grave essa proposta contém?",
+        "alternatives": [
+            "A sequência proposta é válida, pois rotações em torno de eixos fixos sempre comutam entre si.",
+            "Ele confunde os ângulos de Euler com ângulos de roll-pitch-yaw, que são conceitualmente idênticos neste contexto.",
+            "Rotações tridimensionais não comutam; alterar a ordem ou os eixos de rotação resulta em uma orientação final diferente da desejada.",
+            "A sequência de Euler é redundante; dois ângulos bastariam para especificar qualquer orientação em 3D."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um matemático suspeita que uma determinada transformação linear T aplicada a um corpo rígido preserva as normas (comprimentos) de todos os vetores individuais, mas não tem certeza se ela constitui uma rotação pura ou inclui deformações. Para confirmar se T é uma matriz de rotação genuína segundo os critérios métricos do texto, qual propriedade adicional ele deve verificar?",
+        "alternatives": [
+            "Se o determinante de T é positivo, o que garante a orientação direta do sistema.",
+            "Se T é simétrica, garantindo que não haja componentes de cisalhamento.",
+            "Se T preserva o produto escalar (e consequentemente os ângulos) entre quaisquer dois vetores do corpo, não apenas suas normas individuais.",
+            "Se a soma dos elementos da diagonal principal de T é igual a 3, indicando rotação nula."
+        ],
+        "correct_answer_index": 3
+    }
+]
+```

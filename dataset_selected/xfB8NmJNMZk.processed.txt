@@ -1,0 +1,23 @@
+O ciclo hidrogeológico é um processo que, atualmente, sabemos que demora aproximadamente 150 a 200 milhões de anos. Durante esse ciclo, formam-se oceanos e cadeias montanhosas, e também ocorre o desaparecimento de oceanos. Por exemplo, nosso oceano Atlântico, em cerca de 40 milhões de anos, pode estar extinto, pois começará a ser encurtado geologicamente. Sua crosta vai ser consumida, criando novas cadeias de montanhas.
+
+As discordâncias e as estruturas geológicas estão relacionadas às forças que interagem entre as rochas, e esses elementos são utilizados para correlacionar sequências rochosas, mesmo que não sejam contínuas. Isso é fundamental para a confecção de um mapa geológico. Para isso, é preciso realizar uma cartografia geológica baseada nas referências apresentadas previamente. A partir dessas informações, cartografamos a distribuição geográfica das unidades rochosas.
+
+Muitas vezes, lidamos apenas com o solo, mas em regiões tropicais, a alteração do solo é tamanha que podemos ter espessuras de até 20 metros de solos derivados das rochas subjacentes. Mesmo com o intemperismo e a erosão dificultando a observação, conseguimos realizar extrapolações geológicas com base em observações de cortes em estradas e pedreiras.
+
+Em mapas geológicos, usamos convenções de cores. Por exemplo, cores rosa com destaque em vermelho representam granitos. Esses granitos estão associados a escudos, como o escudo atlântico, que expõe rochas formadas originalmente a 10 a 15 km de profundidade. A erosão ao longo do tempo revela essas rochas. Outras cores mais claras representam rochas sedimentares, como as bacias do Paraná, do Parnaíba e do Amazonas, enquanto traços pretos indicam falhas e diques resultantes de estruturas geológicas posteriores.
+
+Vemos um exemplo em um mapa em outra escala do estado de São Paulo. Aqui, temos Curitiba e São Paulo, que mostram novamente os sedimentos recentes da bacia de São Paulo. A bacia de Taubaté, no Vale do Paraíba, representa abatimentos na crosta continental preenchidos por sedimentos recentes. A borda da bacia do Paraná tem camadas antigas sobrepostas por camadas mais novas.
+
+A organização geomorfológica está diretamente relacionada à geologia. O escudo atlântico envolve a província costeira, e a partir do planalto atlântico, encontramos cada vez menos rochas metamórficas e mais material sedimentar, como os solos roxos da terra roxa, muito importantes na região oeste paulista.
+
+Ao analisarmos o mapa das principais unidades, notamos que os derrames basálticos formam uma grande unidade, e a depressão periférica está limitada pelas costas basálticas e pelo planalto atlântico. Esses limites são significativos, pois revelam uma continuidade nas camadas geológicas.
+
+Em relação aos aquíferos, por exemplo, o aquífero Guarani é crucial para as indústrias e cidades do Sudeste brasileiro. Entretanto, programas governamentais buscam proteger esses recursos de contaminação, especialmente em regiões onde o uso de agrotóxicos é elevado.
+
+Neste contexto, trabalhamos com perfis geológicos que mostram a profundidade e espessura da crosta costeira e interior. O planalto atlântico, sustentado por rochas ígneas, apresenta estruturas importantes que influenciam a ocupação urbana e a contaminação dos poços de água.
+
+A geologia estrutural é uma área que se concentra na geometria das estruturas, buscando entender a disposição original das rochas. Camadas sedimentares depositam-se horizontalmente, mas podem ser dobradas ou quebradas devido a pressões tectônicas. Essas estruturas, como falhas e fraturas, têm um impacto direto na formação de montanhas e na disposição das rochas na superfície da Terra.
+
+Falhas envolvem deslocamentos entre blocos rochosos, enquanto fraturas são rupturas sem deslocamento. A compreensão dessas estruturas é fundamental, especialmente em áreas submetidas a tensões tectônicas, e é um campo de grande aplicação na engenharia civil, pois permite prever deslizamentos e minimizar riscos em obras de infraestrutura.
+
+Estudar as deformações das rochas é clave para entendermos a dinâmica planetária, pois ao longo de milhões de anos, os processos que modificam a superfície da Terra têm impacto direto na evolução dos ambientes e na disponibilidade de recursos geológicos.

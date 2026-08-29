@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "No processo de dissolução do cloreto de sódio ($\\text{NaCl}$) em água, a solvatação é o mecanismo microscópico que permite a separação dos íons ($\\text{Na}^+$ e $\\text{Cl}^-$) do cristal. Considerando o contexto da água como solvente, qual é a principal razão, em termos de polaridade molecular, pela qual este processo ocorre?",
+        "alternatives": [
+            "A água, sendo uma molécula apolar, estabiliza os íons ao formar um ambiente neutro ao redor deles, neutralizando as cargas.",
+            "A polaridade da água permite que as regiões parcialmente negativas do oxigênio sejam atraídas pelos cátions, enquanto as regiões parcialmente positivas interagem com os ânions, promovendo o deslocamento iônico.",
+            "O processo é puramente eletrostático, onde a atração ocorre entre os íons do sal e as ligações covalentes dentro das moléculas de água, sem dependência da distribuição de carga.",
+            "A água só consegue dissolver sais porque possui ligações iônicas internas, que são fortes o suficiente para quebrar a rede cristalina do cloreto de sódio."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um aluno está comparando o dióxido de carbono ($\\text{CO}_2$) e a água ($\\text{H}_2\\text{O}$). Ambos possuem ligações covalentes polares. No entanto, o $\\text{CO}_2$ é apolar e o $\\text{H}_2\\text{O}$ é polar. Qual conceito químico justifica essa diferença de comportamento, mesmo tendo ligações polares em ambos?",
+        "alternatives": [
+            "A diferença reside na eletronegatividade dos átomos envolvidos; como o oxigênio é mais eletronegativo que o carbono, ele domina a polaridade em ambas as moléculas.",
+            "A molécula de $\\text{CO}_2$ é apolar porque, apesar das ligações polares, sua geometria linear faz com que os momentos de dipolo vetoriais se cancelem mutuamente, enquanto a geometria angular da água impede esse cancelamento.",
+            "O $\\text{H}_2\\text{O}$ é polar devido à alta diferença de eletronegatividade, e o $\\text{CO}_2$ é apolar porque, por ser uma molécula diatômica, a ligação é simétrica e não gera dipolo líquido.",
+            "Em $\\text{CO}_2$, o momento de dipolo é cancelado porque as forças repulsivas entre os pares de elétrons no oxigênio são mais intensas do que as forças atrativas com os átomos de carbono."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar a relação entre o ponto de ebulição e a força intermolecular em hidrocarbonetos (moléculas apolares), observa-se que um aumento no tamanho da cadeia carbônica (exemplo: butano para pentano) eleva o ponto de ebulição. Este fenômeno é explicado pelo aumento da intensidade de quais forças? Qual é o erro conceitual que um estudante cometeria se concluísse que o aumento de massa molar é o único fator determinante?",
+        "alternatives": [
+            "Forças dipolo-dipolo, pois o aumento de massa gera maior polaridade nas moléculas, levando a interações mais fortes.",
+            "Ligações iônicas, pois o aumento da massa molar implica em maior densidade de carga, facilitando a formação de íons.",
+            "Forças de London (dipolos induzidos), pois o aumento do tamanho e da superfície molecular eleva a capacidade de polarização das nuvens eletrônicas das moléculas vizinhas.",
+            "Ligações de hidrogênio, pois o aumento do número de átomos permite maior concentração de hidrogênios ligados a carbonos, intensificando a atração."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Em um estudo comparativo de substâncias, um estudante compara o ponto de ebulição do metano ($\\text{CH}_4$), da amônia ($\\text{NH}_3$) e da água ($\\text{H}_2\\text{O}$). Assumindo que estas são as únicas forças ativas, qual a ordem correta de aumento dos pontos de ebulição e qual a justificativa para essa ordem?",
+        "alternatives": [
+            "$\\text{CH}_4 < \\text{NH}_3 < \\text{H}_2\\text{O}$, pois as forças de London são mais fracas que as dipolo-dipolo, que por sua vez são mais fracas que as ligações de hidrogênio.",
+            "$\\text{H}_2\\text{O} < \\text{NH}_3 < \\text{CH}_4$, pois a presença de hidrogênio em todas as moléculas garante a formação de ligações de hidrogênio.",
+            "$\\text{CH}_4 < \\text{NH}_3 < \\text{H}_2\\text{O}$, pois a intensidade da força intermolecular aumenta com a capacidade de formação de dipolos permanentes e, em última instância, a ligação de hidrogênio.",
+            "$\\text{NH}_3 < \\text{CH}_4 < \\text{H}_2\\text{O}$, pois a água possui a maior massa molar e, portanto, as forças dispersivas dominam sobre as outras interações."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "A destilação fracionada é utilizada para separar misturas de hidrocarbonetos, como o petróleo, aproveitando as diferenças nos pontos de ebulição. Se considerarmos dois isômeros (moléculas com mesma fórmula, mas estruturas diferentes), como o butano e o isobutano, qual o efeito da mudança estrutural (ramificação) no ponto de ebulição, e qual a consequência microscópica disso?",
+        "alternatives": [
+            "O isobutano terá um ponto de ebulição maior que o butano, pois sua estrutura ramificada aumenta a superfície de contato entre as moléculas, intensificando as forças de London.",
+            "Ambos terão o mesmo ponto de ebulição, pois o ponto de ebulição é determinado exclusivamente pela massa molar, que é idêntica entre os isômeros.",
+            "O isobutano terá um ponto de ebulição menor que o butano, porque sua estrutura mais compacta resulta em uma menor área de superfície de contato entre as moléculas, diminuindo as forças intermoleculares.",
+            "O butano terá um ponto de ebulição maior, visto que a estrutura linear permite um alinhamento de dipolos mais eficiente, gerando maior interação polar entre as moléculas."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

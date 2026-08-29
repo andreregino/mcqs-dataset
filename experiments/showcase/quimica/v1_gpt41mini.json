@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Qual é a unidade fundamental da Química mencionada no texto, a menor parte divisível da matéria?",
+    "alternatives": [
+      "Molécula",
+      "Átomo",
+      "Célula",
+      "Elemento químico"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "No modelo atômico de Bohr, o que caracteriza os níveis de energia onde os elétrons podem estar?",
+    "alternatives": [
+      "Os elétrons podem ocupar qualquer posição ao redor do núcleo.",
+      "Os elétrons ocupam posições determinadas e a energia é quantizada.",
+      "Os elétrons estão fixos no núcleo.",
+      "Os elétrons não possuem carga e sua posição é aleatória."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "De acordo com o texto, qual partícula subatômica possui carga negativa e se localiza na eletrosfera?",
+    "alternatives": [
+      "Próton",
+      "Nêutron",
+      "Elétron",
+      "Positron"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O número atômico de um elemento representa:",
+    "alternatives": [
+      "A soma do número de prótons e nêutrons.",
+      "O número de nêutrons.",
+      "O número de prótons.",
+      "A massa total do átomo."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Segundo o modelo atômico de Rutherford, qual é a característica fundamental do átomo em relação ao seu interior?",
+    "alternatives": [
+      "O átomo é um conjunto contínuo e compacto.",
+      "O átomo possui um núcleo denso e espaço vazio ao redor.",
+      "Os elétrons estão dentro do núcleo.",
+      "O átomo é uma bolinha maciça e indivisível."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Na configuração eletrônica do átomo de oxigênio (Z=8), quantos elétrons existem na segunda camada de energia?",
+    "alternatives": [
+      "2 elétrons",
+      "4 elétrons",
+      "6 elétrons",
+      "8 elétrons"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Qual das seguintes afirmações sobre orbitais atômicos é correta conforme o modelo de Schrödinger descrito no texto?",
+    "alternatives": [
+      "Orbitais possuem trajetórias circulares fixas para os elétrons.",
+      "Orbitais são regiões no espaço com probabilidade de encontrar um elétron.",
+      "Orbitais são esferas sólidas que contêm elétrons em seu interior.",
+      "Orbitais possuem sempre formas esféricas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "De acordo com o texto, quantos elétrons podem ocupar um mesmo orbital atômico no modelo vigente?",
+    "alternatives": [
+      "Um elétron",
+      "Dois elétrons",
+      "Três elétrons",
+      "Quatro elétrons"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual número quântico indica a orientação espacial do elétron dentro de um subnível?",
+    "alternatives": [
+      "Número quântico principal",
+      "Número quântico secundário",
+      "Número quântico magnético",
+      "Número quântico spin"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Segundo a explicação do texto, por que os subníveis começam a se misturar à medida que o nível de energia aumenta?",
+    "alternatives": [
+      "Porque as camadas eletrônicas se afastam umas das outras.",
+      "Porque as distâncias entre níveis de energia diminuem e alguns subníveis têm energia menor que outros de camadas superiores.",
+      "Porque os elétrons trocam de carga elétrica.",
+      "Porque o núcleo expande e ocupa mais espaço."
+    ],
+    "correct_answer_index": 1
+  }
+]

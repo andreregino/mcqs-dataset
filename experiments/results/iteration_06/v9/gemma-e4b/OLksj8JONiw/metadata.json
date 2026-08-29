@@ -1,0 +1,15 @@
+{
+  "prompt": "v9",
+  "model": "gemma-e4b",
+  "video_id": "OLksj8JONiw",
+  "n_questions_requested": 5,
+  "n_questions_generated": 5,
+  "generation_time_ms": 27223,
+  "warnings": [],
+  "token_usage": {
+    "prompt_tokens": 3409,
+    "completion_tokens": 2151,
+    "total_tokens": 0
+  },
+  "timestamp": "2026-04-26T11:16:19.238419"
+}

@@ -1,0 +1,15 @@
+{
+  "prompt": "v1",
+  "model": "gpt-5-mini",
+  "video_id": "q0yfJBHbE3E",
+  "n_questions_requested": 5,
+  "n_questions_generated": 5,
+  "generation_time_ms": 20736,
+  "warnings": [],
+  "token_usage": {
+    "prompt_tokens": 2528,
+    "completion_tokens": 1711,
+    "total_tokens": 0
+  },
+  "timestamp": "2026-03-15T22:24:54.995453"
+}

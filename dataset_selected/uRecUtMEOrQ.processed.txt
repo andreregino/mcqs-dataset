@@ -1,0 +1,41 @@
+[Música]
+
+Antes, bem-vindos à segunda semana da nossa disciplina. Nessa semana, vamos estudar mais especificamente os componentes do planejamento. Na última semana, abordamos os níveis, e agora nos concentraremos nesta parte dos componentes. Vamos falar dos objetivos e dos conteúdos. As metodologias também fazem parte dos componentes, mas não vamos abordá-las, pois já discutimos bastante em outras disciplinas. Por último, temos a avaliação, mas o nosso foco principal nesta primeira aula são justamente os objetivos.
+
+Antes de mais nada, pessoal, eu queria comentar com vocês a importância desses objetivos estarem muito bem alinhados com os outros componentes. Quais são esses componentes? As estratégias, os recursos didáticos e a avaliação. O conteúdo, por sua vez, vai permear todo esse modo como o professor aborda as aulas. Então, quando eu estou falando de objetivos, no que devo pensar principalmente? Onde eu quero que meu aluno chegue? O que eu quero que ele seja capaz de fazer ao final da minha aula ou da minha disciplina?
+
+Quando pensamos em biologia especificamente, podemos ter um norte para seguir, que envolve as questões da alfabetização científica. Aqui, coloquei um esquema para vocês lembrarem um pouco sobre o que é alfabetização científica. Não se trata apenas de conhecer toda a parte de nomes de conteúdos, como, por exemplo, um transgênico. Eu quero que meu aluno saiba também como está ilustrado na figura, os procedimentos e a natureza da ciência dentro dessa área. Por exemplo, como se constrói um transgênico. 
+
+Mas eu não quero parar por aí; quero ir além. Podemos ver aqui uma figura de um pesquisador que desenvolveu uma alface geneticamente modificada que contém 30% a mais de ácido fólico. Ou seja, é uma alface que tem mais propriedades nutricionais. Além disso, coloquei uma charge que ironiza a questão da soja transgênica. Fiz isso para lembrarmos do terceiro eixo da alfabetização científica: quais são os impactos sociais das descobertas científicas. Tudo isso faz parte dos objetivos que eu pretendo que meus alunos atinjam enquanto professor de biologia.
+
+Aí vem a questão: será que existe alguma ferramenta que pode auxiliar na construção desses objetivos? Ou será que, ao fazer meu planejamento, eu vou pensar por conta própria? Na verdade, hoje vou falar de uma dessas ferramentas. Existem várias, mas escolhi uma, porque é tradicional, no bom sentido, e bastante usada: a taxonomia de Bloom. Essa taxonomia é interessante porque é de fato um instrumento que auxilia no planejamento e na organização, colocando-nos no controle dos objetivos de aprendizagem. Nada mais é do que uma classificação de objetivos que nos ajuda a pensar em como meu aluno irá atingir exatamente o que eu procuro. 
+
+Essa taxonomia foi desenvolvida na década de 50 por Benjamin Bloom e por muitos outros pesquisadores que trabalharam com ele. Contudo, ela teve uma boa revitalização na década de 90, quando sofreu uma grande revisão. Portanto, podemos dizer que, apesar de ser um referencial teórico que existe há bastante tempo, ela é moderna devido a essa revisão mais recente.
+
+Uma coisa bem interessante é que essa taxonomia se baseia em domínios do desenvolvimento do estudante. Quais seriam esses domínios? O domínio cognitivo, o domínio psicomotor e o domínio afetivo. Vamos ver agora um pouco sobre cada um desses domínios. Antes disso, gostaria de mostrar uma analogia que é bem frequente. Dentro de cada um dos três domínios, o aluno deve progredir em relação ao tipo de objetivo a ser alcançado. Essa analogia é feita com uma escada: para ir para o próximo degrau, eu preciso ter aprendido tudo que estava no nível anterior. Portanto, sempre passamos de objetivos mais concretos e simples para objetivos muito mais complexos e abstratos.
+
+Agora, vamos ver dentro de cada domínio o que esperamos como objetivos a serem alcançados. No domínio afetivo, teremos coisas como comportamento, atitude, responsabilidade, respeito, emoções e valores. Existe uma categorização em níveis de complexidade do que queremos atingir, que vai da receptividade até caracterizações.
+
+No domínio psicomotor, que não foi categorizado em detalhes por Bloom, mas sim por outro grupo, também se estuda em conjunto. Aqui, estamos falando da parte física, com reflexos, percepção, habilidades físicas e movimentos mais aperfeiçoados, com categorias que vão da imitação até a naturalização.
+
+Finalmente, temos o domínio cognitivo, que é certamente o mais estudado e utilizado, principalmente no ensino de ciências, porque está muito relacionado aos conteúdos que pretendemos abordar dentro das ciências naturais, incluindo a biologia. Nesse domínio, temos seis categorias que nos ajudam bastante ao planejar uma atividade. Essas categorias variam desde atividades mais simples com objetivos mais simples até aquelas bem mais complexas.
+
+Agora vou convidar vocês a assistirem comigo uma animação, um vídeo que vai explicar detalhadamente quais são essas seis categorias e como foi a revisão delas. Vamos assistir.
+
+[Vídeo]
+
+Os três níveis inferiores são: conhecimento, compreensão e aplicação, também chamados de habilidades de pensamento de ordem inferior, incluindo pensamento concreto, memorização e entendimento. Os três níveis superiores — análise, síntese e avaliação — referem-se às habilidades de pensamento de ordem superior, incluindo o pensamento abstrato, crítico, metacognitivo e criativo. É muito interessante porque o vídeo mostra de forma dinâmica todas essas categorias.
+
+Além disso, apresento uma imagem que resume o que estávamos falando sobre os seis tipos de processos cognitivos que podemos desenvolver durante nossas aulas, além de uma dimensão separada que é a dimensão do conhecimento. Queria destacar isso, pois na nossa próxima aula falaremos mais sobre os conteúdos, que nada mais são do que esses conhecimentos que queremos desenvolver. Aqui estamos focando na dimensão desta aula; na próxima, tratamos mais dessa dimensão.
+
+Agora, quero que vocês acompanhem um exemplo muito interessante que mostra uma pesquisa realizada usando essa lógica da taxonomia de Bloom. Por que esse exemplo é tão importante? Muitas pesquisas usam a taxonomia de Bloom não apenas para falar de objetivos, mas para avaliar e pesquisar tipos de avaliações e provas. A nossa pesquisa aborda questões do ENEM. Eu estou fazendo aqui um exemplo de uma questão do ENEM que fala sobre a interação entre bactérias e o tomateiro. É uma questão de múltipla escolha, e os pesquisadores analisaram a dimensão do processo cognitivo.
+
+Quero destacar aqui os resultados dessa pesquisa, pois eles ilustram bem o tipo de pesquisa e avaliação que temos realizado e os objetivos que estamos buscando. Vejam que 85% dos processos cognitivos estão relacionados a lembrar. Segundo a taxonomia de Bloom, esses objetivos são os mais simples e de menor complexidade. O que acontece, então? Mesmo o ENEM, que é um exame considerado um pouco mais diferenciado se comparado a outros, cobra muito pouco de nossos alunos, focando em objetivos simples. Muitas vezes, discursamos que queremos formar cidadãos críticos, capazes de resolver problemas, mas as provas cobradas exigem apenas memorização e uma compreensão mais leve.
+
+Precisamos estar muito atentos a essas questões e tentar sempre ir além. É por isso que a taxonomia de Bloom é uma ferramenta interessante. Dentro de algumas aulas, vamos retomar isso com a professora Daniela, pois vamos aprender a desenhar uma sequência didática pensando nessas questões de planejamento e, para isso, teremos que planejar também os objetivos.
+
+Para resumir o que vimos na aula de hoje: 1º, a importância dos objetivos de aprendizagem como uma parte realmente relevante do planejamento; 2º, focamos na taxonomia de Bloom, que se baseia nos domínios afetivo, psicomotor e cognitivo. Nos aprofundamos particularmente nos objetivos cognitivos, que são os mais usados no ensino de ciências, e vimos que existem seis categorias. Além disso, apresentamos um exemplo de pesquisa que usa a taxonomia de Bloom para avaliar objetivos dentro de uma avaliação.
+
+Espero que tenham gostado da nossa aula de hoje! Até a próxima!
+
+[Música]

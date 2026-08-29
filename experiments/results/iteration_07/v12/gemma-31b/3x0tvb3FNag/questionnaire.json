@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um professor recém-formado observa que seus alunos possuem todas as capacidades biológicas de desenvolvimento, mas apresentam dificuldades em compreender as normas sociais e a dinâmica de convivência da comunidade escolar. Ao analisar a situação sob a ótica da sociologia da educação apresentada no texto, qual a conclusão correta sobre esse processo?",
+    "alternatives": [
+      "O desenvolvimento humano é um processo biológico natural que ocorre automaticamente após a infância.",
+      "A dificuldade dos alunos indica uma falha na herança genética, pois a humanização precede a cultura.",
+      "O aluno é biologicamente humano, mas a 'humanização' plena requer um processo histórico e cultural de aprendizagem.",
+      "A escola deve focar apenas na instrução técnica, já que a socialização é responsabilidade exclusiva da família."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considere a seguinte situação: Uma escola de periferia implementa um projeto de 'recuperação intensiva' para alunos com baixo desempenho, sob a justificativa de que as lacunas de aprendizado são 'falhas pontuais' do sistema que, uma vez corrigidas, permitirão que o aluno se adapte perfeitamente ao mercado de trabalho atual. Com base nas funções da educação escolar citadas por Marília Tozoni Reis, essa abordagem é classificada como:",
+    "alternatives": [
+      "Transformadora, pois busca dar ferramentas para que o aluno supere a pobreza através do estudo.",
+      "Redentora, pois trata desigualdades estruturais como meras distorções a serem corrigidas para adaptação ao sistema.",
+      "Reprodutora, pois assume que o aluno é a única causa de seu insucesso escolar.",
+      "Neutra, pois foca exclusivamente no conteúdo pedagógico, ignorando as tensões sociais."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Em uma reunião de conselho de classe, alguns docentes justificam a alta taxa de reprovação de alunos de classes populares afirmando que 'estudantes desses bairros não possuem o dom natural para a matemática' e que 'falta mérito individual para superarem as dificuldades'. Esse raciocínio exemplifica a função reprodutora da escola porque:",
+    "alternatives": [
+      "Promove a meritocracia real, incentivando o aluno a se esforçar mais para vencer a desigualdade.",
+      "Tenta redimir as falhas do ensino ao identificar as limitações biológicas de cada estudante.",
+      "Isenta a instituição de responsabilidade ao naturalizar a desigualdade e culpar a vítima pelo fracasso.",
+      "Transforma a realidade social ao evidenciar que a matemática é um saber elitista e inacessível."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao comparar a educação pública brasileira durante o regime militar com a educação sob a agenda neoliberal (especialmente a partir da LDB de 96), é correto afirmar que:",
+    "alternatives": [
+      "O período militar priorizou a formação política crítica, enquanto o neoliberalismo focou na técnica.",
+      "O neoliberalismo resolveu a crise de qualidade iniciada pelos militares ao ampliar o acesso às universidades.",
+      "Ambos os projetos, embora com métodos diferentes, afastaram a escola de uma formação para a cidadania crítica: um via tecnicismo nacionalista e outro via 'inclusão excludente' e certificação.",
+      "A LDB de 96 rompeu com a lógica de eficiência e produtividade do regime militar para implementar a pedagogia de Paulo Freire."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um gestor escolar argumenta que a escola privada é superior à pública simplesmente porque 'não sofre interferências políticas e é neutra', focando apenas na excelência acadêmica e na preparação para a competição do mercado. Analisando essa afirmação a partir da perspectiva de Marília Tozoni Reis, o erro de raciocínio do gestor reside em:",
+    "alternatives": [
+      "Acreditar que a qualidade do ensino privado é a mesma qualidade necessária para o projeto de uma escola pública transformadora.",
+      "Ignorar que a escola privada é, na verdade, neutra, enquanto a pública é ideológica.",
+      "Subestimar a capacidade de certificação da escola pública em comparação com a privada.",
+      "Não perceber que a escola privada é a única que realmente promove a humanização plena do ser humano."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Você e sua equipe identificaram interesse em um aplicativo móvel com banco de dados em nuvem para entregas rápidas. Para localizar um gap pesquisável que justifique o projeto, qual combinação de ações é mais adequada?",
+        "alternatives": [
+            "Fazer busca no Google Scholar com filtro dos últimos 3 anos, usar Google Trends para medir demanda regional, consultar ResearchGate para debates entre pesquisadores e analisar os últimos 10 trabalhos procurando lacunas nas conclusões.",
+            "Basear a decisão apenas no Google Trends: se houver volume de buscas suficiente, pressupõe-se que não há gap e o projeto é viável sem revisão acadêmica.",
+            "Pesquisar majoritariamente trabalhos antigos (mais de 6–7 anos) para entender a evolução histórica do tema e a partir daí definir o gap.",
+            "Focar na história e nas funcionalidades dos aplicativos existentes e replicar as características mais populares, sem investigar a literatura acadêmica."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao encontrar um artigo com 22 citações durante sua revisão, qual inferência é mais adequada para avaliar se ainda existe um gap de pesquisa naquele tema?",
+        "alternatives": [
+            "O artigo tem influência na área, mas é preciso verificar se suas conclusões deixaram lacunas; um número razoável de citações não garante que o gap esteja fechado.",
+            "Com 22 citações, já se pode concluir que não existe gap naquele tema e não vale a pena investigar mais.",
+            "Um baixo número de citações indica que o trabalho é de baixa qualidade e, portanto, é imediatamente um bom local para explorar um gap.",
+            "O número de citações confirma a validade dos métodos do artigo; por isso não há necessidade de replicar ou avaliar a metodologia."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual das seguintes versões de questão norteadora é a mais adequada para orientar um projeto integrador que visa atender uma necessidade concreta de um cliente?",
+        "alternatives": [
+            "Como reduzir em 40% o tempo médio de cadastro de novos usuários em um aplicativo móvel com banco de dados em nuvem voltado para entregadores autônomos?",
+            "É possível criar um aplicativo melhor que todos os concorrentes do mercado?",
+            "Como foi a evolução histórica dos aplicativos de entrega desde 2005 até hoje?",
+            "O projeto será lucrativo no mercado nacional?"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Para localizar os principais laboratórios e linhas de pesquisa sobre computação em nuvem aplicada a apps móveis, qual estratégia de busca é mais apropriada?",
+        "alternatives": [
+            "Pesquisar no Google Scholar por publicações acadêmicas recentes, mapear autores e afiliações por país/universidade para encontrar laboratórios de referência e usar ResearchGate para identificar redes e colaborações.",
+            "Utilizar apenas o Google Trends, pois o maior volume de buscas por termos indica onde se concentra a pesquisa acadêmica.",
+            "Basear-se exclusivamente nas sugestões e timelines de redes sociais, já que elas mostram automaticamente os melhores grupos de pesquisa.",
+            "Procurar quais aplicativos são mais baixados nas lojas e inferir que os laboratórios responsáveis por esses apps são os líderes em pesquisa na área."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual intervalo de tempo foi recomendado como referência para filtrar publicações ao buscar o estado da arte em aplicativos móveis?",
+        "alternatives": [
+            "Últimos 3 anos, podendo estender até 5 anos em casos específicos.",
+            "Apenas os últimos 12 meses, para focar exclusivamente em inovações imediatas.",
+            "Trabalhos com mais de 6–7 anos, pois lacunas antigos são mais relevantes.",
+            "Pesquisar até 10 anos para obter uma visão histórica mais ampla."
+        ],
+        "correct_answer_index": 0
+    }
+]

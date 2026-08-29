@@ -1,0 +1,57 @@
+[Música]
+
+Agora, e se eu quiser usar esses polinômios para fazer uma aproximação de {ln}? Então, eu quero encontrar uma aproximação para algum número, como {ln(1,2)}. O que eu faço? Uma aproximação é essa aqui: eu vou substituir, em vez de f(d) de x, o {ln} de 1,2, pelo polinômio calculado em 1,25. Em termos técnicos, isso aqui dá {1,2 - 1 - [1/2]*0,2²}.
+
+Agora é só fazer a conta. Tudo bem, isso dá 0,2 menos [1/2]*0,2². Então dá 0,2 menos 0,02, que resulta em 0,18. Poderia ter mencionado melhor que usando esse p encontrado, alcancei esse resultado. Mas ainda tenho dúvida: será que esse resultado possui uma certa precisão? Para saber isso e trabalhar com os números com segurança, eu preciso ter uma estimativa de erro.
+
+(Como forma de estimativa de erro, utilizamos o teorema que é o resto de Lagrange.) Então, para eu fazer uma estimativa do resto, preciso usar a derivada de f mais uma vez. O teorema diz que, se {f} tem derivadas até a ordem 3 no intervalo, isso funciona, certo? E o {x} onde você deseja calcular é o {x0}.
+
+Eu consigo afirmar que f(d)x é exatamente aquele polinômio de x. Vou escrevê-lo aqui: {f(x0) + f'(x0)(x - x0) + [f''(x0)/2](x - x0)²}. Mas tem também a seguinte expressão: a derivada de ordem 3 calculada em um ponto {x barra} que vou chamar de [f'''(x barra)/(3!)](x - x0)³. Esse ponto {x barra} existe, mas não conseguimos dizer qual é. Esse {x barra} está para algum valor entre {x0} e {x}, e está relacionado ao teorema do valor médio.
+
+Deixa eu recuperar algumas coisas. Esta aqui é a parte do teorema de Taylor, e este é o polinômio de ordem 2. Esse polinômio é a estimativa do erro, que é o erro exato, mas não sabemos qual é, só conseguimos estimar, já que não conseguimos dizer qual é {x barra}.
+
+Se eu quisesse usar este teorema para aplicar aqui, eu tentaria determinar qual é o erro máximo que estou cometendo quando faço essa aproximação. No exemplo, obtive {ln(1,2)} aproximadamente 0,18 e agora quero saber qual seria o erro. A estimativa do erro seria a {E2} de 1,2. Isso aqui é a derivada terceira.
+
+Qual é a {f'''(x0)}? {f'''(x) = -1/x²}. A derivada terceira é {12/x³}. A estimativa é {12/x barra³}. Então, eu vou usar isso na f(x).
+
+\( E2 \leq \frac{12}{3!} \times (0,2)³ \) e aqui estou levando em consideração que o {x barra} está entre 1 e 1,2. Eu sei que, entre 1 e 1,2, {1/x} se mantém a mesma propriedade. Portanto, a {1/x³} é sempre menor que um.
+
+O importante é concluir que a estimativa do erro acaba sendo menor que {10^{-2}}. Agora, será que vocês conseguem arriscar qual seria o polinômio de Taylor de ordem 1? Vou chamá-lo de {P1(x)}. A primeira aproximação é a reta tangente. Vou manter {x0} e depois vem o termo de ordem 2.
+
+A expressão do polinômio será:
+
+\( P_n(x) = f(x0) + f'(x0)(x - x0) + \frac{f''(x0)}{2}(x - x0)² + \dots \)
+
+De onde vem esse fatorial? É porque quando eu faço o termo {x - x0} elevado a n, ele aparece na derivação. Então, quando você eleva a potência, aparece o fatorial. A cada nova derivada, vai resultar em um fatorial.
+
+{P_n(x)} será chamado de polinômio de Taylor de ordem n em torno de {x0}. A diferença entre {f(x)} e {P_n(x)} é interessante, pois tem a propriedade que quando f e P têm um neno próximo, o erro vai para 0 rapidamente.
+
+A estimativa do erro, segundo o teorema do resto, mostra que se {f} é derivável até a ordem n+1 no intervalo entre {x1} e {x0}, a expressão do erro será:
+
+\( R_n(x) = \frac{f^{(n+1)}(x^{*})}{(n+1)!}(x - x0)^{n+1} \)
+
+O que está por trás disso é o conceito de aproximação e estimativa de erro, que é fundamental para questões práticas.
+
+Vamos ver um exemplo: eu quero calcular o número e com um erro menor que 10^{-5}. Sabemos que é um número irracional entre 2 e 3, mas como vou fazer isso? Vou quebrar em etapas.
+
+Primeiro, queremos uma aproximação do polinômio de Taylor da função {e^x} em torno de {x=0}. Aqui, {e^x} se mantém constante nas derivadas. Portanto, o polinômio de Taylor será:
+
+\( P_n(x) = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \ldots + \frac{x^n}{n!} \)
+
+E para calcular isso, será um processo que, ao aplicar o número x, você consegue boas aproximações.
+
+Agora, como vou fazer a estimativa de erro? O erro é dado por:
+
+\( \frac{e^{x^{*}}}{(n+1)!} (x - 0)^{n+1} \)
+
+Isso nos leva a entender que precisamos saber o que é {e}. O número {e} é menor que 3. A função é crescente, então temos que o erro de ordem {n} será menor que {3/(n+1)!}. Agora, preciso saber qual é o n que faz essa expressão ser menor que 10^{-5}. 
+
+Vamos buscar isso. Nossa condição será {3/(n+1)! < 10^{-5}}, ou seja, precisamos que {n+1} seja suficientemente grande para que o fatorial cresça rapidamente. 
+
+Fazendo contas, encontramos que {n=8} fornece uma aproximação já adequada. Usando as aproximações que conseguimos, temos que o polinômio seria:
+
+\( P_8(x) = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \frac{x^4}{24} + \frac{x^5}{120} + \frac{x^6}{720} + \frac{x^7}{5040} + \frac{x^8}{40320} \)
+
+[O número e está bem aproximado com essa expressão.] 
+
+[Música]

@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Considere um problema de classificação com duas classes linearmente separáveis em duas dimensões. Qual a configuração mais simples de rede MLP capaz de separar essas classes?",
+    "alternatives": [
+      "Um neurônio na camada de saída sem camada oculta.",
+      "Uma camada oculta com três neurônios e camada de saída.",
+      "Duas camadas ocultas com múltiplos neurônios cada.",
+      "Um único neurônio na camada oculta."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em um problema onde a fronteira entre classes é um conjunto de regiões poligonais não lineares, por que uma rede MLP com uma camada oculta consegue resolver essa tarefa?",
+    "alternatives": [
+      "Cada neurônio da camada oculta representa uma reta, e a combinação desses neurônios permite formar polígonos.",
+      "A camada oculta aprende diretamente a superfície não linear sem combinação das saídas.",
+      "A camada de saída cria cada reta e a camada oculta faz a decisão lógica.",
+      "Uma única camada oculta é equivalente a uma rede sem camadas ocultas com funções não lineares."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma que aumentar o número de neurônios na camada oculta sempre reduz o erro de validação do modelo. Qual o erro conceitual nesta afirmação?",
+    "alternatives": [
+      "Ignora que mais neurônios podem causar overfitting, aumentando o erro de validação.",
+      "Confunde erro de validação com erro de treino, que sempre diminui.",
+      "Supõe que erro de validação é independente da topologia da rede.",
+      "Assume que validação cruzada elimina completamente a variância do modelo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare a busca por força bruta e a otimização por algoritmos genéticos na configuração da topologia de uma MLP. Qual a principal vantagem da segunda?",
+    "alternatives": [
+      "Algoritmos genéticos exploram o espaço de configurações de modo heurístico, evitando a exploração exaustiva inviável da força bruta.",
+      "Força bruta sempre encontra o melhor modelo, então não há vantagem real em algoritmos genéticos.",
+      "Algoritmos genéticos não avaliam a função de custo, o que acelera o processo.",
+      "Força bruta não requer validação de parâmetros, ao contrário dos algoritmos genéticos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O processo empírico de ajuste da topologia utiliza o seguinte esquema: iniciar com poucos neurônios, dobrar até não reduzir erro e então adicionar uma segunda camada oculta. Qual parâmetro fundamental esse método busca otimizar?",
+    "alternatives": [
+      "Encontrar uma complexidade de modelo que minimize o erro de treino sem causar overfitting.",
+      "Maximizar a quantidade de neurônios para maior capacidade de modelagem.",
+      "Reduzir o número de camadas para acelerar o treinamento.",
+      "Usar validação cruzada para determinar o número exato de iterações de treino."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Suponha que você treine uma rede e observe que o erro de treino cai para praticamente zero mas o erro de validação permanece alto e instável. Qual a explicação mais plausível para este fenômeno?",
+    "alternatives": [
+      "O modelo está sofrendo overfitting, aprendendo ruídos do conjunto de treino ao invés de padrões gerais.",
+      "O conjunto de treino é menor do que o conjunto de validação, causando viés.",
+      "Os pesos da rede foram inicializados com valores muito pequenos.",
+      "A taxa de aprendizado está muito alta, impedindo convergência."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Imagine um conjunto de dados com 10 mil dimensões e você precisa definir a topologia da rede MLP para classificá-los. Por quê a abordagem manual de selecionar camadas e neurônios baseada em visualização do espaço de entrada não é viável?",
+    "alternatives": [
+      "Porque dados em alta dimensão não podem ser visualizados diretamente, impossibilitando traçar hiperplanos intuitivamente.",
+      "Porque o número de neurônios deve ser sempre igual à dimensionalidade dos dados.",
+      "Porque só as redes sem camadas ocultas funcionam com muitos atributos.",
+      "Porque a validação cruzada não pode ser aplicada em espaços de alta dimensão."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em relação ao método de mini-batch para treinamento de redes neurais, qual a vantagem principal comparado ao treino padrão (um exemplo de cada vez) e ao treino em lote (todos os exemplos juntos)?",
+    "alternatives": [
+      "Equilibra o custo computacional e a estabilidade da atualização dos pesos, acelerando o treino sem perder muita generalização.",
+      "Garante convergência global sem necessidade de regularização.",
+      "Evita completamente o risco de overfitting pelo tamanho dos lotes usados.",
+      "Reduz o número de neurônios necessários na camada oculta."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um modelo apresenta erro de treino alto e erro de validação alto. Qual seria a melhor estratégia a ser adotada para diminuir o erro geral, segundo o conteúdo apresentado?",
+    "alternatives": [
+      "Aumentar a complexidade do modelo, adicionando neurônios ou camadas até que o erro de treino diminua.",
+      "Diminuir o número de neurônios para evitar overfitting.",
+      "Parar o treinamento imediatamente para evitar maior erro.",
+      "Mudar para um modelo linear simples."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Sobre o uso do termo de momento na atualização dos pesos durante o treinamento de uma rede MLP, qual o impacto esperado desta técnica?",
+    "alternatives": [
+      "Reduz a instabilidade e acelera a convergência ao incorporar passos anteriores na atualização dos pesos.",
+      "Substitui a necessidade do ajuste da taxa de aprendizado, eliminando este hiperparâmetro.",
+      "Causa maior variação no erro de validação, aumentando a chance de overfitting.",
+      "Tem efeito apenas em redes com mais de três camadas ocultas."
+    ],
+    "correct_answer_index": 0
+  }
+]

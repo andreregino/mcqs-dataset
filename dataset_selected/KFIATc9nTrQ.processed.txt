@@ -1,0 +1,41 @@
+[Música] 
+
+Olá, eu sou a Sara e estou acompanhando vocês durante a disciplina de bancos de dados que está sendo oferecida para o curso de Engenharia da Computação da UNIVESP. Hoje, estamos na nossa quarta aula e vamos trabalhar com mais alguns elementos do modelo Entidade-Relacionamento, especificamente os relacionamentos e as cardinalidades.
+
+Na última aula, trabalhamos com três elementos do modelo Entidade-Relacionamento: as entidades, os atributos e as chaves. Hoje, vamos focar a nossa atenção em dois novos elementos: os relacionamentos e as cardinalidades. Os relacionamentos representam as associações existentes entre as entidades. Para que possamos identificar esses relacionamentos e descobrir quais devemos modelar no nosso modelo de dados, indico uma heurística. Essa regra, embora não seja sempre aplicável, pode ajudar a começar a pensar na modelagem de um relacionamento.
+
+A nossa heurística é que, no discurso que descreve o mundo real, os relacionamentos são geralmente expressos por ações que envolvem entidades. Para o nosso contexto didático e simples de uma empresa, temos um trecho da descrição do curso que ilustra isso: "Um funcionário gerencia um departamento, os departamentos possuem vários empregados e controlam uma série de projetos." Esses termos destacam ações ligadas às entidades que já modelamos na aula anterior.
+
+Assim, teremos uma gerência, a existência de empregados associados aos departamentos e o controle de projetos. Todas essas ações podem estar associadas à nossa entidade departamento. Temos também uma série de losangos que vão representar todos os relacionamentos que iremos colocar no nosso modelo de dados sobre esta empresa. No diagrama Entidade-Relacionamento, o relacionamento será expresso por losangos e teremos os relacionamentos "trabalha para", "gerencia", "controla", "trabalha em" e "supervisiona". 
+
+Vamos ver alguns conceitos importantes. Um tipo de relacionamento R ocorre entre n entidades. Precisamos primeiro definir quais são nossas entidades para, então, estabelecer os relacionamentos entre elas. O tipo de relacionamento que ocorre entre essas entidades define o conjunto de associações ou um conjunto de relacionamentos entre as entidades escolhidas para associar ao relacionamento.
+
+Por exemplo, no nosso esquema gráfico, temos o tipo entidade "funcionário" e o tipo entidade "departamento". O relacionamento criado é o "trabalha para". Assim, temos um relacionamento entre funcionário e departamento que expressa que o funcionário trabalha para o departamento. Esse relacionamento é representado por R1, R2 e R3, indicando as associações entre empregado e departamento.
+
+O grau de um tipo de relacionamento é o número de tipos de entidade participantes do relacionamento. Existem relacionamentos de diferentes graus, como: binário (duas entidades), ternário (três entidades) e nário (n entidades). O mais comum é usar os relacionamentos de grau dois, mas situações complexas podem exigir relacionamentos de grau mais alto. Um exemplo de um relacionamento de grau três é "um fornecedor fornece peças para um projeto", envolvendo três entidades: fornecedor, peças e projeto.
+
+Um tipo de relacionamento interessante é o relacionamento recursivo, que envolve apenas um tipo de entidade, mas que assume dois papéis. Por exemplo, um funcionário pode ser supervisor e também supervisionado. É importante deixar claro os papéis desses funcionários em cada um dos relacionamentos individuais. 
+
+Outro conceito fundamental é o de cardinalidade, que especifica o número máximo de instâncias de relacionamento nas quais uma instância de entidade pode participar. As possíveis cardinalidades incluem: um para um, um para n, n para um e n para m. Essas cardinalidades devem ser associadas a cada um dos relacionamentos para especificar restrições. Vamos ver alguns exemplos para entender melhor.
+
+No primeiro exemplo, temos a entidade "funcionário", a entidade "departamento" e o relacionamento "gerencia", cuja cardinalidade é de um para um. Isso significa que cada instância desse relacionamento associa apenas um funcionário a um departamento. Portanto, um departamento não pode ter vários gerentes, e um funcionário não pode gerenciar vários departamentos.
+
+No próximo exemplo, temos a cardinalidade um para n. Por exemplo, um departamento controla vários projetos, mas cada projeto só pode ser controlado por um único departamento. Assim, essa leitura indica que cada departamento possui vários funcionários trabalhando para ele.
+
+Para a cardinalidade m para n, ou muitos para muitos, temos que vários funcionários trabalham em um projeto, e um determinado projeto possui vários funcionários. 
+
+Lembrando que o relacionamento recursivo também tem sua cardinalidade. Por exemplo, no relacionamento "supervisiona", especificamos que um funcionário supervisiona vários outros, mas cada um deles só possui um chefe.
+
+Por fim, precisamos discutir o conceito de restrição de participação. Isso significa que devemos informar se uma entidade de um conjunto precisa participar necessariamente do relacionamento que está associado a ela ou se essa participação é opcional. Temos a participação total (representada por linha dupla) e a participação parcial (representada por linha simples). 
+
+No nosso modelo de dados, por exemplo, um funcionário pode gerenciar um departamento, mas essa participação não é obrigatória (participação parcial). Por outro lado, um departamento deve necessariamente ter um gerente (participação total).
+
+Os relacionamentos também podem ter propriedades associadas. Por exemplo, no relacionamento "gerencia", a data de início pode ser uma propriedade que descreve a relação entre funcionário e departamento. Além disso, em relacionamentos entre funcionários e projetos, podemos ter atributos como quantidade de horas associadas a cada relação.
+
+Em nosso modelo completo para a empresa hipotética, é interessante que vocês analisem e proponham alterações que possam adequá-lo a uma situação real.
+
+Por fim, abordamos diferentes notações para as cardinalidades de um relacionamento, entendendo as regras específicas de cada uma. 
+
+Isso conclui a nossa quarta aula. Sugiro que todos se aprofundem nos conhecimentos sobre esses elementos para que possamos desenvolver os exercícios relacionados à modelagem de dados. 
+
+[Música] [Música]

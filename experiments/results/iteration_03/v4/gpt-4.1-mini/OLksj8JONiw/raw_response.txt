@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considere a dissolução do cloreto de sódio (NaCl) em água. Qual explicação microscópica melhor descreve esse processo?",
+        "alternatives": [
+            "As moléculas de água cercam os íons Na⁺ com as regiões parcialmente negativas voltadas para eles, e cercam os íons Cl⁻ com as regiões parcialmente positivas voltadas para eles, facilitando a separação dos íons do sólido.",
+            "Os íons Na⁺ e Cl⁻ se ligam covalentemente às moléculas de água formando novos compostos estáveis, o que justifica a dissolução do sal.",
+            "As moléculas de água interagem com os íons Na⁺ e Cl⁻ apenas por forças de dipolo induzido, não havendo nenhuma interação eletrostática direta.",
+            "A dissolução ocorre porque as moléculas de água possuem momento dipolar totalmente neutro, não interferindo nas interações dos íons."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Sabendo que a molécula de CO₂ possui ligações covalentes polares, mas a molécula é apolar, assinale a afirmativa que explica corretamente essa característica.",
+        "alternatives": [
+            "A geometria linear simétrica do CO₂ faz com que os momentos de dipolo das ligações se cancelem, resultando em molécula apolar.",
+            "O CO₂ é apolar porque seus átomos possuem eletronegatividades iguais, não gerando dipolos nas ligações.",
+            "A polaridade do CO₂ depende apenas da eletronegatividade do oxigênio, assim a molécula é apolar.",
+            "A molécula de CO₂ apresenta geometria angular, que neutraliza os momentos de dipolo das ligações."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise as seguintes moléculas: água (H₂O), metano (CH₄) e amônia (NH₃). Em relação às forças intermoleculares que predominam, qual alternativa apresenta a ordem correta do forte para o fraco?",
+        "alternatives": [
+            "Água (ligações de hidrogênio) > Amônia (ligações de hidrogênio) > Metano (dipolos induzidos).",
+            "Metano (dipolos induzidos) > Água (dipolos permanentes) > Amônia (ligações de hidrogênio).",
+            "Amônia (dipolos induzidos) > Água (ligações de hidrogênio) > Metano (dipolos permanentes).",
+            "Metano (ligações de hidrogênio) > Amônia (dipolos induzidos) > Água (dipolos permanentes)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando as moléculas apolares, como o pentano e o hexano, qual fator principal explica o aumento do ponto de ebulição com o aumento do número de átomos de carbono na cadeia?",
+        "alternatives": [
+            "O aumento da superfície molecular intensifica as forças de dipolos induzidos entre moléculas, elevando o ponto de ebulição.",
+            "O aumento do número de átomos cria ligações de hidrogênio entre moléculas, aumentando o ponto de ebulição.",
+            "As moléculas apolares aumentam o ponto de ebulição por causa do aumento da carga formal nos átomos de carbono.",
+            "Moléculas maiores são mais polares, criando dipolos permanentes que aumentam o ponto de ebulição."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Em uma sala de aula, um estudante afirma: “Como a água é uma molécula polar, todas as moléculas polares têm pontos de ebulição mais elevados do que as apolares com massas moleculares semelhantes.” Com base no conteúdo, essa afirmação é:",
+        "alternatives": [
+            "Incorreta, pois a presença de ligações de hidrogênio em moléculas polares pode elevar muito o ponto de ebulição, característica não geral a todas as moléculas polares.",
+            "Correta, porque todas moléculas polares apresentam interações intermoleculares mais fortes que as apolares.",
+            "Incorreta, pois as moléculas apolares não possuem nenhuma interação intermolecular, tendo pontos de ebulição sempre mais altos.",
+            "Correta, já que a polaridade aumenta o peso molecular efetivo, aumentando o ponto de ebulição."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao comparar os pontos de ebulição dos hidretos da família 7A (como HF, HCl, HBr e HI), percebe-se que o HF possui um ponto de ebulição muito maior que os demais. Qual fator explica essa exceção à tendência esperada pelo tamanho atômico?",
+        "alternatives": [
+            "A presença de ligações de hidrogênio no HF aumenta significativamente as forças intermoleculares, elevando o ponto de ebulição acima do esperado pelo tamanho.",
+            "O HF é apolar e por isso apresenta um ponto de ebulição maior que os demais hidretos polares.",
+            "O HF possui maior massa molecular que os outros hidretos, o que justifica seu ponto de ebulição alto.",
+            "A diferença de eletronegatividade entre H e F é baixa, causando ligações covalentes não polares e interação fraca."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise as interações intermoleculares e suas influências nos estados físicos. Qual das seguintes afirmações revela uma compreensão adequada do fenômeno?",
+        "alternatives": [
+            "Para que uma substância esteja no estado líquido, é necessário que existam interações intermoleculares suficientemente fortes para manter as moléculas próximas, mas não tão fortes a ponto de fixá-las rigidamente.",
+            "Substâncias no estado líquido não possuem nenhuma interação intermolecular, pois essa ausência permite maior movimento.",
+            "Interações intermoleculares fortes levam inevitavelmente ao estado gasoso, pois fazem as moléculas se repelirem fortemente.",
+            "O estado líquido é consequência de forças intermoleculares inexistentes, que apenas retardam a passagem para o estado sólido."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Durante a destilação fracionada do petróleo, a separação ocorre principalmente devido a diferenças nos pontos de ebulição das frações. Qual propriedade molecular explica essa separação?",
+        "alternatives": [
+            "O aumento da cadeia carbônica eleva as forças de dipolos induzidos, aumentando o ponto de ebulição e permitindo a fracionamento pela temperatura.",
+            "As frações menores apresentam mais ligações de hidrogênio, o que eleva seu ponto de ebulição e facilita a destilação.",
+            "Moléculas pequenas têm maior superfície molecular, e portanto maior ponto de ebulição, possibilitando a separação.",
+            "A polaridade das frações maiores é maior, o que reduz seu ponto de ebulição e causa a separação."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um químico quer justificar por que o metano (CH₄) é gasoso à temperatura ambiente, enquanto o hexano (C₆H₁₄) é líquido. Considerando as forças intermoleculares, qual explicação é adequada?",
+        "alternatives": [
+            "O metano apresenta forças dispersivas muito fracas devido à sua baixa superfície molecular, enquanto o hexano, com maior superfície, possui forças dispersivas mais intensas que mantêm o estado líquido.",
+            "O metano forma ligações de hidrogênio menos intensas que o hexano, que tem ligações covalentes superiores, mantendo-o líquido.",
+            "Ambos são apolares e possuem exatamente as mesmas forças intermoleculares, a diferença está na pressão exercida no recipiente.",
+            "O hexano é líquido porque sua molécula é polar, enquanto o metano não é."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando a geometria angular da água e a presença de ligações de hidrogênio, qual impacto isso tem sobre suas propriedades físicas em comparação com moléculas apolares da mesma massa molar?",
+        "alternatives": [
+            "A geometria angular e a ligação de hidrogênio aumentam significativamente as forças intermoleculares, elevando o ponto de ebulição da água em relação a moléculas apolares similares.",
+            "A geometria angular reduz a polaridade da água, tornando-a mais parecida com moléculas apolares e com baixo ponto de ebulição.",
+            "Ligações de hidrogênio e geometria angular não influenciam propriedades físicas da água, que são determinadas apenas pela massa molar.",
+            "Moléculas apolares da mesma massa molar apresentam pontos de ebulição maiores, pois têm mais forças intermoleculares que a água."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

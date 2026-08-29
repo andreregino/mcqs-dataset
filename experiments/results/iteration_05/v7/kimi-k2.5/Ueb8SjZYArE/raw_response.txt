@@ -1,0 +1,104 @@
+ ```json
+[
+    {
+        "stem": "Segundo o formalismo apresentado, uma grandeza física é classificada como escalar quando permanece invariante sob uma transformação de rotação do sistema de coordenadas. Considerando essa definição, qual das seguintes grandezas é corretamente identificada como escalar?",
+        "alternatives": [
+            "A temperatura em um ponto específico do espaço",
+            "A componente x do vetor posição de uma partícula",
+            "O vetor velocidade angular de rotação de um corpo rígido",
+            "O tensor de inércia de um sólido em relação a um sistema de coordenadas"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que uma matriz 3×3 qualquer com determinante igual a +1 pode ser utilizada como matriz de rotação válida em mecânica analítica. Qual é o equívoco fundamental nesse raciocínio?",
+        "alternatives": [
+            "Ele desconsiderou que a matriz também deve satisfazer a condição de ortogonalidade RᵀR = I, além do determinante +1",
+            "Ele confundiu rotações próprias com rotações imprórias, que possuem determinante -1",
+            "Ele ignorou que o determinante deve ser igual ao ângulo de rotação em radianos",
+            "Ele esqueceu que matrizes de rotação são necessariamente simétricas"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um sistema de referência fixo em um robô industrial sofre uma rotação de 90° em torno do eixo Z. Se um ponto de soldagem tem coordenadas (2, 0, 5) no referencial original, quais serão suas coordenadas no referencial rotacionado? (Considere cos(90°) = 0 e sen(90°) = 1)",
+        "alternatives": [
+            "(0, 2, 5)",
+            "(2, 0, -5)",
+            "(-2, 0, 5)",
+            "(0, -2, 5)"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar o produto tensorial (produto externo) de dois vetores posição, resultando na grandeza Tᵢⱼ = rᵢsⱼ, um estudante deve classificá-la segundo suas propriedades de transformação. Segundo o texto, que característica distingue essa grandeza de um vetor comum sob rotações?",
+        "alternatives": [
+            "Ela se transforma segundo o produto de duas matrizes de rotação, caracterizando um tensor de posto 2",
+            "Ela permanece invariante, constituindo um escalar (tensor de posto 0)",
+            "Ela se transforma com uma única matriz de rotação, como qualquer vetor polar",
+            "Ela não obedece à transformação linear, sendo uma pseudo-grandeza"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um aluno calcula a inversa de uma rotação composta R = Rz(φ)Rx(θ) aplicando a transposta diretamente: R⁻¹ = Rᵀ. Ao verificar, percebe que RᵀR ≠ I. Qual é o erro conceitual cometido pelo estudante?",
+        "alternatives": [
+            "Para rotações compostas, a inversa é o produto das transpostas na ordem inversa: (AB)⁻¹ = B⁻¹A⁻¹, e não apenas a transposta do produto",
+            "A transposta só é válida como inversa para rotações em torno do eixo Z",
+            "Matrizes de rotação em torno de eixos diferentes não são invertíveis",
+            "Ele deveria ter usado o determinante inverso em vez da transposta"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Em uma centrifugadora que gira com velocidade angular ω constante em torno do eixo vertical, uma amostra está posicionada a uma distância r do centro. De acordo com a relação v = ω × r derivada no texto, qual é a direção da velocidade linear instantânea da amostra?",
+        "alternatives": [
+            "Tangencial à trajetória circular, perpendicular ao plano formado por ω e r",
+            "Radial, apontando para fora do centro de rotação",
+            "Paralela ao eixo de rotação (vertical)",
+            "Nula, pois a velocidade angular é mantida constante"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se em um sistema de ângulos de Euler inverter a ordem das rotações (aplicar ψ antes de φ e θ), mantendo os mesmos valores numéricos para os três ângulos, o que ocorrerá com a orientação final do corpo rígido?",
+        "alternatives": [
+            "A orientação final geralmente será diferente, pois rotações finitas em torno de eixos distintos não comutam",
+            "A orientação será idêntica, pois a soma vetorial dos ângulos permanece a mesma",
+            "O corpo assumirá necessariamente a orientação inversa (rotação de 180° em relação ao previsto)",
+            "O sistema matemático torna-se inconsistente e não admite solução"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um engenheiro propõe a seguinte matriz para descrever uma rotação no espaço: M = [[1, 0, 0], [0, 1/2, √3/2], [0, -√3/2, 1/2]]. Avaliando as condições formais de rotação (ortogonalidade e determinante), qual conclusão é correta?",
+        "alternatives": [
+            "É uma matriz de rotação válida, correspondendo a uma rotação de 60° em torno do eixo X",
+            "Não é válida, pois viola a condição RᵀR = I ao misturar senos e cossenos",
+            "É válida, mas representa uma rotação imprópria (reflexão) com determinante -1",
+            "Não é válida, pois não preserva a norma dos vetores (X²+Y² ≠ X'²+Y'²)"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao estudar o movimento de um giroscópio, um estudante escreve a velocidade angular como ω = (dφ/dt)k + (dθ/dt)i' + (dψ/dt)k', conforme o texto. No entanto, ao tentar calcular a aceleração angular α = dω/dt, ele obtém um resultado fisicamente incorreto. Qual é a principal origem desse erro?",
+        "alternatives": [
+            "Ele tratou os versores móveis i', k, k' como constantes no tempo, quando eles na verdade variam com os ângulos de Euler no referencial fixo",
+            "Ele utilizou ângulos de Euler medidos em graus em vez de radianos",
+            "Ele aplicou a derivada apenas aos ângulos, esquecendo-se da dependência temporal das taxas",
+            "Ele confundiu a ordem das rotações de Euler na composição da velocidade angular"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "O tensor de inércia de um corpo rígido transforma-se sob rotação do sistema de coordenadas segundo a lei I' = R I Rᵀ (regra dos tensores de posto 2). Para uma placa planar no plano xy com componentes Iₓₓ = Iᵧᵧ = A e Iₓᵧ = B, após uma rotação de 45° em torno do eixo z, qual será o valor da nova componente I'ₓᵧ?",
+        "alternatives": [
+            "Zero",
+            "B",
+            "B/2",
+            "2B"
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

@@ -1,0 +1,42 @@
+E aí, [Música] Olá! Eu sou o professor Marcelo Fantinato. Esta é a disciplina de Engenharia de Software e nós vamos falar, nesta aula, sobre reuso de software.
+
+Nós já discutimos um pouco sobre reuso de software nas aulas anteriores, quando falamos sobre padrões arquiteturais e estilos arquiteturais. {É importante lembrar que} um padrão arquitetural é uma forma de documentar, compartilhar e reutilizar ideias de uma arquitetura que se mostraram genéricas ou suficientes para serem aproveitadas em outros contextos.
+
+Nesta aula, falaremos de maneira mais geral sobre reuso de software. Vocês perceberão que uma das abordagens possíveis são os padrões arquiteturais, mas existem várias outras abordagens e propostas para se reutilizar software. Em português, podemos nos referir ao reuso, reúso ou utilização de software.
+
+Quando pensamos em reuso de software ou partes de software na Engenharia de Software, e isso é feito de uma forma bastante sistemática, podemos dizer que seguimos uma Engenharia de Software orientada a reuso. Essa estratégia tem como objetivo maximizar o reuso de software existente, não apenas para reusar, mas para {maximizar} esse reuso. Nossa intenção é usar o máximo possível de software pré-existente.
+
+Vale lembrar que software não significa apenas o código. Também abrange artefatos como requisitos, arquitetura e casos de teste. Todo artefato desenvolvido para a entrega final do software pode ser considerado para reuso. 
+
+Por que devemos considerar o reuso? É meio que óbvio: para diminuir custos e tempo. Estamos pegando uma parte que já está pronta, o que evita gastos desnecessários; isso também aumenta a qualidade. O raciocínio aqui é que o pedaço de software que estou reaproveitando já foi validado, avaliado e testado várias vezes antes de eu usá-lo, o que difere de partir do zero.
+
+O reuso pode ser feito em diferentes níveis. O autor menciona quatro níveis distintos:
+
+1. Reuso do sistema inteiro - nível mais alto.
+2. Reuso de componentes - um conjunto de classes ou objetos, com uma interface bem definida.
+3. Reuso de classes e funções - nível mais baixo, onde reaproveitamos classes ou métodos individuais.
+4. Reuso de aplicações - se não utilizamos o sistema inteiro, podemos adaptar uma aplicação existente para outra área ou contexto.
+
+Os principais objetivos do reuso são: redução de custos, economia de tempo e aumento da qualidade. Isso permite um desenvolvimento acelerado, liberando especialistas para se concentrarem em aspectos diferenciados do software, utilizando ao máximo o que é comum entre diferentes projetos.
+
+É importante notar que o reuso também traz maior dependabilidade, confiabilidade e segurança, além de um melhor desempenho nos softwares. Com isso, reduzem-se os riscos no processo de desenvolvimento, evitando qualidade ruim e insatisfação do cliente.
+
+Entretanto, nem tudo é fácil. Existem dificuldades no reuso. Por exemplo, quando se faz um reuso baseado em componentes, a criação, manutenção e uso de uma biblioteca de componentes podem não ser triviais. Muitas organizações falharam ao tentar implementar isso devido à falta de uma abordagem adequada. Além disso, adaptar componentes a diferentes contextos pode gerar custos de manutenção elevados. Por fim, muitas ferramentas direcionadas a reuso não são facilmente encontradas no mercado.
+
+Mencionei que existem várias abordagens para reuso. Nesta figura, temos uma ilustração de algumas delas. Vou mencionar três abordagens que são comuns na literatura:
+
+- Engenharia de Software baseada em Componentes.
+- Desenvolvimento baseado em Padrões de Projeto, que inclui padrões arquiteturais e padrões de projeto em geral.
+- Frameworks de Aplicação.
+
+Os frameworks de aplicação são estruturas que os desenvolvedores usam para criar subsistemas ou aplicações mais específicas. Eles já vêm com recursos pré-configurados, permitindo que você adicione seu código específico. Um exemplo clássico é o "Spring", muito utilizado no desenvolvimento Java. 
+
+Os frameworks proporcionam um conjunto integrado de artefatos de software, como classes e componentes, que colaboram para uma arquitetura reusável para uma família de aplicações. Quando você escolhe um framework, você está, de certa forma, estabelecendo uma arquitetura de software para sua aplicação.
+
+Por exemplo, o padrão MVC (Model-View-Controller) é um conceito que pode ser encontrado em diversos frameworks. Primeiramente, surgiu como um padrão arquitetural, e depois foi implementado em frameworks, permitindo que os desenvolvedores construam aplicações seguindo esse padrão.
+
+Os frameworks de aplicação são genéricos e foram projetados para atender a diversos tipos de aplicações, como aplicações web, onde já oferecem funcionalidades como interação com banco de dados, gestão de sessões de usuários e segurança da informação.
+
+Como mencionado, os frameworks MVC aproveitam padrões de projeto, que são temas que vamos explorar em outras aulas. Em um framework web, por exemplo, já encontramos muitas funcionalidades prontas, facilitando o desenvolvimento.
+
+Assim, compreendemos que o reuso de software é um tema vasto e importante na Engenharia de Software. Voltaremos a discutir mais sobre isso em aulas futuras. Obrigado pela atenção! [Música] E aí [Música] [Música]

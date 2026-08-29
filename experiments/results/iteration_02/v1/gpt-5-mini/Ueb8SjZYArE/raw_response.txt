@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "De acordo com o texto, quais condições caracterizam uma matriz de rotação R?",
+        "alternatives": [
+            "R^T R = I (identidade) e det(R) = +1.",
+            "R^T = R (matriz simétrica) e det(R) = +1.",
+            "R^T R = I e det(R) = -1 (rotação com inversão de orientação).",
+            "R^{-1} = -R (a inversa é o negativo da matriz)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "No tratamento de rotações por um ângulo pequeno Δφ, quais aproximações o texto usa para as funções trigonométricas?",
+        "alternatives": [
+            "cos(Δφ) ≈ 1 e sin(Δφ) ≈ Δφ.",
+            "cos(Δφ) ≈ Δφ e sin(Δφ) ≈ 1.",
+            "cos(Δφ) ≈ 0 e sin(Δφ) ≈ Δφ.",
+            "cos(Δφ) ≈ 1−(Δφ)^2/2 e sin(Δφ) ≈ Δφ−(Δφ)^3/6."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Para uma rotação em torno do eixo Z com ângulo θ(t), como o texto descreve o vetor velocidade angular ômega e a velocidade linear de um ponto fixo no corpo (posição R)?",
+        "alternatives": [
+            "ômega = (dθ/dt) k e a velocidade v = ômega R (isto é, dependente de R).",
+            "ômega = θ k (sem derivada) e v = ômega · R (produto escalar).",
+            "ômega = r × v (ômega dado pelo produto vetorial entre r e v) e v é independente de R.",
+            "ômega = (dθ/dt) k e v = zero, pois o ponto está fixo."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual sequência de rotações (ângulos de Euler) o texto indica para obter a matriz de rotação mais geral que leva os eixos inerciais nos eixos do corpo?",
+        "alternatives": [
+            "Primeiro rotação em Z por φ, depois rotação em torno da linha nodal (eixo X' ) por θ, e por fim rotação em torno de Z' por ψ.",
+            "Primeiro rotação em X por ψ, depois em Y por θ, e por fim em Z por φ (qualquer ordem dá o mesmo resultado).",
+            "Uma única rotação em torno de um eixo arbitrário por um ângulo composto φ+θ+ψ.",
+            "Primeiro rotação em Y por θ, depois em Z por φ, e por fim em X por ψ (a ordem não importa)."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Segundo o texto, como se classificam e como se transformam escalar, vetor e um tensor de posto m sob rotações?",
+        "alternatives": [
+            "Escalar é invariante; vetor transforma como o vetor posição (pela matriz de rotação); tensor de posto m transforma pelo produto de m matrizes de rotação.",
+            "Escalar muda com a rotação; vetor é invariante; tensor de posto m transforma com uma única matriz de rotação independente de m.",
+            "Escalar e vetor são invariantes; tensor de posto m muda apenas se m for ímpar.",
+            "Escalar é invariante; vetor transforma pelo quadrado da matriz de rotação; tensor de posto m transforma por m^2 matrizes de rotação."
+        ],
+        "correct_answer_index": 0
+    }
+]

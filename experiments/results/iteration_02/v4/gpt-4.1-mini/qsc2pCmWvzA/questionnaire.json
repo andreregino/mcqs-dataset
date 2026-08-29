@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Ao identificar um gap em pesquisas recentes sobre aplicativos com acesso a bancos de dados em nuvem, qual a melhor estratégia para definir a relevância desse gap para o desenvolvimento do projeto integrador?",
+    "alternatives": [
+      "Analisar os últimos trabalhos publicados, observando especialmente as conclusões que indicam lacunas para pesquisa futura, considerando principalmente os últimos três anos (CORRETA - aplica análise dos gaps baseada em datas e resultados).",
+      "Focar em trabalhos antigos, pois quanto mais antigos, mais tempo tiveram para serem validados e garantir relevância histórica ao gap (ERRO: ignora necessidade de atualidade dos gaps).",
+      "Identificar o gap que tenha maior número de citações em qualquer período, pois quanto mais citado, mais importante é, independentemente do ano (ERRO: confunde quantidade de citação com atualidade e oportunidade de pesquisa).",
+      "Selecionar somente trabalhos que citam grandes plataformas como Google Scholar para garantir credibilidade, mesmo que sejam de mais de cinco anos atrás (ERRO: equívoco ao priorizar ferramenta e não atualidade do conteúdo)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando que o Google Trends não é uma ferramenta científica, mas estratégica para análise de oportunidades, como você poderia usar seus dados para identificar um gap em projetos de aplicativos para Engenharia de Computação?",
+    "alternatives": [
+      "Identificar palavras-chave com crescimento constante na busca regional, indicando demanda crescente não totalmente atendida (CORRETA - avalia aplicação prática dos dados do Trends para oportunidades).",
+      "Usar os termos mais buscados na semana anterior, mesmo que sazonais, para definir o tema principal do aplicativo (ERRO: confunde tendência passageira com demanda consistente).",
+      "Considerar apenas os termos com maior volume absoluto de buscas, mesmo que estejam em queda, pois volume grande é sinônimo de relevância (ERRO: ignora tendência temporal e possibilidade de saturação).",
+      "Focar na comparação entre países para descobrir gaps globais, desconsiderando o perfil regional do público-alvo (ERRO: perde a importância da adaptação cultural e regional do projeto)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante deseja desenvolver um aplicativo para smartphone que supostamente melhoraria um serviço já oferecido pelo Google Maps. Para avaliar se esse projeto é viável, qual abordagem seria a mais adequada conforme os conceitos trabalhados na aula?",
+    "alternatives": [
+      "Analisar quais funcionalidades do Google Maps apresentam reclamações ou limitações levantadas por usuários e verificar se essas lacunas configuram um gap real para inovar (CORRETA - aplica análise crítica para identificação real do gap).",
+      "Desenvolver o aplicativo replicando todas as funcionalidades do Google Maps para competir diretamente, pois concorrência direta é garantia de sucesso (ERRO: não considera necessidade de inovação e viabilidade).",
+      "Ignorar os feedbacks de usuários e focar apenas nas tendências mundiais de tecnologia para inovação (ERRO: desconsidera importância do cliente e demanda real).",
+      "Utilizar apenas dados acadêmicos muito antigos para garantir que a pesquisa seja fundamentada, mesmo que desatualizada (ERRO: ignora necessidade de atualidade e mercado)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em relação à formulação da questão norteadora e das hipóteses do projeto integrador, qual erro de raciocínio o estudante deve evitar para que seu trabalho tenha coerência e objetividade?",
+    "alternatives": [
+      "Estabelecer uma hipótese plausível que relacione o aplicativo a um gap identificado e definir uma questão norteadora clara que guie as análises (CORRETA - respeito à relação entre questão norteadora e hipóteses).",
+      "Formular uma hipótese genérica e uma questão muito ampla, para abranger mais possibilidades de desenvolvimento no projeto (ERRO: pode diluir o foco do trabalho e dificultar a conclusão).",
+      "Deixar a questão norteadora vaga para que o projeto possa se adaptar a qualquer necessidade que surja durante a pesquisa (ERRO: reduz a orientação e foco do projeto).",
+      "Desconsiderar a hipótese e focar apenas na descrição detalhada do aplicativo, pois o desenvolvimento técnico é o mais importante (ERRO: ignora a análise e avaliação do impacto esperado)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao utilizar plataformas como ResearchGate e PeerJ para buscar oportunidades de pesquisa e gaps, qual a melhor forma de aproveitar esses recursos para o projeto integrador?",
+    "alternatives": [
+      "Participar das discussões e identificar dúvidas frequentes ou temas pouco explorados que podem representar gaps reais a serem trabalhados (CORRETA - envolve aplicação prática e interação para descoberta de gaps).",
+      "Focar apenas na leitura de artigos já consolidados, ignorando os fóruns e perguntas, pois esses conteúdos são mais confiáveis (ERRO: perde potencial de identificar necessidades emergentes).",
+      "Usar a plataforma apenas para publicar trabalhos prontos e comprovar a originalidade do projeto (ERRO: limita a ferramenta e perde oportunidade de interação e identificação de gaps).",
+      "Investir no maior número de publicações possíveis, já que a quantidade é mais importante que a qualidade da interação nas redes (ERRO: confundem volume com aproveitamento estratégico)."
+    ],
+    "correct_answer_index": 0
+  }
+]

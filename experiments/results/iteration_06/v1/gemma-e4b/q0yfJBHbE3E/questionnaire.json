@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considerando a abordagem do texto sobre redes colaborativas na gestão pública, qual é o principal objetivo de entender criticamente o que constitui uma rede colaborativa? ",
+    "alternatives": [
+      "Apenas documentar as parcerias existentes entre diferentes setores para fins de prestação de contas.",
+      "Garantir que as redes mantenham sempre um modelo de gestão centralizado para maior controle orçamentário.",
+      "Compreender sua estrutura, funcionamento e a maneira como se restabelece diante das transformações sociais.",
+      "Focar exclusivamente na obtenção de financiamento externo, como o fornecido por fundações privadas."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "No estudo de caso da educação em São Paulo, o conceito de 'Guias de Potenciais Educativos dos Territórios' visa transcender o currículo tradicional. Qual é a implicação prática dessa abordagem integral, segundo o texto?",
+    "alternatives": [
+      "Aumentar o número de horas letivas, garantindo que todos os conteúdos curriculares sejam abordados em maior profundidade.",
+      "Restringir o foco do ensino apenas aos equipamentos municipais, evitando a influência de entidades privadas.",
+      "Promover o desenvolvimento do aluno de forma completa, integrando ações de saúde, cultura e esporte ao seu contexto territorial.",
+      "Padronizar as atividades escolares em todas as regiões, visando a igualdade de ensino em todo o estado."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O programa Bolsa Verde sofreu uma evolução em suas fases de implementação. Qual é a principal diferença conceitual entre a primeira fase (2011-2016) e a fase atual (a partir de 2023)?",
+    "alternatives": [
+      "A primeira fase focou exclusivamente no aspecto socioeconômico, enquanto a atual prioriza a conservação ambiental.",
+      "A fase inicial visava apenas o complemento de renda, enquanto a atual incorpora um caráter mais amplo socioeconômico e ambiental.",
+      "A primeira fase atendia apenas famílias em áreas urbanas, e a atual foca exclusivamente em comunidades ribeirinhas.",
+      "Houve uma desvinculação total dos Objetivos de Desenvolvimento Sustentável na segunda fase, focando apenas no desenvolvimento local."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Os Objetivos de Desenvolvimento Sustentável (ODS) são um marco global. Em relação à sua aplicação no contexto da gestão pública e das redes colaborativas, o texto sugere que o alinhamento dos ODS com os estudos ecológicos e socioambientais promove qual tipo de visão?",
+    "alternatives": [
+      "Uma visão puramente econômica, focada apenas no crescimento do Produto Interno Bruto (PIB) sustentável.",
+      "Uma visão restrita à infraestrutura urbana, priorizando apenas a criação de cidades inteligentes.",
+      "Uma visão integral, que conecta as questões ambientais com as necessidades sociais e de desenvolvimento humano.",
+      "Uma visão descentralizada, onde cada país deve resolver suas questões ambientais sem auxílio de organismos internacionais."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao analisar os mecanismos de participação na gestão pública, o texto diferencia o voluntariado cidadão (como no orçamento participativo) do voluntariado corporativo. Qual é o ponto crucial dessa diferenciação, segundo a análise apresentada?",
+    "alternatives": [
+      "O voluntariado corporativo sempre possui maior impacto social devido ao aporte financeiro das empresas.",
+      "Os espaços de voluntariado corporativo são sempre mais eficientes, pois utilizam infraestrutura já existente.",
+      "Embora haja similaridades, as motivações intrínsecas que impulsionam a ação do funcionário diferem das do cidadão.",
+      "O voluntariado cidadão é exclusivamente de natureza política, enquanto o corporativo é puramente assistencialista."
+    ],
+    "correct_answer_index": 2
+  }
+]

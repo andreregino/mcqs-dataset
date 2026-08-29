@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Segundo a professora Marília Tozoni Reis, como a sociologia da educação define o processo educativo?",
+        "alternatives": [
+            "Como um processo exclusivamente biológico de desenvolvimento humano.",
+            "Como um processo histórico e cultural que torna humanos os seres humanos, promovendo a formação humana.",
+            "Como uma transmissão de conteúdos acadêmicos para garantir o conhecimento técnico.",
+            "Como uma preparação para o mercado de trabalho baseada em competências técnicas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "De acordo com o texto, qual foi um dos principais motivos para o surgimento da escola como instituição especializada no final da Idade Média?",
+        "alternatives": [
+            "Aumento do número de crianças nas cidades.",
+            "Modificações profundas na organização da sociedade, como a formação de novas classes sociais e a industrialização.",
+            "A atuação da Igreja Católica na educação das crianças.",
+            "A busca por uma educação puramente técnica e profissional."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Quais são as três grandes funções da educação escolar destacadas pela professora Marília Tozoni Reis?",
+        "alternatives": [
+            "Reprodutora, competitiva e integradora.",
+            "Redentora, reprodutora e transformadora.",
+            "Formativa, informativa e avaliativa.",
+            "Conservadora, liberal e progressista."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Por que a função redentora da educação escolar recebe críticas segundo a análise da autora?",
+        "alternatives": [
+            "Porque considera desigualdades sociais como simples distorções que podem ser corrigidas apenas pela escola, ignorando sua natureza estrutural.",
+            "Porque incentiva demasiadamente a participação política dos alunos.",
+            "Porque não reconhece a importância da família no processo educativo.",
+            "Porque se preocupa apenas com a formação técnica e profissional dos alunos."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Segundo o texto, qual foi o impacto da política educacional neoliberal apresentada na LDB de 1996 sobre a escola pública brasileira?",
+        "alternatives": [
+            "Garantiu a qualidade do ensino com amplo investimento na formação de professores.",
+            "Ampliou o acesso à escola pública, mas aprofundou a crise de qualidade, ameaçando o papel institucional da escola.",
+            "Reduziu a privatização e valorizou o ensino público como formador de cidadãos.",
+            "Eliminou a burocratização e aumentou os salários dos professores."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

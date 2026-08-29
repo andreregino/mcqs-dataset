@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Segundo a professora Marília Tozoni Reis, qual das funções da educação escolar considera a educação como instrumento para a construção de uma sociedade mais justa e igualitária?",
+    "alternatives": [
+      "Função transformadora",
+      "Função redentora",
+      "Função reprodutora",
+      "Função naturalista"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "De acordo com o texto, a emergência da escola como instituição moderna no final da Idade Média ocorreu principalmente em razão de:",
+    "alternatives": [
+      "Transformações sociais e econômicas, como o capitalismo e a industrialização",
+      "O fortalecimento das tribos e clãs como principais educadores",
+      "A consolidação da monarquia absoluta",
+      "A diminuição das desigualdades sociais naturais"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a crítica da professora Marília Tozoni Reis em relação à função redentora da educação escolar no contexto da sociedade capitalista moderna?",
+    "alternatives": [
+      "Considera a desigualdade social apenas uma distorção corrigível, ignorando sua raiz estrutural no capitalismo",
+      "Atribui o fracasso escolar exclusivamente à falta de dom natural dos alunos",
+      "Rejeita a importância da escola pública na construção democrática",
+      "Defende uma pedagogia tecnicista e despolitizada"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No texto, a questão da neutralidade da escola é discutida. Como a escola é caracterizada sob a perspectiva da sociologia da educação?",
+    "alternatives": [
+      "Como uma instituição que dissemina concepções de mundo dos grupos sociais dominantes, não sendo neutra",
+      "Como a principal instituição neutra que garante igual acesso a todos os grupos sociais",
+      "Como estruturada exclusivamente para promover a igualdade social de forma automática",
+      "Como um espaço alheio às relações de poder e à disputa social"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Sobre a trajetória da educação pública no Brasil, o texto indica que a partir da década de 80, a política educacional neoliberal, especialmente na LDB de 1996, foi marcada por:",
+    "alternatives": [
+      "Inclusão excludente: ampliação do acesso, porém agravamento da crise de qualidade do ensino",
+      "Eliminar completamente a privatização do ensino no país",
+      "Fortalecimento da escola pública com foco na formação política crítica dos alunos",
+      "Implementação de uma pedagogia voltada exclusivamente para a tradição familiar"
+    ],
+    "correct_answer_index": 0
+  }
+]

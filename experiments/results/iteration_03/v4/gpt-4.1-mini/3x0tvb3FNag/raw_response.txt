@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Segundo a professora Marília Tozoni Reis, qual é o principal motivo para a escola assumir a função educadora a partir da modernidade?",
+        "alternatives": [
+            "As profundas modificações nas formas de organização social e a necessidade de uma instituição especializada para a educação formal.",
+            "O fortalecimento da família e da igreja como instituições que perderam sua função educadora.",
+            "A criação dos estados nacionais que substituíram as tradições locais de ensino.",
+            "A invenção da indústria educacional que impulsionou a necessidade escolar."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Como a sociologia da educação define o processo educativo em relação à formação humana?",
+        "alternatives": [
+            "Como um processo histórico e cultural que torna seres humanos aqueles que nascem biologicamente humanos, mas socialmente \"inacabados\".",
+            "Como uma formação exclusiva para a adequação às normas sociais vigentes, independentemente do contexto histórico.",
+            "Como uma transmissão direta e neutra de conhecimentos científicos para desenvolver o intelecto dos indivíduos.",
+            "Como um aprendizado natural e espontâneo que independe da cultura e da história de um grupo."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao avaliar a função redentora da educação escolar, qual crítica a professora Tozoni Reis faz a essa perspectiva?",
+        "alternatives": [
+            "Ela considera como distorções sociais questões que são estruturais e, portanto, não podem ser corrigidas apenas pela escola.",
+            "Ela foca exclusivamente na transformação social, ignorando as necessidades de aprendizagem individual.",
+            "Ela assume que as desigualdades sociais são naturais e que a escola deve reproduzi-las para manter a ordem.",
+            "Ela promove a ideia de que a escola é incapaz de qualquer intervenção na sociedade."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando o papel histórico da escola durante o regime militar no Brasil, como a política educacional afetou o acesso ao ensino superior?",
+        "alternatives": [
+            "Ao investir pouco na qualidade do ensino, o regime controlou indiretamente o acesso ao ensino superior, foco de resistência política.",
+            "Ampliando massivamente a qualidade do ensino, democratizou o acesso ao ensino superior de forma igualitária.",
+            "Eliminando completamente a educação pública para favorecer a educação privada elitista.",
+            "Fortalecendo a pedagogia crítica, facilitou o ingresso das classes populares na universidade."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A respeito da função reprodutora da escola, qual erro de raciocínio comum ela fomenta em relação ao fracasso escolar?",
+        "alternatives": [
+            "Atribuir a culpa do insucesso escolar exclusivamente ao aluno, desconsiderando contextos sociais e estruturais.",
+            "Assumir que o fracasso escolar decorre apenas de problemas pedagógicos na escola.",
+            "Considerar o fracasso como um fenômeno natural e inevitável para o equilíbrio social.",
+            "Imputar o insucesso exclusivamente às políticas públicas e ao governo."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise a afirmação: “A ampliação do acesso à educação pública nas décadas recentes no Brasil é suficiente para garantir uma formação cidadã de qualidade.” A partir do texto, essa afirmação é",
+        "alternatives": [
+            "Falsa, pois o aumento do acesso ocorreu junto com a deterioração da qualidade da escola pública.",
+            "Verdadeira, porque mais estudantes na escola invariavelmente elevam a qualidade do ensino.",
+            "Falsa, pois o texto defende a exclusividade da educação privada na formação cidadã.",
+            "Verdadeira, dado que a política neoliberal favoreceu o investimento em qualidade educacional."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual das seguintes alternativas melhor exemplifica a função transformadora da educação escolar, segundo a perspectiva de Tozoni Reis?",
+        "alternatives": [
+            "A educação que forma cidadãos críticos, capazes de questionar e atuar para reduzir injustiças sociais.",
+            "A educação que reforça valores tradicionais e legitima a ordem social vigente.",
+            "A educação que evita discussões sociais para manter a neutralidade institucional.",
+            "A educação que prioriza o desempenho individual sem considerar o contexto social."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Como a sociologia da educação entende a neutralidade da escola, segundo o texto da professora Marília Tozoni Reis?",
+        "alternatives": [
+            "A escola não é neutra, porque dissemina concepções de mundo e valores alinhados com grupos sociais que disputam o poder.",
+            "A escola é uma instituição neutra que transmite conhecimento imparcial aos alunos.",
+            "A escola é neutra na teoria, mas na prática serve apenas para reprodução de cultura popular.",
+            "A escola é neutra porque não influência a realidade social e suas disputas ideológicas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando a evolução histórica da educação no Brasil, qual foi o principal desafio enfrentado pela escola pública durante a implementação da LDB de 1962?",
+        "alternatives": [
+            "Resistências dos setores conservadores, como a Igreja Católica, que defendiam a prioridade da família e da igreja na educação.",
+            "Falta de demanda da população para a expansão da escola pública no país.",
+            "Excesso de recursos destinados à educação pública que causavam desperdícios e baixa qualidade.",
+            "Integração imediata dos conteúdos políticos de esquerda em toda a rede escolar."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie o impacto da política educacional neoliberal dos anos 90 sobre o sistema de ensino brasileiro, segundo a análise feita no texto.",
+        "alternatives": [
+            "A política ampliou acesso, porém aprofundou a crise de qualidade e promoveu a privatização e precarização da educação pública.",
+            "Houve uma melhoria consistente na qualidade do ensino público graças ao aumento de investimentos estatais.",
+            "A política reduziu a privatização e reforçou o controle estatal sobre todas as escolas privadas existentes.",
+            "A crise de qualidade da educação pública foi superada e a elite econômica abandonou o sistema privado."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Uma professora do ensino fundamental deseja iniciar um projeto de Educação em Direitos Humanos e observa que seus alunos enfrentam constantemente a falta de água em suas residências. Com base na experiência descrita no texto, a estratégia inicial mais adequada seria:",
+    "alternatives": [
+      "Utilizar essa problemática concreta como ponto de partida para o estudo dos direitos e da cidadania.",
+      "Aguardar até que a prefeitura resolva o problema de abastecimento para iniciar o projeto.",
+      "Mudar o tema do projeto para a história do sistema de tratamento de água.",
+      "Focar apenas no conteúdo teórico da Declaração Universal dos Direitos Humanos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No relato, a professora de Língua Portuguesa associa o estudo dos Direitos Humanos à proximidade do momento em que os alunos completarão 16 anos e terão título de eleitor. Essa associação fundamenta-se na compreensão de que a educação em direitos viabiliza:",
+    "alternatives": [
+      "A dispensa de disciplinas como História e Geografia no currículo escolar.",
+      "A conexão entre a percepção das violações de direitos no cotidiano e o exercício consciente da cidadania política.",
+      "A obrigatoriedade de todos os alunos filiarem-se a um partido político específico.",
+      "A transferência dos debates políticos para as escolas técnicas profissionalizantes."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "No caso da aluna Maria Eduarda, deficiente visual, a prática pedagógica adotada na escola Valdelice revela que a inclusão escolar efetiva depende fundamentalmente de:",
+    "alternatives": [
+      "Isolar a estudante em uma sala de recursos especiais durante todo o período letivo.",
+      "Reduzir a complexidade dos conteúdos para adequá-los às suas limitações percebidas.",
+      "Adaptar os materiais didáticos (Braille e alto relevo) para garantir seu acesso ao mesmo currículo dos demais.",
+      "Remetê-la a uma instituição especializada exclusiva para pessoas com deficiência visual."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao comparar as atividades desenvolvidas pelas professoras de Língua Portuguesa (produção de editoriais) e de Artes (análise da obra de Picasso), identifica-se que ambas compartilham uma mesma estratégia metodológica, qual seja:",
+    "alternatives": [
+      "Utilizar diferentes linguagens (visual e textual) como meio de expressão de indignação e reflexão política sobre direitos humanos.",
+      "Avaliar exclusivamente o domínio técnico das disciplinas, ignorando os aspectos emocionais.",
+      "Substituir completamente os conteúdos curriculares tradicionais por atividades livres.",
+      "Premiar os alunos que demonstrarem maior talento artístico ou literário."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Um professor observa brigas frequentes entre alunos na sala de aula e decide implementar a 'dinâmica da bexiga' descrita no texto. De acordo com os resultados apresentados, o objetivo pedagógico central dessa atividade é promover:",
+    "alternatives": [
+      "A conscientização sobre a importância de proteger e cuidar do outro através de uma metáfora concreta.",
+      "A competição entre grupos para ver quem mantém o objeto no ar por mais tempo.",
+      "O desenvolvimento exclusivo de habilidades motoras e coordenação física.",
+      "A punição imediata dos estudantes que deixarem o objeto cair no chão."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao avaliar o projeto de fotografia desenvolvido na escola, um coordenador pedagógico afirma: 'O projeto teve êxito apenas quando os alunos fotografaram realidades distantes e desconhecidas, saindo de suas casas'. Esse julgamento contém um equívoco porque:",
+    "alternatives": [
+      "Ignora que o aprendizado ocorreu exatamente na compreensão de que o sofrimento e as violações de direitos estão presentes no cotidiano próximo, como o muro da própria casa.",
+      "Sugere que os alunos deveriam ter utilizado equipamentos profissionais de alta custo.",
+      "Critica a escolha da fotografia como linguagem artística para trabalhar o tema.",
+      "Propõe que o projeto deveria ter sido realizado apenas em museus de arte."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Segundo o texto, a redução dos índices de violência em Embu das Artes, reconhecida pelo prêmio da OEI, fundamenta-se em qual mecanismo de transformação social?",
+    "alternatives": [
+      "O aumento do policiamento ostensivo e da instalação de câmeras de segurança nas escolas.",
+      "A transferência dos alunos considerados violentos para outras redes de ensino.",
+      "A emancipação das pessoas através da conscientização sobre seus direitos, dignidade e práticas cidadãs.",
+      "A proibição de discussões sobre conflitos urbanos no ambiente escolar."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Uma escola propõe trabalhar Direitos Humanos oferecendo: aulas teóricas sobre a Declaração Universal na disciplina de História; sessões de terapia com psicólogo para desenvolver empatia; e palestras políticas apenas para alunos maiores de 16 anos. Com base no projeto integrador descrito no texto, qual a principal crítica a essa organização curricular?",
+    "alternatives": [
+      "A fragmentação entre dimensão teórica, afetiva e política, contrariando a integração necessária entre saberes, valores e prática cidadã.",
+      "A ausência de investimento em equipamentos fotográficos para os projetos.",
+      "A inclusão de profissionais de psicologia no ambiente escolar.",
+      "O fato de realizar palestras em horário extraclasse."
+    ],
+    "correct_answer_index": 3
+  },
+  {
+    "stem": "Avalie a seguinte proposta para o caso da aluna Maria Eduarda: 'Para respeitar suas especificidades, ela deve frequentar uma escola especial onde receberá atenção individualizada, preparando-se para, no futuro, ingressar na escola comum'. Segundo os princípios inclusivos e a prática da pedagogia cidadã descritos no texto, essa proposta é inadequada porque:",
+    "alternatives": [
+      "Defende a separação do aluno, enquanto o texto preconiza a inclusão no ambiente comum com as adaptações necessárias para a participação plena.",
+      "Sugere que a família deva financiar material didático adaptado.",
+      "Ignora a necessidade de ensino do alfabeto Braille.",
+      "Propõe a permanência da estudante na escola apenas durante o período parcial."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um prefeito de município com altos índices de violência busca inspirar-se na experiência da escola Valdelice para desenhar uma política pública educacional. Com base nos resultados relatados no texto, qual medida estaria mais alinhada ao sucesso obtido pelo projeto de Educação em Direitos Humanos?",
+    "alternatives": [
+      "Criar mais delegacias de polícia e aumentar o efetivo policial nas proximidades das escolas.",
+      "Implementar programas de educação cidadã prática, emancipadora e integrada desde a infância, conectando escola, família e comunidade.",
+      "Estabelecer um sistema de punições severas para crianças e adolescentes conflitivos.",
+      "Concentrar os investimentos em muros de segurança e vigilância armada nas unidades escolares."
+    ],
+    "correct_answer_index": 1
+  }
+]

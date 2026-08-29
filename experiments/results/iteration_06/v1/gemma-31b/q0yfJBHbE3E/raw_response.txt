@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "No contexto do projeto 'Guias de Potenciais Educativos dos Territórios', a concepção de 'educação integral' defendida no texto diferencia-se de uma visão tradicional de ensino porque:",
+        "alternatives": [
+            "Foca exclusivamente na expansão da carga horária escolar para transformar escolas em tempo integral.",
+            "Prioriza a entrega de livros e a divulgação tecnológica em detrimento do currículo escolar.",
+            "Propõe que a aprendizagem extrapole os limites da sala de aula, integrando o aluno aos recursos e cultura do território onde a escola está inserida.",
+            "Busca centralizar todos os serviços de saúde e esporte dentro da estrutura física da unidade escolar."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao comparar as duas fases do programa Bolsa Verde, qual a principal mudança de perspectiva observada na fase iniciada em 2023?",
+        "alternatives": [
+            "A substituição do complemento de renda por assistência técnica exclusiva para a reforma agrária.",
+            "A transição de ações de conservação ambiental descontínuas para uma abordagem socioeconômica e ambiental voltada a unidades de conservação de uso sustentável.",
+            "A limitação do programa apenas a populações urbanas para combater a desertificação.",
+            "A exclusão de comunidades ribeirinhas e quilombolas para focar apenas em reservas extrativistas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "O texto estabelece uma relação entre o programa Bolsa Verde e os Objetivos de Desenvolvimento Sustentável (ODS). Essa relação fundamenta-se no fato de que o programa:",
+        "alternatives": [
+            "Visa prioritariamente ao crescimento industrial e ao empreendedorismo tecnológico nas florestas.",
+            "Atua na erradicação da pobreza, redução de desigualdades e combate às mudanças climáticas globais.",
+            "Substitui a necessidade de políticas nacionais por acordos bilaterais feitos exclusivamente no G20.",
+            "Foca apenas na reciclagem de resíduos, ignorando a questão da posse de terra e a infraestrutura sanitária."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Considerando a discussão sobre a implementação de políticas públicas e o mapeamento de 'potenciais educativos', qual a importância de analisar o território ao redor da escola?",
+        "alternatives": [
+            "Garantir que a prefeitura não precise investir em infraestrutura escolar própria, utilizando apenas equipamentos privados.",
+            "Permitir que as demandas educacionais sejam pensadas de maneira mais equitativa e equilibrada, articulando-se com a rede de saúde, cultura e esporte.",
+            "Substituir a formação dos professores por atividades externas em clubes e bibliotecas do bairro.",
+            "Eliminar a necessidade de currículos escolares, baseando o ensino apenas nas palestras oferecidas pelo município."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Sobre a gestão do voluntariado abordada ao final do texto, por que a sensibilidade às motivações dos voluntários é considerada essencial?",
+        "alternatives": [
+            "Porque as motivações são idênticas para todos os indivíduos, independentemente de serem funcionários de empresas ou cidadãos comuns.",
+            "Porque o voluntariado corporativo é a única forma eficaz de mobilização, tornando as demais motivações irrelevantes.",
+            "Porque as motivações variam conforme o grupo etário e o perfil do voluntário (ex: corporativo vs. cidadão), exigindo abordagens de gestão distintas.",
+            "Porque o governo é o único agente capaz de promover a cultura do voluntariado, excluindo a responsabilidade das empresas."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

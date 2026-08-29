@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "De acordo com o texto, qual é a característica fundamental de uma transformação de rotação em termos de propriedades geométricas?",
+        "alternatives": [
+            "A alteração da magnitude dos vetores e a mudança de seus ângulos internos.",
+            "A preservação das distâncias entre os objetos e dos ângulos entre os vetores.",
+            "A transformação de componentes escalares em componentes vetoriais.",
+            "A manutenção da posição dos pontos, alterando apenas o sistema de coordenadas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Para que uma matriz de três por três seja classificada como uma matriz de rotação, o texto estabelece duas condições matemáticas essenciais. Quais são elas?",
+        "alternatives": [
+            "O determinante da matriz deve ser igual a -1 e a matriz deve ser simétrica.",
+            "A matriz deve ser a transposta de sua própria inversa e o determinante deve ser igual a 0.",
+            "A matriz transposta deve ser igual à sua matriz inversa e o determinante deve ser igual a 1.",
+            "A matriz deve ser diagonal e o seu determinante deve ser igual a -1."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "No estudo das grandezas físicas sob rotação, o texto diferencia grandezas escalares de grandezas vetoriais. Com base no conteúdo, é correto afirmar que:",
+        "alternatives": [
+            "Uma grandeza escalar é aquela que muda de valor conforme o referencial rotaciona.",
+            "Uma grandeza vetorial é invariante, ou seja, permanece a mesma após a rotação.",
+            "Uma grandeza escalar é invariante por rotação, enquanto a vetorial se transforma seguindo a regra da matriz de rotação.",
+            "A massa e o tempo são exemplos de grandezas vetoriaIS, pois possuem direção e sentido."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Para descrever a rotação mais geral possível de um corpo rígido, o professor introduz o conceito de Ângulos de Euler. Esse procedimento consiste em:",
+        "alternatives": [
+            "Realizar uma única rotação em torno de um eixo fixo que não sofre alteração.",
+            "Aplicar uma sequência de três rotações em torno de eixos específicos ($\phi$, $\theta$ e $\psi$).",
+            "Utilizar apenas o vetor velocidade angular para calcular o deslocamento angular.",
+            "Rotacionar o objeto apenas no plano XY, mantendo o eixo Z imóvel."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao analisar a velocidade angular ($\omega$) em um sistema de rotação complexo, o que se pode concluir sobre a sua expressão matemática?",
+        "alternatives": [
+            "Ela é independente da taxa de variação dos ângulos de Euler.",
+            "Ela depende exclusivamente da posição dos pontos no referencial fixo.",
+            "Ela é composta pela soma das taxas de variação instantânea dos ângulos de Euler, associadas aos seus respectivos versores.",
+            "Ela é uma grandeza escalar que não sofre influência do movimento do referencial."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

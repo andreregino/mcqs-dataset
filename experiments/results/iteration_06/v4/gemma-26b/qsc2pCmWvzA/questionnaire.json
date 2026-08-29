@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação está realizando uma pesquisa sobre bancos de dados em nuvem para aplicativos móveis. Ele encontra um artigo científico de 2016 com milhares de citações, o que o faz acreditar que este é o 'gap' (lacuna) perfeito para o seu projeto, pois o tema é amplamente reconhecido. Analise a validade dessa conclusão com base nos conceitos de 'estado da arte' apresentados na aula.",
+    "alternatives": [
+      "A conclusão é equivocada, pois um tema com tantas citações e publicado há quase uma década provavelmente já faz parte do 'estado da arte', indicando que o gap possivelmente já foi resolvido.",
+      "A conclusão é correta, pois o alto número de citações é o principal indicador de que uma lacuna de pesquisa ainda permanece aberta e precisa de novos estudos.",
+      "A conclusão é correta, pois quanto mais antigo o artigo, mais tempo a tecnologia tem para ser validada, tornando o gap mais seguro para o pesquisador.",
+      "A conclusão é equivocada, pois o estudante deveria buscar apenas artigos que não possuem nenhuma citação, para garantir que o assunto seja totalmente inédito."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Imagine que sua equipe de projeto integrador deseja verificar se existe um interesse crescente e uma demanda de mercado por uma nova funcionalidade de geolocalização em um determinado estado do Brasil. Qual seria a aplicação mais adequada de ferramentas de pesquisa para atingir esse objetivo específico?",
+    "alternatives": [
+      "Utilizar o Google Scholar para verificar o número de publicações acadêmicas sobre geolocalização nos últimos 3 anos.",
+      "Utilizar o Google Trends para analisar a evolução do interesse de busca por termos relacionados à funcionalidade em regiões específicas.",
+      "Utilizar o ResearchGate para encontrar discussões técnicas sobre a implementação de algoritmos de geolocalização.",
+      "Utilizar o SciELO para identificar quais autores brasileiros estão pesquisando o tema de geolocalização."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um aluno estruturou seu relatório de projeto integrador da seguinte forma: \n**Pergunta Norteadora:** 'Como reduzir o consumo de bateria em apps que utilizam nuvem?'\n**Conclusão:** 'O aplicativo foi desenvolvido com sucesso, utilizando banco de dados Firebase e interface em React Native.'\nAvalie a relação entre a pergunta norteadora e a conclusão apresentada.",
+    "alternatives": [
+      "A relação é perfeita, pois a conclusão descreve a tecnologia utilizada, o que responde diretamente ao objetivo de desenvolvimento.",
+      "A relação é inadequada, pois a conclusão descreve o processo de construção do produto, mas não responde se a redução do consumo de bateria (o problema proposto) foi alcançada.",
+      "A relação é inadequada, pois a pergunta norteadora deve ser respondida apenas na introdução, enquanto a conclusão deve focar apenas em referências bibliográficas.",
+      "A relação é perfeita, pois o uso de tecnologias modernas como Firebase é a prova de que o problema da bateria foi resolvido."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Durante a busca por um gap de pesquisa, um aluno encontra um artigo de 2024 que apresenta uma solução inovadora para sincronização de dados, porém, ao ler a seção de 'Conclusão', ele nota que o autor menciona que 'a latência em redes 4G ainda é um obstáculo para a aplicação completa dessa técnica'. Como o aluno deve proceder para identificar um novo gap a partir deste achado?",
+    "alternatives": [
+      "O aluno deve descartar o tema, pois o artigo de 2024 já resolveu o problema da sincronização de dados.",
+      "O aluno deve focar na parte histórica do artigo, buscando como a sincronização era feita antes de 2010, para encontrar algo novo.",
+      "O aluno deve utilizar a menção sobre a 'latência em redes 4G' como um ponto de partida para investigar novas soluções ou lacunas tecnológicas.",
+      "O aluno deve buscar apenas ferramentas experimentais, pois o problema de latência já foi respondido pelos artigos mais recentes."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Ao realizar uma pesquisa bibliográfica, um pesquisador nota que encontrou informações valiosas em artigos publicados entre 2010 e 2015, mas não encontrou nada relevante de 2021 em diante. Qual o risco de basear a definição do 'estado da arte' do seu projeto apenas nesses materiais mais antigos?",
+    "alternatives": [
+      "O risco é que a pesquisa se torne muito cara, pois bases de dados mais antigas costumam ser pagas.",
+      "O risco é que o tema pode não ser relevante para o mercado, pois o interesse de busca no Google Trends pode ter caído.",
+      "O risco é que o pesquisador esteja trabalhando com um tema que provavelmente já foi superado por novas tecnologias, não representando um 'gap' atual.",
+      "O risco é que o pesquisador não consiga publicar em redes como o ResearchGate, que exigem apenas artigos dos últimos 2 anos."
+    ],
+    "correct_answer_index": 2
+  }
+]

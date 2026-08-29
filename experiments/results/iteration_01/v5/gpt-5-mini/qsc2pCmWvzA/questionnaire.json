@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "No contexto da aula, o que significa 'gap' (lacuna) em pesquisa aplicada a aplicativos com banco de dados na nuvem?",
+    "alternatives": [
+      "Falta de documentação histórica sobre um aplicativo.",
+      "Necessidade ou oportunidade identificada a partir do estado da arte que exige investigação ou desenvolvimento.",
+      "Erro experimental isolado que impede a replicação de resultados.",
+      "Aplicativo inexistente no mercado, independentemente de base teórica."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Assinale a alternativa que apresenta corretamente a função do Google Scholar e do Google Trends conforme discutido no texto.",
+    "alternatives": [
+      "Google Scholar mede o interesse de busca ao longo do tempo; Google Trends indexa publicações científicas.",
+      "Google Scholar é usado para localizar literatura acadêmica; Google Trends mostra a evolução do interesse/volume de buscas ao longo do tempo.",
+      "Ambos são equivalentes e oferecem dados científicos e de mercado de forma idêntica.",
+      "Google Scholar é uma rede social de pesquisadores; Google Trends é uma plataforma para publicar artigos."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual é a recomendação de horizonte temporal para busca de literatura/estado da arte proposta no texto?",
+    "alternatives": [
+      "Pesquisar preferencialmente nos últimos 3 anos, no máximo 5; trabalhos com mais de 6–7 anos provavelmente já foram respondidos.",
+      "Ignorar trabalhos recentes e focar apenas em clássicos com mais de 10 anos.",
+      "Buscar apenas publicações do último ano, pois o campo muda muito rápido.",
+      "Aceitar trabalhos de qualquer época sem filtros; a idade das publicações não é relevante."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Segundo o texto, onde é mais comum encontrar sugestões explícitas de gaps e oportunidades para pesquisa dentro de um trabalho acadêmico?",
+    "alternatives": [
+      "Na seção de introdução, onde estão descritos todos os resultados e lacunas futuras.",
+      "No resumo/abstract, onde se fazem recomendações para pesquisas futuras.",
+      "Na seção de conclusão (ou 'future work'), onde os autores indicam oportunidades não resolvidas.",
+      "Na seção de referências, pois as lacunas estão nas citações utilizadas."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Sobre ferramentas como ResearchGate, Mendeley e PeerJ, qual afirmação está em acordo com o texto?",
+    "alternatives": [
+      "ResearchGate é uma rede social para pesquisadores útil para identificar discussões, colaborar e detectar gaps; PeerJ acelera publicação sem necessariamente perder qualidade; Mendeley auxilia na gestão de referências.",
+      "Essas ferramentas substituem completamente bases acadêmicas tradicionais como Scopus ou SciELO.",
+      "São todas ferramentas experimentais que não devem ser usadas em pesquisa séria.",
+      "São serviços pagos obrigatórios para qualquer pesquisa acadêmica."
+    ],
+    "correct_answer_index": 0
+  }
+]

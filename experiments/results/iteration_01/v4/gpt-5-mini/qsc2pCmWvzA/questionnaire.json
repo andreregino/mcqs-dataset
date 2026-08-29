@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Uma equipe pretende desenvolver um aplicativo móvel com banco de dados em nuvem e precisa identificar um gap relevante antes de projetar o produto. Qual sequência de ações segue melhor as recomendações do texto para localizar um gap pertinente?",
+    "alternatives": [
+      "Pesquisar publicações dos últimos 3–5 anos em Google Scholar com filtros e palavras‑chave, mapear aplicações existentes, ouvir potenciais usuários/cliente para entender demandas, formular a questão norteadora e hipóteses (CORRETA).",
+      "Construir rapidamente um protótipo funcional (MVP) e, só depois que os usuários testarem, procurar literatura para justificar o produto (ERRO: priorizar desenvolvimento sem identificação prévia do gap).",
+      "Escolher apenas os trabalhos com maior número de citações e assumir que, por serem amplamente citados, já descrevem todos os gaps possíveis (ERRO: viés de citação e falsa presunção de completude).",
+      "Basear-se exclusivamente no Google Trends para decidir o problema a resolver, sem consultar artigos acadêmicos nem entrevistar usuários (ERRO: confusão entre demanda de mercado e evidência científica)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao revisar literatura, você encontra um artigo com 22 citações. Qual interpretação é mais alinhada com o raciocínio recomendado no texto sobre como tratar contagens de citações?",
+    "alternatives": [
+      "Concluir imediatamente que o gap foi completamente resolvido porque 22 citações indicam consenso (ERRO: confunde volume de citações com solução do problema).",
+      "Ver que 22 citações sugerem alguma influência do trabalho, investigar seu conteúdo e checar se ainda existem lacunas — usar as citações como pista, não prova definitiva (CORRETA).",
+      "Descartar o trabalho se tiver poucas citações, pois menor citação significa pesquisa irrelevante ou de baixa qualidade (ERRO: despreza trabalhos iniciais ou nichos que podem conter gaps).",
+      "Usar a contagem de citações como único critério de qualidade científica e de oportunidade de pesquisa (ERRO: redução de qualidade a métrica única, ignorando método e contexto)."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Considerando que aplicativos para smartphone e soluções em nuvem evoluem rapidamente, qual é a janela temporal de busca por literatura que o texto recomenda como mais adequada para identificar tendências e gaps recentes?",
+    "alternatives": [
+      "Filtrar por publicações dos últimos 3 anos, tolerando até 5 se necessário, pois esse período captura tendências atuais sem incluir desatualizações (CORRETA).",
+      "Pesquisar exclusivamente trabalhos com mais de 10 anos para entender a história completa do problema (ERRO: prioriza histórico em detrimento da atualidade).",
+      "Usar apenas materiais de 2019 ou antes, já que qualquer estudo anterior deve conter as bases necessárias (ERRO: arbitrariamente desatualizado para área dinâmica).",
+      "Não aplicar filtro temporal e considerar todas as publicações disponíveis, pois mais material sempre é melhor (ERRO: aumenta ruído e inclui achados possivelmente já superados)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao escolher entre Google Scholar e Google Trends para embasar a justificativa acadêmica de um projeto integrador, qual avaliação melhor reflete os usos distintos dessas ferramentas descritos no texto?",
+    "alternatives": [
+      "Google Scholar serve para mapear o estado da arte científico e evidências acadêmicas; Google Trends indica interesse e demanda de mercado/usuários, sendo útil para oportunidades de negócio (CORRETA).",
+      "Google Trends é tão adequado quanto Google Scholar para demonstrar novidade acadêmica, pois o volume de buscas prova lacuna científica (ERRO: confunde interesse público com evidência científica).",
+      "Google Scholar mede a popularidade dos temas entre o público geral, então deve ser usado para análise de mercado (ERRO: troca o papel de métricas acadêmicas por métricas de popularidade).",
+      "Ambas as ferramentas fornecem o mesmo tipo de evidência e podem ser usadas de forma intercambiável para justificar originalidade acadêmica (ERRO: ignora diferenças metodológicas entre fontes científicas e dados de busca)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Como o ResearchGate, PeerJ e Mendeley podem ser combinados de forma eficaz na busca por gaps, segundo as práticas sugeridas no texto?",
+    "alternatives": [
+      "Usar ResearchGate para interagir com pesquisadores e identificar perguntas práticas/colaborações; PeerJ (e periódicos rápidos) para acessar resultados recentes; e Mendeley para organizar referências e extrair padrões dos últimos trabalhos (CORRETA).",
+      "Depender só do ResearchGate porque a interação social substitui a revisão sistemática da literatura (ERRO: supõe que redes sociais dispensam revisão criteriosa).",
+      "Confiar apenas em periódicos de publicação rápida como PeerJ, porque velocidade significa que não há necessidade de verificar outras fontes (ERRO: velocidade não substitui avaliação crítica da qualidade).",
+      "Utilizar Mendeley como ferramenta para medir tendências de busca e interesse do público, sem consultar plataformas de publicação ou redes acadêmicas (ERRO: confunde gerenciador de referências com ferramenta de análise de tendências)."
+    ],
+    "correct_answer_index": 0
+  }
+]

@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um engenheiro está realizando a busca do estado da arte para um novo aplicativo. Ele encontra um artigo científico muito citado de 2012 que aborda a tecnologia necessária. No entanto, o mercado atual de dispositivos móveis avançou drasticamente em termos de capacidade de processamento e conectividade. Com base na metodologia de busca de gaps apresentada, qual seria a análise mais correta a ser feita por ele?",
+        "alternatives": [
+            "Apesar das citações, o artigo está desatualizado, pois o ritmo acelerado da tecnologia exige que o foco seja em pesquisas dos últimos três a cinco anos para identificar lacunas verdadeiramente relevantes.",
+            "Como o artigo possui muitas citações, ele já representa o estado da arte, e a evolução do mercado não é relevante para a definição do gap.",
+            "Deve-se focar apenas nos artigos mais recentes, ignorando os mais citados, pois a quantidade de citações é um indicador mais forte de qualidade do que a relevância temporal.",
+            "A evolução do mercado só é importante se o artigo antigo tiver sido totalmente refutado; caso contrário, ele deve ser usado como base para o projeto."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um grupo de projeto define um objetivo de 'Aumentar a eficiência logística de pequenas empresas'. Para responder a essa necessidade, eles criam uma 'Questão Norteadora'. Em seguida, eles formulam a hipótese: 'A implementação de um sistema de roteirização baseado em IA suprirá a lacuna logística'. Qual é o erro conceitual que um aluno cometeria ao confundir a Hipótese com o Objetivo?",
+        "alternatives": [
+            "Confundir a hipótese com a conclusão, pois a conclusão é o único momento em que a hipótese pode ser testada e provada.",
+            "Tratar a hipótese como um objetivo de projeto, pois ela já estabelece o resultado esperado, tornando o processo de pesquisa desnecessário.",
+            "Ver que a hipótese é apenas um palpite, enquanto o objetivo é a meta final, e, portanto, não há relação lógica entre os dois.",
+            "Entender que o objetivo já define a hipótese, e que a formulação de uma hipótese adicional é redundante."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um pesquisador está analisando o interesse de um tema tecnológico em diferentes regiões usando o Google Trends. Ele nota que o interesse em \"Computação em Nuvem\" é muito alto na América do Norte, mas modesto no Brasil. Em vez de iniciar um projeto de software, ele decide focar em desenvolver uma solução para a América do Sul, assumindo que o mercado local é o único com potencial de avanço. Qual é a falha de raciocínio estratégico neste cenário?",
+        "alternatives": [
+            "Ignorar que a análise de tendência (Google Trends) é uma ferramenta de pesquisa de negócios e não um avaliador de viabilidade técnica ou científica do projeto.",
+            "Assumir que a baixa tendência em uma região automaticamente indica uma lacuna de mercado, quando pode indicar falta de conscientização ou infraestrutura.",
+            "Confundir a predominância de um tema em uma região com a qualidade superior das pesquisas desenvolvidas naquele local.",
+            "Desconsiderar que o Google Trends mede o clique, e não o investimento real ou a capacidade de mercado daquela região."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante encontra em uma rede social de pesquisa (como ResearchGate) que muitos colegas estão perguntando: 'Como posso integrar o banco de dados X ao aplicativo Y?'. Ele conclui que esta é uma lacuna de pesquisa fundamental que ele deve resolver. Qual é o equívoco conceitual mais provável nesse raciocínio?",
+        "alternatives": [
+            "Achar que qualquer pergunta feita em uma rede social representa um 'gap de pesquisa' acadêmica profunda, quando na verdade pode ser uma lacuna de usabilidade ou implementação prática.",
+            "Acreditar que, como a pergunta é muito comum, ela já foi respondida em algum artigo científico recente.",
+            "Confundir o fato de a pergunta existir com a necessidade de um projeto integrador, quando, muitas vezes, a comunidade já possui soluções paliativas.",
+            "Considerar que a busca por soluções práticas (como integração) não se enquadra na definição formal de 'estado da arte'."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um gestor de inovação está comparando duas abordagens para identificar oportunidades: analisar rigorosamente artigos no Scopus (abordagem tradicional) versus monitorar a evolução do interesse por palavras-chave no Google Trends (abordagem moderna). Se ele decidir focar primariamente na análise de citações de revistas acadêmicas, ele corre o risco de qual tipo de erro?",
+        "alternatives": [
+            "Focar em problemas teóricos que já foram superados ou que não possuem potencial de mercado imediato, ignorando a evolução real do interesse do consumidor.",
+            "Descobrir lacunas de mercado (oportunidades de negócio) que estão emergindo rapidamente, mas ainda não foram formalizadas em publicações acadêmicas.",
+            "Perder a credibilidade do projeto, pois o mercado só reconhece pesquisas que passaram por revisão por pares em periódicos tradicionais.",
+            "Investir tempo em temas que, por serem muito antigos, já estão saturados no mercado de aplicações de smartphone."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

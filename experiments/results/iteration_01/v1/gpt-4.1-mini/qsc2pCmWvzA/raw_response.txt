@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "No contexto do texto, o que significa a \"busca de gaps\" em projetos relacionados a aplicativos com banco de dados em nuvem?",
+        "alternatives": [
+            "Identificar os erros de programação mais comuns nos aplicativos.",
+            "Encontrar lacunas ou oportunidades de melhoria que ainda não foram atendidas por soluções atuais.",
+            "Pesquisar apenas os aplicativos que possuem maior número de downloads.",
+            "Analisar o histórico completo de todos os aplicativos já lançados no mercado."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Segundo o texto, ao buscar informações para identificar gaps, qual é a recomendação sobre o período das publicações pesquisadas?",
+        "alternatives": [
+            "Deve-se considerar publicações de quaisquer épocas para uma análise ampla.",
+            "Focar em publicações dos últimos 10 a 15 anos para maior credibilidade.",
+            "Dar prioridade às pesquisas dos últimos 3 a 5 anos para capturar tendências recentes.",
+            "Utilizar somente publicações do ano corrente para garantir atualidade."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "De acordo com o texto, qual é o principal motivo para se utilizar ferramentas como Google Scholar e Google Trends na fase de pesquisa para o projeto integrador?",
+        "alternatives": [
+            "Essas ferramentas são pagas, garantindo resultados mais confiáveis.",
+            "Permitem buscas rápidas, gratuitas e com fácil acesso a tendências e publicações atuais.",
+            "Eliminam a necessidade de buscar artigos científicos tradicionais.",
+            "Fornecem uma análise detalhada de códigos-fonte dos aplicativos pesquisados."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Qual é o papel da questão norteadora em um projeto integrador conforme abordado no texto?",
+        "alternatives": [
+            "Servir como um resumo breve dos resultados obtidos.",
+            "Garantir que o relatório tenha pelo menos uma página de introdução.",
+            "Guiar todo o desenvolvimento da pesquisa, fundamentando o objetivo e a conclusão do projeto.",
+            "Identificar o nome dos clientes que utilizarão o produto desenvolvido."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "No texto, por que o autor destaca a importância de ouvir o cliente durante a identificação dos gaps e oportunidades no projeto?",
+        "alternatives": [
+            "Porque o cliente normalmente é o desenvolvedor do aplicativo e sabe os bugs existentes.",
+            "Para garantir que o projeto seja desenvolvido dentro do orçamento do cliente.",
+            "Para assegurar que o projeto atenda às demandas reais e gere impacto relevante para o público-alvo.",
+            "Para que o cliente possa ajudar na criação dos códigos do aplicativo."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

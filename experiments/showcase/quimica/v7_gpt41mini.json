@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Considerando o modelo atômico apresentado no texto, qual das seguintes alternativas melhor explica por que os elétrons não colapsam no núcleo do átomo?",
+    "alternatives": [
+      "Porque os elétrons possuem carga negativa e o núcleo carga positiva, que se repelem, mantendo-os afastados.",
+      "Porque os elétrons ocupam níveis de energia quantizados, onde só podem estar em regiões específicas ao redor do núcleo.",
+      "Porque os elétrons são partículas com massa muito maior que essa do núcleo, impedindo a aproximação.",
+      "Porque a eletrosfera é contínua e os elétrons podem se mover livremente sem interagir com o núcleo."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um estudante afirma que o modelo de Dalton, por considerar o átomo como uma bolinha maciça e indestrutível, ainda explica adequadamente a organização dos elétrons nos níveis de energia. Qual é o equívoco nesse raciocínio?",
+    "alternatives": [
+      "O modelo de Dalton não considera a existência de subpartículas no átomo, impedindo explicar a distribuição eletrônica.",
+      "O modelo de Dalton é exclusivamente válido para átomos com poucos elétrons e não para elementos pesados.",
+      "O modelo de Dalton considera o átomo uma molécula, confundindo conceitos básicos.",
+      "O modelo de Dalton rejeita a existência de carga elétrica, o que vai contra a eletrosfera eletrônica."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analise as seguintes afirmativas sobre a notação química para elementos:\nI. O número atômico corresponde ao número total de prótons e nêutrons.\nII. O número de prótons define a identidade do elemento, chamado também de número atômico.\nIII. A massa atômica corresponde à soma de prótons e nêutrons nesse átomo.\nQuais estão corretas segundo as informações do texto?",
+    "alternatives": [
+      "Apenas I está correta.",
+      "Apenas II e III estão corretas.",
+      "Apenas II está correta.",
+      "Todas estão corretas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Em uma situação onde dois átomos possuem o mesmo número de prótons, mas diferentes números de nêutrons, qual fenômeno químico e físico descrito no texto representa essa característica?",
+    "alternatives": [
+      "São isótopos, que possuem a mesma identidade química mas massas diferentes devido aos nêutrons.",
+      "São isóbaros, que têm massas iguais mas elementos químicos diferentes.",
+      "São íons, pois o número de prótons e elétrons diferem, alterando a carga do átomo.",
+      "São moléculas, pois representam subunidades químicas ligadas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Qual é a principal limitação da ideia de elétrons girando em órbitas circulares, proposta inicialmente por Bohr, quando confrontada com o modelo orbital de Schrödinger?",
+    "alternatives": [
+      "O modelo de Bohr não considera a carga dos elétrons, enquanto o de Schrödinger sim.",
+      "O modelo de Bohr pressupõe trajetórias definidas, enquanto o de Schrödinger descreve probabilidades de localização em regiões espaciais.",
+      "O modelo de Bohr não explica o núcleo do átomo, que é foco no modelo de Schrödinger.",
+      "O modelo de Bohr não considera a quantização da energia, diferente de Schrödinger."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Imagine que, em um átomo hipotético, a constante usada para quantizar níveis de energia fosse maior, alterando as distâncias e energias permitidas para os elétrons. Qual seria o impacto mais provável sobre a estrutura eletrônica e as propriedades químicas desse átomo, com base no conteúdo do texto?",
+    "alternatives": [
+      "Os elétrons poderiam ocupar qualquer nível de energia, levando a um átomo instável sem organização eletrônica.",
+      "Os níveis de energia ficariam mais espaçados, tornando mais difícil para elétrons transitarem entre eles, alterando propriedades químicas e espectrais.",
+      "O número de níveis e subníveis aumentaria, tornando os átomos mais complexos e reativos.",
+      "A carga do núcleo seria alterada, afetando diretamente o número de prótons."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Comparando os modelos de Rutherford e Bohr, qual das afirmações reflete corretamente a contribuição de cada um para o entendimento da estrutura atômica?",
+    "alternatives": [
+      "Rutherford propôs a quantização dos níveis de energia; Bohr propôs a existência de um núcleo e espaço vazio ao redor.",
+      "Rutherford identificou o núcleo e o espaço vazio; Bohr introduziu a ideia de níveis quantizados para os elétrons.",
+      "Ambos concordaram que a matéria é contínua, porém com cargas distribuídas uniformemente.",
+      "Os modelos são equivalentes, e não há diferença significativa entre eles."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao distribuir oito elétrons do átomo de oxigênio nos níveis de energia e subníveis, um estudante esqueceu de aplicar o princípio de Hund e colocou dois elétrons no primeiro orbital e em seguida, dois no segundo orbital de mesma subcamada. Qual é a consequência dessa falha para a configuração eletrônica e as propriedades do átomo?",
+    "alternatives": [
+      "A configuração apresentaria um spin total menor, e o átomo seria paramagnético incorretamente previsto como diamagnético.",
+      "A configuração se manteria correta, pois a ordem de preenchimento dos orbitais não influencia propriedades magnéticas ou químicas.",
+      "O átomo se tornaria instável, não podendo formar ligações químicas por esse motivo.",
+      "A configuração seria energeticamente favorável, pois emparelhar elétrons primeiro minimiza a repulsão eletrônica."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se, hipoteticamente, os elétrons tivessem a mesma massa dos prótons e nêutrons, qual mudança mais significativa na estrutura atômica e consequente propriedade da matéria poderia ser esperada, segundo o entendimento do texto?",
+    "alternatives": [
+      "A massa do elétron seria tão significativa que o número atômico deixaria de ser a principal característica do elemento químico.",
+      "A massa aumentada dos elétrons alteraria a eletrosfera, tornando o átomo neutro e insensível a cargas elétricas.",
+      "A grande massa dos elétrons reduziria o espaço vazio entre núcleo e eletrosfera, mudando a estrutura eletrônica e possivelmente a estabilidade dos átomos.",
+      "Não haveria diferença, pois a carga elétrica é mais importante que a massa."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Avalie a seguinte proposta: para simplificar o estudo da química dos metais, devemos ignorar a mistura de subníveis que ocorre nas camadas eletrônicas mais internas e considerar somente os níveis principais. Qual é a principal limitação dessa abordagem, segundo o explicativo do texto?",
+    "alternatives": [
+      "Ignorar a mistura de subníveis simplifica a compreensão, sendo vantajoso para o estudo dos metais, pois eles têm propriedades simples.",
+      "A mistura de subníveis é fundamental para entender propriedades como condutividade elétrica e térmica dos metais, e ignorá-la pode levar a erros na previsão dessas propriedades.",
+      "Os metais não possuem subníveis misturados; portanto, ignorar isso não afeta em nada o estudo.",
+      "Para metais, somente o número atômico importa, ignorar os subníveis não altera as propriedades preditas."
+    ],
+    "correct_answer_index": 1
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considere a dissolução do cloreto de sódio (NaCl) em água, processo descrito como solvatação. Se substituíssemos a água por um solvente apolar, como o hexano, qual seria o resultado esperado para a solubilidade do sal e qual a justificativa microscópica para isso?",
+    "alternatives": [
+      "O sal não se dissolveria, pois o solvente apolar não consegue criar interações dipolo-íon fortes o suficiente para romper a atração eletrostática entre Na+ e Cl-.",
+      "O sal se dissolveria rapidamente, pois a ausência de polos no solvente facilitaria a movimentação dos íons no meio líquido.",
+      "O sal se dissolveria, mas a interação ocorreria via dipolos induzidos, mantendo os íons cercados por moléculas de hexano.",
+      "O sal se dissolveria apenas se fosse agitado, pois a solvatação depende exclusivamente da energia cinética e não da polaridade do solvente."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao analisar os pontos de ebulição dos hidretos das famílias 4A, 5A, 6A e 7A, observa-se que a tendência geral é o aumento da temperatura de ebulição com o aumento do tamanho do átomo. No entanto, a água (H2O) e a amônia (NH3) fogem a esse padrão. Como se explica a anomalia desses compostos em relação aos demais membros de suas respectivas famílias?",
+    "alternatives": [
+      "Eles possuem átomos maiores que os demais membros da família, aumentando a superfície de contato para dipolos induzidos.",
+      "A geometria linear dessas moléculas permite que os dipolos permanentes se alinhem com maior eficiência.",
+      "A alta diferença de eletronegatividade entre H e O/N cria dipolos intensos que permitem a formação de ligações de hidrogênio.",
+      "Essas moléculas são apolares, o que reduz a repulsão entre elas e facilita a manutenção do estado líquido."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Em uma torre de destilação fracionada de petróleo, diferentes hidrocarbonetos são separados com base em seus pontos de ebulição. Imagine que um técnico precise separar o butano (4 carbonos) do decano (10 carbonos). Qual a lógica química que justifica a ordem de saída dessas substâncias na torre?",
+    "alternatives": [
+      "O butano sai primeiro por possuir maior superfície molecular, o que torna seus dipolos induzidos mais voláteis.",
+      "O decano sai primeiro, pois por ser uma molécula maior, possui interações intermoleculares mais fracas e menores pontos de ebulição.",
+      "O butano sai primeiro, pois sua menor superfície molecular resulta em forças de dipolo induzido mais fracas, reduzindo seu ponto de ebulição.",
+      "Ambos saem simultaneamente, pois as forças de London (dipolos induzidos) não variam significativamente com o tamanho da cadeia carbônica."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O gás carbônico (CO2) e a água (H2O) possuem ligações covalentes polares entre seus átomos. Contudo, sob condições ambientais, o CO2 é um gás e a H2O é um líquido. Avalie qual a razão fundamental para essa diferença de estado físico:",
+    "alternatives": [
+      "O CO2 é apolar porque a soma vetorial de seus momentos de dipolo é zero, resultando apenas em interações fracas de dipolo induzido.",
+      "A água é apolar, mas as ligações de hidrogênio compensam essa característica, mantendo-a no estado líquido.",
+      "O CO2 possui ligações covalentes apolares, enquanto a água possui ligações covalentes polares, eliminando qualquer interação no CO2.",
+      "A água é líquida apenas por possuir maior massa molecular que o CO2, o que aumenta a força de seus dipolos permanentes."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considere duas substâncias com a mesma fórmula molecular C5H12: o n-pentano (cadeia linear) e o isopentano (cadeia ramificada). Sabendo que a interação entre moléculas apolares depende da superfície molecular, qual a previsão correta sobre o comportamento físico dessas duas substâncias?",
+    "alternatives": [
+      "O isopentano terá um ponto de ebulição maior, pois a ramificação aumenta a área de contato entre as moléculas.",
+      "O n-pentano terá um ponto de ebulição maior, pois sua estrutura linear oferece maior superfície para a ocorrência de dipolos induzidos.",
+      "Ambos terão o mesmo ponto de ebulição, já que possuem a mesma massa molecular e, portanto, a mesma força de atração.",
+      "O isopentano será mais volátil porque a ramificação cria dipolos permanentes que repelem as moléculas vizinhas."
+    ],
+    "correct_answer_index": 1
+  }
+]

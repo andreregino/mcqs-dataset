@@ -1,0 +1,129 @@
+{
+  "planning": {
+    "central_concepts": [
+      "Forças intermoleculares: íon-dipolo, dipolo-dipolo (permanente) e dipolo induzido (forças de dispersão/London)",
+      "Polaridade molecular: soma vetorial dos momentos de dipolo e papel da geometria",
+      "Ligação de hidrogênio como caso especial (H ligado a F, O ou N) e seu efeito no ponto de ebulição",
+      "Dependência da intensidade das forças de dispersão com a superfície molecular (tamanho/ramificação) e consequente efeito sobre pontos de ebulição",
+      "Solvatação (hidratação) de íons em água e orientação das moléculas polares ao redor de íons"
+    ],
+    "concept_relations": [
+      "A polaridade de uma molécula (resultado da soma vetorial dos momentos de dipolo) determina se ela pode participar de interações dipolo-dipolo permanentes; tais interações são mais fortes quanto maior a diferença de eletronegatividade e favorável a geometria.",
+      "Íons interagem fortemente com moléculas polares por interação íon-dipolo; na dissolução de sais em água, isso leva à solvatação (hidratação) com orientação específica das moléculas de água (oxigênio para cátions; hidrogênios para ânions).",
+      "A ligação de hidrogênio é um caso extremo de dipolo-dipolo (ocorre quando H está ligado a F, O ou N) e é responsável por pontos de ebulição anômala de H2O, HF e NH3 em relação a outros hidretos.",
+      "Moléculas apolares só apresentam dipolos temporários (induções) gerando forças de dispersão; a intensidade dessas forças aumenta com a superfície molecular (cadeia mais longa ou menos ramificada => maior interação => maior ponto de ebulição).",
+      "O conjunto dessas interações intermoleculares (fortes ou fracas) justifica os estados físicos das substâncias nas condições ambientais e explica técnicas como destilação fracionada para separar hidrocarbonetos por ponto de ebulição."
+    ],
+    "common_misconceptions": [
+      "A crença de que qualquer ligação que envolva hidrogênio é ligação de hidrogênio (na verdade exige H ligado a F, O ou N).",
+      "Confundir polaridade de ligações com polaridade da molécula inteira — ignorar a geometria e a soma vetorial dos dipolos (ex.: assumir que CO2 é polar porque C–O é polar).",
+      "Pensar que massa molar é o único fator que determina ponto de ebulição (desconsiderando superfície/ramificação e tipo de força intermolecular).",
+      "Achar que moléculas apolares não interagem entre si de forma significativa (ignorando forças de dispersão/London e dependência com superfície).",
+      "Imaginar que solvatação é uma simples mistura sem orientação molecular (não reconhecer a orientação de H/O em água ao redor de íons)."
+    ],
+    "question_plans": [
+      {
+        "id": 1,
+        "concept_target": "Íon-dipolo e solvatação (orientação das moléculas de água ao redor de Na+ e Cl-)",
+        "cognitive_level": "Compreensão / Aplicação",
+        "reasoning_required": "Visualização espacial e correlação entre cargas parciais e orientação molecular",
+        "distractors_based_on": [
+          "Equívoco de que hidrogênios (positivos) se orientam para cátions",
+          "Confusão entre cargas parciais e íons inteiros",
+          "Resposta vaga sem reconhecimento de orientação oposta para cátions e ânions"
+        ]
+      },
+      {
+        "id": 2,
+        "concept_target": "Polaridade molecular e soma vetorial dos momentos de dipolo (CO2 vs H2O)",
+        "cognitive_level": "Compreensão / Análise",
+        "reasoning_required": "Análise geométrica de vetores de dipolo e conclusão sobre polaridade resultante",
+        "distractors_based_on": [
+          "Assumir que ligações polares implicam necessariamente molécula polar",
+          "Confundir eletronegatividade dos átomos com simetria molecular"
+        ]
+      },
+      {
+        "id": 3,
+        "concept_target": "Critérios para formação de ligação de hidrogênio (H ligado a F, O ou N e aceitador apropriado)",
+        "cognitive_level": "Conhecimento / Compreensão",
+        "reasoning_required": "Identificação de pares que satisfazem os requisitos para ligação de hidrogênio",
+        "distractors_based_on": [
+          "Crer que H-Cl ou H ligado a C podem formar ligações de hidrogênio significativas",
+          "Subestimar a necessidade de um aceitador eletronegativo"
+        ]
+      },
+      {
+        "id": 4,
+        "concept_target": "Efeito da ligação de hidrogênio sobre pontos de ebulição (anomalia em hidretos do 2º período)",
+        "cognitive_level": "Compreensão",
+        "reasoning_required": "Explicar a causa de aumento de ponto de ebulição comparativo",
+        "distractors_based_on": [
+          "Atribuir o aumento a massa molar ou outras interações incorretas"
+        ]
+      },
+      {
+        "id": 5,
+        "concept_target": "Forças de dispersão (dipolos induzidos) e dependência com superfície molecular/ramificação",
+        "cognitive_level": "Aplicação / Análise",
+        "reasoning_required": "Relacionar aumento do número de carbonos/área de contato com elevação do ponto de ebulição",
+        "distractors_based_on": [
+          "Pensar que hidrocarbonetos não interagem ou que somente polaridade determina o ponto de ebulição",
+          "Confundir efeito de ramificação (que diminui ponto) com efeito do tamanho"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "stem": "Ao dissolver cloreto de sódio (NaCl) em água, como se orientam, em geral, as moléculas de água ao redor dos íons Na+ e Cl-?",
+      "alternatives": [
+        "O oxigênio (região parcialmente negativa) aponta para o cátion Na+, enquanto os hidrogênios (regiões parcialmente positivas) apontam para o ânion Cl-.",
+        "Os hidrogênios apontam para o cátion Na+ e o oxigênio aponta para o ânion Cl-, porque cargas iguais se atraem.",
+        "Todas as moléculas de água se orientam com o oxigênio voltado para ambos os íons, independentemente do sinal da carga.",
+        "As moléculas de água não apresentam orientação específica; a solvatação é um processo aleatório sem relação com cargas parciais."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Por que o dióxido de carbono (CO2) é uma molécula apolar apesar de possuir ligações C=O polares?",
+      "alternatives": [
+        "Porque a geometria linear faz com que os vetores momento de dipolo das duas ligações se cancelem, resultando em momento de dipolo resultante zero.",
+        "Porque o carbono e o oxigênio têm eletronegatividades iguais, tornando as ligações não polares.",
+        "Porque possui ressonância que distribui as cargas igualmente, transformando-a em uma molécula iônica.",
+        "Porque as ligações C=O são fracas e não geram dipolos significativos em CO2."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Qual dos pares a seguir é capaz de formar ligações de hidrogênio significativas entre as moléculas envolvidas?",
+      "alternatives": [
+        "NH3 (amônia) e HF (fluoreto de hidrogênio).",
+        "HCl (ácido clorídrico) e H2O (água).",
+        "CH4 (metano) e C2H6 (etano).",
+        "CO2 (dióxido de carbono) e CH4 (metano)."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Qual é a explicação principal para os pontos de ebulição anormalmente altos de H2O, NH3 e HF em comparação com os outros hidretos da mesma família?",
+      "alternatives": [
+        "As moléculas formam ligações de hidrogênio fortes entre si (H ligado a O, N ou F), elevando consideravelmente as forças intermoleculares.",
+        "Essas substâncias têm massa molar muito maior que os demais hidretos da família, explicando o aumento do ponto de ebulição.",
+        "Elas existem na forma iônica sob condições ambientes, e ligações iônicas são responsáveis pelo alto ponto de ebulição.",
+        "Possuem elétrons desemparelhados que promovem interações magnéticas entre moléculas, aumentando o ponto de ebulição."
+      ],
+      "correct_answer_index": 0
+    },
+    {
+      "stem": "Por que o hexano (C6H14) tem ponto de ebulição maior que o butano (C4H10)?",
+      "alternatives": [
+        "Porque as forças de dispersão (dipolos induzidos) aumentam com a área/superfície molecular; moléculas maiores têm interações dispersivas mais intensas.",
+        "Porque o hexano forma ligações de hidrogênio entre suas moléculas, o que o butano não faz.",
+        "Porque o butano é polar e, portanto, tem menor ponto de ebulição que o hexano, que é apolar.",
+        "Porque o hexano é iônico em fase líquida enquanto o butano é covalente."
+      ],
+      "correct_answer_index": 0
+    }
+  ]
+}

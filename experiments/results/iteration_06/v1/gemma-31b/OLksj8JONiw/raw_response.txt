@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "No processo de dissolução do cloreto de sódio (NaCl) em água, ocorre um fenômeno chamado solvatação. Com base no texto, como se organiza a interação entre a água e os íons do sal em nível microscópico?",
+        "alternatives": [
+            "As moléculas de água se distribuem aleatoriamente, sem preferência de polos, ao redor dos íons Na+ e Cl-.",
+            "O polo positivo da água (hidrogênios) é atraído pelos cátions Na+, enquanto o polo negativo (oxigênio) é atraído pelos ânions Cl-.",
+            "O oxigênio da água, carregado parcialmente negativamente, orienta-se para o Na+, e os hidrogênios orientam-se para o Cl-.",
+            "A água quebra as ligações covalentes do NaCl, transformando os íons em moléculas apolares para facilitar a mistura."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "O texto menciona que, para a maioria dos hidretos das famílias 4A, 5A, 6A e 7A, o ponto de ebulição tende a aumentar à medida que se avança no período (átomos maiores). Qual a justificativa teórica para esse comportamento?",
+        "alternatives": [
+            "Átomos maiores possuem maior eletronegatividade, o que torna a ligação covalente mais forte e difícil de romper.",
+            "O aumento do tamanho do átomo amplia a superfície carregada da molécula, intensificando a interação entre os dipolos.",
+            "Átomos maiores tendem a transformar as moléculas polares em apolares, reduzindo a energia necessária para a vaporização.",
+            "O aumento do raio atômico favorece a formação de ligações de hidrogênio, que são as forças mais intensas entre as moléculas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "A ligação de hidrogênio é apresentada como um caso especial de atração intermolecular. De acordo com o conteúdo, o que diferencia essa interação de uma interação dipolo-dipolo comum?",
+        "alternatives": [
+            "Ela ocorre apenas em moléculas apolares que sofrem distorções temporárias em suas nuvens eletrônicas.",
+            "Ela acontece quando o hidrogênio se liga a qualquer elemento da tabela periódica, independentemente da eletronegatividade.",
+            "Ela é resultado de dipolos induzidos, sendo, portanto, mais fraca que as interações entre dipolos permanentes.",
+            "Ela surge da ligação do hidrogênio com átomos extremamente eletronegativos (F, O ou N), gerando dipolos muito intensos."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Sobre as moléculas apolares e as forças de dipolo induzido, qual a relação correta entre a estrutura da molécula e suas propriedades físicas?",
+        "alternatives": [
+            "Moléculas apolares não interagem entre si, por isso todas as substâncias apolares são obrigatoriamente gasosas.",
+            "Quanto menor a superfície molecular, maior a intensidade do dipolo induzido, resultando em pontos de ebulição mais elevados.",
+            "A intensidade das forças dispersivas aumenta com o tamanho da superfície molecular, elevando a temperatura de ebulição.",
+            "Dipolos induzidos são permanentes e causados pela diferença de eletronegatividade entre os átomos de carbono e hidrogênio."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considerando a aplicação prática mencionada sobre a destilação fracionada do petróleo, por que é possível separar os hidrocarbonetos em frações leves, intermediárias e pesadas?",
+        "alternatives": [
+            "Porque o petróleo é composto por íons que reagem com o calor da torre de destilação, mudando de estado físico.",
+            "Porque a variação no tamanho das cadeias de carbono altera a intensidade dos dipolos induzidos, alterando os pontos de ebulição.",
+            "Porque as frações leves possuem ligações de hidrogênio mais fortes que as frações pesadas, exigindo menos calor para evaporar.",
+            "Porque a destilação fracionada converte moléculas apolares em polares, permitindo a separação por diferença de polaridade."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

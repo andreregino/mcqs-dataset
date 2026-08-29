@@ -1,0 +1,2 @@
+prompt,model,n_questions,n_errors,creativity_level,difficulty_level,cognitive_level,distractor_quality_level,content_dependency_level,relevance_level
+v7,kimi-k2.5,50,0,1.72,1.7,1.86,2.06,3.0,3.0

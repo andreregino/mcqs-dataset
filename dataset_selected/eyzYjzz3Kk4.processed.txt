@@ -1,0 +1,21 @@
+[Música]
+
+Nesta aula, vamos discutir a matemática relacionada ao Índice de Desenvolvimento Humano (IDH). Começando, se considerarmos a raiz quadrada de {x}, é importante notar que ela representa um número que pode ser maior ou menor, dependendo do valor de {x}. Por exemplo, a raiz quadrada de 0,64 é 0,8, que é maior que 0,64.
+
+O objetivo aqui é entender como as funções logarítmicas se comportam ao se concentrar em dados de crescimento. Quando analisamos indicadores como saúde e educação, percebemos que os números tendem a ser menores se comparados ao PIB. Por exemplo, na saúde e na educação, geralmente lidamos com números que variam de 0 a 100, enquanto o PIB atinge valores bem mais altos, resultando em uma concentração muito maior em comparação aos outros indicadores.
+
+O PIB per capita do Brasil é de aproximadamente 8.400 dólares. Ao comparar isso com outros países, notamos uma diferença significativa. Os números do PIB podem parecer muito mais impressionantes, mas precisamos lembrar que a maneira como calculamos o IDH muda a perspectiva. 
+
+Atualmente, o cálculo do IDH não utiliza mais a média aritmética. Em vez disso, é aplicada a média geométrica, que leva em consideração fatores que variam em magnitude. Por exemplo, ao calcular a média entre 3 e 9, em vez de somá-los e dividir por 2, multiplicamos os dois números e extraímos a raiz quadrada. Isso resulta em um valor que compensa as discrepâncias entre números muito diferentes. 
+
+Usamos a média geométrica, pois ela penaliza mais fortemente as notas muito diferentes. Imagine um aluno que tira 9 em uma prova e depois abandona o curso. Quando esse aluno tira uma nota muito baixa em uma segunda prova, a média aritmética pode parecer aceitável, mas a média geométrica reflete melhor essa desigualdade de desempenho. A média geométrica é sempre menor ou igual à média aritmética, e essa é uma característica importante para avaliar a desigualdade entre indicadores.
+
+Outro aspecto essencial do IDH é que ele não deve apenas medir a renda de um país, mas também considerar a educação e a saúde de forma equilibrada. Se um país tem um PIB alto, mas apresenta indicadores de saúde e educação baixos, isso não reflete um desenvolvimento humano de qualidade. Assim, é importante usar a média geométrica para evitar que a discrepância entre indicadores de um país distorça a visão geral do seu desenvolvimento.
+
+Para entender melhor esse cálculo, existem recursos disponíveis. O Programa das Nações Unidas para o Desenvolvimento (PNUD) disponibiliza um site onde podemos encontrar detalhes sobre o cálculo do IDH e suas metodologias, tanto em português quanto em outros idiomas.
+
+Por fim, cabe mencionar que o cálculo do IDH é uma escolha técnica, mas também arbitrária. Existem diversas formas de se calcular médias, e a seleção da média geométrica tem suas razões, mas outras opções poderiam ser utilizadas, como a média harmônica, que também lida com desigualdades. 
+
+Vamos continuar discutindo essa matemática e como ela se relaciona com os indicadores de desenvolvimento humano.
+
+[Música]

@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um estudante de Engenharia de Computação pretende desenvolver um aplicativo de agendamento médico. Na fase de busca de gaps, ele analisa aplicativos existentes e percebe que todos oferecem apenas marcação de consultas, mas nenhum integra automaticamente os resultados de exames laboratoriais ao prontuário do paciente. Considerando o conceito de gap apresentado no texto, a atitude correta do estudante é:",
+    "alternatives": [
+      "Descartar a ideia, pois apps de agendamento já saturaram o mercado desde sua origem histórica",
+      "Identificar a lacuna na integração de dados laboratoriais como uma oportunidade de avanço no estado da arte atual",
+      "Replicar exatamente as funcionalidades dos apps existentes, garantindo maior estabilidade tecnológica",
+      "Focar apenas na evolução cronológica dos primeiros sistemas de agendamento dos anos 2000"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Durante a pesquisa para seu Projeto Integrador, um aluno decide utilizar como referência principal um estudo acadêmico sobre aplicativos móveis publicado em 2015, argumentando que sua abordagem teórica é sólida. Considerando as recomendações temporais do texto para o estado da arte, qual é a consequência mais provável dessa escolha?",
+    "alternatives": [
+      "Obtenção de maior credibilidade histórica junto à banca avaliadora por usar referências clássicas",
+      "Risco de desenvolver uma solução para um problema que já foi respondido ou está obsoleto no cenário atual",
+      "Redução significativa nos custos de desenvolvimento do aplicativo proposto",
+      "Facilidade de citação automática pelo alto índice de referências cruzadas em trabalhos antigos"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um grupo de pesquisa precisa decidir qual ferramenta digital utilizar em diferentes etapas de seu Projeto Integrador. Eles precisam: (1) fundamentar teoricamente o gap identificado com artigos científicos revisados, e (2) verificar se há crescente interesse de mercado por soluções na área de saúde digital no Brasil. De acordo com o texto, a escolha adequada das ferramentas é:",
+    "alternatives": [
+      "Google Trends para ambas as finalidades, pois integra dados acadêmicos e comerciais",
+      "Google Scholar para verificar interesse de mercado regional, e Scopus para fundamentação teórica",
+      "Google Scholar para a fundamentação teórica, e Google Trends para análise do comportamento de mercado",
+      "ResearchGate exclusivamente para ambas, por ser uma rede social voltada para pesquisadores"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um estudante apresenta a seguinte justificativa em seu projeto: \"O primeiro aplicativo de transporte urbano surgiu em 2009, revolucionando o conceito de mobilidade. Portanto, meu projeto analisará detalhadamente essa evolução histórica desde 2009 até os dias atuais.\" De acordo com o texto, qual é o principal equívoco nesse raciocínio em relação à busca de gaps?",
+    "alternatives": [
+      "Focar na evolução histórica sem identificar uma necessidade atual específica que não esteja sendo atendida",
+      "Utilizar poucas referências bibliográficas para sustentar a cronologia apresentada",
+      "Escolher um tema que é considerado muito complexo para um Projeto Integrador de graduação",
+      "Não mencionar o uso obrigatório da ferramenta Mendeley na revisão histórica"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao estruturar o relatório final de um Projeto Integrador sobre aplicativos de educação financeira, um aluno organiza as seções considerando a relação entre objetivo, questão norteadora e conclusão. De acordo com o texto, qual deve ser a relação lógica correta entre esses elementos?",
+    "alternatives": [
+      "A conclusão deve apresentar novas perguntas que surgiram durante a pesquisa, ampliando o gap inicial",
+      "A conclusão deve responder diretamente à questão norteadora, que por sua vez deriva do objetivo estabelecido no início",
+      "A questão norteadora deve ser respondida na introdução, deixando a conclusão para recomendações práticas",
+      "O objetivo inicial deve ser alterado na conclusão para refletir os resultados encontrados durante o desenvolvimento"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Uma pesquisadora encontra um artigo científico de 2019 sobre aplicativos de controle de diabetes que possui 45 citações e outro artigo de 2022 sobre o mesmo tema com apenas 3 citações. Considerando as orientações do texto sobre análise de materiais, como ela deve proceder?",
+    "alternatives": [
+      "Descartar automaticamente o artigo de 2019 por ultrapassar o limite recomendado de 3 anos",
+      "Utilizar exclusivamente o artigo de 45 citações, pois o número elevado prova que o gap ainda não foi suprido",
+      "Analisar se as 45 citações indicam que o tema está saturado (gap respondido) ou se abrem subsídios para novas lacunas, sem ignorar o artigo recente com poucas citações",
+      "Ignorar ambos e buscar apenas opiniões de usuários em redes sociais como critério principal"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um desenvolvedor deseja identificar demandas reais não atendidas para criar um novo aplicativo de produtividade voltado a estudantes de engenharia. Seguindo as recomendações do texto sobre ferramentas modernas, qual estratégia corrida ele deve adotar ao utilizar o ResearchGate?",
+    "alternatives": [
+      "Publicar uma versão pré-paga do aplicativo para venda direta aos pesquisadores da plataforma",
+      "Observar as dúvidas e perguntas recorrentes na comunidade acadêmica para identificar necessidades práticas não resolvidas pelas ferramentas atuais",
+      "Utilizar a rede apenas para baixar artigos pagos sem verificar a licença de uso",
+      "Comparar notas de corte de diferentes faculdades de engenharia pelo país"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Um grupo de alunos propõe em seu Projeto Integrador: \"Desenvolveremos um novo aplicativo de mensagens instantâneas que será melhor que os existentes porque utilizará uma tecnologia de criptografia mais moderna.\" Usando como referência o exemplo do Waze e Google Maps mencionado no texto, avalie a viabilidade dessa proposta:",
+    "alternatives": [
+      "Viável, desde que a criptografia seja tecnicamente superior à dos concorrentes atuais",
+      "Inviável se não houver a identificação de um gap específico de nicho ou funcionalidade que os aplicativos dominantes não atendam adequadamente",
+      "Viável apenas se o custo de desenvolvimento for significativamente menor que o dos concorrentes",
+      "Inviável por constituir plágio dos aplicativos de mensagens já consolidados no mercado"
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Uma empresa deseja lançar um aplicativo inovador para agricultores de pequeno porte no Nordeste brasileiro. Para validar tanto a demanda quanto a viabilidade técnica, a equipe decide integrar dados do Google Trends e do Google Scholar. De acordo com o texto, como essa integração deve ser interpretada corretamente?",
+    "alternatives": [
+      "O Google Trends indicará quais pesquisadores acadêmicos estão mais citados na região",
+      "O Google Scholar revelará em quais estados do Nordeste há maior busca por soluções agrícolas",
+      "O Google Trends identificará regiões com alta demanda/pesquisa pelo tema; o Google Scholar verificará se já existem soluções acadêmicas validadas para aquele contexto específico",
+      "Ambas as ferramentas medirão o mesmo indicador: número de citações em revistas científicas indexadas"
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um estudante defende sua metodologia de busca de gaps afirmando: \"Não utilizei artigos acadêmicos tradicionais. Baseei-me exclusivamente nos termos mais pesquisados no Google na última semana para definir o escopo do meu projeto, pois isso reflete a necessidade real da população.\" Considerando as distinções feitas no texto, qual é a falha metodológica grave presente nesse raciocínio?",
+    "alternatives": [
+      "Não verificar se os termos pesquisados possuem acesso a banco de dados em nuvem",
+      "Utilizar apenas dados de uma semana, quando o texto recomenda dados de três anos",
+      "Substituir a revisão bibliográfica formal e fundamentada por uma análise puramente de popularidade de buscas na internet, confundindo pesquisa estratégica de negócios com pesquisa científica",
+      "Ignorar a elaboração de hipóteses testáveis sobre o comportamento dos usuários"
+    ],
+    "correct_answer_index": 2
+  }
+]

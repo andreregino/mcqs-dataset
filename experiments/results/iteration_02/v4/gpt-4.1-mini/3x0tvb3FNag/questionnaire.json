@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considerando a definição da sociologia da educação apresentada no texto, qual seria o papel fundamental da escola na sociedade moderna?",
+    "alternatives": [
+      "Humanizar o ser humano, tornando-o consciente da realidade social e capaz de transformá-la (CORRETA - aprofunda conceito principal do processo educativo)",
+      "Transmitir conhecimento técnico para aumentar a produtividade industrial (ERRO: reduz o papel da escola a função técnica apenas)",
+      "Ser uma instituição neutra que apenas repassa conteúdos sem influenciar valores (ERRO: contradiz o conceito de que não existe escola neutra)",
+      "Garantir que os alunos aprendam apenas os valores tradicionais para manter a ordem social (ERRO: confunde com função conservadora e ignora função transformadora)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Sobre as três funções da educação escolar (redentora, reprodutora e transformadora) analisadas por Marília Tozoni Reis, qual crítica corresponde corretamente à função reprodutora?",
+    "alternatives": [
+      "Atribuir o fracasso escolar exclusivamente às diferenças naturais dos alunos, eximindo a escola de responsabilidade (CORRETA - aponta erro fundamental desta função)",
+      "Considerar todas as desigualdades como meras distorções que a escola pode corrigir (ERRO: confunde função reprodutora com redentora)",
+      "Instrumentalizar alunos para a prática social transformadora, combatendo as desigualdades (ERRO: confunde função reprodutora com transformadora)",
+      "Promover mudanças sociais radicais sem respeitar os valores culturais dos grupos sociais (ERRO: deturpa função transformadora)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analise o impacto histórico da LDB de 1962 sobre a escola pública brasileira, considerando o contexto político e social da época. Qual das alternativas faz a avaliação mais correta?",
+    "alternatives": [
+      "Garantiu a expansão da escola pública, mas sob controle indireto do regime militar que restringiu a qualidade e criticidade do ensino (CORRETA - análise que conecta política e educação)",
+      "Transformou a escola pública em um espaço totalmente livre e crítico, contrário à ditadura militar (ERRO: idealiza e contradiz o controle militar)",
+      "Negou investimentos no ensino público para privilegiar exclusivamente a educação privada (ERRO: exagera a política da época e omite expansão pública)",
+      "Adotou uma pedagogia claramente emancipada desde o início, como proposta por Paulo Freire (ERRO: deturpa o histórico da repressão à pedagogia crítica)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Na atual configuração da educação brasileira, como descrito no texto, qual é a principal consequência da privatização e da baixa qualidade do ensino público para a sociedade?",
+    "alternatives": [
+      "Reforço da desigualdade social, com elites acessando educação qualificada e a maioria ficando com ensino precário (CORRETA - aplicação e avaliação crítica da situação atual)",
+      "Melhoria da qualidade geral do ensino devido à competição entre escolas públicas e privadas (ERRO: confunde competição com melhora real, ignora precariedade pública)",
+      "A democratização do ensino superior para todos os grupos sociais (ERRO: idealiza acessibilidade não observada no texto)",
+      "Redução da violência escolar pelo aumento do acesso à educação privada (ERRO: correlaciona causa e efeito sem base no texto)"
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando a análise da professora Marília Tozoni Reis sobre o projeto educacional neoliberal nas últimas décadas, qual é o principal erro de raciocínio de quem defende que simplesmente ampliar o acesso à escola pública resolve a desigualdade educacional?",
+    "alternatives": [
+      "Ignorar que a ampliação do acesso sem investimento na qualidade reforça a exclusão e a crise educacional (CORRETA - destaca o erro de pensar em acesso isoladamente)",
+      "Acreditar que a escola privada deve ser abolida para garantir a igualdade (ERRO: simplifica a questão da privatização sem análise crítica da qualidade)",
+      "Pensar que a educação pública deve ser ideologicamente neutra (ERRO: desconhece que a escola sempre carrega valores e concepções de mundo)",
+      "Considerar que a educação transformadora não pode coexistir com políticas públicas (ERRO: confunde função transformadora com inviabilidade)"
+    ],
+    "correct_answer_index": 0
+  }
+]

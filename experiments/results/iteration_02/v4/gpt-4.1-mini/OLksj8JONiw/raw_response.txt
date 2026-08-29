@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um estudante dissolveu cloreto de sódio (NaCl) em água e observou que as moléculas de água se organizaram ao redor dos íons. Essa organização, chamada solvatação, ocorre porque:",
+        "alternatives": [
+            "As moléculas de água, sendo polares, cercam os íons com suas cargas parciais opostas para neutralizar as cargas dos íons.",
+            "As moléculas de água se ligam quimicamente aos íons, formando novos compostos que facilitam a dissolução.",
+            "Os íons Na⁺ e Cl⁻ atraem todas as moléculas de água igualmente, independentemente de suas cargas parciais.",
+            "Como as moléculas de água são apolares, elas interagem fracamente com os íons, apenas dispersando-os fisicamente."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando a tendência observada para os hidretos das famílias 4A a 7A, por que o ponto de ebulição da água (H₂O) é significativamente maior que o esperado apenas pela análise do tamanho e massa molecular?",
+        "alternatives": [
+            "Porque a água forma ligações de hidrogênio entre suas moléculas, uma interação intermolecular muito forte decorrente da alta eletronegatividade do oxigênio.",
+            "Porque a molécula de água é apolar, o que favorece interações dipolo induzido muito intensas devido à agitação térmica.",
+            "Porque o oxigênio na água tem menor eletronegatividade que o hidrogênio, gerando ligações covalentes mais fortes que elevam o ponto de ebulição.",
+            "Porque a água é uma substância iônica e suas forças de rede cristalina impedem a passagem rápida para o estado gasoso."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao comparar os pontos de ebulição do butano (C₄H₁₀) e do hexano (C₆H₁₄), conclui-se que o aumento da temperatura de ebulição está relacionado principalmente ao fato de que:",
+        "alternatives": [
+            "Com mais átomos de carbono, a superfície molecular aumenta, intensificando as forças dispersivas de dipolos induzidos entre as moléculas.",
+            "O hexano tem mais ligações de hidrogênio que o butano, aumentando as forças intermoleculares e, consequentemente, o ponto de ebulição.",
+            "O butano é apolar e o hexano é polar, o que explica a diferença na facilidade de transição para o estado gasoso.",
+            "As moléculas do hexano são menores e mais compactas, permitindo maior interação intermolecular e, portanto, ponto de ebulição mais alto."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise a seguinte afirmação: \"Todas as substâncias com moléculas apolares possuem pontos de ebulição menores que as polares devido à ausência de dipolos permanentes.\" Considerando o conteúdo apresentado, qual é a avaliação mais apropriada dessa afirmação?",
+        "alternatives": [
+            "Incorreta, pois moléculas apolares podem apresentar dipolos induzidos temporários que aumentam as interações e, com o aumento da superfície molecular, podem elevar seu ponto de ebulição.",
+            "Correta, porque apolaridade implica ausência completa de interações intermoleculares entre moléculas, facilitando a vaporização.",
+            "Incorreta, pois os pontos de ebulição das moléculas apolares são sempre maiores que os das polares devido à maior massa molecular média.",
+            "Correta, já que as moléculas apolares não possuem forças intermoleculares significativas que impeçam a passagem para o estado gasoso."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um químico quer explicar a diferença de polaridade entre a molécula do dióxido de carbono (CO₂) e da água (H₂O), apesar de ambas terem ligações covalentes polares. Qual das seguintes análises está correta?",
+        "alternatives": [
+            "A molécula de CO₂ é apolar porque seus momentos de dipolo se cancelam devido à geometria linear, enquanto a geometria angular da água produz um momento dipolar resultante diferente de zero.",
+            "A molécula de CO₂ é polar porque contém ligações covalentes polares, enquanto a água é apolar por ser uma molécula angular.",
+            "Ambas são moléculas polares, mas a água é mais polar devido à maior massa molecular do oxigênio em comparação ao carbono.",
+            "Ambas são apolares porque possuem ligação covalente, e polaridade é determinada apenas pela presença de íons na molécula."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

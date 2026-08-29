@@ -1,0 +1,104 @@
+```json
+[
+    {
+        "stem": "Considere uma bolinha que está presa ao centro da Terra e gira junto com ela. Sabendo que a Terra realiza uma rotação em torno do eixo Z com velocidade angular constante, qual afirmativa é correta sobre a velocidade dessa bolinha?",
+        "alternatives": [
+            "A velocidade tangencial da bolinha é dada pelo produto do vetor velocidade angular \u03c9 pelo seu vetor posição R, levando em conta que \u03c9 está orientado ao longo do eixo Z.",
+            "A velocidade tangencial da bolinha é constante em todas as direções e não depende do vetor posição R do ponto.",
+            "A velocidade tangencial da bolinha é independente do vetor velocidade angular \u03c9, pois seu movimento é de translação apenas.",
+            "A velocidade tangencial é igual ao vetor posição R multiplicado pelo vetor \u03c9 de forma direta, pois \u03c9 é escalar."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que a matriz de rotação tem determinante igual a zero e que isso garante a preservação das distâncias durante a rotação. Qual o equívoco do estudante?",
+        "alternatives": [
+            "Determinante da matriz de rotação deve ser +1 para garantir a preservação das distâncias; zero indicaria perda de grau de liberdade, o que não caracteriza uma rotação.",
+            "O determinante da matriz de rotação pode ser qualquer valor diferente de zero e ainda preservar ângulos e distâncias.",
+            "A matriz de rotação preserva distâncias independentemente do valor do seu determinante.",
+            "Determinante igual a zero indica somente que a rotação é inversa, preservando o módulo dos vetores."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere uma rotação simples em torno do eixo Z que transforma as coordenadas (X, Y, Z) em (X', Y', Z'). Qual expressão correta relaciona X' e Y' às coordenadas originais e ao ângulo de rotação \u03b8?",
+        "alternatives": [
+            "X' = cos \u03b8 \u00d7 X - sin \u03b8 \u00d7 Y e Y' = sin \u03b8 \u00d7 X + cos \u03b8 \u00d7 Y",
+            "X' = sin \u03b8 \u00d7 X + cos \u03b8 \u00d7 Y e Y' = cos \u03b8 \u00d7 X - sin \u03b8 \u00d7 Y",
+            "X' = cos \u03b8 \u00d7 X + sin \u03b8 \u00d7 Y e Y' = - sin \u03b8 \u00d7 X + cos \u03b8 \u00d7 Y",
+            "X' = X e Y' = Y, pois a rotacao no eixo Z nao altera X e Y"
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Avalie a afirmativa: \"Rotação do referencial e rotação do vetor posição são essencialmente o mesmo processo e podem ser tratados análogos na mecânica analítica.\"",
+        "alternatives": [
+            "Correta, pois a rotação do referencial é equivalente a uma rotação inversa do vetor posição, permitindo tratamento matemático análogo.",
+            "Incorreta, pois rotação do referencial afeta o sistema de coordenadas, enquanto rotação do vetor posição muda o objeto; os processos não têm relação.",
+            "Incorreta, pois a rotação do vetor posição é uma transformação linear mas a rotação do referencial não é.",
+            "Correta, mas somente para rotações em torno do eixo Z, para os outros eixos elas são díspares."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considerando o formalismo matemático apresentado, como é caracterizado um tensor de posto 2 construído a partir de grandezas vetoriais?",
+        "alternatives": [
+            "É o produto das componentes de duas grandezas vetoriais e sua transformação obedece ao produto de duas matrizes de rotação, cada uma para um índice.",
+            "É um vetor que se transforma apenas segundo uma única matriz de rotação e que possui um único índice.",
+            "É uma matriz que permanece invariável independente da rotação do referencial.",
+            "É uma grandeza escalar derivada do produto escalar entre dois vetores."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Qual fato diferencia a matriz de rotação ao redor do eixo Y da matriz de rotação ao redor do eixo Z, e que impacto isso tem na rotação de objetos?",
+        "alternatives": [
+            "A matriz de rotação em torno do eixo Y troca as componentes X e Z com seno e cosseno, enquanto a do eixo Z mexe em X e Y, afetando qual plano o objeto gira, alterando o eixo fixo do movimento.",
+            "A matriz de rotação em torno do eixo Y é igual à do eixo Z, e essa similaridade implica que o objeto gira da mesma forma em ambos os eixos.",
+            "A matriz de rotação em torno do eixo Y protege as coordenadas Y e Z e gira somente em torno do eixo X.",
+            "A matriz de rotação no eixo Y afeta apenas as coordenadas X e Y, enquanto no eixo Z altera as coordenadas Y e Z."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Imagine um sistema em que a velocidade angular varia no tempo conforme um ângulo \u03b8(t). Utilizando o formalismo matricial, como se relaciona a velocidade do ponto na rotação em torno do eixo Z?",
+        "alternatives": [
+            "A velocidade do ponto é o produto do vetor velocidade angular \u03c9 = d\u03b8/dt \u00d7 versor K pelo vetor posição R.",
+            "A velocidade do ponto é constante e independente de \u03b8(t).",
+            "A velocidade é igual à derivada temporal da matriz de rotação multiplicada pela matriz transposta.",
+            "A velocidade independe da posição do ponto no corpo rígido."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Um estudante afirma que uma rotação pode ser representada pela multiplicação direta dos vetores de posição por uma matriz cujo determinante é -1. O que há de incorreto nessa afirmação?",
+        "alternatives": [
+            "O determinante da matriz de uma rotação deve ser +1 para representar uma rotação propriamente dita; determinante -1 indicaria uma reflexão, que não preserva orientação.",
+            "O valor do determinante não influencia a validade da matriz de rotação.",
+            "Determinante -1 caracteriza uma rotação inversa perfeita, logo é uma afirmação correta.",
+            "Qualquer matriz com determinante distinto de zero pode representar uma rotação."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Analise o seguinte cenário: um corpo rígido passa por três rotações sucessivas segundo os eixos indicados pelos ângulos de Euler \u03c6, \u03b8 e \u03c8. Qual é a relação entre a matriz transposta da matriz total de rotação e as rotações individuais?",
+        "alternatives": [
+            "A matriz transposta é a matriz inversa e pode ser obtida aplicando-se as rotações inversas pelos ângulos -\u03c8, -\u03b8, -\u03c6 na ordem inversa.",
+            "A matriz transposta é exatamente igual à matriz inicial, pois rotações preservam orthogonalidade.",
+            "A matriz transposta não tem relação direta com as rotações inversas dos ângulos.",
+            "A matriz transposta é a matriz identidade e portanto não altera as rotações."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se a pequena variação do ângulo de rotação \u03b4\u03c6 no eixo Z satisfaz a aproximação cos(\u03b4\u03c6) \u2248 1 e sen(\u03b4\u03c6) \u2248 \u03b4\u03c6, qual é a interpretação física do vetor deslocamento angular \u03b4\u03c9 introduzido no texto?",
+        "alternatives": [
+            "Um vetor infinitesimal orientado ao longo do eixo de rotação, que gera pequenas mudanças lineares na posição do ponto por multiplicação vetorial.",
+            "Um escalar que representa a amplitude da rotação e não possui direção associada.",
+            "Um vetor arbitrário sem relação definida com o eixo ou sentido da rotação.",
+            "Uma matriz 3x3 que transforma as coordenadas de forma não-linear."
+        ],
+        "correct_answer_index": 0
+    }
+]
+```

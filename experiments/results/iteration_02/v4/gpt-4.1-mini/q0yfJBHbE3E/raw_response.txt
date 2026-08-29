@@ -1,0 +1,52 @@
+[
+    {
+        "stem": "Considerando o exemplo do programa “Guias de Potenciais Educativos dos Territórios”, qual é o principal benefício de se mapear os potenciais educativos do território onde a escola está inserida para a política pública de educação integral?",
+        "alternatives": [
+            "Permitir que as escolas atendam de forma mais equitativa as demandas locais ao integrar equipamentos de cultura, saúde e esporte, potencializando a promoção de um desenvolvimento integral do estudante.",
+            "Garantir que todo o currículo escolar seja focado exclusivamente no conteúdo acadêmico tradicional, sem interferências externas da comunidade.",
+            "Centralizar a gestão das escolas para que as decisões sobre educação integral sejam tomadas apenas pela prefeitura sem participação da sociedade civil.",
+            "Reduzir os recursos destinados às escolas em tempo integral, priorizando a educação em período regular para evitar sobrecarga orçamentária."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao analisar o desenho e a continuidade do programa Bolsa Verde em suas duas fases, qual avaliação melhor representa a evolução e os desafios do programa em promover sustentabilidade socioambiental nas comunidades beneficiadas?",
+        "alternatives": [
+            "A segunda fase ampliou o foco não apenas no complemento de renda, mas também em ações de conservação ambiental contínuas, assistência técnica e inclusão produtiva, reconhecendo necessidades específicas das comunidades tradicionais e desafios estruturais, como posse da terra e infraestrutura sanitária.",
+            "A primeira fase foi mais eficiente porque investia apenas no pagamento trimestral às famílias sem a necessidade de assistência técnica, reduzindo burocracias e focando apenas na pobreza extrema.",
+            "O programa não considera as particularidades das comunidades ribeirinhas e quilombolas, tratando todas as regiões da mesma forma para garantir uniformidade de políticas públicas.",
+            "A retomada em 2023 diminuiu a participação comunitária, já que seu foco mudou para grandes empresas envolvidas na preservação ambiental, afastando os beneficiários locais."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Diante das diferentes motivações e contextos para o trabalho voluntário mencionados no texto, qual seria a estratégia mais coerente para aprimorar a gestão do voluntariado em uma organização pública que deseja ampliar a participação social?",
+        "alternatives": [
+            "Desenvolver políticas de gestão que reconheçam as motivações distintas dos voluntários (como faixa etária, interesses individuais e coletivos) e promover uma cultura organizacional que possibilite crescimento pessoal e envolvimento eficaz nas causas.",
+            "Tratar todos os voluntários da mesma forma, adotando uma única abordagem padronizada, pois voluntariado é uma ação universal e uniforme independentemente do perfil do participante.",
+            "Priorizar apenas o voluntariado corporativo para garantir que a organização tenha maior controle sobre os recursos humanos envolvidos e evitar a diversidade de perfis voluntários.",
+            "Focar exclusivamente nos canais governamentais de participação cidadã, deixando de lado a articulação com organizações da sociedade civil e setor privado, para manter o controle estrito pelo estado."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "A participação de 30% dos responsáveis pelos estudantes da rede municipal em entrevistas foi considerada significativa para priorizar a expansão das escolas em tempo integral. Analise qual interpretação incorreta um gestor público poderia cometer ao utilizar esse dado para a formulação de políticas educacionais.",
+        "alternatives": [
+            "Achar que 30% representa a maioria ou consenso absoluto da população, e portanto, deve-se direcionar toda a política pública exclusivamente para escolas em tempo integral, ignorando outras demandas.",
+            "Reconhecer que 30% é um indicador relevante que deve ser ponderado junto a outros estudos e dados para uma política pública equilibrada e que considere a diversidade das necessidades educacionais.",
+            "Entender que a ampliação das escolas em tempo integral atende a demandas reprimidas e que envolve não apenas ampliação de horas, mas articulação com aspectos culturais e sociais do território.",
+            "Considerar que as entrevistas e pesquisas qualitativas contribuem para mapear as potencias educativas e subsidiar políticas públicas mais contextualizadas."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Quando o texto aborda a articulação entre educação, saúde, cultura e esporte para a promoção do cidadão integral, qual análise corretamente identifica os desafios centrais dessas redes colaborativas na gestão pública?",
+        "alternatives": [
+            "Conciliar diferentes agendas políticas, recursos orçamentários e níveis de gestão (centralizados e descentralizados), além de garantir a participação social efetiva para que as políticas articuladas sejam inclusivas e adaptáveis às transformações sociais locais.",
+            "Centralizar todas as decisões em um órgão único para evitar conflitos entre setores, reduzindo a necessidade de diálogo com as comunidades e outros atores sociais.",
+            "Focar unicamente na ampliação física das escolas e equipamentos culturais para aumentar o atendimento, ignorando a qualificação profissional e a integração das políticas municipais.",
+            "Separar rigidamente as ações de cada setor (educação, saúde, cultura e esporte), para evitar sobreposição e garantir maior eficiência administrativa."
+        ],
+        "correct_answer_index": 0
+    }
+]

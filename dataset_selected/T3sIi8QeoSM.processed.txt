@@ -1,0 +1,43 @@
+[Música] 
+
+Olá, pessoal! Estamos aqui para a sexta aula da disciplina Pesquisa Operacional I. Hoje, finalmente, vamos trabalhar com um dos modelos que obtivemos, transportando situações práticas para um problema de otimização linear e resolvendo-o utilizando computador. Vamos utilizar uma rotina, especificamente uma biblioteca, para obter uma decisão a respeito de como misturar os ingredientes para fabricar a ração que discutimos na terceira aula.
+
+Primeiro, vamos discutir o ambiente computacional que utilizaremos. Como exemplo, utilizarei a linguagem Python e rodarei meus programas no Google Colab, que é um ambiente computacional disponível para você utilizar sem necessidade de instalação. Você pode acessar digitando o seguinte endereço no seu navegador: colab.research.google.com. Ao acessar, se você nunca entrou lá e não estiver logado em uma conta do Google, verá uma tela de login. Caso já tenha uma conta e nunca a tenha utilizado, será direcionado para uma tela introdutória, onde pode encontrar explicações sobre como funciona o Google Colab. 
+
+O Google Colab funciona com uma plataforma chamada Jupyter, e ele opera nos servidores do Google, permitindo que você não precise instalar nada no seu computador. Eu instalei o Python hoje no meu computador, mas você pode rodar no seu próprio, desde que utilize um navegador. O Jupyter utiliza uma arquitetura servidor-cliente, então seu cliente pode ser simplesmente um navegador, o que proporciona uma interatividade muito boa. Outra opção é usar o VS Code, que é popular por lidar com outras linguagens de programação e atividades computacionais.
+
+Vamos focar no Google Colab. O problema que iremos tratar é o problema da mistura. Peço que me perdoem por passar rapidamente pelos slides, mas eles estão aqui para complementar minha apresentação, evitando que vocês precisem voltar à aula três. 
+
+O problema da mistura nos ajuda a decidir sobre a proporção dos ingredientes que devemos utilizar para satisfazer restrições específicas de presença de componentes na mistura. Isso é aplicável a ração animal, ligas metálicas, filtros granulados, suplementos alimentares e várias outras situações. 
+
+Aqui, temos os dados para o problema da mistura na ração. A exigência nutricional de proporção de proteína é de 30% e a de cálcio é de 50%. Os ingredientes que temos são: 
+
+- Osso: 20% de proteína, 60% de cálcio e custa R$0,56. 
+- Soja: 5% de proteína, 40% de cálcio e custa R$0,81. 
+- Peixe: 40% de proteína, 40% de cálcio e custa R$0,26. 
+
+Precisamos misturar esses três ingredientes, atendendo às exigências mínimas de proteína e cálcio, e minimizando o custo final por unidade da ração. 
+
+As variáveis de decisão são as quantidades que precisamos definir, que são: \(X_1\) para osso, \(X_2\) para soja e \(X_3\) para peixe. É fundamental saber o que cada variável representa, já que o vetor \(X\) de solução ao resolver o problema conterá três números, correspondendo às proporções de cada ingrediente na mistura.
+
+Reforçando, precisamos produzir 1 kg de ração e satisfazer as exigências nutricionais impostas. As variáveis devem ser não negativas, o que é crucial para evitar problemas no nosso modelo. Juntamos nossas restrições e verificamos se estão no formato aceito pelo resolvedor.
+
+A função objetivo que estamos buscando é minimizar o custo, que será a soma dos custos dos ingredientes utilizados: R$0,56 multiplicado pela quantidade de osso, R$0,81 pela quantidade de soja e R$0,26 pela quantidade de peixe. O modelo completo envolve minimizar o custo, sujeito à produção de uma unidade de ração e ao cumprimento das exigências mínimas de proteína e cálcio, além das quantidades serem não negativas.
+
+Agora, transformaremos este problema em um problema canônico. Todas as restrições passarão a ser de menor ou igual. As restrições de igualdade se tornam duas restrições de menor ou igual, e as de maior ou igual se transformam multiplicando ambos os lados por -1. As restrições de não negatividade também podem ser transformadas, sendo consideradas como maior ou igual a ZERO.
+
+Temos, assim, sete restrições no nosso problema e três variáveis de decisão. O resolvedor aceitará diversos parâmetros, entre eles a matriz \(A\), o lado direito \(b\) e o custo \(C\). É necessário transformar os dados em vetores para serem processados pelo computador. 
+
+Vou agora entrar no Google Colab. Se eu clicar para criar um novo notebook, será necessário fazer login. Após o login, podemos iniciar. Caso você não saiba Python, há bastante material na base e em material suplementar para aprender. Hoje em dia, existem muitos tutoriais na internet, especialmente para Python.
+
+Cuidado para não simplesmente baixar o notebook, é importante digitar os comandos para praticar e entender a dinâmica de um programa em Python. Começaremos importando algumas bibliotecas úteis: o NumPy, que permite manipular matrizes e vetores; e o SciPy, que contém rotinas de otimização útil para nós. Usaremos o submódulo `optimize` para a otimização linear e não linear.
+
+Lembrando que o `linprog` do SciPy é a função que utilizaremos para resolver nosso problema. Sempre recomendaria ler a documentação, embora atualmente a busca no Google possa resultar em informações mais organizadas. Se você tiver dúvidas, vale a pena procurar no Google informações sobre como usar essa função.
+
+O nosso modelo deve estar na forma canônica, o que facilita o processamento no `linprog`. 
+
+Para concluir, esta aula foi muito rápida. Gostaria de me aprofundar mais, mas farei um material complementar que terá um vídeo dinâmico onde programarei e resolverei problemas em tempo real, assim podemos lidar com dificuldades e correções que surgirem.
+
+Isso é tudo por hoje. Um abraço e até a próxima! 
+
+[Música]

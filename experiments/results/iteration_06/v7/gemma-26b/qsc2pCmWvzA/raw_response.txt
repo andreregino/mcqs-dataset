@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "Um desenvolvedor de software está estudando o mercado de aplicativos de entrega. Ele observa que, embora existam diversos apps para pedidos de comida, nenhum deles possui uma integração nativa e eficiente com sistemas de logística de drones para entregas ultrarrápidas em áreas rurais. De acordo com os conceitos de pesquisa apresentados, essa observação representa:",
+        "alternatives": [
+            "O estado da arte, pois descreve a tecnologia mais avançada disponível no momento.",
+            "Uma hipótese, pois é uma suposição sobre o que pode vir a ser desenvolvido.",
+            "Um gap de pesquisa, pois identifica uma lacuna entre a tecnologia atual e uma necessidade não atendida.",
+            "Uma ferramenta experimental, visto que utiliza novas tecnologias de logística."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um empreendedor de tecnologia deseja validar se existe um interesse crescente do público brasileiro por soluções de monitoramento agrícola baseadas em IoT (Internet das Coisas) antes de investir no desenvolvimento de um novo software. Qual abordagem e ferramenta seriam as mais adequadas para essa análise estratégica de mercado?",
+        "alternatives": [
+            "Realizar uma busca no Google Scholar para verificar o número de citações de artigos científicos sobre IoT no Brasil.",
+            "Utilizar o Google Trends para analisar a evolução do volume de buscas por termos relacionados ao tema no território nacional.",
+            "Pesquisar no ResearchGate para encontrar desenvolvedores de software que já trabalham com agricultura.",
+            "Consultar o Mendeley para verificar quais são os autores mais citados na área de agricultura de precisão."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante de Engenharia de Computação está definindo o 'estado da arte' para seu projeto sobre bancos de dados em nuvem. Ele baseia sua fundamentação teórica e a identificação de lacunas exclusivamente em artigos publicados entre 2010 e 2014. Qual é o erro conceitual na abordagem desse estudante?",
+        "alternatives": [
+            "Ele está utilizando ferramentas tradicionais de pesquisa em vez de ferramentas modernas e experimentais.",
+            "Ele está focando em bases teóricas em vez de focar na análise de tendências de mercado.",
+            "Ele está ignorando a necessidade de buscar informações recentes (últimos 3 a 5 anos) para identificar lacunas que ainda não foram respondidas pela comunidade científica.",
+            "Ele está tratando uma pesquisa de negócios como uma pesquisa científica, o que impede a criação de uma questão norteadora."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um grupo de alunos propõe o seguinte roteiro para um projeto integrador: 'Objetivo: Desenvolver um aplicativo de gestão de tarefas; Hipótese: O aplicativo será útil para estudantes; Conclusão: O aplicativo foi desenvolvido e testado com sucesso'. Avalie a estrutura lógica dessa proposta à luz dos conceitos de metodologia de pesquisa apresentados.",
+        "alternatives": [
+            "A estrutura é sólida, pois a conclusão responde diretamente ao objetivo inicial de desenvolvimento do software.",
+            "A proposta é falha, pois carece de uma questão norteadora que direcione a investigação para uma lacuna específica, tornando a conclusão meramente descritiva e não uma resposta a um problema de pesquisa.",
+            "A estrutura é incompleta, pois a hipótese deveria basear-se obrigatoriamente no volume de buscas encontrado no Google Trends para ter validade científica.",
+            "A proposta é correta, uma vez que o foco do projeto integrador deve ser a execução técnica do produto e não a investigação de problemas ou demandas."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Durante a busca por um gap de pesquisa, um pesquisador encontra um artigo publicado há apenas dois anos que possui um altíssimo número de citações e discussões em redes como o ResearchGate sobre uma nova técnica de segurança em nuvem. Se o pesquisador decidir que este é o ponto de partida ideal para seu projeto, qual é a consequência mais provável?",
+        "alternatives": [
+            "Aumentará a chance de sucesso, pois o alto número de citações comprova que há uma demanda reprimida e um gap por ser explorado.",
+            "Diminuirá a probabilidade de encontrar um gap inédito, pois o alto volume de citações sugere que o tema já está sendo amplamente estudado e possivelmente resolvido.",
+            "Tornará a pesquisa experimental, pois o pesquisador precisará usar ferramentas como o PeerJ para contestar os resultados já publicados.",
+            "Aumentará a credibilidade da hipótese, pois o estado da arte já está consolidado e livre de incertezas tecnológicas."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

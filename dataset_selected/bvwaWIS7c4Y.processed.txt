@@ -1,0 +1,33 @@
+[Música] 
+
+Olá, bem-vindos ao curso de Licenciatura em Química da UNIVESP. Esta é a disciplina "Introdução à Química Quântica" e já estamos na segunda semana. Na primeira semana, vocês tiveram uma discussão sobre os modelos teóricos propostos, não só teóricos, mas também sobre os modelos atômicos fundamentais da teoria atômica. Na aula passada, discutimos como esses modelos foram sendo substituídos em função de novas descobertas, teorias e propostas.
+
+Na aula de hoje, vamos discutir mais alguns aspectos que ajudam a entender como transicionamos da mecânica clássica para a mecânica quântica. O tema da aula é "Fundamentos Quânticos II". 
+
+No fim do século 19, imaginava-se que todos os fenômenos estariam descritos com base em fundamentos mecânicos ou eletromagnéticos. Nesse período, acreditava-se que tudo já tinha sido descoberto, mas havia uma questão que ainda não tinha explicação: como um corpo muito aquecido emite calor e como a quantidade de energia é distribuída pelas diferentes frequências da radiação? Todo objeto absorve e emite radiação que incide sobre ele, e isso depende não só da frequência, mas também do material e da temperatura.
+
+Naquela época, a proposição de Stefan-Boltzmann sugeria que a radiação emitida por um corpo era proporcional à sua temperatura. Assim, quanto maior a temperatura, mais radiação era emitida. No entanto, ao estudarmos o espectro visível, que é composto por diferentes cores, percebemos que a emissão de radiação varia com a temperatura.
+
+Quando um corpo está a uma temperatura maior do que a temperatura ambiente, a emissão de radiação é maior do que a absorção. Por outro lado, se a temperatura do corpo for menor, a taxa de absorção é maior do que a taxa de emissão, buscando um equilíbrio. Para entender esse mecanismo, foi proposto o conceito de "radiação de corpo negro". Um corpo negro hipotético é uma cavidade onde a radiação incidente entra e, ao colidir com a superfície da cavidade, é absorvida e dissipada.
+
+Com a proposição de Stefan-Boltzmann, a energia emitida era considerada proporcional à temperatura e à radiação que incidia. Contudo, com contribuições de outros pesquisadores, como Rayleigh e Jeans, foi entendido que a emissão de radiação está relacionada não apenas à temperatura, mas também à frequência da radiação. Esperava-se que ao traçar um gráfico da intensidade da radiação em função do comprimento de onda, a curva se comportasse de forma que, conforme aumentava a frequência, aumentaria a intensidade. Essa previsão teórica resultou na chamada "catástrofe do ultravioleta", uma vez que as observações experimentais não confirmaram essa previsão.
+
+Considerando o corpo negro, que absorve toda a radiação incidente e emite radiação na forma de ondas eletromagnéticas, concluía-se que a radiação emitida dependia do comprimento de onda e da temperatura. No entanto, esses conceitos não explicavam os fenômenos observados. Então, um físico alemão, Max Planck, fez uma proposição inovadora. Ele sugeriu que a energia média está proporcional à frequência, mas também a outras variáveis. Isso leva à ideia de que a emissão de energia não é contínua, mas sim quantizada, definida por pacotes de energia.
+
+Para transformar essa proporcionalidade em uma igualdade, Planck introduziu a constante que leva seu nome, a constante de Planck, com o valor de aproximadamente 6,626 × 10⁻³⁴ J·s. Planck conseguiu responder matematicamente ao problema, mas faltava um sentido físico para essa equação. Durante cerca de dez anos, ele não se convenceu do significado físico da sua proposição.
+
+Esse entendimento foi reforçado pela contribuição de Albert Einstein, que estudou o efeito fotoelétrico. A proposição de Planck levou à equação E = nhν, onde E é a energia, h é a constante de Planck, e n são valores inteiros. Com isso, fica clara a necessidade de abandonar a mecânica clássica e adotar a ideia de quantização. O efeito fotoelétrico demonstra que quando uma radiação incide sobre uma superfície metálica, dependendo da quantidade de energia, um elétron pode ser ejetado.
+
+Einstein propôs que a radiação é composta por fótons, que agem como partículas. Quando um fóton incide sobre um elétron, se sua energia for igual ou superior à energia mínima necessária, o elétron será ejetado, e o excedente se transformará em energia cinética. Um gráfico demonstrando a energia cinética em função da frequência mostra que a inclinação representa a constante de Planck, confirmando a proposição teórica de Planck com a demonstração prática de Einstein.
+
+Para explorar mais essa questão do efeito fotoelétrico, um aplicativo estará disponível no ambiente virtual de aprendizagem (AVA) de vocês. Nele, poderão simular o efeito fotoelétrico, alterando o comprimento de onda incidente e o tipo de metal. Essa interação permitirá observar como diferentes materiais reagem ao efeito fotoelétrico e a relação entre intensidade e comprimento de onda necessário para ocorrer o efeito.
+
+É importante notar que, embora Einstein seja amplamente conhecido por sua teoria da relatividade, o Prêmio Nobel que recebeu foi pela teoria dos fótons e o efeito fotoelétrico. 
+
+Ao concluir, vamos revisar algumas contribuições cruciais: Planck introduziu a ideia de quantização de energia, enquanto Einstein demonstrou como a radiação comporta-se como partículas. Essas teorias questionam a mecânica clássica e abrem portas para uma nova compreensão fundamental da mecânica quântica. Vamos continuar essa discussão nas próximas aulas. 
+
+Sugiro que explorem o aplicativo sugerido para simular o efeito fotoelétrico e leiam os materiais indicados para aprofundar seus conhecimentos. Vejo vocês na próxima aula! 
+
+[Música] 
+[Música] 
+[Música]

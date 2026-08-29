@@ -1,0 +1,37 @@
+[Música] 
+
+Olá, eu sou o professor Marcelo Fantinato. Nós vamos começar o curso de Sistemas de Informação. Esta é a primeira aula e, na primeira semana, teremos o objetivo de contextualizar os sistemas de informação. Estas primeiras aulas são básicas e têm como objetivo entender melhor o que é o tema Sistemas de Informação. O curso possui um total de 28 aulas, nas quais abordaremos diversos assuntos relacionados a sistemas de informação, começando por temas básicos.
+
+Os objetivos desta primeira aula são: definir sistemas de informação, definir dados, informação e conhecimento, e diferenciar sistemas técnicos de sistemas sociotécnicos. O assunto Sistemas de Informação é bastante amplo e, apesar de termos 28 aulas previstas, nos concentraremos em algumas visões gerais do que pode ser abordado nesse tema. 
+
+Para que vocês tenham uma ideia, existem cursos de graduação que se especializam apenas em Sistemas de Informação, como os bacharelados na área. Aqui, porém, nosso foco será contextualizar o que é um sistema de informação dentro dos objetivos do curso de Engenharia de Computação e Engenharia de Produção. É importante que fique claro qual é o objetivo desta disciplina neste contexto.
+
+Começando a aula, temos três objetivos principais. Este é o primeiro contato de vocês com a disciplina. Provavelmente, todos já têm um conhecimento básico sobre sistemas de informação, mas agora nosso objetivo é entender de forma mais formal o que são esses sistemas e como eles podem trazer benefícios para suas futuras carreiras em Engenharia de Produção ou Engenharia de Computação.
+
+Iniciaremos com a definição de sistemas de informação. Para isso, precisamos primeiramente entender o que é um sistema e o que é informação, já que estamos falando de sistemas de informação. Vamos começar pela segunda parte: o que é informação. Embora pareça simples, nós usamos muito essa palavra no dia a dia. Já pensaram na diferença entre dados, informação e conhecimento? É fundamental deixar claro cada um desses termos, pois, do ponto de vista técnico, precisamos saber exatamente o que cada um representa para compreendermos o que estamos lidando.
+
+Quando usamos a palavra "dado", o que isso significa? Dado é um elemento bruto, sem significado. Quando falamos de dados, referimo-nos a elementos que ainda não têm um significado garantido. Por exemplo, do ponto de vista de um funcionário dentro de uma organização, um dado pode ser apenas o nome do funcionário. Sozinho, o nome não tem significado. O salário de um funcionário ou as horas trabalhadas também são dados. Assim como muitas outras informações que podem ser consideradas dados.
+
+Agora, quando organizamos esses dados, temos informação. Informação é dado organizado com significado. Por exemplo, quando temos uma folha de pagamento dos funcionários ou o orçamento da empresa, estamos juntando todos aqueles dados — os nomes dos funcionários, seus salários, as horas trabalhadas, se estão de férias ou não — para montar a folha de pagamento. A diferença está entre dados isolados e a informação organizada que traz significado.
+
+Quem organiza esses dados? Eles podem ser organizados por sistemas. Agora vamos abordar o conhecimento: o que é conhecimento? É quando temos a informação interpretada por indivíduos. Por exemplo, quando os funcionários da área de Recursos Humanos (RH) avaliam a folha de pagamento para reavaliar a faixa salarial, estamos vendo a informação sendo interpretada.
+
+Agora vamos definir o que é um sistema. Juntando as partes, sistema é um conjunto de partes inter-relacionadas que forma um todo organizado, normalmente para atingir um objetivo. Essa definição é genérica e se aplica a qualquer área, não apenas à computação. Por exemplo, o sistema solar é um conjunto de partes interdependentes: o sol, os planetas, os satélites, e assim por diante.
+
+Mais exemplos incluem o sistema respiratório dos mamíferos e o sistema de transporte, como o metrô e a CPTM de São Paulo — todos são sistemas compostos por diversas partes interdependentes. Por fim, temos os sistemas computacionais, que incluem hardware e software.
+
+Tentando definir melhor o que são sistemas de informação: são sistemas que tratam informação e incluem hardware e software. Além disso, é importante perceber que os sistemas de informação necessitam de pessoas e procedimentos. Embora os sistemas possam ter automações, raramente funcionam de maneira 100% automática. Algumas tarefas requerem que pessoas executem determinadas atividades, seguindo procedimentos.
+
+Portanto, os sistemas de informação têm como partes: hardware, software, pessoas e procedimentos. O objetivo dos sistemas de informação é processar e organizar dados para gerar informações ou conhecimento.
+
+Agora que sabemos o que é um sistema de informação, podemos diferenciar um sistema técnico de um sistema sociotécnico. Um sistema técnico é aquele composto apenas por software e hardware. Exemplos incluem um music player ou um processador de texto. Esses sistemas não incluem pessoas e procedimentos e são considerados sistemas puramente técnicos.
+
+Já os sistemas sociotécnicos, ou sistemas de informação, incluem, além de software e hardware, pessoas e procedimentos. Eles dependem do conhecimento para seu uso e as pessoas precisam ser treinadas para operá-los, pois devem seguir procedimentos. Um exemplo é um sistema de controle acadêmico, que é feito para gerenciar registros acadêmicos e matrícula.
+
+Esses sistemas são estruturados de acordo com políticas e regras organizacionais específicas e podem necessitar de adaptações conforme a instituição onde são aplicados. Por fim, encerramos esta primeira aula, que teve como objetivo caracterizar e dar as primeiras definições sobre os sistemas de informação, também chamados de sistemas sociotécnicos.
+
+[Música] 
+
+Obrigado! 
+
+[Música]

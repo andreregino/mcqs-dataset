@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "De acordo com o texto, quais são as condições matemáticas necessárias para que uma matriz seja classificada como uma 'matriz de rotação'?",
+        "alternatives": [
+            "A matriz deve ter um determinante igual a zero e ser a transposta de si mesma.",
+            "A matriz deve ser uma matriz identidade, independentemente do ângulo de rotação.",
+            "A matriz transposta deve ser igual à matriz inversa e o seu determinante deve ser igual a +1.",
+            "A matriz deve ser obrigatoriamente uma matriz linha, preservando apenas a coordenada Z."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "No contexto de transformações de coordenadas, como o autor diferencia uma grandeza escalar de uma grandeza vetorial?",
+        "alternatives": [
+            "Grandezas escalares transformam-se da mesma forma que o vetor posição, enquanto vetores são invariantes.",
+            "Grandezas escalares permanecem invariantes sob rotação, enquanto grandezas vetoriais transformam-se da mesma forma que o vetor posição.",
+            "Ambas são invariantes sob rotação, mas diferem apenas na forma como são representadas matricialmente.",
+            "Grandezas vetoriais são definidas por serem invariantes, enquanto escalares dependem do referencial escolhido."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Ao analisar o movimento de rotação de um ponto em torno de um eixo fixo (como o eixo Z), onde a derivada do vetor posição em relação ao tempo é zero, qual é a relação estabelecida para determinar a velocidade do ponto?",
+        "alternatives": [
+            "A velocidade é a soma algébrica entre a massa do corpo e a matriz de rotação.",
+            "A velocidade é dada pelo produto da matriz de rotação pelo determinante da posição.",
+            "A velocidade é obtida através da integração dos ângulos de Euler no tempo.",
+            "A velocidade é o produto do vetor velocidade angular (ômega) pelo vetor posição (R)."
+        ],
+        "correct_answer_index": 3
+    },
+    {
+        "stem": "Qual é a finalidade da utilização dos 'Ângulos de Euler' descrita no conteúdo apresentado?",
+        "alternatives": [
+            "Simplificar a rotação de um corpo rígido para que ocorra sempre em torno de um único eixo fixo.",
+            "Permitir a construção da matriz de rotação mais geral possível, alinhando um referencial fixo a um referencial preso ao corpo através de três rotações sucessivas.",
+            "Substituir o uso de matrizes de rotação por cálculos de geometria diferencial simples.",
+            "Eliminar a necessidade de considerar a linha nodal ao calcular a velocidade angular de rotação."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Sobre a representação de tensores mencionada no texto, qual a afirmação correta a respeito da sua construção?",
+        "alternatives": [
+            "Um tensor de posto 1 é a mesma coisa que uma grandeza escalar.",
+            "Um tensor de posto 2 pode ser obtido a partir do produto de componentes de duas grandezas vetoriais.",
+            "Tensores são grandezas que permanecem invariantes a qualquer rotação, assim como a massa.",
+            "A construção de um tensor independe do uso de matrizes de rotação, baseando-se apenas no cálculo diferencial."
+        ],
+        "correct_answer_index": 1
+    }
+]
+```

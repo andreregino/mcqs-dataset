@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "O estudo de caso da promoção da educação integral em São Paulo, que utiliza o mapeamento de \"Potenciais Educativos dos Territórios\", sugere que a mera oferta de conteúdo curricular não é suficiente para garantir uma formação plena. Considerando essa premissa, qual é o principal raciocínio que justifica a importância deste mapeamento territorial para a política pública, em vez de apenas expandir a infraestrutura escolar?",
+    "alternatives": [
+      "Garantir que os recursos financeiros do setor privado (Itaú Social) sejam aplicados de maneira mais eficiente nas escolas municipais, otimizando o investimento.",
+      "Assegurar que a escola atue como um ponto focal de controle social, onde os responsáveis possam fiscalizar a qualidade do ensino integral em um ambiente controlado.",
+      "Permitir que a política pública se desloque de uma lógica de entrega de conteúdo padronizado para uma abordagem equitativa, reconhecendo as necessidades e recursos singulares do contexto local.",
+      "Cumprir a meta de 21,9% de alunos em tempo integral, utilizando o mapeamento como métrica primária de sucesso do programa, independentemente da qualidade do atendimento."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O programa Bolsa Verde evoluiu de uma fase inicial focada em apoio a pequenas ações de conservação para uma segunda fase com caráter socioeconômico e ambiental. Ao analisar essa transição, um estudante poderia erroneamente concluir que o foco mudou apenas de 'ajuda financeira' para 'sustentabilidade'. Qual é o erro de raciocínio que essa visão simplificada ignora, sob a ótica dos Objetivos de Desenvolvimento Sustentável (ODS)?",
+    "alternatives": [
+      "A falha em reconhecer que a mudança de foco implica uma desvinculação entre o complemento de renda e os critérios de pobreza extrema, transformando o programa em mero subsídio ambiental.",
+      "A subestimação da dimensão de 'controle social' presente na primeira fase, que foi totalmente suprimida na segunda, limitando o programa apenas a ações técnicas.",
+      "A negligência da transformação conceitual, onde o programa passa a integrar a produção de renda e a conservação como vetores interdependentes para o desenvolvimento local, alinhando-se aos objetivos de erradicação da pobreza e ação climática.",
+      "O equívoco de não considerar que o apoio técnico e a assistência rural são elementos passivos, e que a verdadeira mudança reside apenas no valor do benefício trimestral pago aos beneficiários."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "O texto discute a distinção entre o voluntariado corporativo e a participação em conselhos participativos, enfatizando que, embora ambos sejam atos de engajamento cívico, as motivações subjacentes são distintas. Se um indivíduo decide participar de um conselho orçamentário municipal, sua motivação primária difere da de um colaborador que se voluntaria em uma campanha de saúde promovida por sua empresa. Qual consequência metodológica maior deve ser considerada ao se estudar esses dois tipos de participação?",
+    "alternatives": [
+      "A necessidade de padronizar os processos de recrutamento, pois, em última análise, ambos os atos são formas de doação de tempo, exigindo um protocolo de gestão uniforme.",
+      "O reconhecimento de que o grau de influência política é idêntico em ambos os casos, pois ambos os espaços são geridos pelo poder público e, portanto, sujeitos às mesmas regras de accountability.",
+      "A compreensão de que as diferentes motivações (individual vs. coletiva, intrínseca vs. corporativa) determinam o tipo de relação e o nível de pertencimento esperado, exigindo abordagens de gestão segmentadas.",
+      "A premissa de que o voluntariado corporativo é intrinsecamente mais eficaz, visto que ele é impulsionado por estruturas organizacionais mais robustas e recursos financeiros garantidos."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Um dos pilares da gestão pública moderna, ilustrado pelos casos apresentados, é a articulação entre diferentes setores (saúde, cultura, esporte, terceiro setor). Quando o texto afirma que a saúde, a cultura e o esporte caminham de maneira \"absolutamente interrelacionada com a educação, como forma de promoção de um cidadão integral\", ele está fazendo uma crítica implícita a qual modelo de gestão tradicional?",
+    "alternatives": [
+      "Ao modelo de descentralização, sugerindo que as decisões devem ser tomadas exclusivamente nos níveis municipais para garantir a agilidade na resposta às demandas sociais.",
+      "Ao modelo fragmentado e setorializado, onde cada política pública opera em sua bolha isolada, sem reconhecer a totalidade das necessidades humanas.",
+      "Ao modelo de participação cidadã, pois a articulação exige que o Estado passe de mero provedor a mero mediador das demandas da sociedade civil.",
+      "Ao modelo de mercado, pois a integração de setores sociais exige a intervenção direta e completa do aparato estatal em todos os aspectos da vida social."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Os Objetivos de Desenvolvimento Sustentável (ODS) são apresentados como um quadro global de metas. Considerando o contexto de que os estudos de caso analisam a implementação prática dessas políticas (como o Bolsa Verde), qual é a inferência mais correta sobre a relação entre um objetivo global (ODS) e um projeto local (como o apoio a comunidades ribeirinhas)?",
+    "alternatives": [
+      "O projeto local deve ser visto apenas como um mero instrumento de cumprimento burocrático das metas globais, sem capacidade de gerar mudança intrínseca ao seu território.",
+      "A relevância dos ODS reside na capacidade de traduzir diretrizes amplas e abstratas (como 'erradicação da pobreza') em ações concretas e mensuráveis que enderecem vulnerabilidades específicas e locais.",
+      "A articulação entre o local e o global é inócua, visto que as dinâmicas socioambientais de comunidades isoladas não possuem correlação significativa com as agendas definidas no G20 ou na ONU.",
+      "O sucesso de um projeto local é definido unicamente pela sua aderência ao financiamento internacional, pois a implementação de políticas complexas depende exclusivamente da chancela supranacional."
+    ],
+    "correct_answer_index": 1
+  }
+]

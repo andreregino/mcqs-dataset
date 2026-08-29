@@ -1,0 +1,55 @@
+[Música] 
+
+Olá, pessoal! Sejam muito bem-vindos à nossa aula de Planejamento e Controle da Produção. Meu nome é Alessandro, sou professor da Unicamp, no campus de Limeira, do curso de Engenharia de Produção. Neste bimestre, estaremos falando sobre uma disciplina muito importante: Planejamento e Controle da Produção.
+
+Vamos iniciar discutindo a ementa do nosso curso. Ao longo deste bimestre, abordaremos temas como:
+
+- O que são sistemas de produção
+- Previsão de demanda
+- Gestão de estoques
+- Planejamento agregado
+- Plano mestre de produção
+- Sequenciamento e programação de produção
+
+Esses são os tópicos que serão tratados nas nossas aulas. 
+
+Uma questão importante para começarmos a nossa disciplina é a seguinte: por que devemos estudar Planejamento e Controle da Produção (PCP)? Essa pergunta é essencial e irá nos guiar nesta primeira aula. Você pode pensar: "Ah, professor, eu preciso estudar PCP porque está no currículo do MEC ou do CREIA." No entanto, vamos reformular essa questão: por que essa disciplina é crucial para a minha formação?
+
+Primeiramente, precisamos considerar quais informações estão disponíveis para um gerente ou gestor de produção. Em breve, vocês estarão gerenciando a produção e terão acesso a uma série de informações, como:
+
+- Tempo das etapas do processo de produção
+- Tempo de entrega da matéria-prima
+- Custo alvo e metas a serem alcançadas
+- Datas de entrega prometidas
+- Previsão de demanda
+
+Esses dados são fundamentais para o processo produtivo. Agora, surge a pergunta: por que as empresas enfrentam atrasos na produção ou entregam produtos com defeito? Se o gestor tem todas essas informações, por que é difícil cumprir prazos?
+
+Um ponto importante a ser considerado é que um carro possui em torno de 50.000 componentes, enquanto um avião pode ter cerca de 100.000. Portanto, a quantidade de itens a serem planejados e controlados pode dificultar a gestão da produção.
+
+Além disso, para cada componente, será necessário determinar a matéria-prima, a data de início e a data de término da produção. Por exemplo, ao escolher um fornecedor, será necessário decidir entre o menor preço e a pontualidade da entrega. A frequência de entrega do fornecedor também é crucial. Ele pode entregar diariamente, semanalmente ou mensalmente, e cada uma dessas opções impacta o espaço de armazenamento e a capacidade de recebimento.
+
+Outro ponto a ser definido é o nível de qualidade aceitável, ou seja, a taxa de rejeição de peças. O método de amostragem para inspeção da qualidade também deve ser considerado. 
+
+Os custos do produto não podem ultrapassar limites pré-estabelecidos. Por exemplo, quanto você está disposto a pagar por um carro 1.0 popular? É preciso atingir um custo alvo para que o produto entre no mercado.
+
+Além disso, muitos clientes desejam produtos disponíveis para pronta entrega. Por exemplo, ao comprar um celular, espera-se que ele esteja em estoque. Para isso, é fundamental realizar uma previsão de demanda, que deve ser o mais próxima possível da demanda real, para evitar excessos ou faltas de produtos.
+
+Devemos lembrar também que alguns produtos têm demanda sazonal, como panetones, que possuem picos de vendas em determinados períodos do ano. Nesse caso, o planejamento deve ser bem elaborado para que o produto esteja disponível na época certa e dentro da validade.
+
+Se analisarmos as demandas mensais, por exemplo, de janeiro a julho, poderíamos observar um padrão. No entanto, a realidade pode ser diferente. A demanda pode apresentar picos inesperados devido a fatores sazonais ou variações de mercado. Isso representa um grande desafio para a capacidade de produção.
+
+Outras dificuldades incluem atrasos na entrega de matéria-prima por fornecedores, que podem comprometer toda a produção, além de problemas como quebras inesperadas de máquinas e falta de funcionários.
+
+Dessa forma, a questão inicial sobre a importância dessa disciplina ganha uma nova dimensão: como a disciplina de PCP pode me ajudar a resolver esses problemas no ambiente de trabalho?
+
+A disciplina nos proporciona conceitos e ferramentas que ajudam a resolver os desafios cotidianos das empresas. Ao longo do curso, veremos ferramentas para melhorar a previsão de demanda, trabalhar com o planejamento da capacidade e sequenciar a produção de forma eficiente, além de gerenciar estoques adequadamente.
+
+Portanto, o que quero dizer é que essa disciplina será de grande valia para vocês na prática, quando estiverem enfrentando os desafios do dia a dia nas suas futuras profissões.
+
+Espero que a importância dessa disciplina tenha ficado clara para todos. Estou à disposição para esclarecer qualquer dúvida. Agradeço a atenção e até a próxima aula!
+
+[Música] 
+[Música] 
+[Música] 
+[Música]

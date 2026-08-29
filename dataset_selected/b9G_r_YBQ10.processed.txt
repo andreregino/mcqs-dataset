@@ -1,0 +1,36 @@
+[Música]
+
+Olá, bem-vindos a mais uma aula do Projeto e Desenvolvimento do Produto. Hoje falaremos sobre seleção de alternativas. Já vimos em aulas anteriores a geração de ideias e a criação de alternativas possíveis; agora, focaremos na escolha de alternativas.
+
+Começaremos falando de uma ferramenta que nos permite trabalhar a geração de alternativas e nos vincula à seleção da alternativa melhor: esta ferramenta é a Análise e Engenharia de Valor. Essa metodologia trabalha determinando as funções do produto, analisando cada uma delas, avaliando a utilidade, o custo e a importância de cada função, buscando sempre reduzir os custos das funções úteis e eliminar aquelas que não são significativas.
+
+Na literatura, encontramos uma distinção entre Engenharia de Valor, feita na fase de projeto, e Análise de Valor, realizada na fase de produção. Isso nos remete à chamada Lei das Potências de 10, que nos diz que a correção de um erro na fase de concepção do produto custa 1, enquanto na fase de projeto custa 10, na fase de definição do processo custa 100, na fase de produção 10 mil e quando já está nas mãos dos clientes, 100 mil. Portanto, a fase em que se eliminam problemas e se resolvem questões é na fase de projeto.
+
+Um conceito importante é que uma função é uma ação realizada por um recurso que atende a uma necessidade do usuário. Todo produto está relacionado a uma necessidade do usuário, relativa a uma tarefa, trabalho ou finalidade. É importante notar que toda função tem um custo; ou seja, tudo que o produto faz para nós tem um custo associado, seja em termos de material, energia, entre outros.
+
+Classificamos as funções em três categorias: 
+1. Funções básicas: aquilo para que o produto serve. Por exemplo, um carro serve para nos deslocar.
+2. Funções secundárias: funções complementares, como ouvir música no carro, que não são o objetivo principal do produto.
+3. Funções desnecessárias: aquelas que o produto não precisaria ter porque o cliente não valoriza.
+
+Além disso, quanto à aplicação, temos funções de uso, que satisfazem a necessidade propriamente dita, e funções de estima, que se referem ao apego emocional que as pessoas têm a um produto, como uma caneta que se gosta ou uma relíquia de família. Produtos também têm valor de troca, como um carro, que pode ser vendido em um momento de necessidade financeira.
+
+O processo de Análise de Valor é formado por seis etapas. A primeira etapa é a preparação, onde escolhemos o objeto de estudo, determinamos o objetivo da análise, formamos um grupo de atividades e planejamos as ações a serem realizadas. A fase seguinte é a coleta de informações, na qual buscamos o máximo de dados em estudos anteriores, analisamos processos semelhantes, olhamos para os fornecedores e produtos concorrentes.
+
+Na análise do produto, avaliamos cada função conforme a classificação anterior. É importante entender e classificar todas as funções, pois não se pode desconsiderar funções simplesmente porque não parecem importantes. Se forem candidatas a serem eliminadas, precisamos entender os motivos e avaliar os custos de cada função. Essa análise resultará em uma matriz que compara custo e importância de cada função, posicionando-as em quadrantes e visualizando quais devem ser eliminadas, mantidas ou melhoradas.
+
+Após a definição das funções críticas, geramos soluções. Devemos fazer perguntas do tipo: o que podemos mudar em termos de produto? Podemos mudar material, eliminar partes, tornar o produto mais simples ou mais compacto? Essas perguntas devem ser consideradas antes de partirmos para o processo de avaliação e seleção das soluções.
+
+Agora, faremos um exemplo que aplica tanto a análise de valor quanto outros métodos. A seleção de alternativas pode ser feita de várias formas, inclusive baseada em intuição ou sorte, mas o que buscamos aqui é um método menos aleatório, que minimize opiniões pessoais e não torne o processo excessivamente complexo.
+
+Usaremos um caminhão de brinquedo como exemplo. Para isso, aplicaremos a matriz morfológica e a metodologia Pugh. Primeiro, construiremos a matriz morfológica, listando os componentes do caminhão: eixo, roda, carroceria, carga, pintura e embalagem. Definiremos as opções de materiais para cada componente e agruparemos essas combinações.
+
+Uma vez construída a matriz morfológica, partimos para a metodologia Pugh, onde definimos critérios para avaliar as opções, como custo, sustentabilidade, leveza, beleza e segurança. Escolhemos uma das opções como referência e avaliamos as demais em relação a essa referência. A tabela resultante nos dará uma visão comparativa.
+
+Entretanto, é importante notar que a segurança, por exemplo, não pode ser tratada com a mesma importância que a beleza. Precisamos ter uma priorização clara e, para isso, podemos atribuir pesos aos critérios. Ao comparar os critérios uns com os outros, conseguimos evitar subjetividades. 
+
+Finalmente, ao somar os valores e calculá-los de acordo com os pesos, chegamos a uma melhor seleção de alternativas, que pode ser aplicada a diversos contextos, desde a escolha de produtos até decisões de investimento. Para finalizar, recomendo a leitura de uma apostila que já foi mencionada em aulas anteriores, disponível online, nas páginas 160 a 163, que contém informações úteis sobre o tema.
+
+Muito obrigado e até a próxima aula! 
+
+[Música]

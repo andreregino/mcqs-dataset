@@ -1,0 +1,54 @@
+```json
+[
+    {
+        "stem": "A sociologia da educação, conforme abordada no texto, postula que o ser humano passa por um processo de humanização. Se considerarmos a função redentora como aquela que busca corrigir distorções, o principal equívoco conceitual apontado pela autora ao aplicar essa função à desigualdade social é que:",
+        "alternatives": [
+            "A distorção social, como a desigualdade, é sempre um evento isolado e pontual, que pode ser corrigido sem alterar a estrutura social subjacente.",
+            "A desigualdade social deve ser entendida como um mero desvio comportamental individual, passível de correção puramente pedagógica.",
+            "A desigualdade, sob a ótica da função redentora, é tratada como uma falha ou anomalia do sistema capitalista, quando na verdade ela constitui um elemento estrutural inerente ao próprio sistema.",
+            "A escola, ao tentar corrigir a desigualdade, falha por não possuir o poder institucional necessário para alterar as relações de poder estabelecidas no mercado de trabalho."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "De acordo com a perspectiva apresentada pela sociologia da educação no texto, o que distingue o processo de 'tornar-se humano' do mero estado biológico de nascimento?",
+        "alternatives": [
+            "O simples acúmulo de conhecimentos acadêmicos formais, que permite ao indivíduo se enquadrar nos padrões estabelecidos pela modernidade.",
+            "A capacidade de reproduzir fielmente os padrões culturais da sociedade em que se vive, garantindo a continuidade histórica das tradições.",
+            "O desenvolvimento da consciência crítica da realidade social e a capacidade de atuar na sua transformação ao longo do tempo histórico.",
+            "A plena posse dos instrumentos de produção econômica, o que garante a autonomia do indivíduo frente às estruturas sociais vigentes."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Ao analisar a transição histórica da escola, o texto aponta que sua consolidação como instituição moderna está intrinsecamente ligada às transformações do capitalismo. Se compararmos o projeto de desenvolvimento econômico nacional e popular (referente ao contraponto ao modelo liberal da ditadura militar) com a agenda neoliberal subsequente, qual é o ponto de divergência mais crítico em relação ao papel do Estado na educação?",
+        "alternatives": [
+            "Enquanto o projeto populista visava a descentralização total das decisões educacionais, o neoliberalismo impôs um controle estrito sobre os currículos em nível federal.",
+            "O projeto populista enfatizava a formação meramente técnica para a industrialização, enquanto o neoliberalismo defendia prioritariamente a formação cidadã e crítica.",
+            "O projeto populista buscava a educação como ferramenta de desenvolvimento integral e soberano, enquanto a agenda neoliberal a reconfigurou como um serviço de mercado, sujeito à lógica da eficiência e do consumo.",
+            "O projeto populista rejeitava a expansão da escola pública, defendendo a primazia da família, ao passo que o neoliberalismo acelerou a privatização em detrimento do acesso universal."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um estudante, ao não alcançar um desempenho satisfatório em avaliações escolares, conclui que sua dificuldade reside na falta de 'dom' inerente à sua natureza, justificando a situação como uma falha pessoal. Este raciocínio se enquadra em uma crítica direta à qual função educacional, e qual é o erro sociológico fundamental nesse argumento?",
+        "alternatives": [
+            "Função Redentora, pois o aluno deveria ser corrigido pelo sistema. O erro é ignorar a possibilidade de intervenção pedagógica.",
+            "Função Transformadora, pois a crítica ignora o potencial libertador do saber. O erro é superestimar a capacidade do indivíduo.",
+            "Função Reprodutora, pois o argumento legitima a desigualdade ao isolar o fracasso no mérito individual. O erro é negligenciar a natureza estrutural das desigualdades sociais.",
+            "Função Social, pois o aluno não se adaptou às normas culturais. O erro reside em confundir a adaptação com o processo de humanização."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "A polarização entre escola pública e escola privada, mencionada no texto, persiste no século XXI, mas ganha um novo caráter. Avaliando a crítica da autora, o principal dilema atual não é apenas o acesso, mas sim o tipo de formação ofertada. Qual alternativa melhor sintetiza o conflito atual, segundo a análise sociológica apresentada?",
+        "alternatives": [
+            "A escola pública, ao focar no combate ao analfabetismo, compromete a qualidade, enquanto a escola privada garante a excelência, sendo este o único parâmetro de qualidade válido.",
+            "O conflito se resume à disputa por recursos, onde a escola pública carece de investimento estatal, enquanto a privada atende aos interesses de mercado sem responsabilidade social.",
+            "O cerne do debate contemporâneo é que a escola privada, ao servir aos interesses das elites, forma indivíduos voltados para o consumo e competição, enquanto a escola pública deve se concentrar na formação para a cidadania transformadora.",
+            "Ambos os modelos, público e privado, são igualmente eficazes na formação humana, mas a escola pública possui maior potencial de escala para a distribuição equitativa de capital cultural."
+        ],
+        "correct_answer_index": 2
+    }
+]
+```

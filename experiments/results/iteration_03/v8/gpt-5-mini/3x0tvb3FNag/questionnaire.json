@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Um estudante afirma: \"A escola é neutra; ela apenas transmite conhecimentos, sem favorecer concepções de mundo.\" Qual é o equívoco desse estudante segundo o texto?",
+    "alternatives": [
+      "Ignorar que a escola seleciona e transmite concepções de mundo ligadas a grupos que disputam poder na sociedade, ou seja, ela promove certas ideias e valores.",
+      "Confundir neutralidade com neutralidade pedagógica, já que a escola só pode ser neutra quando usa métodos científicos imparciais.",
+      "Acreditar que a neutralidade é impossível apenas por motivos práticos, como falta de recursos e formação docente.",
+      "Supor que a escola só deixa de ser neutra quando há censura explícita de conteúdos críticos."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se adotarmos a definição do texto de educação como processo de humanização, qual resultado pedagógico é esperado para um sujeito bem-educado?",
+    "alternatives": [
+      "Ser consciente da realidade social em que vive e capaz de atuar na construção e transformação dessa realidade.",
+      "Atingir apenas a maturidade biológica e o domínio de habilidades técnicas necessárias ao mercado de trabalho.",
+      "Assimilar normas sociais sem questioná‑las, garantindo a ordem e a obediência na comunidade.",
+      "Obter certificações formais que garantam mobilidade social independente de consciência crítica."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma escola que atribui o fracasso escolar exclusivamente à \"falta de mérito\" individual do aluno está operando predominantemente qual das funções descritas no texto?",
+    "alternatives": [
+      "Função reprodutora, porque legitima desigualdades e responsabiliza o indivíduo.",
+      "Função redentora, porque tenta corrigir um suposto desvio do sistema.",
+      "Função transformadora, porque incentiva o esforço pessoal para mudar a sociedade.",
+      "Função neutra, porque se limita a avaliar desempenho sem intervir socialmente."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma escola adota currículo centrado em alfabetização crítica, estudos sobre desigualdade e organização social, com objetivo de formar estudantes para a ação coletiva. Segundo o texto, qual avaliação mais adequada dessa prática?",
+    "alternatives": [
+      "É coerente com a função transformadora; contudo, por si só, a escola não consegue eliminar desigualdades que são estruturais na sociedade.",
+      "É uma manifestação da função redentora, pois corrige distorções sociais sem tocar nas estruturas econômicas profundas.",
+      "Caracteriza a função reprodutora porque ao falar de desigualdade acaba naturalizando diferenças individuais.",
+      "Será suficiente para resolver a desigualdade social se for implementada em qualquer contexto escolar."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Comparando escola pública e privada à luz do argumento do texto, assinale a alternativa que melhor representa a posição da autora sobre a qualidade educacional privada.",
+    "alternatives": [
+      "A boa qualidade da escola privada frequentemente atende aos interesses das elites, promovendo formação para consumo, competição e individualismo, diferente do que se deseja para a escola pública.",
+      "A escola privada oferece automaticamente uma formação para a cidadania que a escola pública não consegue prover por falta de recursos.",
+      "Não há diferença conceitual entre escola pública e privada; ambas seguem a mesma função social independentemente de seu financiamento.",
+      "A escola privada é sempre inferior porque prioriza o lucro em detrimento da aprendizagem."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante defende que a desigualdade social é apenas uma \"distorção\" corrigível com políticas escolares de melhoria pedagógica. Segundo a autora, qual é o problema central dessa posição?",
+    "alternatives": [
+      "Confundir um traço estrutural do capitalismo com uma anomalia: a desigualdade é parte estrutural do sistema e não será resolvida apenas pela escola.",
+      "Superestimar o papel dos professores, quando na verdade apenas políticas econômicas resolvem a desigualdade.",
+      "Ignorar que a escola já é suficiente para corrigir qualquer problema social quando bem gerida.",
+      "Considerar que a desigualdade existe apenas por falta de instrumentos pedagógicos adequados."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante a expansão da escolarização no período militar, houve crescimento do acesso, mas investimentos limitados na qualidade. Qual consequência social coerente com o texto decorre dessa combinação?",
+    "alternatives": [
+      "A expansão massiva com baixa qualidade permitiu escolarizar mais pessoas ao mesmo tempo em que restringia o acesso efetivo às instâncias de resistência e à universidade.",
+      "A expansão sem qualidade eliminou imediatamente as desigualdades educativas, nivelando oportunidades entre classes.",
+      "A expansão com pouca qualidade tornou desnecessária a existência de escolas privadas de excelência.",
+      "A expansão com baixa qualidade garantiu que todos os alunos recebessem formação crítica e transformadora."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma proposta de política pública aumenta o peso de testes padronizados e vincula repasses orçamentários ao desempenho por prova. Avalie essa proposta segundo as críticas apresentadas no texto.",
+    "alternatives": [
+      "Provavelmente tende a reforçar uma educação centrada na certificação e na estatística, burocratizando o trabalho docente e aprofundando desigualdades, em vez de formar para a cidadania.",
+      "É coerente com a função transformadora, porque testes padronizados desenvolvem pensamento crítico e autonomia política.",
+      "Resolverá a privatização do ensino ao demonstrar que a educação pública é superior por meio de indicadores.",
+      "Neutraliza por completo a influência do mercado, já que a métrica objetiva garante igualdade de oportunidades."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare a função reprodutora e a função transformadora conforme o texto: qual das alternativas descreve corretamente a diferença central entre elas?",
+    "alternatives": [
+      "A função reprodutora legitima e reproduz desigualdades, culpabilizando o indivíduo; a transformadora busca instrumentalizar para a ação crítica que questiona e altera estruturas injustas.",
+      "Ambas funções têm o mesmo objetivo de proteger a ordem social, mas a transformadora usa métodos mais participativos.",
+      "A função reprodutora é uma versão moderada da transformadora, pois ambas visam a emancipação dos alunos.",
+      "A função transformadora apenas aprimora técnicas de ensino sem considerar fatores sociais, enquanto a reprodutora foca em política educacional."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Se um governo atual prioriza privatizações, flexibiliza responsabilidades estatais pela educação e afirma que educação é um serviço a ser adquirido no mercado, com qual projeto de sociedade do texto isso mais se alinha e qual consequência é plausível?",
+    "alternatives": [
+      "Alinha‑se ao projeto liberal/neoliberal; consequência plausível: aprofundamento da privatização e da segmentação entre uma escola pública de baixa qualidade e uma privada de alto nível para elites.",
+      "Alinha‑se ao projeto nacional/popular; consequência plausível: fortalecimento massivo da escola pública e redução imediata das desigualdades.",
+      "Alinha‑se ao projeto desenvolvimentista conservador; consequência plausível: completa eliminação do setor privado por substituição pública.",
+      "Não se alinha a nenhum projeto identificado no texto; consequência plausível: retorno a um modelo tradicional de educação comunitária."
+    ],
+    "correct_answer_index": 0
+  }
+]

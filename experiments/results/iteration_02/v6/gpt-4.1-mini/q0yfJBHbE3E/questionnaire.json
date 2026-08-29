@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "Considerando o programa \"Guia de Potenciais Educativos dos Territórios\", qual é o principal benefício de se analisar os territórios onde a escola está inserida para a implementação da educação integral?",
+    "alternatives": [
+      "Permitir que as políticas públicas sejam mais equitativas, adaptadas às demandas específicas de cada comunidade.",
+      "Garantir que o currículo seja cumprido rigorosamente sem variações regionais.",
+      "Focar exclusivamente na ampliação da jornada escolar para 8 horas diárias.",
+      "Avaliar o desempenho dos professores para futuras promoções."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao avaliar a segunda fase do programa Bolsa Verde (iniciada em 2023), qual das seguintes características demonstra uma ampliação do foco socioambiental em relação à primeira fase do programa?",
+    "alternatives": [
+      "Inclui assistência técnica e qualificação profissional para comunidades em unidades de conservação de uso sustentável.",
+      "Prioriza exclusivamente o complemento de renda sem considerar ações ambientais.",
+      "Atende apenas comunidades rurais com título definitivo da terra.",
+      "Concentra-se apenas em regiões urbanas para promover a preservação ambiental."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um gestor público deseja ampliar a participação voluntária entre jovens em uma rede colaborativa de apoio social. Considerando as informações do texto, qual abordagem deve ser priorizada para aumentar o engajamento efetivo desse grupo?",
+    "alternatives": [
+      "Entender as motivações específicas e promover espaços onde esses voluntários possam crescer e aprender sobre sua própria doação.",
+      "Exigir que todos os voluntários atuem da mesma forma, independentemente da faixa etária para padronizar as ações.",
+      "Substituir atividades presenciais por apenas divulgação em internet, pois jovens preferem comunicação digital.",
+      "Focar somente em trabalho voluntário corporativo para atrair jovens profissionais sem considerar o voluntariado universitário."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Analise a seguinte proposição: \"O índice de 21,9% de alunos matriculados em escolas de tempo integral nas redes públicas de São Paulo demonstra que a educação integral já é um direito efetivamente garantido para a maioria dos estudantes.\" Com base no texto, essa afirmação é:",
+    "alternatives": [
+      "Incorreta, pois embora o índice seja maior que a média nacional, envolve somente uma parte minoritária dos alunos da rede pública.",
+      "Correta, pois o percentual maior que a média nacional mostra a universalização da educação integral em São Paulo.",
+      "Incorreta, porque esse percentual reflete apenas o número de escolas, não de alunos.",
+      "Correta, pois o tempo integral representa a ampliação do horário sem necessidade de considerar as condições do território."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No contexto dos Objetivos de Desenvolvimento Sustentável (ODS) discutidos no texto, qual é a principal relação entre os programas públicos como Bolsa Verde e as metas globais da ONU?",
+    "alternatives": [
+      "Programas como o Bolsa Verde contribuem para a erradicação da pobreza e para ações ambientais, alinhando-se com vários ODS até 2030.",
+      "Esses programas focam exclusivamente no crescimento econômico, sem relação com questões ambientais ou sociais.",
+      "O Bolsa Verde atua apenas na inclusão educacional, sem abordar outras dimensões dos ODS.",
+      "Os ODS não consideram programas locais como o Bolsa Verde relevantes para suas metas globais."
+    ],
+    "correct_answer_index": 0
+  }
+]

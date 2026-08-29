@@ -1,0 +1,102 @@
+[
+    {
+        "stem": "Qual das seguintes afirmações NÃO é necessariamente verdadeira para uma matriz de rotação R (ou seja, R satisfaz R^T R = I e det R = 1)?",
+        "alternatives": [
+            "R^T = R^{-1}.",
+            "As colunas de R formam um conjunto de vetores ortonormais.",
+            "R é uma matriz simétrica (R^T = R).",
+            "det(R) = 1."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Para uma rotação infinitesimal δφ em torno do eixo z, a variação infinitesimal do vetor posição r pode ser escrita, em primeira ordem, como:",
+        "alternatives": [
+            "δr ≈ δφ (k × r).",
+            "δr ≈ δφ (r × k).",
+            "δr ≈ δφ (k · r).",
+            "δr ≈ δφ r."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao aplicar uma rotação em torno do eixo Z por um ângulo θ a um ponto com coordenadas (x,y,z), qual coordenada permanece rigorosamente inalterada?",
+        "alternatives": [
+            "x",
+            "y",
+            "z",
+            "Nenhuma; todas mudam em geral."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Considere duas rotações finitas: R_Z(30°) seguida de R_X(40°). Se invertermos a ordem aplicando primeiro R_X(40°) e depois R_Z(30°), o resultado será sempre o mesmo? Por quê?",
+        "alternatives": [
+            "Sim — rotações em 3D são transformações lineares e, portanto, comutam.",
+            "Sim — desde que os ângulos sejam pequenos, a ordem não importa.",
+            "Não — em geral a composição de rotações em torno de eixos diferentes não comuta; a ordem altera a orientação final.",
+            "Não — apenas quando o determinante das matrizes for -1 a ordem fará diferença."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um estudante afirma: “Como matrizes de rotação são ortogonais, quaisquer duas matrizes de rotação comutam entre si.” Qual é o principal equívoco nesse raciocínio?",
+        "alternatives": [
+            "Ortogonalidade (R^T R = I) não implica comutatividade; rotações em eixos diferentes geralmente não comutam.",
+            "A propriedade que garante comutatividade é det(R) = 1, e o estudante esqueceu dessa condição.",
+            "Como a transposta é a inversa, isso força a comutatividade entre quaisquer duas matrizes ortogonais.",
+            "Só matrizes simétricas comutam, e o estudante confundiu ortogonal com simétrico."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere a expressão da velocidade angular escrita em ângulos de Euler: ω = φ̇ K + β̇ I_linha + ψ̇ K_linha. Qual afirmação descreve corretamente essa expressão?",
+        "alternatives": [
+            "Cada derivada (φ̇, β̇, ψ̇) multiplica um versor diferente; para obter ω em uma base fixa é preciso expressar I_linha e K_linha nessa base — os escalares não são simplesmente as componentes de ω em uma única base fixa.",
+            "φ̇, β̇ e ψ̇ são as três componentes de ω em uma base fixa (I, J, K), portanto já podem ser somadas diretamente como componentes cartesianas.",
+            "Os três versores I_linha, K e K_linha são sempre mutuamente ortogonais, então os escalares formam componentes ortogonais de ω.",
+            "A expressão implica que o módulo de ω é simplesmente φ̇ + β̇ + ψ̇, pois os versores são unitários."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Se em um movimento dos ângulos de Euler a velocidade β̇ for zero, ficando ω = φ̇ K + ψ̇ K_linha, qual descrição sobre a direção instantânea de ω é a mais adequada?",
+        "alternatives": [
+            "ω pertence ao plano gerado pelos versores K e K_linha (ou seja, é combinação linear desses dois); só será alinhado a um deles em casos especiais.",
+            "ω está necessariamente alinhado com K (eixo fixo do laboratório).",
+            "ω está necessariamente alinhado com K_linha (eixo do corpo).",
+            "ω fica alinhado com I_linha, já que β̇ = 0 define a linha nodal."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Uma matriz Q satisfaz Q^T Q = I mas det(Q) = −1. Um estudante conclui: “Q é uma rotação no espaço 3D”. Qual é o erro dessa conclusão?",
+        "alternatives": [
+            "det(Q) = −1 indica que Q inverte a orientação (é uma rotação combinada com uma reflexão); portanto não é uma rotação propriamente dita (transformação com det = +1).",
+            "A relação Q^T Q = I não é válida para transformações geométricas, logo Q não pode ser rotacional.",
+            "Como det(Q)^2 = 1, det(Q) = −1 é aceitável para rotações, então a conclusão do estudante está correta.",
+            "Toda matriz ortogonal deve ser simétrica, e Q^T Q = I contradiz essa simetria."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Suponha que, ao compor rotações finitas, alguém trate cada rotação como um “vetor-ângulo” e simplesmente some esses vetores para obter a rotação total. Qual consequência prática mais plausível dessa aproximação quando os ângulos não são infinitesimais?",
+        "alternatives": [
+            "A orientação final geralmente ficará incorreta, porque a composição de rotações finitas não se reduz à soma vetorial (a operação não é comutativa nem linear para ângulos finitos).",
+            "A magnitude do ângulo total ficará errada, mas a orientação espacial será sempre a esperada.",
+            "Como rotações preservam distâncias, somar vetores-ângulo ainda garante a mesma geometria e a orientação será correta.",
+            "Esse procedimento é válido somente para reflexões, não para rotações."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Proposta: representar qualquer rotação 3D por três escalares p, q, r que se compõem por soma comutativa (isto é, aplicar duas rotações equivaleria a somar os respectivos trios de escalares). Avalie a viabilidade dessa proposta.",
+        "alternatives": [
+            "Não é viável globalmente: compor rotações em 3D não é uma operação comutativa nem linear em parâmetros escalares simples; essa ideia só funciona como aproximação local para rotações infinitesimais.",
+            "Viável se escolhermos os ângulos de Euler — basta somar os três ângulos correspondentes para compor rotações.",
+            "Viável se representarmos rotações por suas matrizes 3×3 e somarmos as entradas correspondentes; assim obtemos composição por adição.",
+            "Viável usando o determinante como único parâmetro escalar para rotacionar o espaço tridimensional."
+        ],
+        "correct_answer_index": 0
+    }
+]

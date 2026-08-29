@@ -1,0 +1,29 @@
+[Música]
+
+Hoje, vamos discutir alguns conceitos importantes relacionados a reações de óxido-redução e posteriormente abordar a geometria molecular.
+
+Iniciaremos com as reações envolvendo o íon permanganato. Quando adicionamos {8 H⁺} à reação, formamos {8 moléculas de água}, que devem ser canceladas com {quatro moléculas de água} que já estão presentes. Portanto, escrevemos a reação como segue:
+
+\[ 2 MnO_4^- (aq) + 6 Br^- (aq) + 8 H^+ \rightarrow 2 MnO_2 + 3 Br_2 + 4 H_2O \]
+
+No meio alcalino, o íon permanganato reage com íons brometo, formando óxido de manganês (dióxido de manganês), bromo e água. 
+
+Antes de falarmos sobre geometria molecular, é importante revisar o conceito de número de oxidação (nox). O número de oxidação é uma carga hipotética atribuída a cada elemento químico em uma substância, considerando que o átomo forma ligações puramente iônicas com os átomos vizinhos. Por exemplo, vamos considerar o íon perclorato. O cloro e o oxigênio são não metais e, portanto, suas ligações não são iônicas, mas sim covalentes.
+
+A utilização do número de oxidação é muito útil para discutir reações de óxido-redução. Para o perclorato, a somatória dos números de oxidação deve ser igual à carga do íon, que é -1. Considerando o oxigênio com número de oxidação -2 e desconhecendo o do cloro, temos:
+
+\[ x + 4(-2) = -1 \]
+
+Resolvendo a equação, encontramos que o nox do cloro é +7. Essa carga hipotética serve para entender as mudanças de disponibilidade de carga ao longo de uma reação.
+
+Agora, vamos considerar as ligações covalentes. Durante nossa discussão sobre a ligação iônica, abordamos a interação eletrostática entre íons. A ligação covalente, por outro lado, requer uma análise mais profunda, uma vez que envolve aspectos como a estrutura molecular e a geometria.
+
+A geometria molecular descreve como os átomos estão dispostos espacialmente, mas não nos informa sobre a distribuição dos elétrons que participam das ligações. Por exemplo, na molécula de água, o oxigênio é um átomo central e o hidrogênio é sempre terminal, pois pode formar apenas uma ligação. A polaridade da molécula de água decorre do fato de o oxigênio ser mais eletronegativo, atraindo os elétrons das ligações para si, resultando em uma distribuição assimétrica de cargas.
+
+Portanto, para que a molécula de água seja polar, sua geometria deve ser angular. Se a água fosse linear, a polaridade se cancelaria, resultando em uma molécula não polar. O momento dipolar é uma medida que representa essa polaridade e é definido como o produto da carga pela distância que separa as cargas.
+
+Finalmente, a polaridade impacta diretamente propriedades como solubilidade. Quando uma substância iônica é dissolvida em água, cada íon interage com o dipolo da água, influenciando a solubilidade e o comportamento da solução.
+
+Se alguém tiver dúvidas sobre o que discutimos até agora, por favor, não hesite em perguntar. Vamos explorar essas ideias e como elas se aplicam à química de maneira mais abrangente.
+
+[Música]

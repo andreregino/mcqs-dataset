@@ -1,0 +1,54 @@
+Failed to parse JSON from the LLM response. Response: ```json
+[
+    {
+        "stem": "No contexto da Mecânica Analítica, o professor Gil da Costa Marques define grandezas escalares como aquelas que são 'invariantes por uma rotação'. Com base nessa definição, assinale a alternativa que apresenta apenas uma grandeza que se comporta como um escalar durante uma mudança de referencial por rotação:",
+        "alternatives": [
+            "O vetor posição de uma partícula.",
+            "A massa de um corpo rígido.",
+            "A velocidade angular de um objeto.",
+            "O vetor deslocamento angular."
+        ],
+        "correct_answer_index": 1
+    },
+    {
+        "stem": "Um estudante de engenharia, ao estudar as propriedades das matrizes de rotação, afirma que uma matriz $R$ representa uma rotação válida porque sua transposta é igual à sua própria matriz ($R^T = R$). Qual é o erro no raciocínio do estudante?",
+        "alternatives": [
+            "A matriz de rotação não possui propriedades de simetria, mas sim a propriedade de que sua transposta é igual à sua inversa ($R^T = R^{-1}$).",
+            "A matriz de rotação deve obrigatoriamente possuir determinante igual a zero para que a rotação seja válida.",
+            "A matriz transposta deve ser igual à matriz original apenas se o determinante for igual a -1.",
+            "O erro está em considerar a matriz, pois rotações só podem ser descritas por vetores e não por matrizes."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Considere um movimento de rotação em torno do eixo $Z$, onde o ângulo de rotação $\theta$ é constante ao longo do tempo (ou seja, $\theta(t) = \theta_0$). Sob essas condições, qual será o valor do vetor velocidade angular $\omega$?",
+        "alternatives": [
+            "O vetor velocidade angular $\omega$ será nulo, pois a taxa de variação do ângulo é zero.",
+            "O vetor velocidade angular $\omega$ será constante e diferente de zero, dependendo da massa.",
+            "O vetor velocidade angular $\omega$ será igual à derivada de $\sin(\theta)$ em relação ao tempo.",
+            "O vetor velocidade angular $\omega$ será um vetor escalar, pois o ângulo não muda."
+        ],
+        "correct_answer_index": 0
+    },
+    {
+        "stem": "Ao comparar a rotação em torno de um único eixo (como a rotação em torno de $Z$ apresentada no texto) com a rotação mais geral descrita pelos Ângulos de Euler, é correto afirmar que:",
+        "alternatives": [
+            "A rotação de Euler é uma simplificação da rotação em torno de um único eixo.",
+            "A rotação de Euler não preserva a distância entre os pontos, ao contrário da rotação simples.",
+            "A rotação de Euler consiste na composição de três rotações sucessivas em eixos distintos.",
+            "A rotação de Euler elimina a necessidade de utilizar matrizes para descrever o movimento."
+        ],
+        "correct_answer_index": 2
+    },
+    {
+        "stem": "Um pesquisador está trabalhando com um tensor de posto 2, que surge a partir do produto de componentes de dois vetores posicionais. Se o sistema de coordenadas sofrer uma rotação, como as componentes desse tensor se transformarão?",
+        "alternatives": [
+            "As componentes permanecerão as mesmas, pois o tensor é uma grandeza escalar.",
+            "As componentes mudarão seguindo a regra de transformação de apenas uma matriz de rotação.",
+            "As componentes serão multiplicadas pelo determinante da matriz de rotação.",
+            "As componentes se transformarão de acordo com o produto de duas matrizes de rotação."
+        ],
+        "correct_answer_index": 3
+    }
+]
+```

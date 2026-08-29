@@ -1,0 +1,27 @@
+[Música] 
+
+Olá a todos, na aula de hoje, vamos continuar o estudo de ondas, que iniciamos na aula passada e que seguirá na próxima aula. A aula de hoje, assim como em outras, terá uma abordagem qualitativa, relembrando resultados matemáticos que já discutimos anteriormente.
+
+Começo com uma pergunta: o que significa este desenho que vocês veem? Na verdade, é a imagem de uma treliça de bambu. Alguém tem ideia do que isso representa? Não se preocupem em adivinhar, muitas vezes as melhores respostas vêm de chutes. O que eu quero destacar hoje está relacionado ao tema que estamos abordando: ondas.
+
+Na aula passada, discutimos alguns tópicos importantes que gostaria de rever rapidamente. Vimos ondas progressivas, que podem ser descritas pela fórmula que apresenta o comprimento de onda como \( \lambda = \frac{2\pi}{k} \), onde \( k \) é o número de onda. A velocidade de propagação da onda é dada pela frequência angular \( \omega \) dividida pelo número de onda \( k \), e a amplitude é representada por \( A \).
+
+Ao analisarmos o deslocamento \( Y \) em relação a \( x \), percebemos que a forma da onda é semelhante a uma onda cossenoide. A distância entre as cristas da onda é o comprimento de onda \( \lambda \). 
+
+A equação que descreve o comportamento da onda é a relação entre a derivada segunda do deslocamento em relação ao tempo e a derivada segunda do deslocamento em relação à posição. Algo curioso a notar é que essa equação representa uma onda que se propaga em apenas uma direção. No entanto, na prática, a maioria das ondas, como as sonoras ou as ondas na água, se propaga em mais de uma direção.
+
+Por exemplo, quando a água é agitada, as ondas se espalham em duas dimensões. Essa simplificação, apesar de útil, não captura completamente o comportamento da maioria das ondas. Ondas em cordas, como aquelas tocadas em instrumentos de corda, são um caso em que a propagação é unidimensional.
+
+Agora, gostaria de realizar um experimento com vocês utilizando uma simulação de onda em uma corda. Removendo o amortecimento, observe que ao criar um pulso triangular em uma extremidade fixa, o pulso reflete e inverte sua fase. Isso é fundamental para entender como as ondas se comportam em diferentes extremidades.
+
+Quando temos duas extremidades fixas e geramos dois pulsos, ambos se propagam na mesma velocidade, pois a densidade da corda e a tensão são constantes. Quando se encontram, eles podem provocar dois fenômenos: interferência destrutiva ou construtiva, dependendo da amplitude e da fase dos pulsos.
+
+Vamos explorar a interferência. Se os pulsos se sobrepõem em fase, ocorre a interferência construtiva. A soma das amplitudes será máxima. No caso de pulsos em fase oposta, temos a interferência destrutiva, que pode anular completamente os efeitos das ondas.
+
+Esse fenômeno é descrito matematicamente e nos leva a conceitos chave de interferência. A diferença de fase e a diferença de caminho percorrido pelas ondas são vitais para entendermos como e quando elas se reforçam ou se cancelam.
+
+Vamos dedicar tempo para compreender como essas interações se aplicam ao som. O som é uma onda longitudinal, e em experimentos planejados podemos observar como ele se comporta ao longo de tubos ou passagens, criando condições para interferência.
+
+Por fim, ao discutir a difração de ondas, como luz ou ondas na água, podemos ver como elas se comportam ao passar por fendas e se espalham para diversas direções, criando padrões de interferência que nos ajudam a entender melhor a natureza das ondas.
+
+Muito obrigado pela atenção e espero que tenham desfrutado da aula de hoje. Vamos continuar explorando ondas na próxima sessão. [Música]

@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Considerando o uso do componente TinyDB descrito no texto, qual é a vantagem principal de sua utilização localmente no dispositivo em relação a um armazenamento na nuvem para o aplicativo “Descarte Solidário”?",
+    "alternatives": [
+      "Permite acesso imediato e offline aos dados armazenados, melhorando a usabilidade sem dependência de internet.",
+      "Evita problemas de segurança e privacidade por não transmitir dados para servidores externos.",
+      "Garante atualização automática e sincronizada dos dados entre diferentes dispositivos do usuário.",
+      "Facilita a implementação e uso de múltiplos usuários em tempo real com compartilhamento instantâneo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma que, para adicionar uma imagem no aplicativo, basta inserir o componente Imagem na tela e ele automaticamente acessa a câmera para tirar fotos. Qual é o erro dessa afirmação segundo o conteúdo apresentado?",
+    "alternatives": [
+      "O componente Imagem apenas exibe fotos; para capturar imagens novas é necessário usar o componente Câmera, que não é visível e precisa ser ativado.",
+      "O componente Imagem não suporta fotos tiradas pela câmera e somente aceita imagens fixas do aplicativo.",
+      "O componente Imagem substitui automaticamente fotos da galeria e da câmera, não sendo necessário ativar nenhum outro componente.",
+      "O componente Imagem é usado para carregar fotos externas via web e não tem relação com captura de imagens do dispositivo."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "No desenvolvimento do “Descarte Solidário”, para garantir que componentes fiquem lado a lado em diferentes tamanhos de telas e resoluções dos dispositivos, qual abordagem é indicada no texto e qual seria a consequência de tentar usar posições fixas X e Y?",
+    "alternatives": [
+      "Utilizar organizações horizontais e verticais para posicionamento relativo; usar posições fixas geraria interface desalinhada e pouco responsiva em telas diferentes.",
+      "Configurar manualmente cada resolução para ajustar X e Y; não usar posições fixas reduziria flexibilidade e dificultaria o ajuste fino.",
+      "Usar apenas posicionamento absoluto para garantir que os componentes não mudem de lugar; organizações funcionam apenas para listas suspensas.",
+      "Posicionar componentes externamente no sistema operacional para evitar problemas; posições fixas são a melhor prática para interface uniforme."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Avalie a seguinte proposta para melhorar o aplicativo: implementar um mecanismo que automaticamente atualiza a localização do objeto descartado, mesmo que o usuário não acesse a tela de cadastro. Quais desafios ou limitações naturais da ferramenta APP Inventor e componentes descritos no texto essa proposta enfrenta?",
+    "alternatives": [
+      "O sensor de localização só pode ser ativado quando a tela de cadastro é inicializada ou quando há evento de alteração manual, portanto não há suporte nativo para atualização automática em background.",
+      "O TinyDB não suporta atualização de dados após salvamento inicial, bloqueando qualquer alteração permanente sem reiniciar o aplicativo.",
+      "O componente marcador do mapa não suporta atualização dinâmica, exigindo reinicialização da aplicação para refletir novas localizações.",
+      "O teclado virtual interfere continuamente na captura da localização automática, impossibilitando funcionalidade sem interação do usuário."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao definir o evento “perder foco” para uma caixa de texto no aplicativo, o objetivo principal descrito é:",
+    "alternatives": [
+      "Ocultar o teclado virtual do dispositivo para melhorar a visualização da interface após o usuário terminar de digitar.",
+      "Resetar o conteúdo da caixa de texto automaticamente para evitar entrada incorreta de dados.",
+      "Acionar uma validação em tempo real dos dados inseridos para garantir formatos corretos na descrição do descarte.",
+      "Bloquear modificações posteriores na caixa de texto para manter a integridade dos dados coletados."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Compare a funcionalidade do componente ‘Iniciador de Atividades’ com a abordagem de abrir links via navegador externo tradicional. Qual é a vantagem mais significativa deste componente no contexto do aplicativo, conforme descrito no texto?",
+    "alternatives": [
+      "Permite a abertura de páginas externas diretamente a partir do aplicativo, com controle integrado e transição suave, sem necessidade de sair do ambiente do APP Inventor.",
+      "Garante que o usuário não consiga sair do aplicativo, bloqueando acesso a links externos por questões de segurança.",
+      "Substitui a funcionalidade do componente WebViewer, oferecendo recursos mais avançados de renderização interna de páginas web.",
+      "Evita totalmente o uso da internet ao acessar conteúdos locais previamente baixados, otimizando o desempenho."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em um cenário de desenvolvimento do aplicativo “Descarte Solidário”, um aluno deseja que cada item descartado tenha uma identificação única gerada automaticamente. No texto, foi mencionado o uso de duas instâncias do componente TinyDB, uma delas nomeada como “contador” para simular chave primária. Qual é a finalidade dessa estratégia?",
+    "alternatives": [
+      "Garantir que cada registro recebido tenha um identificador único e sequencial, facilitando a organização e recuperação dos dados salvos localmente.",
+      "Permitir que o banco de dados local conserve automaticamente uma lista de usuários conectados, identificando-os via contador.",
+      "Sincronizar os registros com um banco de dados remoto para evitar duplicidade dos dados em nuvem.",
+      "Substituir o uso de variáveis tradicionais dentro do aplicativo por componentes de banco de dados, otimizando a velocidade de acesso."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um estudante afirma que, para atualizar o endereço mostrado no label do aplicativo baseado na localização do dispositivo, basta coletar a latitude e longitude do sensor de localização e converter em texto de forma direta. Qual é a falha nesse raciocínio?",
+    "alternatives": [
+      "A conversão direta de latitude e longitude para texto não retorna o endereço legível; é necessário usar o método do componente para buscar o endereço formatado a partir das coordenadas.",
+      "Latitude e longitude não podem ser usados para localização; o componente só funciona com endereços digitados manualmente.",
+      "O sensor de localização não fornece dados coordenados, apenas indicações qualitativas da região do usuário.",
+      "O label não aceita texto dinâmico e precisa ser fixo; portanto não pode ser atualizado pelo sensor de localização."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Imagine que o aplicativo seja expandido para salvar os dados dos descartes na nuvem em vez de apenas localmente. Qual seria o principal impacto esperado no comportamento e oportunidades do aplicativo, considerando o texto e o funcionamento atual?",
+    "alternatives": [
+      "Permitir o acesso e sincronização dos dados entre diferentes dispositivos e usuários, aumentando o alcance da rede de descarte solidário.",
+      "Reduzir a necessidade de desenvolvimento de interface gráfica, pois o armazenamento em nuvem gerencia automaticamente os componentes visuais.",
+      "Eliminar o uso de componentes como TinyDB, câmera e sensor de localização, tornando o aplicativo mais simples e rápido.",
+      "Evitar o uso do teclado virtual, pois a comunicação em nuvem automatiza a entrada de dados do usuário."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Durante o desenvolvimento do aplicativo “Descarte Solidário”, qual seria a consequência de não usar listas para armazenar os dados coletados e tentar gerenciar cada eletrônico, móvel e descarte individualmente em variáveis independentes?",
+    "alternatives": [
+      "O aplicativo se tornaria pouco escalável e difícil de manter, pois não suportaria múltiplos registros dinamicamente, aumentando a complexidade do código.",
+      "A interface gráfica automaticamente ajustaria a quantidade de variáveis, eliminando a necessidade de codificação adicional.",
+      "Todos os dados seriam salvos diretamente no banco de dados local, tornando o uso de listas desnecessário e redundante.",
+      "A persistência dos dados nas sessões do aplicativo aumentaria, melhorando seu desempenho e capacidade de armazenamento."
+    ],
+    "correct_answer_index": 0
+  }
+]

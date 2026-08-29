@@ -1,0 +1,102 @@
+[
+  {
+    "stem": "Ao mapear 'potenciais educativos' ao redor de escolas (clubes esportivos, bibliotecas, internet próxima etc.) com o objetivo de implementar educação integral de forma mais equitativa, qual é um problema plausível dessa estratégia que precisa ser evitado?",
+    "alternatives": [
+      "Concentrar investimentos nas áreas que já possuem infraestrutura, reforçando desigualdades entre territórios (CORRETA — risco de perpetuar vantagem pré-existente).",
+      "Criar programas padronizados para todas as escolas, pois identificar potenciais permite uniformizar ações independentemente do contexto (ERRO — confunde diagnóstico com solução única).",
+      "Negligenciar parcerias com cultura e esporte, porque o mapeamento mostra que essas áreas não têm relação direta com o currículo escolar (ERRO — ignora a proposta de educação integral).",
+      "Priorizar apenas a contratação de novos professores, já que a presença de equipamentos externos torna desnecessária a articulação intersetorial (ERRO — subestima a complementaridade entre infraestrutura e trabalho pedagógico)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Uma prefeitura pretende ampliar o Bolsa Verde para comunidades ribeirinhas que vivem em palafitas e não têm posse formal de terra. Considerando os objetivos socioambientais descritos, qual combinação de ações é a mais adequada para respeitar os objetivos do programa e as condições locais?",
+    "alternatives": [
+      "Pagamento periódico combinado com assistência técnica socioambiental, apoio à infraestrutura sanitária e medidas participativas de monitoramento (CORRETA — integra renda, capacitação e condições locais).",
+      "Limitar-se ao pagamento em dinheiro, pois transferências simples resolvem imediatamente a pobreza e dispensam investimentos em infraestrutura (ERRO — confunde alleviação temporária com desenvolvimento sustentável).",
+      "Exigir títulos de terra formais como condição para receber o benefício, para garantir a proteção ambiental por via legal (ERRO — desconsidera a vulnerabilidade e o acesso aos direitos nessas comunidades).",
+      "Substituir assistência técnica por programas de agricultura comercial em larga escala, para acelerar o crescimento econômico (ERRO — ignora especificidades socioambientais e risco de degradação)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Ao avaliar o envolvimento da Fundação Itaú em um projeto de promoção da educação integral nas escolas municipais, qual é um risco de dependência que os gestores públicos devem considerar?",
+    "alternatives": [
+      "Que agendas e prioridades do projeto passem a ser guiadas mais pelos interesses da fundação do que por necessidades públicas, exigindo mecanismos de governança e transparência (CORRETA — risco de captura normativa).",
+      "Que a parceria elimine totalmente a necessidade de investimento público, permitindo o abandono das políticas educacionais pelo município (ERRO — interpretação extrema e pouco plausível sem evidência).",
+      "Que a presença da fundação gere automaticamente maior eficiência e isenção de conflitos de interesse, de modo que não há necessidade de acordos formais (ERRO — pressupõe eficácia sem verificação).",
+      "Que a participação da fundação torne o projeto ilegal, pois empresas não podem atuar em políticas públicas (ERRO — confunde regulação com impossibilidade de parcerias)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O material relata que 30% dos responsáveis pesquisados consideraram a educação em tempo integral como prioridade. Qual conclusão crítica é a mais adequada ao interpretar esse dado para formuladores de política pública?",
+    "alternatives": [
+      "Tratar 30% como um indicativo relevante de demanda que precisa ser investigado mais a fundo, reconhecendo limites de representatividade e possíveis vieses amostrais (CORRETA — inferência cautelosa).",
+      "Assumir que 30% representa a maioria da população escolar e, portanto, priorizar a educação integral como única política necessária (ERRO — generalização indevida).",
+      "Desconsiderar totalmente o dado por ser menor que metade, pois somente maioria absoluta justificaria ação pública (ERRO — ignora relevância de minorias significativas).",
+      "Concluir que a pesquisa prova que todas as famílias desejam tempo integral, já que a amostra reflete fielmente toda a população (ERRO — confunde amostragem com censos)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Para gerir voluntariado envolvendo estudantes universitários, funcionários de empresas e cidadãos em conselhos municipais, qual prática de gestão melhor responde às diferenças de motivação entre esses grupos?",
+    "alternatives": [
+      "Desenvolver trajetórias e funções diferenciadas (capacitação, reconhecimento, papéis de decisão) que considerem motivações distintas por faixa etária e tipo de vínculo (CORRETA — adapta gestão às motivações variadas).",
+      "Aplicar um único programa de voluntariado para todos, pois a padronização reduz custos administrativos (ERRO — solução economiza recursos mas ignora eficácia e motivação).",
+      "Priorizar apenas ações online já que a internet facilita a mobilização e dispensa adaptações por público (ERRO — sobrevaloriza o meio e negligencia preferências e capacidades distintas).",
+      "Concentrar esforços exclusivamente em voluntariado corporativo, porque empresas atraem mais participantes que iniciativas comunitárias (ERRO — extrapola potencial corporativo e negligencia diversidade de atores)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O Bolsa Verde afirma alinhar-se com os Objetivos de Desenvolvimento Sustentável (ODS). Ao planejar sua expansão, qual é um trade-off plausível que os formuladores devem avaliar?",
+    "alternatives": [
+      "Entre restrições de uso ambiental (necessárias para conservação) e a necessidade imediata de renda das famílias, exigindo medidas compensatórias e participação comunitária (CORRETA — trade-off clássico socioambiental).",
+      "Entre cumprir metas internacionais e reduzir investimentos locais, pois alinhar-se aos ODS automaticamente traz cortar gastos domésticos (ERRO — inferência causal infundada).",
+      "Entre aumentar pagamentos e abolir qualquer forma de assistência técnica, já que dinheiro resolveria todas as tensões entre conservação e pobreza (ERRO — simplificação econômica).",
+      "Entre proteção ambiental e educação, onde só uma pode ser priorizada pois são mutuamente exclusivas (ERRO — falso dilema que ignora complementaridade)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Para monitorar o sucesso da implementação da educação integral baseada em potenciais educativos, qual indicador composto evitaria indicadores-míopes como 'apenas matrícula' ou 'número de parcerias'?",
+    "alternatives": [
+      "Índice que combine aprendizado (avaliações), participação comunitária (frequência em atividades culturais/saúde), e continuidade de acesso (uso de bibliotecas/internet fora do horário escolar) (CORRETA — abordagem multidimensional).",
+      "Contagem do número total de parcerias firmadas entre escola e organizações, já que parcerias representam o alcance da política (ERRO — confunde quantidade com qualidade).",
+      "Taxa de matrícula em tempo integral como único indicador, pois mais matrícula implica sucesso absoluto da política (ERRO — indicador único e insuficiente).",
+      "Avaliação subjetiva dos coordenadores que relatam sensação de melhora, sem indicadores padronizados (ERRO — confiabilidade e comparabilidade comprometidas)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "O texto mostra que 21,9% dos alunos do ensino fundamental em São Paulo estão em tempo integral, enquanto a média nacional é 17,5%. Qual erro de raciocínio ocorre se alguém conclui imediatamente que a política de São Paulo é superior por isso?",
+    "alternatives": [
+      "Ecological fallacy ou atribuição injustificada de causalidade, pois a diferença percentual não demonstra melhores resultados educativos nem explica causas estruturais (CORRETA — identifica inferência indevida).",
+      "Confusão entre correlação e causalidade, mas válida neste caso porque porcentagem maior prova resultado melhor (ERRO — reconhece o tipo de erro, mas chega à conclusão oposta).",
+      "Erro de medição, pois as porcentagens são necessariamente inválidas e não podem ser comparadas (ERRO — exagera a fragilidade dos dados sem justificativa).",
+      "Negligência do efeito amostral, já que percentuais de censo são sempre irrelevantes para políticas públicas (ERRO — rejeita a utilidade de dados administrativos sem base)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Em redes multissetoriais (governo, sociedade civil, universidades, empresas) que visam causas sociais, qual mecanismo de governança é mais eficaz para garantir responsabilização e continuidade das ações?",
+    "alternatives": [
+      "Definição clara de papéis, metas compartilhadas e mecanismos participativos de monitoramento e prestação de contas, com indicadores públicos (CORRETA — combina clareza e participação).",
+      "Basear-se apenas na boa vontade dos parceiros, assumindo que reputações institucionais serão suficientes para manter ações (ERRO — depende de voluntarismo sem estrutura).",
+      "Centralizar todas as decisões no ente governamental mais poderoso, pois isso acelera a execução e evita discussões (ERRO — ignora legitimidade e cooperação necessárias).",
+      "Delegar exclusivamente ao mercado a coordenação das ações, acreditando que forças econômicas resolverão lacunas sociais (ERRO — reduz problemas públicos a soluções mercantis)."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Considerando que o Bolsa Verde teve uma primeira fase (2011–2016) com ações pouco contínuas e uma segunda fase (a partir de 2023) com caráter socioeconômico e ambiental ampliado, como deve ser ajustada a avaliação do programa ao comparar fases distintas?",
+    "alternatives": [
+      "Usar uma avaliação que combine métodos quantitativos e qualitativos, adapte indicadores ao novo escopo (socioeconômico e ambiental) e considere mudanças contextuais entre fases (CORRETA — abordagem de avaliação robusta).",
+      "Reaplicar exatamente os mesmos indicadores da primeira fase para manter comparabilidade, mesmo que o escopo tenha mudado (ERRO — comparabilidade falsa que ignora mudança de objetivos).",
+      "Avaliar apenas o pagamento em dinheiro como métrica de sucesso, já que a transferência é o núcleo do programa (ERRO — métrica estreita que ignora objetivos ampliados).",
+      "Evitar qualquer comparação entre fases e concluir que resultados não podem ser analisados, pois interrupções tornam toda avaliação impossível (ERRO — resignação metodológica que descarta análise útil)."
+    ],
+    "correct_answer_index": 0
+  }
+]

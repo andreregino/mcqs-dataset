@@ -1,0 +1,112 @@
+[
+  {
+    "stem": "De acordo com o texto, qual é a principal característica do planejamento de políticas públicas em situações emergenciais, como a pandemia do coronavírus?",
+    "alternatives": [
+      "Elaborar estratégias de longo prazo antes de agir.",
+      "Focar na aprovação de leis permanentes antes da implementação.",
+      "Resolver rapidamente a demanda populacional com ações urgentes.",
+      "Garantir que a população participe de todas as decisões.",
+      "Priorizar investimentos em pesquisa científica apenas após a crise."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "No contexto da crise energética mencionada, qual foi uma das estratégias adotadas para minimizar o impacto no consumidor?",
+    "alternatives": [
+      "Repasse integral dos custos para o consumidor final.",
+      "Criação de novos impostos para financiar a crise.",
+      "Articulação entre Estado, mercado e terceiro setor para controle do repasse de custos.",
+      "Incentivo à importação de energia de outros países sem transparência.",
+      "Redução da qualidade da energia fornecida para economizar recursos."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Segundo Mário Procopiuk, quais são as três perguntas essenciais para o estudo das políticas públicas?",
+    "alternatives": [
+      "Quem, quando e onde.",
+      "O que, por que e como.",
+      "Quanto, para quem e quando.",
+      "Qual, quanto e onde.",
+      "Por que, quem e quanto."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Qual das seguintes opções caracteriza corretamente uma política distributiva, conforme o texto?",
+    "alternatives": [
+      "Criação de legislações estruturantes para o sistema de saúde.",
+      "Redistribuição de riquezas entre classes sociais.",
+      "Distribuição de subsídios e benefícios para garantir acesso a recursos.",
+      "Regulamentação do uso de recursos naturais pela população.",
+      "Estabelecimento de regras para funcionamento do mercado financeiro."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "A política pública regulatória, segundo a explicação do texto, tem como foco principal:",
+    "alternatives": [
+      "Distribuir benefícios sociais a grupos vulneráveis.",
+      "Acompanhar o desempenho econômico das empresas privadas.",
+      "Controlar o uso de recursos e assegurar que a distribuição leve em conta os mais necessitados.",
+      "Criar serviços públicos básicos, como escolas e hospitais.",
+      "Reduzir o déficit público por meio da austeridade."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "No que consiste o impacto das políticas públicas, conforme discutido no texto?",
+    "alternatives": [
+      "Apenas os resultados quantitativos alcançados.",
+      "A resolução de um problema e criação de condições para enfrentar a questão coletivamente.",
+      "O lucro gerado para o governo e mercado.",
+      "O número de leis aprovadas durante sua implementação.",
+      "A satisfação imediata de um grupo específico da população."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Como o voluntariado foi apresentado no texto em relação ao Brasil entre 2001 e 2021?",
+    "alternatives": [
+      "A porcentagem de voluntários diminuiu devido à falta de incentivo.",
+      "Ainda não há dados confiáveis sobre o voluntariado no Brasil.",
+      "O número de voluntários aumentou de 8% para 34% da população maior de 16 anos.",
+      "A cultura do voluntariado é mais forte no Brasil que na Inglaterra.",
+      "O voluntariado é restrito apenas ao terceiro setor e não envolve o Estado."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Qual diferença importante sobre o voluntariado fora do Brasil foi apontada por Ieda no texto?",
+    "alternatives": [
+      "Organizações no exterior não utilizam voluntários, apenas funcionários pagos.",
+      "O voluntariado é considerado um indicador de maturidade cidadã e está mais consolidado em países como Inglaterra.",
+      "O voluntariado está restrito apenas a ações ambientais em outros países.",
+      "No exterior, voluntários não participam de hospitais ou clubes.",
+      "O voluntariado no exterior não influencia a relação entre Estado, mercado e sociedade civil."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Segundo o texto, o conceito de políticas públicas envolve uma articulação entre quatro tipos principais. Quais são eles?",
+    "alternatives": [
+      "Inclusivas, exclusivas, jurídicas e econômicas.",
+      "Constitutivas, distributivas, redistributivas e regulatórias.",
+      "Sociais, ambientais, culturais e financeiras.",
+      "Estruturais, emergenciais, pontuais e permanentes.",
+      "Diretas, indiretas, públicas e privadas."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "De acordo com o poema citado ao final do texto, qual é a postura recomendada para profissionais da gestão social e política pública?",
+    "alternatives": [
+      "Manter sempre uma visão fixa e tradicional das práticas.",
+      "Buscar atualização, olhar crítico e vontade contínua de conhecer e transformar.",
+      "Seguir estritamente os modelos já consagrados para evitar erros.",
+      "Focar apenas nas soluções rápidas e imediatas, ignorando o passado.",
+      "Evitar questionar as ações governamentais para manter estabilidade."
+    ],
+    "correct_answer_index": 1
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "No contexto de um Projeto Integrador de Engenharia de Computação, o que caracteriza a identificação de um 'gap' de pesquisa?",
+    "alternatives": [
+      "A reprodução de uma solução tecnológica já consolidada e amplamente utilizada, como o Google Maps.",
+      "O mapeamento de uma lacuna ou necessidade que ainda não foi plenamente atendida pelo estado da arte atual.",
+      "A análise puramente histórica de como os aplicativos de smartphone evoluíram desde a sua criação.",
+      "A busca exclusiva por ferramentas experimentais que ainda não possuem base teórica definida."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Ao estruturar o relatório de um projeto de pesquisa, como a 'questão norteadora' e a 'conclusão' devem se relacionar logicamente?",
+    "alternatives": [
+      "A questão norteadora deve ser uma hipótese que a conclusão irá validar ou refutar através dos resultados obtidos.",
+      "A questão norteadora deve focar no histórico do problema, enquanto a conclusão foca na identificação de novos clientes.",
+      "A questão norteadora deve ser uma expansão do objetivo, trazendo novos temas que não foram abordados no início do projeto.",
+      "A questão norteadora serve para definir o estado da arte, enquanto a conclusão deve apenas listar as ferramentas modernas utilizadas."
+    ],
+    "correct_answer_index": 0
+  },
+  {
+    "stem": "Um pesquisador deseja entender não apenas o rigor acadêmico de um tema, mas também o interesse popular e as tendências de mercado em uma região específica. Qual a estratégia mais adequada utilizando as ferramentas mencionadas?",
+    "alternatives": [
+      "Utilizar o Scopus para identificar o interesse regional e o Google Scholar para verificar o comportamento de cliques na internet.",
+      "Utilizar o Google Scholar para verificar o rigor técnico e o Google Trends para identificar o comportamento e interesse regional.",
+      "Utilamente o ResearchGate para medir o crescimento de buscas e o Google Trends para encontrar artigos científicos de 3 anos.",
+      "Utilizar o Google Trends para encontrar artigos científicos e o SciELO para observar a evolução do interesse de mercado."
+    ],
+    "correct_answer_index": 1
+  },
+  {
+    "stem": "Durante a análise de literatura, um estudante encontra um artigo com um número extremamente elevado de citações sobre um tema de banco de dados em nuvem. De acordo com a lógica de pesquisa apresentada, o que esse dado pode sugerir sobre o 'gap'?",
+    "alternatives": [
+      "Que o gap identificado por esse artigo é imutável e não oferece novas oportunidades para o projeto integrador.",
+      "Que o assunto é irrelevante para o estado da arte, pois o interesse de mercado deve ser medido apenas pelo Google Trends.",
+      "Que a lacuna pode já ter sido atendida por outros pesquisadores ou que o material é uma base sólida para novas investigações.",
+      "Que o artigo deve ser descartado por ser uma ferramenta experimental e não possuir credibilidade científica."
+    ],
+    "correct_answer_index": 2
+  },
+  {
+    "stem": "Considerando o critério de temporalidade sugerido para a definição do 'estado da arte' em áreas de tecnologia rápida, por que o uso de fontes com mais de seis ou sete anos de idade pode ser problemático para a identificação de um gap?",
+    "alternatives": [
+      "Porque fontes antigas carecem de validade científica e não podem ser utilizadas em bases como Scopus ou SciELO.",
+      "Porque o pesquisador perderá a oportunidade de encontrar tendências de negócio, já que o Google Trends só rastreia dados de curtíssimo prazo.",
+      "Porque o estado da arte é definido estritamente pelo que é publicado em redes sociais como o ResearchGate.",
+      "Porque o rápido ciclo de inovação tecnológica pode fazer com que soluções para esse gap já tenham sido implementadas por outros pesquisadores."
+    ],
+    "correct_answer_index": 3
+  }
+]

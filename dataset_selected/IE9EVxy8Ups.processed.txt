@@ -1,0 +1,25 @@
+[Música] 
+
+Olá! Vamos então para a aula quatro de Sistemas Operacionais. Hoje, vamos falar sobre chamadas de sistema e interrupções, que são os mecanismos que permitem ao sistema operacional interromper sua tarefa atual quando precisa atender a um evento. Estamos lidando aqui com sistemas multiprogramados, onde vários programas estão em execução e precisam de atenção em determinadas situações.
+
+Na aula passada, abordamos os tipos de sistemas operacionais e as formas de estruturar ou implementar um sistema, incluindo sistemas monolíticos, microkernel, estrutura de camadas e máquinas virtuais. Hoje, nos concentraremos em dois conceitos importantes: chamadas de sistema e interrupções.
+
+Vamos começar com chamadas de sistema. Para exemplificar, se você já trabalhou com linguagens como C ou Java, quando você utiliza um comando como {printf}, você está realizando uma chamada de sistema. Da mesma forma, ao usar {fork} para criar um processo ou {CreateProcess} no Java, você também está fazendo uma chamada de sistema.
+
+O que é uma chamada de sistema? Essencialmente, quando uma aplicação precisa realizar uma instrução privilegiada, ela chama o módulo do sistema operacional. Por exemplo, se uma aplicação precisa ler um dado do disco, faz uma requisição ao sistema operacional, que gerencia os recursos e realiza a leitura no disco, retornando os dados à aplicação. Todo esse processo é o que chamamos de "System Call" (chamada de sistema).
+
+Aqui, temos um diagrama envolvendo dois níveis: o nível do usuário e o nível do kernel. Quando a chamada da aplicação é feita, ocorre uma transição entre esses níveis. As chamadas de sistema são realizadas através de instruções chamadas de "traps", que permitem ao sistema operacional processar a requisição do usuário. Essas instruções têm três funções principais: manusear a chamada, identificar qual chamada ocorreu e executar a ação necessária, retornando a resposta à aplicação solicitante.
+
+As "traps" são interrupções no nível de software. Quando uma aplicação faz uma chamada de sistema, essa chamada é processada pelo sistema operacional, que então interage com o hardware. É importante notar que, após a chamada ser processada, a aplicação retoma a execução do ponto onde foi interrompida.
+
+Agora, vamos falar sobre como as chamadas de sistema são estruturadas. Há várias funcionalidades e chamadas de sistema, por isso, é necessário organizá-las em interfaces bem definidas para facilitar a invocação. Essas interfaces são frequentemente chamadas de APIs. Existem APIs específicas para Linux, Windows (como a Win32 API) e outras, que ajudam a encapsular a complexidade do sistema operacional.
+
+Um exemplo prático: na função {printf}, ela pode, na verdade, chamar uma API que, por sua vez, transforma a chamada em {write} ou outra chamada de sistema específica. Essas APIs servem para esconder a complexidade das camadas inferiores, permitindo ao desenvolvedor uma interface única em diferentes sistemas operacionais.
+
+Agora, vamos diferenciar chamadas de sistema e interrupções. As interrupções podem ser classificadas em duas categorias: interrupções de software e interrupções de hardware. O que discutimos até agora se refere a interrupções de software, causadas pelas chamadas de sistema, enquanto interrupções de hardware são que ocorrem externamente ao processador, como sinais elétricos ou eventos de dispositivos de entrada e saída.
+
+Quando um evento externo, como uma leitura no disco, é finalizado, uma interrupção de hardware é gerada, sinalizando que o sistema operacional deve verificar a situação e processar os dados correspondentes. O tratamento de uma interrupção é similar ao de uma trap; o sistema operacional procura a rotina de tratamento apropriada e, após a execução dessa rotina, retorna para a instrução que estava em execução no momento da interrupção.
+
+Para concluir, falamos hoje sobre chamadas de sistema, que são eventos internos e ocorrem no nível de software, e interrupções, que são eventos que ocorrem externamente ao processador e podem se referir a hardware. Na próxima aula, discutiremos um pouco mais sobre processos. Muito obrigado! 
+
+[Música]

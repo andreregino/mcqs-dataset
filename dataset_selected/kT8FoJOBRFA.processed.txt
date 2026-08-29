@@ -1,0 +1,47 @@
+[Música] 
+
+Olá, pessoal! Agora estamos encerrando a nossa semana 3 do curso de Processamento de Linguagem Natural (PLN), e vamos para uma aula prática. Desta vez, vamos praticar o conteúdo de modelos de linguagem e representações vetoriais. Da mesma forma que na semana anterior, vou abrir aqui o Google Colab no meu computador e vou comentar com vocês o que está sendo realizado, todos os aspectos que vamos trabalhar, e cada trecho de código, para que vocês aproveitem da melhor forma possível.
+
+Vamos lá. A prática de hoje começa com uma pequena introdução sobre algumas etapas que podem surgir durante o processamento de linguagem natural. Normalmente, partimos de um texto puro, que utilizamos como Corpus, que já discutimos em algumas aulas. Continuaremos trabalhando com alguns textos que passam por etapas de limpeza e pré-processamento, que já vimos também, incluindo a tokenização, onde dividimos nosso texto em tokens e as sentenças também em tokens.
+
+Uma parte importante aqui é a questão da representação desses textos. Na primeira etapa da nossa videoaula prática, ainda não usaremos essa representação específica dos nossos textos, que são as representações vetoriais. A partir disso, veremos algumas modelagens, como a classificação de textos que exploraremos mais adiante na disciplina. Precisamos trabalhar com algum tipo de representação mais específica, pois é interessante que isso seja feito para que possamos realizar a modelagem na nossa aula prática de hoje.
+
+Vamos fazer um pouco de modelagem de linguagem, que não é exatamente o que estamos vendo aqui, mas perceberão que estamos pulando a etapa de representação. Isso se deve ao fato de que são etapas um pouco diferentes. Veremos a modelagem em n-gramas, que é a parte de modelos de linguagem, e depois passaremos por uma etapa de avaliação, seja quando trabalharmos com o modelo n-gramas, ou quando formos abordar mais adiante a classificação, utilizando algoritmos de aprendizado de máquina e avaliando esses classificadores.
+
+Era só para contextualizar um pouco, pois até o momento na disciplina vimos bastante conteúdo e é importante que a gente saiba por que estamos fazendo tudo isso. Quando chegarmos nessas etapas de modelagem, não teremos apenas o texto puro, mas sim trabalhado de forma a facilitar o trabalho dos algoritmos que utilizaremos ao tentar encontrar padrões nos nossos textos.
+
+A parte inicial da nossa prática segue alguns passos comuns, pois para começar a trabalhar com PLN, precisamos carregar um Corpus. Deixei comentado aqui, caso alguém tenha problemas com a instalação do pacote NLTK. Podem tirar o comentário e rodar esse comando, garantindo que o notebook de vocês funcione.
+
+Estamos fazendo a carga de um Corpus, que é um poema. Vamos representar nosso texto aqui, mas não entrarei em detalhes, vocês podem olhar com calma depois. O importante é que vamos trabalhar com o poema. O primeiro passo, então, é carregar esse texto. 
+
+Depois, vamos tokenizá-lo. O que estamos fazendo aqui é baixar o tokenizador, como fizemos em aulas práticas anteriores, para utilizá-lo adiante. Armazenaremos as sentenças, dividindo nosso poema em diferentes sentenças. O que estamos fazendo é pegar cada uma das sentenças e considerando cada uma como um texto diferente. Aqui estamos passando tudo para letras minúsculas e separando nosso poema em sentenças com base na quebra de linha.
+
+Assim, agora temos todas as sentenças do nosso poema divididas. Na sequência, aplicamos o tokenizador, gerando os tokens, que são as palavras que compõem essas sentenças. Não estamos removendo Stop Words por enquanto, como fizemos antes, mantendo tudo que aparece na sentença. Armazenamos esses tokens na variável `texto_toke`.
+
+No passo seguinte, vamos inserir marcadores de início e fim de sentença, que são importantes quando trabalhamos com modelos n-gramas. Para isso, usaremos o método `pad_both_ends` do NLTK, que adiciona esses marcadores a cada sentença. Para iniciar, estamos utilizando bigramas, passamos o valor dois como parâmetro dessa função.
+
+Agora, esses marcadores fazem parte dos nossos tokens para cada sentença. Isso foi feito para todas as frases que temos aqui no poema. Relembrando, vocês podem dar uma olhada com calma e até fazer alterações, pois é interessante observar o que muda a partir de diferentes modificações.
+
+No passo quatro, vamos calcular os n-gramas que vimos na nossa videoaula teórica. Para isso, utilizamos o método `ngrams` do NLTK, passando o número de tamanho, que neste caso é 2. Estamos gerando todos os bigramas possíveis para cada uma das sentenças. Dentro disso, teremos uma lista de listas, onde a ideia é que cada parte represente a sequência de bigramas da respectiva frase.
+
+Agora, o que faremos é gerar um modelo de linguagem e preparar tudo para isso. Precisamos definir os n-gramas de tamanho menor também, utilizando o NLTK para cuidar desse detalhe. Um dos parâmetros que passamos é o tamanho máximo dos n-gramas para serem gerados.
+
+Estamos organizando todos os tokens do Corpus em uma única lista, utilizando o método `nltk.PLM.preprocessing.flatten`. Isso juntará tudo em uma lista bem grande. Em seguida, vamos definir nosso vocabulário, selecionando apenas aqueles tokens que aparecem pelo menos uma vez.
+
+Todo o trabalho que fizemos pode ser realizado utilizando um único comando, mas isso não seria tão didático. Portanto, é importante que vocês compreendam cada passo.
+
+Agora, vamos treinar e construir um modelo de linguagem utilizando o método `LM.pmle`, que fará o ajuste das probabilidades e demais variáveis para modelar utilizando o nosso modelo n-gramas. Podemos gerar trechos de texto a partir do modelo que treinamos, utilizando o método `LM.P.generate` e passando o tamanho da sequência que queremos gerar e o contexto.
+
+Esses dois tópicos que estão aqui deixo para vocês estudarem por conta, pois envolvem conteúdos mais avançados, como avaliação e suavização. 
+
+Agora estamos mostrando a representação One Hot, que é simples, mas importante. Utilizaremos a biblioteca `OneHotEncoder` do Scikit-learn para gerar representações das palavras definidas. Ao fazer isso, observamos como cada palavra gera uma representação em um formato que facilita o entendimento.
+
+Depois disso, falaremos sobre a matriz de frequência termo-documento, que nos permite contar quantas vezes cada palavra aparece em cada texto, conforme já vimos em aula. A partir disso, abordaremos a remoção de Stop Words, que ajuda a reduzir a esparsidade da representação.
+
+No final, apresentaremos o TF-IDF, uma forma de representação que vimos anteriormente. A partir disso, poderemos calcular a similaridade entre as frases e continuar a pesquisa de similaridade usando os índices que definimos.
+
+O que eu tinha para mostrar para vocês na aula prática de hoje era isso sobre modelos de linguagem e representações vetoriais. Espero que vocês continuem praticando. Não restrinjam-se apenas a esta aula prática. Os notebooks estão disponíveis no AVA, e vocês podem continuar trabalhando. Estou à disposição para qualquer dúvida.
+
+Um abraço e até a próxima semana! 
+
+[Música]
